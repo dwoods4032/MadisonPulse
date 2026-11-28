@@ -145,26 +145,17 @@
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "6a6c84a42724c4f8bd79b3261ef16a76ff1a2863",
-  "asked": "2026-11-25T14:28:41-06:00",
-  "on": "2026-11-25",
+  "hash": "d031ae8bf4983a69f33d471a6acf7ed5fbe8136b",
+  "asked": "2026-11-28T12:57:40-06:00",
+  "on": "2026-11-28",
   "events": [
-   {
-    "title": "Critterthing // The Stinkeyes // Blasfemme // Demigloom",
-    "date": "2026-11-27",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Doors 6:30pm",
-    "category": "music"
-   },
    {
     "title": "Yarnells w/ The Ingenious Whittlers",
     "date": "2026-11-28",
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Doors 7pm",
+    "description": "Show at 8pm; doors 7pm.",
     "category": "music"
    },
    {
@@ -173,7 +164,16 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Doors 7pm",
+    "description": "Show at 8pm; doors 7pm.",
+    "category": "music"
+   },
+   {
+    "title": "Otis Redding Christmas Ft. Don't Mess With Cupid",
+    "date": "2026-12-11",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Show at 7pm; doors 6pm.",
     "category": "music"
    }
   ]
@@ -500,19 +500,10 @@
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "8e9c63535c565ae16255facd6a53472a2bea6919",
-  "asked": "2026-11-25T14:28:44-06:00",
-  "on": "2026-11-25",
+  "hash": "911861984e517bb00868f031a0587a4fd647935b",
+  "asked": "2026-11-28T12:57:45-06:00",
+  "on": "2026-11-28",
   "events": [
-   {
-    "title": "Bluegrass Black Friday",
-    "date": "2026-11-27",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live. Featuring Joseph Huber Band, Dig Deep, Kevin Troestler, and Artist At Large Sheilagh Dandy Lion. Doors 7:00 pm.",
-    "category": "music"
-   },
    {
     "title": "The Last Waltz and Beyond",
     "date": "2026-11-28",
@@ -528,7 +519,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live show with Boyish. Doors 7:00 pm.",
+    "description": "FPC Live presents Daisy Grenade with Boyish. Doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -537,7 +528,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live show with Velvet Blue and In Ropes. Doors 7:00 pm.",
+    "description": "FPC Live presents Varsity Mac and Scorched Waves with Velvet Blue and In Ropes. Doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -546,7 +537,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "FPC Live show. Doors 6:00 pm.",
+    "description": "FPC Live presents Anthony Gomes. Doors 6:00 pm.",
     "category": "music"
    },
    {
@@ -555,8 +546,35 @@
     "start": "19:00",
     "end": null,
     "price": 0,
-    "description": "FPC Live presents Nerd Nite, a free show. Doors 6:00 pm.",
+    "description": "FPC Live presents Nerd Nite. Free show, doors 6:00 pm.",
     "category": "other"
+   },
+   {
+    "title": "Temples with GIFT (POSTPONED)",
+    "date": "2026-12-10",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "The Resistance 106.7 presents Temples with GIFT. Listed as postponed. Doors 7:00 pm.",
+    "category": "music"
+   },
+   {
+    "title": "Steez Presents: Creepfunk Christmas",
+    "date": "2026-12-11",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "FPC Live presents Steez's Creepfunk Christmas with Modern Joey. Doors 7:00 pm.",
+    "category": "music"
+   },
+   {
+    "title": "HONEYCOMB and LAERZ",
+    "date": "2026-12-12",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "FPC Live and Creating.A.Movement present HONEYCOMB and LAERZ with Harrrison, Manthom Phenace, and Ziimba. Doors 8:00 pm.",
+    "category": "music"
    }
   ]
  },
@@ -631,45 +649,45 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
-  "hash": "97f8c0424250ba29ac754acda4793500b0292661",
-  "asked": "2026-11-25T14:28:50-06:00",
-  "on": "2026-11-25",
+  "hash": "807a2998398a32cd73239449666790ae07f02306",
+  "asked": "2026-11-28T12:57:43-06:00",
+  "on": "2026-11-28",
   "events": [
    {
-    "title": "Friday Fish Fry",
-    "date": "2026-11-27",
-    "start": "11:00",
-    "end": "22:00",
-    "price": null,
-    "description": "Friday fish fry special at The Harmony Bar and Grill.",
-    "category": "food"
-   },
-   {
-    "title": "David Landau Kids Show",
+    "title": "David Landau Kids Show!",
     "date": "2026-11-30",
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Weekly kids show featuring David Landau, every Monday.",
+    "description": "Kids show with David Landau, $5.00, every Monday.",
     "category": "music"
    },
    {
-    "title": "David Landau Kids Show",
+    "title": "David Landau Kids Show!",
     "date": "2026-12-07",
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Weekly kids show featuring David Landau, every Monday.",
+    "description": "Kids show with David Landau, $5.00, every Monday.",
     "category": "music"
    },
    {
-    "title": "Mixed Mic",
+    "title": "Mixed Mic!",
     "date": "2026-12-01",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mixed mic night, held the first Tuesday of each month.",
+    "description": "Mixed mic on the first Tuesday of the month.",
     "category": "open_mic"
+   },
+   {
+    "title": "Friday Fish Fry!",
+    "date": "2026-12-04",
+    "start": "11:00",
+    "end": "22:00",
+    "price": null,
+    "description": "Friday fish fry special.",
+    "category": "food"
    }
   ]
  },
@@ -1242,9 +1260,9 @@
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
-  "hash": "df38359982132c2377b42ca7dd274b9c433eb42c",
-  "asked": "2026-11-26T23:03:48-06:00",
-  "on": "2026-11-26",
+  "hash": "c58806cd35b91d512f482e6365c8e9bdb00d19b6",
+  "asked": "2026-11-28T12:58:11-06:00",
+  "on": "2026-11-28",
   "events": []
  },
  "https://mymokacoffee.com/pages/events": {
@@ -1424,10 +1442,56 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "047ebcf04ab85a4052e655263335ec843a92c091",
-  "asked": "2026-11-26T14:14:16-06:00",
-  "on": "2026-11-26",
-  "events": []
+  "hash": "b3a959639d2d00135b900b0d8b3fee9181ba9a2e",
+  "asked": "2026-11-28T12:58:45-06:00",
+  "on": "2026-11-28",
+  "events": [
+   {
+    "title": "Pen Pals Writing Group",
+    "date": "2026-11-30",
+    "start": "18:30",
+    "end": "20:30",
+    "price": null,
+    "description": "Pen Pals Writing Group in Community Room A.",
+    "category": "other"
+   },
+   {
+    "title": "Growing Voices Music Class",
+    "date": "2026-12-01",
+    "start": "10:00",
+    "end": "10:45",
+    "price": null,
+    "description": "Growing Voices Music Class in the Youth Program Room.",
+    "category": "other"
+   },
+   {
+    "title": "Multi-Age Storytime (ages 5 & under)",
+    "date": "2026-12-02",
+    "start": "09:15",
+    "end": "09:45",
+    "price": null,
+    "description": "Multi-age storytime for ages 5 and under in the Youth Program Room.",
+    "category": "other"
+   },
+   {
+    "title": "Multi-age Storytime (ages 5 and under)",
+    "date": "2026-12-02",
+    "start": "10:00",
+    "end": "10:30",
+    "price": null,
+    "description": "Multi-age storytime for ages 5 and under in the Youth Program Room.",
+    "category": "other"
+   },
+   {
+    "title": "Baby Storytime (ages birth to 17 mo)",
+    "date": "2026-12-02",
+    "start": "11:15",
+    "end": "11:45",
+    "price": null,
+    "description": "Baby storytime for ages birth to 17 months in the Youth Program Room.",
+    "category": "other"
+   }
+  ]
  },
  "https://ebling.library.wisc.edu/ebling-library-classes-events/": {
   "hash": "7d255d815b8d0d84a73f7be122c15c647822abad",
@@ -1596,47 +1660,10 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "feee8d92f139d0a982a4a6b4be265999fe0553b0",
-  "asked": "2026-11-26T14:14:16-06:00",
-  "on": "2026-11-26",
-  "events": [
-   {
-    "title": "Toddler Time",
-    "date": "2026-11-30",
-    "start": "10:30",
-    "end": "11:15",
-    "price": null,
-    "description": "Short storytime with rhymes, songs and movement for little ones, then play time with other children and caregivers.",
-    "category": "other"
-   },
-   {
-    "title": "Baby Time",
-    "date": "2026-11-30",
-    "start": "11:30",
-    "end": "12:15",
-    "price": null,
-    "description": "Short storytime with rhymes, songs and bounces for babies, then play time with other babies and caregivers.",
-    "category": "other"
-   },
-   {
-    "title": "Chair Yoga at Alicia Ashman",
-    "date": "2026-11-30",
-    "start": "13:15",
-    "end": "14:00",
-    "price": null,
-    "description": "Chair yoga with instructor Sarah Dimick of Zen Ed, a safe and accessible yoga class for all ages.",
-    "category": "other"
-   },
-   {
-    "title": "Chair Yoga at Alicia Ashman",
-    "date": "2026-12-07",
-    "start": "13:15",
-    "end": "14:00",
-    "price": null,
-    "description": "Chair yoga with instructor Sarah Dimick of Zen Ed, a safe and accessible yoga class for all ages. Listed as a Monday session.",
-    "category": "other"
-   }
-  ]
+  "hash": "e176f3122d32d765288a3753af0d9ce60286361b",
+  "asked": "2026-11-28T12:58:54-06:00",
+  "on": "2026-11-28",
+  "events": []
  },
  "https://artlitlab.org/calendar": {
   "hash": "52e2db207f6e57dd596e849c9c6771cab7d7fb02",
@@ -1753,17 +1780,17 @@
   ]
  },
  "https://www.overture.org/tickets-events/": {
-  "hash": "b6a7b79ed1fefac826ca109587269300a4267fcc",
-  "asked": "2026-11-27T13:58:07-06:00",
-  "on": "2026-11-27",
+  "hash": "9ea228e8a8e92456cd8d8b9ec4f0919cdd1dd11d",
+  "asked": "2026-11-28T12:58:55-06:00",
+  "on": "2026-11-28",
   "events": [
    {
     "title": "Mark Hayward",
     "date": "2026-11-28",
-    "start": null,
+    "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Overture event listed with multiple showtimes; no specific time given.",
+    "description": "Performance at Overture Center for the Arts, listed as 1:00 PM.",
     "category": "music"
    },
    {
@@ -1772,7 +1799,16 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Overture event listed with multiple showtimes; no specific time given.",
+    "description": "Performance at Overture Center for the Arts, multiple showtimes.",
+    "category": "music"
+   },
+   {
+    "title": "The Handphibians",
+    "date": "2026-12-12",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Performance at Overture Center for the Arts, multiple showtimes.",
     "category": "music"
    }
   ]
@@ -1864,9 +1900,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "07770d59746b909f3cbc52d20870b07edb0cd485",
-  "asked": "2026-11-27T13:57:54-06:00",
-  "on": "2026-11-27",
+  "hash": "7556cbeb9e16cf07381258a4f0a592a0c432e980",
+  "asked": "2026-11-28T12:58:39-06:00",
+  "on": "2026-11-28",
   "events": []
  },
  "https://www.waunakee.gov/calendar.aspx?CID=25": {
@@ -1894,20 +1930,10 @@
   "events": []
  },
  "https://high-noon.com/event/dogpark/": {
-  "hash": "fcea0aa785f05c05fe7753a6b2322f3ac996faa2",
-  "asked": "2026-11-27T22:44:32-06:00",
-  "on": "2026-11-27",
-  "events": [
-   {
-    "title": "Daisy Grenade with Boyish",
-    "date": "2026-12-03",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents Daisy Grenade with Boyish at High Noon Saloon. Doors 7:00 pm.",
-    "category": "music"
-   }
-  ]
+  "hash": "b07f05e2b1b5804ac5a1674b0d442466f8b60726",
+  "asked": "2026-11-28T12:57:47-06:00",
+  "on": "2026-11-28",
+  "events": []
  },
  "https://thekickback.bar/premier-trivia-tuesday-nov-3/": {
   "hash": "25992f3a707c36f4ebbe1a9a479acec37b4b7959",
@@ -1951,35 +1977,17 @@
   ]
  },
  "https://www.cruciblemadison.com/calendar": {
-  "hash": "8d7c3de40d3542826aa4ee20a117cf4d25152cba",
-  "asked": "2026-11-27T13:57:00-06:00",
-  "on": "2026-11-27",
+  "hash": "60820e9f154d92a7dc3dc12bd442c34379aa69fb",
+  "asked": "2026-11-28T12:57:44-06:00",
+  "on": "2026-11-28",
   "events": [
    {
-    "title": "The Rocky Horror Picture Show! (Matinee)",
-    "date": "2026-11-27",
-    "start": "14:00",
-    "end": null,
-    "price": 8,
-    "description": "Daytime shadow-cast screening of Rocky Horror, doors 1:00 PM, $13 under 21. 18+.",
-    "category": "film"
-   },
-   {
-    "title": "Deviance",
-    "date": "2026-11-27",
-    "start": "20:30",
-    "end": null,
-    "price": null,
-    "description": "21+ monthly event. No pictures or recordings allowed.",
-    "category": "other"
-   },
-   {
-    "title": "Massacre, Cardiac Arrest, Bray Road, Maax, and more",
+    "title": "Massacre, Cardiac Arrest, Bray Road, Maax, and more (RK Metal Promotions final show)",
     "date": "2026-11-28",
-    "start": "18:00",
+    "start": "19:00",
     "end": null,
     "price": 25,
-    "description": "Final RK Metal Promotions show in Madison. $25 advance, $30 day of show. 18+.",
+    "description": "Final RK Metal Promotions show. $25 advance, $30 at the door. 18+.",
     "category": "music"
    },
    {
@@ -1988,7 +1996,7 @@
     "start": "13:00",
     "end": "17:00",
     "price": 5,
-    "description": "Annual holiday bazaar, 5th year. $5 at the door, under 12 free. All ages.",
+    "description": "5th annual holiday bazaar. $5 at the door, under 12 free. All ages.",
     "category": "other"
    },
    {
@@ -1997,7 +2005,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Brain Monkeys Media karaoke, doors 6:00 PM, singing from 6:30. Show ID: SPIKE. 21+.",
+    "description": "Brain Monkeys Media karaoke, doors at 6 PM, singing starts 6:30. Show ID: SPIKE. 21+.",
     "category": "karaoke"
    },
    {
@@ -2006,7 +2014,7 @@
     "start": "19:00",
     "end": null,
     "price": 10,
-    "description": "Burlesque showcase with brand new performers, presented by Cherry Popper. Doors 6:30 PM. 21+.",
+    "description": "Burlesque showcase featuring new performers, presented by Cherry Popper. 21+.",
     "category": "other"
    },
    {
@@ -2015,25 +2023,25 @@
     "start": "21:00",
     "end": null,
     "price": 5,
-    "description": "EBM Worldwide and Crucible mid-week Krampus dance party. $5 cover, 9 PM doors. 21+.",
+    "description": "Mid-week Krampus dance party presented by EBM Worldwide and Crucible. $5 cover, 21+.",
     "category": "dance"
    },
    {
-    "title": "Crucible Winter Spectacular!",
+    "title": "Crucible Winter Spectacular",
     "date": "2026-12-04",
     "start": "20:00",
     "end": null,
     "price": 20,
-    "description": "End-of-year variety show with burlesque, aerial, vocal and fire acts. Headliners Dalia Fatale and Tila von Twirl. Doors 7:00 PM. 21+.",
+    "description": "End-of-year variety show with burlesque, aerial, vocal and fire performance. Headliners Dalia Fatale and Tila von Twirl. Doors 7 PM. $20/$25. 21+.",
     "category": "other"
    },
    {
-    "title": "Leather + Lace: KrampusNacht",
+    "title": "Lace + Leather: KrampusNacht",
     "date": "2026-12-05",
     "start": "20:30",
     "end": null,
     "price": 8,
-    "description": "Hard dance beats with tag-team DJ sets hosted by Apollo Marquez. $8 if dressed up, $25 otherwise. 21+.",
+    "description": "Hard dance beats hosted by Apollo Marquez. $8 if dressed up ($12 listed alongside), $25 otherwise. 21+.",
     "category": "dance"
    },
    {
@@ -2042,7 +2050,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Brain Monkeys Media karaoke, doors 6:00 PM, singing from 6:30. Show ID: SPIKE. 21+.",
+    "description": "Brain Monkeys Media karaoke, doors at 6 PM, singing starts 6:30. Show ID: SPIKE. 21+.",
     "category": "karaoke"
    },
    {
@@ -2051,7 +2059,7 @@
     "start": "20:00",
     "end": null,
     "price": 10,
-    "description": "UV blacklight edition of Sensation with a UV body paint station. Doors 8:00 PM. 21+.",
+    "description": "UV blacklight edition with a UV body paint station. 21+.",
     "category": "dance"
    },
    {
@@ -2060,8 +2068,17 @@
     "start": "19:00",
     "end": null,
     "price": 15,
-    "description": "Crucible Madison and Cheshire Cat Comedy show with Quinn James, Shawn Banks, Evan Pack, hosted by Sasha Rosser. $15 advance, $20 day of show, $10 cash with student ID. Doors 6:30 PM.",
+    "description": "Crucible Madison and Cheshire Cat Comedy show with Quinn James, Shawn Banks, Evan Pack, hosted by Sasha Rosser. Doors 6:30 PM. $15 advance, $20 at the door, $10 cash with student ID.",
     "category": "comedy"
+   },
+   {
+    "title": "Full Moon Burlesque",
+    "date": "2026-12-12",
+    "start": "19:00",
+    "end": null,
+    "price": 18,
+    "description": "Monthly 90-minute burlesque revue with headliners and local favorites. Doors 6 PM. 21+.",
+    "category": "other"
    }
   ]
  },
@@ -2225,9 +2242,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "1eff62d613de25ccd53ab45d494c1d05a80f2a49",
-  "asked": "2026-11-27T13:57:03-06:00",
-  "on": "2026-11-27",
+  "hash": "99343fc5faef20a02ee8138d8b6274acc237e838",
+  "asked": "2026-11-28T12:57:50-06:00",
+  "on": "2026-11-28",
   "events": []
  },
  "https://thekickback.bar/premier-trivia-tuesday-nov-17/": {

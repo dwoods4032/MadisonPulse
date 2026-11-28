@@ -2044,11 +2044,6 @@
   "why": "HTTP 404 from Vercel",
   "checked": "2026-11-25T14:31:02.561828-06:00"
  },
- "https://www.capital-brewery.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-27T13:58:34.819533-06:00"
- },
  "https://www.caseys.com": {
   "ok": null,
   "why": "HTTP 403 from cloudflare (the site refused the request; often a block on cloud servers)",
@@ -3049,16 +3044,6 @@
   "why": "",
   "checked": "2026-11-25T14:30:25.659284-06:00"
  },
- "https://www.ticketmaster.com/bluegrass-black-friday-madison-wisconsin-11-27-2026/event/0700650BA9213ED9": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-11-27T22:45:43.286513-06:00"
- },
- "https://www.ticketmaster.com/9th-annual-celebration-of-tom-petty-madison-wisconsin-11-27-2026/event/07006529A5D2767F": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-11-27T22:45:45.470535-06:00"
- },
  "https://www.ticketmaster.com/event/Z7r9jZ1A70Z-3": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
@@ -3213,16 +3198,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-11-26T14:15:18.258651-06:00"
- },
- "https://thelonegirl.com/event/badger-shuttle-from-the-lone-girl-1127/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-26T14:15:18.258584-06:00"
- },
- "https://thelonegirl.com/event/magic-rob-every-friday-tableside-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-26T14:15:18.258611-06:00"
  },
  "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2/": {
   "ok": true,
@@ -3387,12 +3362,12 @@
  "https://www.motherfools.com/": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-21T11:59:42.988015-06:00"
+  "checked": "2026-11-28T12:59:18.301382-06:00"
  },
  "https://www.cafecoda.club/events-1/cool-school-1-mwk5m-6mm75-4gl5k-x3bxx-2l3ky-wk7lh-m59ge-aep6w-pnxbz-apa4f": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-21T11:59:42.988022-06:00"
+  "checked": "2026-11-28T12:59:18.301390-06:00"
  },
  "https://www.workingdraftbeer.com/events/2026/12/5/holiday-wreath-workshop-w-allen-centennial-garden-125-1230pm": {
   "ok": true,
@@ -3478,11 +3453,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-11-23T16:40:30.375731-06:00"
- },
- "https://www.cafecoda.club/events-1/all-black-affair-afrovibe-soiree": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-23T16:40:31.058716-06:00"
  },
  "https://www.ticketmaster.com/almost-friday-presents-free-beer-christmas-madison-wisconsin-12-01-2026/event/0700657797F1284C": {
   "ok": null,
@@ -3584,16 +3554,6 @@
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
   "checked": "2026-11-24T23:27:37.342737-06:00"
  },
- "https://www.monroestreetarts.org/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-25T14:30:26.534268-06:00"
- },
- "https://www.madisoncomedy.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-25T14:30:26.534303-06:00"
- },
  "https://madisonyoutharts.org/": {
   "ok": true,
   "why": "",
@@ -3628,21 +3588,6 @@
   "ok": null,
   "why": "robots.txt asks bots not to visit",
   "checked": "2026-11-26T14:15:18.258619-06:00"
- },
- "https://www.cafecoda.club": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-26T14:15:18.258625-06:00"
- },
- "https://www.arthouse360.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-26T14:15:18.258630-06:00"
- },
- "https://www.communicationmadison.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-11-26T14:15:18.258635-06:00"
  },
  "https://www.wearytravelerfreehouse.com/menu": {
   "ok": true,
@@ -3768,5 +3713,40 @@
   "ok": true,
   "why": "",
   "checked": "2026-11-27T22:45:54.302044-06:00"
+ },
+ "https://www.mickeysmadison.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-11-28T12:59:13.127569-06:00"
+ },
+ "https://www.fivenightclubmadison.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-11-28T12:59:13.127595-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/locations/pinney-library": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-11-28T12:59:14.940213-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/locations/imagination-center": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-11-28T12:59:18.301357-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/monroe-street": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-11-28T12:59:18.301395-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/sequoya": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-11-28T12:59:18.301400-06:00"
+ },
+ "https://www.cafecoda.club/events-1/cool-school-1-mwk5m-6mm75-4gl5k-x3bxx-2l3ky-wk7lh-m59ge-aep6w-pnxbz-apa4f-97kfd": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-11-28T12:59:18.301404-06:00"
  }
 }
