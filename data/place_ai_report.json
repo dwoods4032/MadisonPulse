@@ -7,17 +7,29 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-11-28T21:44:30.139889-06:00"
+  "at": "2026-11-29T13:14:19.177929-06:00"
  },
  "restaurant": {
   "what": "restaurant",
   "to_check": 36,
-  "answered": 0,
-  "no_page": 36,
+  "answered": 2,
+  "no_page": 34,
   "skipped_site": 0,
   "api_errors": {},
+  "samples": [
+   {
+    "place": "El Gallo Mexican Cuisine",
+    "reply": "{\"group\": \"latin\", \"alcohol\": \"unknown\"}",
+    "stop": "end_turn"
+   },
+   {
+    "place": "The Mediterranean Joint",
+    "reply": "{\"group\": \"med\", \"alcohol\": \"unknown\"}",
+    "stop": "end_turn"
+   }
+  ],
   "key_present": true,
-  "at": "2026-11-28T21:44:38.597826-06:00"
+  "at": "2026-11-29T13:14:25.414279-06:00"
  },
  "activity": {
   "what": "activity",
@@ -27,6 +39,6 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-11-28T21:44:44.773094-06:00"
+  "at": "2026-11-29T13:14:31.558657-06:00"
  }
 }
