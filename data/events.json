@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T12:59:12-06:00",
+ "generated_at": "2026-11-28T21:46:05-06:00",
  "window": {
-  "from": "2026-11-28T06:57-06:00",
-  "to": "2026-12-12T12:57-06:00"
+  "from": "2026-11-28T15:44-06:00",
+  "to": "2026-12-12T21:44-06:00"
  },
- "count": 352,
+ "count": 344,
  "events": [
   {
    "id": "f2a9982708f4",
@@ -31,98 +31,6 @@
    "link_ok": null
   },
   {
-   "id": "e969cb737af3",
-   "title": "Free coffee & tea at the library",
-   "start": "2026-11-28T09:00-06:00",
-   "end": "2026-11-28T13:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "price": 0.0,
-   "description": "Free coffee and tea on Saturdays this fall at the Oscar Rennebohm Library.",
-   "url": "https://library.edgewood.edu/home",
-   "image": "",
-   "venue": "Oscar Rennebohm Library",
-   "venue_id": "osm:way/159047889",
-   "venue_kind": "library",
-   "address": "",
-   "lat": 43.0570556,
-   "lon": -89.4229279,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "826d8ecc37c7",
-   "title": "Bird & Nature Adventures | Edna Taylor",
-   "start": "2026-11-28T10:00-06:00",
-   "end": "2026-11-28T11:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Bird and nature adventure at Aldo Leopold Nature Center, 330 Femrite Drive.",
-   "url": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
-   "image": "",
-   "venue": "Reindahl Park Pavillion",
-   "venue_id": "osm:way/1562302804",
-   "venue_kind": "community",
-   "address": "1814 Parkside Drive",
-   "lat": 43.1243555,
-   "lon": -89.3168108,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "81b7914f6e10",
-   "title": "Bird & Nature Adventures | Edna Taylor",
-   "start": "2026-11-28T10:00-06:00",
-   "end": "2026-11-28T11:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Bird and nature adventure at Aldo Leopold Nature Center, 330 Femrite Drive.",
-   "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
-   "image": "",
-   "venue": "Veterans Memorial Park",
-   "venue_id": "osm:way/406680688",
-   "venue_kind": "veterans",
-   "address": "4601 Star Spangled Trail",
-   "lat": 43.0324635,
-   "lon": -89.2926519,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "460918954cda",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-11-28T13:00-06:00",
-   "end": "2026-11-28T14:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/pigeon-holiday-2026-1/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "bb919fa445f6",
    "title": "Ritual Honoring Hermes & Hekate",
    "start": "2026-11-28T13:00-06:00",
@@ -139,77 +47,6 @@
    "address": "",
    "lat": null,
    "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "995eaacb1d52",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-   "start": "2026-11-28T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Youth Arts",
-   "venue_id": "cal:madison-youth-arts",
-   "venue_kind": "venue",
-   "address": "1055 East Mifflin Street",
-   "lat": 43.085128,
-   "lon": -89.371081,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "8f78955bc3b2",
-   "title": "Mark Hayward",
-   "start": "2026-11-28T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "Performance at Overture Center for the Arts, listed as 1:00 PM.",
-   "url": "http://overturecenter.com",
-   "image": "",
-   "venue": "Overture Center for the Arts",
-   "venue_id": "osm:way/98799451",
-   "venue_kind": "venue",
-   "address": "201 State Street",
-   "lat": 43.0741518,
-   "lon": -89.3885839,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "e0217f3040be",
-   "title": "Disc-Ho Ho HO!",
-   "start": "2026-11-28T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "dance",
-   "price": 30.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "The Bur Oak",
-   "venue_id": "osm:way/678047869",
-   "venue_kind": "venue",
-   "address": "2262 Winnebago Street",
-   "lat": 43.0969662,
-   "lon": -89.3517049,
    "source": "extra",
    "via": "Isthmus",
    "sources": [
@@ -242,56 +79,6 @@
    "link_ok": null
   },
   {
-   "id": "9396787be281",
-   "title": "Bird & Nature Adventure",
-   "start": "2026-11-28T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Pheasant Branch Conservancy",
-   "venue_id": "cal:pheasant-branch-conservancy",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.118368,
-   "lon": -89.486415,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Middleton",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "0ca387726eac",
-   "title": "Sports for Active Seniors Hiking",
-   "start": "2026-11-28T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Pheasant Branch Conservancy",
-   "venue_id": "cal:pheasant-branch-conservancy",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.118368,
-   "lon": -89.486415,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Middleton",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "e10545964be8",
    "title": "Bluegrass Jam with Down From the Hills",
    "start": "2026-11-28T14:00-06:00",
@@ -313,52 +100,6 @@
    "city": "Mount Horeb",
    "sources": [
     "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "cd15393d080d",
-   "title": "Maybe Happy Ending (Touring)",
-   "start": "2026-11-28T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "Theatre / Musical",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70Z-3",
-   "image": "https://s1.ticketm.net/dam/a/08c/d1e24c70-f2ba-4047-a393-788cdd21c08c_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Capitol Theater - Overture Center",
-   "venue_id": "tm:ZFr9jZ7AFd",
-   "venue_kind": "venue",
-   "address": "201 State Street",
-   "lat": 43.079498,
-   "lon": -89.377602,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "7e42095c0db6",
-   "title": "Wisconsin Badgers Womens Hockey vs. Union College Garnet Chargers Women's Hockey",
-   "start": "2026-11-28T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "Miscellaneous / Miscellaneous",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvtfv",
-   "image": "https://s1.ticketm.net/dam/a/339/3081c303-a0d2-4c69-a32a-467124cd3339_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "LaBahn Arena",
-   "venue_id": "tm:Z7r9jZadmV",
-   "venue_kind": "venue",
-   "address": "105 East Campus Mall",
-   "lat": 43.060699,
-   "lon": -89.3992,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -407,77 +148,6 @@
    "via": "Isthmus",
    "sources": [
     "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "0438745c5fe8",
-   "title": "Maybe Happy Ending",
-   "start": "2026-11-28T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Overture Center-Overture Hall",
-   "venue_id": "cal:overture-center-overture-hall",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "42a246c094db",
-   "title": "Samtalä | Musicians in Dialogue",
-   "start": "2026-11-28T14:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 25.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "First Unitarian Society",
-   "venue_id": "cal:first-unitarian-society",
-   "venue_kind": "venue",
-   "address": "900 University Bay Drive",
-   "lat": 43.075731,
-   "lon": -89.434753,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "3b9707a726db",
-   "title": "Wisconsin Chamber Orchestra: A Charlie Brown Christmas",
-   "start": "2026-11-28T15:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "Music / Chamber Music",
-   "url": "https://www.ticketmaster.com/wisconsin-chamber-orchestra-a-charlie-brown-madison-wisconsin-11-28-2026/event/070064E9A8452403",
-   "image": "https://s1.ticketm.net/dam/e/fbe/45f277a9-e21b-4b46-bf95-fdeb08785fbe_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Orpheum Theatre",
-   "venue_id": "osm:way/102371335",
-   "venue_kind": "venue",
-   "address": "216 State Street",
-   "lat": 43.0751836,
-   "lon": -89.3887291,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -845,29 +515,6 @@
    "link_ok": null
   },
   {
-   "id": "bf0dc220200c",
-   "title": "Wisconsin Badgers Hockey vs. Canisius Golden Griffins Hockey",
-   "start": "2026-11-28T18:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "Hockey / College",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevvP",
-   "image": "https://s1.ticketm.net/dam/a/267/aed721a8-9e5f-4096-bfac-2e30dc1c7267_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Kohl Center",
-   "venue_id": "tm:Z6r9jZaaee",
-   "venue_kind": "venue",
-   "address": "601 W. Dayton St.",
-   "lat": 43.016399,
-   "lon": -89.420097,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "465d06c6d3a9",
    "title": "CeCe Erling, The Bridge",
    "start": "2026-11-28T18:30-06:00",
@@ -1107,29 +754,6 @@
    "link_ok": null
   },
   {
-   "id": "ff2ae8455d0b",
-   "title": "Thunder @ Bucks",
-   "start": "2026-11-28T19:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "",
-   "url": "https://statestreetbrats.com/event/thunder-bucks-20261128/",
-   "image": "",
-   "venue": "State Street Brats",
-   "venue_id": "osm:way/886357869",
-   "venue_kind": "bar",
-   "address": "603 State Street",
-   "lat": 43.0746889,
-   "lon": -89.395998,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "eb927a72d304",
    "title": "Krause Family Band",
    "start": "2026-11-28T19:00-06:00",
@@ -1150,29 +774,6 @@
    "via": "Isthmus",
    "sources": [
     "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "4f0ccc2a7457",
-   "title": "Maybe Happy Ending (Touring)",
-   "start": "2026-11-28T19:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "Theatre / Musical",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70Z-8",
-   "image": "https://s1.ticketm.net/dam/a/08c/d1e24c70-f2ba-4047-a393-788cdd21c08c_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Capitol Theater - Overture Center",
-   "venue_id": "tm:ZFr9jZ7AFd",
-   "venue_kind": "venue",
-   "address": "201 State Street",
-   "lat": 43.079498,
-   "lon": -89.377602,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -2614,6 +2215,29 @@
    "link_ok": null
   },
   {
+   "id": "5bcdbaa876e7",
+   "title": "Canisius @ Wisconsin",
+   "start": "2026-11-29T17:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/canisius-wisconsin-20261129/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "8135091a633e",
    "title": "Rotary Lights",
    "start": "2026-11-29T17:00-06:00",
@@ -2805,29 +2429,6 @@
    "link_ok": true
   },
   {
-   "id": "743aad176380",
-   "title": "Free pool until 7PM",
-   "start": "2026-11-30T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "Weekly free pool until 7PM on Mondays.",
-   "url": "https://thecrystalcornerbar.com/",
-   "image": "",
-   "venue": "Crystal Corner Bar",
-   "venue_id": "osm:node/567936558",
-   "venue_kind": "bar",
-   "address": "1302 Williamson Street",
-   "lat": 43.0846749,
-   "lon": -89.36254,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "07f1e2b0fc49",
    "title": "RSVP for Advent Brunch",
    "start": "2026-11-30T00:00-06:00",
@@ -2970,29 +2571,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "63a9f7d5eb7b",
-   "title": "Pen Pals Writing Group",
-   "start": "2026-11-30T18:30-06:00",
-   "end": "2026-11-30T20:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Pen Pals Writing Group in Community Room A.",
-   "url": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "image": "",
-   "venue": "Pinney Library",
-   "venue_id": "osm:node/7234376294",
-   "venue_kind": "library",
-   "address": "516 Cottage Grove Road",
-   "lat": 43.0841729,
-   "lon": -89.3176486,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "02ced3ed70a6",
@@ -3197,29 +2775,6 @@
    "address": "4893 Lacy Road",
    "lat": 43.0112712,
    "lon": -89.3736621,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "dbbb8b13b993",
-   "title": "Intro to Filmmaking with Nate",
-   "start": "2026-12-01T18:00-06:00",
-   "end": "2026-12-01T19:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Introductory filmmaking session in the Classroom.",
-   "url": "https://www.madisonpubliclibrary.org/locations/imagination-center",
-   "image": "",
-   "venue": "Imagination Center",
-   "venue_id": "osm:way/1562302805",
-   "venue_kind": "library",
-   "address": "1814 Parkside Drive",
-   "lat": 43.1240118,
-   "lon": -89.3168809,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -4790,7 +4345,7 @@
    "all_day": true,
    "category": "music",
    "price": null,
-   "description": "Performance at Overture Center for the Arts, multiple showtimes.",
+   "description": "Coming up at Overture Center, multiple showtimes listed.",
    "url": "http://overturecenter.com",
    "image": "",
    "venue": "Overture Center for the Arts",
@@ -4963,52 +4518,6 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "fbad234e1349",
-   "title": "Art Club for Families - Decorate Photo Frames",
-   "start": "2026-12-05T11:00-06:00",
-   "end": "2026-12-05T12:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Family art club where participants decorate photo frames at Monroe Street Library.",
-   "url": "https://www.madisonpubliclibrary.org/monroe-street",
-   "image": "",
-   "venue": "Monroe Street Library",
-   "venue_id": "osm:way/241508509",
-   "venue_kind": "library",
-   "address": "1705 Monroe Street",
-   "lat": 43.0659388,
-   "lon": -89.4152059,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "c47adf492b0e",
-   "title": "Art Club for Families - Decorate Photo Frames",
-   "start": "2026-12-05T11:00-06:00",
-   "end": "2026-12-05T12:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Family art club where participants decorate photo frames at Monroe Street Library.",
-   "url": "https://www.madisonpubliclibrary.org/sequoya",
-   "image": "",
-   "venue": "Sequoya Library",
-   "venue_id": "osm:node/1473488018",
-   "venue_kind": "library",
-   "address": "4340 Tokay Boulevard",
-   "lat": 43.0537698,
-   "lon": -89.4505289,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -5375,7 +4884,7 @@
    "all_day": false,
    "category": "music",
    "price": 10.0,
-   "description": "Live music at Sunrise Theater with Clandestino (rock and pop en español) and Bon Scorpion (classic heavy metal). Doors 5:30 PM. $10 online, $20 at door; free for 18 and younger. Raffle with $300 in prizes.",
+   "description": "Live rock, pop en español and classic heavy metal at the Sunrise Theater; doors 5:30 PM. $10 online, $20 at door; free for 18 and under; raffle between sets.",
    "url": "https://madisonyoutharts.org/",
    "image": "",
    "venue": "Madison Youth Arts (MYArts)",
@@ -6393,29 +5902,6 @@
    "address": "1444 East Washington Avenue",
    "lat": 43.0897796,
    "lon": -89.3632278,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "e03feed5d25d",
-   "title": "Free pool until 7PM",
-   "start": "2026-12-07T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "Weekly free pool until 7PM on Mondays.",
-   "url": "https://thecrystalcornerbar.com/",
-   "image": "",
-   "venue": "Crystal Corner Bar",
-   "venue_id": "osm:node/567936558",
-   "venue_kind": "bar",
-   "address": "1302 Williamson Street",
-   "lat": 43.0846749,
-   "lon": -89.36254,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -8220,7 +7706,7 @@
    "all_day": true,
    "category": "music",
    "price": null,
-   "description": "Performance at Overture Center for the Arts, multiple showtimes.",
+   "description": "Coming up at Overture Center, multiple showtimes listed.",
    "url": "http://overturecenter.com",
    "image": "",
    "venue": "Overture Center for the Arts",
@@ -8275,6 +7761,329 @@
    "address": "1224 Williamson Street",
    "lat": 43.0839938,
    "lon": -89.3638172,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "4202df37d40a",
+   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
+   "start": "2026-12-12T13:00-06:00",
+   "end": "2026-12-12T14:30-06:00",
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "",
+   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-8/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "d23c8dc671bc",
+   "title": "A Christmas Carol 2026",
+   "start": "2026-12-12T14:00-06:00",
+   "end": "2026-12-12T16:00-06:00",
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "",
+   "url": "https://ctmtheater.org/event/a-christmas-carol-2026/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "ce348b6720f2",
+   "title": "Wisconsin Badgers Womens Hockey vs. Minnesota Duluth Bulldogs Womens Hockey",
+   "start": "2026-12-12T14:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "Miscellaneous / Miscellaneous",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvtf7",
+   "image": "https://s1.ticketm.net/dam/a/339/3081c303-a0d2-4c69-a32a-467124cd3339_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "LaBahn Arena",
+   "venue_id": "tm:Z7r9jZadmV",
+   "venue_kind": "venue",
+   "address": "105 East Campus Mall",
+   "lat": 43.060699,
+   "lon": -89.3992,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "be0eb324a2b6",
+   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
+   "start": "2026-12-12T16:00-06:00",
+   "end": "2026-12-12T17:30-06:00",
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "",
+   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-16-2/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "d7236f86d6fd",
+   "title": "Rev Peyton’s Big Damn Band with Adrian & Meredith",
+   "start": "2026-12-12T19:00-06:00",
+   "end": "2026-12-12T20:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 25.0,
+   "description": "Doors 7PM Show 8PM GA Standing Room Only: $20ADV / $25DOS Balcony Seating: $40ADV / $45DOS",
+   "url": "https://www.theatwoodmusichall.com/shows/2026-12-12",
+   "image": "https://images.squarespace-cdn.com/content/v1/62cacf3906240b03a9e7209f/1785355279630-1P90IXPSHXS5APVZEPFG/Honeysuckle+album+cover.jpg",
+   "venue": "Atwood Music Hall",
+   "venue_id": "osm:way/440518288",
+   "venue_kind": "venue",
+   "address": "1925 Winnebago Street",
+   "lat": 43.0909399,
+   "lon": -89.3556544,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "43f3d440d4ee",
+   "title": "A Christmas Carol 2026",
+   "start": "2026-12-12T19:00-06:00",
+   "end": "2026-12-12T21:00-06:00",
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "",
+   "url": "https://ctmtheater.org/event/a-christmas-carol-2026-8/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "4792556e892f",
+   "title": "Sam Morril",
+   "start": "2026-12-12T19:00-06:00",
+   "end": "2026-12-12T20:30-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Sam Morril […] \\n",
+   "url": "https://www.madisoncomedy.com/event/sam-morril26/2026-12-12/1/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/SamMorril26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0749506,
+   "lon": -89.3882204,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "470b49ee0a0d",
+   "title": "Full Moon Burlesque",
+   "start": "2026-12-12T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "theater",
+   "price": 18.0,
+   "description": "Monthly 90-minute burlesque revue with headliners and local favorites. Doors 6 PM. 21+.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "9d14360ebcd9",
+   "title": "Madison Capitols vs. Cedar Rapids Roughriders",
+   "start": "2026-12-12T19:05-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "Hockey / Ice Hockey",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvFG8",
+   "image": "https://s1.ticketm.net/dam/c/61c/37e6dc36-b80c-45a5-9bc5-960c7a98161c_106321_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "Legacy20 Arena at Deforest Yards",
+   "venue_id": "tm:Z7r9jZak-N",
+   "venue_kind": "venue",
+   "address": "6251 Monticello Drive",
+   "lat": 43.233799,
+   "lon": -89.331802,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "1349a6e70cfe",
+   "title": "Mitchell Shiner Latin Vibes LATKES CON SALSA A Latin Jazz Hanukkah",
+   "start": "2026-12-12T20:00-06:00",
+   "end": "2026-12-12T22:30-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "",
+   "url": "https://www.cafecoda.club/events-1/mitchell-shiner-latin-vibes-latkes-con-salsa-a-latin-jazz-hanukkah",
+   "image": "https://images.squarespace-cdn.com/content/v1/6914abebeed4305fd5ea6ea5/1795655410858-758YYEXFK6ZILFCOZUOA/%2425+Admission+%2813+x+19+in%29.png",
+   "venue": "Cafe CODA",
+   "venue_id": "osm:way/385639191",
+   "venue_kind": "bar",
+   "address": "1224 Williamson Street",
+   "lat": 43.0839938,
+   "lon": -89.3638172,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "e13a4cc3eff0",
+   "title": "Loving Cup, Rolling Stones Tribute, Pantherforsale",
+   "start": "2026-12-12T20:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": 10.0,
+   "description": "Rock bill featuring Loving Cup, a Rolling Stones tribute and Pantherforsale (listed at 10PM).",
+   "url": "https://thecrystalcornerbar.com/",
+   "image": "",
+   "venue": "Crystal Corner Bar",
+   "venue_id": "osm:node/567936558",
+   "venue_kind": "bar",
+   "address": "1302 Williamson Street",
+   "lat": 43.0846749,
+   "lon": -89.36254,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "782b1e1bf438",
+   "title": "HONEYCOMB and LAERZ",
+   "start": "2026-12-12T20:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Dance/Electronic / Amapiano",
+   "url": "https://www.ticketmaster.com/honeycomb-and-laerz-madison-wisconsin-12-12-2026/event/070065589E472BF6",
+   "image": "https://s1.ticketm.net/dam/e/ea7/7a7ebd4d-e9bf-406f-9b2c-a2b0d9c7fea7_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "High Noon Saloon",
+   "venue_id": "osm:node/1348850872",
+   "venue_kind": "bar",
+   "address": "701 E Washington Ave",
+   "lat": 43.0797191,
+   "lon": -89.3762962,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster",
+    "AI page reading"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "9c65636220f2",
+   "title": "Kip Moore - Reason To Believe Acoustic Tour",
+   "start": "2026-12-12T20:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Country / Country",
+   "url": "https://www.ticketmaster.com/kip-moore-reason-to-believe-acoustic-madison-wisconsin-12-12-2026/event/07006523D282565D",
+   "image": "https://s1.ticketm.net/dam/a/18f/b23e9897-2826-428c-9955-db8e3340f18f_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "Orpheum Theatre",
+   "venue_id": "osm:way/102371335",
+   "venue_kind": "venue",
+   "address": "216 State Street",
+   "lat": 43.0751836,
+   "lon": -89.3887291,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "c14fc959a22d",
+   "title": "Sam Morril",
+   "start": "2026-12-12T21:30-06:00",
+   "end": "2026-12-12T23:00-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Sam Morril […] \\n",
+   "url": "https://www.madisoncomedy.com/event/sam-morril26/2026-12-12/2/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/SamMorril26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"

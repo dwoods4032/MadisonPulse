@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-28T12:59:12-06:00",
- "total_events": 352,
- "in_more_than_one_source": 10,
+ "generated_at": "2026-11-28T21:46:05-06:00",
+ "total_events": 344,
+ "in_more_than_one_source": 11,
  "sources": {
   "AI page reading": {
-   "events": 117,
-   "unique_events": 111,
+   "events": 110,
+   "unique_events": 103,
    "overlap": {
     "Isthmus": 2,
-    "Ticketmaster": 4,
+    "Ticketmaster": 5,
     "Venue websites": 0
    },
-   "venues": 33,
+   "venues": 29,
    "unique_venues": [
     "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
@@ -21,19 +21,15 @@
     "Doundrins Distilling",
     "Flight Wine & Bourbon Bar",
     "Grey Market",
-    "Imagination Center",
     "Karben4 Brewing",
     "Laurel Tavern",
     "Lazy Oaf Lounge",
     "Madison Youth Arts (MYArts)",
     "Monkeyshines Bar & Grill",
-    "Monroe Street Library",
     "Mother Fool's",
     "Oscar Rennebohm Library",
     "Overture Center for the Arts",
-    "Pinney Library",
     "Reindahl Park Pavillion",
-    "Sequoya Library",
     "State Line Distillery",
     "Sun Prairie Public Library",
     "The Kickback",
@@ -43,14 +39,14 @@
    ]
   },
   "Isthmus": {
-   "events": 135,
-   "unique_events": 131,
+   "events": 129,
+   "unique_events": 125,
    "overlap": {
     "AI page reading": 2,
     "Ticketmaster": 0,
     "Venue websites": 2
    },
-   "venues": 66,
+   "venues": 63,
    "unique_venues": [
     "Aikido of Madison",
     "Atlas Improv Company",
@@ -64,7 +60,6 @@
     "El Alegre Bar & Event Center",
     "Essen Haus",
     "FIVE Nightclub",
-    "First Unitarian Society",
     "Friends Applaud",
     "Glass Nickel Pizza - Atwood Ave.",
     "Henry Vilas Zoo",
@@ -87,7 +82,6 @@
     "Muso",
     "Overture Center-Overture Hall",
     "Paddy Mac's Pub",
-    "Pheasant Branch Conservancy",
     "Quarry Arts Building",
     "Riley Tavern",
     "Sector67",
@@ -97,7 +91,6 @@
     "St. Andrew's Episcopal Church",
     "Starkweather Brewing Company",
     "Tavernakaya",
-    "The Bur Oak",
     "The Cardinal Bar",
     "The Fharmacy Public House",
     "The Mill",
@@ -111,10 +104,10 @@
    ]
   },
   "Ticketmaster": {
-   "events": 35,
-   "unique_events": 29,
+   "events": 34,
+   "unique_events": 27,
    "overlap": {
-    "AI page reading": 4,
+    "AI page reading": 5,
     "Isthmus": 0,
     "Venue websites": 2
    },
@@ -127,8 +120,8 @@
    ]
   },
   "Venue websites": {
-   "events": 75,
-   "unique_events": 71,
+   "events": 82,
+   "unique_events": 78,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 2,
