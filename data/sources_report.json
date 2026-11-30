@@ -1,21 +1,24 @@
 {
- "generated_at": "2026-11-29T13:16:10-06:00",
- "total_events": 347,
+ "generated_at": "2026-11-29T22:15:48-06:00",
+ "total_events": 364,
  "in_more_than_one_source": 8,
  "sources": {
   "AI page reading": {
-   "events": 103,
-   "unique_events": 97,
+   "events": 112,
+   "unique_events": 106,
    "overlap": {
     "Isthmus": 0,
     "Ticketmaster": 6,
     "Venue websites": 0
    },
-   "venues": 27,
+   "venues": 30,
    "unique_venues": [
+    "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
+    "Bartell Theatre",
     "Below Deck Concession Stand",
     "Crucible",
+    "Crystal Corner Bar",
     "D'Vino",
     "Doundrins Distilling",
     "Flight Wine & Bourbon Bar",
@@ -26,26 +29,27 @@
     "Laurel Tavern",
     "Lazy Oaf Lounge",
     "Madison Youth Arts (MYArts)",
+    "Monkeyshines Bar & Grill",
     "Mother Fool's",
     "Oscar Rennebohm Library",
     "Overture Center for the Arts",
-    "Pinney Library",
     "Reindahl Park Pavillion",
     "State Line Distillery",
     "Sun Prairie Public Library",
+    "The Malt House",
     "Verona Community Center",
     "Veterans Memorial Park"
    ]
   },
   "Isthmus": {
-   "events": 160,
-   "unique_events": 160,
+   "events": 152,
+   "unique_events": 152,
    "overlap": {
     "AI page reading": 0,
     "Ticketmaster": 0,
     "Venue websites": 0
    },
-   "venues": 62,
+   "venues": 60,
    "unique_venues": [
     "Argus BarGrille",
     "Awesomely Radical Love",
@@ -64,7 +68,6 @@
     "Hilldale",
     "Holy Wisdom Monastery",
     "Kadampa Meditation Center Madison",
-    "KurNiki's",
     "Lake Louie Brewing/Wisconsin Brewing Co.",
     "Leopold's Books Bar Caffe",
     "Liberty Station American Tavern",
@@ -78,7 +81,6 @@
     "Madison's",
     "Mason Lounge",
     "Mickey's Tavern",
-    "Mineral Point Opera House",
     "Monona Terrace",
     "Muskellounge and Sporting Club",
     "Muso",
@@ -86,6 +88,7 @@
     "Overture Center-Overture Hall",
     "RCC Sexual Violence Resource Center",
     "River Arts on Water",
+    "Sequoya Library",
     "Shambhala Meditation Center",
     "Southwest Madison Employment Center",
     "Starkweather Brewing Company",
@@ -105,16 +108,15 @@
    ]
   },
   "Ticketmaster": {
-   "events": 29,
-   "unique_events": 21,
+   "events": 27,
+   "unique_events": 19,
    "overlap": {
     "AI page reading": 6,
     "Isthmus": 0,
     "Venue websites": 2
    },
-   "venues": 10,
+   "venues": 9,
    "unique_venues": [
-    "Capitol Theater - Overture Center",
     "LaBahn Arena",
     "Legacy20 Arena at Deforest Yards",
     "The Sylvee",
@@ -122,14 +124,14 @@
    ]
   },
   "Venue websites": {
-   "events": 63,
-   "unique_events": 61,
+   "events": 81,
+   "unique_events": 79,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 0,
     "Ticketmaster": 2
    },
-   "venues": 11,
+   "venues": 13,
    "unique_venues": [
     "Atwood Music Hall",
     "Bayview Community Center",
@@ -137,6 +139,8 @@
     "Comedy Club on State",
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
+    "Lone Girl Tap Room And Pizza Company",
+    "One Social Bar",
     "Quivey's Stable Grill",
     "State Street Brats"
    ]

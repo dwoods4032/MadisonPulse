@@ -1,80 +1,11 @@
 {
- "generated_at": "2026-11-29T13:16:10-06:00",
+ "generated_at": "2026-11-29T22:15:48-06:00",
  "window": {
-  "from": "2026-11-29T07:14-06:00",
-  "to": "2026-12-13T13:14-06:00"
+  "from": "2026-11-29T16:14-06:00",
+  "to": "2026-12-13T22:14-06:00"
  },
- "count": 347,
+ "count": 364,
  "events": [
-  {
-   "id": "3ebe58108f1f",
-   "title": "Online Write-In (Zoom)",
-   "start": "2026-11-29T09:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "Online write-in via Zoom using the Pomodoro method, with a check-in and check-out. Registration is free.",
-   "url": "https://artlitlab.org/",
-   "image": "",
-   "venue": "Arts + Literature Laboratory",
-   "venue_id": "osm:node/10815180247",
-   "venue_kind": "venue",
-   "address": "111 South Livingston Street",
-   "lat": 43.0804026,
-   "lon": -89.3734803,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "85177a5165ed",
-   "title": "Write-In (In-Person) at ArtLitLab",
-   "start": "2026-11-29T10:30-06:00",
-   "end": "2026-11-29T12:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "Monthly in-person write-in on the Ellen Kort Mezzanine using the Pomodoro method, with group sharing and recall feedback. Registration is free.",
-   "url": "https://artlitlab.org/",
-   "image": "",
-   "venue": "Arts + Literature Laboratory",
-   "venue_id": "osm:node/10815180247",
-   "venue_kind": "venue",
-   "address": "111 South Livingston Street",
-   "lat": 43.0804026,
-   "lon": -89.3734803,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "fdf05aee73b8",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-11-29T13:00-06:00",
-   "end": "2026-11-29T14:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
   {
    "id": "2107a7f248e9",
    "title": "Dark Holiday Bazaar",
@@ -97,127 +28,6 @@
     "AI page reading"
    ],
    "link_ok": true
-  },
-  {
-   "id": "19d60236e902",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-   "start": "2026-11-29T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Youth Arts",
-   "venue_id": "cal:madison-youth-arts",
-   "venue_kind": "venue",
-   "address": "1055 East Mifflin Street",
-   "lat": 43.085128,
-   "lon": -89.371081,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "ad9cf179d708",
-   "title": "Maybe Happy Ending",
-   "start": "2026-11-29T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Overture Center-Overture Hall",
-   "venue_id": "cal:overture-center-overture-hall",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "b720ec1a4795",
-   "title": "Pints & Puzzles",
-   "start": "2026-11-29T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Starkweather Brewing Company",
-   "venue_id": "cal:starkweather-brewing-company",
-   "venue_kind": "venue",
-   "address": "2439 Atwood Avenue",
-   "lat": 43.09371,
-   "lon": -89.34572,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "a48bcbcf4f4c",
-   "title": "Madison Area Jugglers",
-   "start": "2026-11-29T14:00-06:00",
-   "end": "2026-11-29T16:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Circus Space",
-   "venue_id": "cal:madison-circus-space",
-   "venue_kind": "venue",
-   "address": "2100 Winnebago Street",
-   "lat": 43.094214,
-   "lon": -89.354309,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "7f93cd153f68",
-   "title": "Classical Blast",
-   "start": "2026-11-29T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": 25.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Mineral Point Opera House",
-   "venue_id": "cal:mineral-point-opera-house",
-   "venue_kind": "venue",
-   "address": "139 High Street",
-   "lat": 42.860048,
-   "lon": -90.179116,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Mineral Point",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
   },
   {
    "id": "f3d33afc2439",
@@ -292,78 +102,6 @@
    "link_ok": true
   },
   {
-   "id": "aa47d0ed8ea1",
-   "title": "Markus J",
-   "start": "2026-11-29T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "KurNiki's",
-   "venue_id": "cal:kurniki-s",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "9469392f3045",
-   "title": "Doug White & Austin Cebulske",
-   "start": "2026-11-29T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Location not listed",
-   "venue_id": "cal:unknown",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "7cb72af18203",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-   "start": "2026-11-29T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Youth Arts",
-   "venue_id": "cal:madison-youth-arts",
-   "venue_kind": "venue",
-   "address": "1055 East Mifflin Street",
-   "lat": 43.085128,
-   "lon": -89.371081,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "79527f5e59c7",
    "title": "Zoo Lights",
    "start": "2026-11-29T16:30-06:00",
@@ -412,29 +150,6 @@
    "link_ok": null
   },
   {
-   "id": "623978962125",
-   "title": "Wisconsin Badgers Hockey vs. Canisius Golden Griffins Hockey",
-   "start": "2026-11-29T17:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "Hockey / College",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevvJ",
-   "image": "https://s1.ticketm.net/dam/a/267/aed721a8-9e5f-4096-bfac-2e30dc1c7267_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Kohl Center",
-   "venue_id": "tm:Z6r9jZaaee",
-   "venue_kind": "venue",
-   "address": "601 W. Dayton St.",
-   "lat": 43.016399,
-   "lon": -89.420097,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "bb203a0727f9",
    "title": "UW Men's Hockey",
    "start": "2026-11-29T17:00-06:00",
@@ -457,29 +172,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "5bcdbaa876e7",
-   "title": "Canisius @ Wisconsin",
-   "start": "2026-11-29T17:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "https://statestreetbrats.com/event/canisius-wisconsin-20261129/",
-   "image": "",
-   "venue": "State Street Brats",
-   "venue_id": "osm:way/886357869",
-   "venue_kind": "bar",
-   "address": "603 State Street",
-   "lat": 43.0746889,
-   "lon": -89.395998,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "8135091a633e",
@@ -527,29 +219,6 @@
    "via": "Isthmus",
    "sources": [
     "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "b6ca0879e51d",
-   "title": "Maybe Happy Ending (Touring)",
-   "start": "2026-11-29T18:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "Theatre / Musical",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70Z-o",
-   "image": "https://s1.ticketm.net/dam/a/08c/d1e24c70-f2ba-4047-a393-788cdd21c08c_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Capitol Theater - Overture Center",
-   "venue_id": "tm:ZFr9jZ7AFd",
-   "venue_kind": "venue",
-   "address": "201 State Street",
-   "lat": 43.079498,
-   "lon": -89.377602,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -646,6 +315,29 @@
    "city": "Madison",
    "sources": [
     "Isthmus"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "ca32492c4209",
+   "title": "Monday Madness",
+   "start": "2026-11-30T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Discounted token pricing and special deals every Monday.",
+   "url": "https://www.aftershockclassicarcade.com/",
+   "image": "",
+   "venue": "Aftershock Classic Arcade",
+   "venue_id": "osm:node/6431684446",
+   "venue_kind": "bar",
+   "address": "1444 East Washington Avenue",
+   "lat": 43.0897796,
+   "lon": -89.3632278,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -892,29 +584,6 @@
    "link_ok": null
   },
   {
-   "id": "8141719c22c4",
-   "title": "Book Discussion of UW-Madison's Go Big Read \"Custodians of Wonder\"",
-   "start": "2026-11-30T18:00-06:00",
-   "end": "2026-11-30T19:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Discussion of the 2026-2027 Go Big Read selection, Custodians of Wonder by Eliot Stein. Copies may be available at the Ask Here desk.",
-   "url": "https://www.madisonpubliclibrary.org/sequoya",
-   "image": "",
-   "venue": "Sequoya Library",
-   "venue_id": "osm:node/1473488018",
-   "venue_kind": "library",
-   "address": "4340 Tokay Boulevard",
-   "lat": 43.0537698,
-   "lon": -89.4505289,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "2e142c606488",
    "title": "Chris Silver",
    "start": "2026-11-30T18:00-06:00",
@@ -961,29 +630,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "63a9f7d5eb7b",
-   "title": "Pen Pals Writing Group",
-   "start": "2026-11-30T18:30-06:00",
-   "end": "2026-11-30T20:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Writing group at Pinney Library's Community Room A for fiction writers working on novels, screenplays or other fiction, including those with writer's block.",
-   "url": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "image": "",
-   "venue": "Pinney Library",
-   "venue_id": "osm:node/7234376294",
-   "venue_kind": "library",
-   "address": "516 Cottage Grove Road",
-   "lat": 43.0841729,
-   "lon": -89.3176486,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "15ff369e0c6e",
@@ -1180,6 +826,29 @@
    "link_ok": true
   },
   {
+   "id": "c5c795434018",
+   "title": "Spurs @ Bucks",
+   "start": "2026-11-30T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/spurs-bucks-20261130/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "ae69563c01b6",
    "title": "Open Mic with Sky Crowe",
    "start": "2026-11-30T19:00-06:00",
@@ -1296,6 +965,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "70ee0baa20aa",
+   "title": "Cajun Strangers",
+   "start": "2026-12-01T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "music",
+   "price": null,
+   "description": "Tuesday Music, 1st Tuesday",
+   "url": "http://malthousetavern.com/",
+   "image": "",
+   "venue": "The Malt House",
+   "venue_id": "osm:way/592859743",
+   "venue_kind": "bar",
+   "address": "2609 East Washington Avenue",
+   "lat": 43.1005011,
+   "lon": -89.3482198,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
   },
   {
    "id": "c6d5131d1890",
@@ -1798,6 +1490,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "381142df1b26",
+   "title": "Wagner @ Marquette",
+   "start": "2026-12-01T18:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/wagner-marquette-20261201/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   },
   {
    "id": "172c6793c5cb",
@@ -2450,6 +2165,29 @@
    "link_ok": true
   },
   {
+   "id": "141c0c310159",
+   "title": "The North Westerns",
+   "start": "2026-12-02T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "music",
+   "price": null,
+   "description": "Wednesday Music, 1st Wednesday (Western Swing)",
+   "url": "http://malthousetavern.com/",
+   "image": "",
+   "venue": "The Malt House",
+   "venue_id": "osm:way/592859743",
+   "venue_kind": "bar",
+   "address": "2609 East Washington Avenue",
+   "lat": 43.1005011,
+   "lon": -89.3482198,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "0041891cbee7",
    "title": "Wednesday Co-ed Intermediate Adult Volleyball",
    "start": "2026-12-02T00:00-06:00",
@@ -2878,6 +2616,29 @@
    "link_ok": true
   },
   {
+   "id": "23091c423ff0",
+   "title": "Trivia Nights • Every Wednesday at The Lone Girl with King Trivia",
+   "start": "2026-12-02T18:30-06:00",
+   "end": "2026-12-02T20:30-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": 0.0,
+   "description": "PUB TRIVIA with King Trivia every Wednesday night at LG-Waunakee at 6:30PM! Free to Play! Grab your crew. Let the bragging rights begin. Drink Up. Dig In. Have Fun. Repeat weekly. Through the end of December, join the Lone Girl Trivia Challenge for even more chances to win cool prizes!",
+   "url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2026/04/Lone-Girl-Social-Square.jpg",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "1ab1911b564a",
    "title": "Dance Wisconsin Preview: The Nutcracker",
    "start": "2026-12-02T18:30-06:00",
@@ -3110,6 +2871,29 @@
    "link_ok": true
   },
   {
+   "id": "202938875fd0",
+   "title": "Thursday Meat Raffle",
+   "start": "2026-12-03T16:30-06:00",
+   "end": "2026-12-03T18:00-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "Weekly Thursday meat raffle at Monkeyshines.",
+   "url": "http://www.monkeyshinesbarandgrill.com/",
+   "image": "",
+   "venue": "Monkeyshines Bar & Grill",
+   "venue_id": "osm:way/107655168",
+   "venue_kind": "bar",
+   "address": "6209 McKee Road",
+   "lat": 43.0146693,
+   "lon": -89.4753418,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "e74a1d9bb12c",
    "title": "Wente Vineyards Cellar Wine Tasting",
    "start": "2026-12-03T17:00-06:00",
@@ -3158,6 +2942,29 @@
    "link_ok": null
   },
   {
+   "id": "9209b794a5db",
+   "title": "Line Dancing Party! Monthly at The Lone Girl",
+   "start": "2026-12-03T17:30-06:00",
+   "end": "2026-12-03T20:00-06:00",
+   "all_day": false,
+   "category": "dance",
+   "price": 4.0,
+   "description": "Line Dance Parties are BACK at The Lone Girl — once a month November – April! Instructor Natalie will lead the way with our beginner-friendly favorites, with a few chances to step it up for dancers who’ve already got a little boot-scootin’ under their belts. ️ $4 gets you in + 10% off food & drinks ",
+   "url": "https://thelonegirl.com/event/line-dancing-party-monthly-at-the-lone-girl-2/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2026/10/Line-Dance-Party.png",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "e403d1807c4a",
    "title": "Virtual Author Talks with Library Speakers Consortium",
    "start": "2026-12-03T18:00-06:00",
@@ -3197,6 +3004,52 @@
    "address": "2201 Atwood Avenue",
    "lat": 43.0930561,
    "lon": -89.3492054,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "c59283e29ee2",
+   "title": "Trivia with King Trivia",
+   "start": "2026-12-03T18:30-06:00",
+   "end": "2026-12-03T20:00-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": 0.0,
+   "description": "Put your knowledge to the test at Trivia Night at One Social Food Hall, hosted by King Trivia! Gather your team, grab a drink, and dive into a fun, fast-paced evening of questions spanning pop culture, history, music, and more. With great food vendors, craft cocktails, and a lively atmosphere, it’s ",
+   "url": "https://onesocialmadison.com/event/trivia-with-king-trivia-4/",
+   "image": "",
+   "venue": "One Social Bar",
+   "venue_id": "osm:node/13312456631",
+   "venue_kind": "bar",
+   "address": "",
+   "lat": 43.0738511,
+   "lon": -89.378883,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "88296985372a",
+   "title": "Under A Rest Winter Concert",
+   "start": "2026-12-03T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "UW-Madison mixed-voice a cappella group's winter concert, with holiday songs from its repertoire.",
+   "url": "https://bartelltheatre.org/",
+   "image": "",
+   "venue": "Bartell Theatre",
+   "venue_id": "osm:way/265137656",
+   "venue_kind": "venue",
+   "address": "113 East Mifflin Street",
+   "lat": 43.0765271,
+   "lon": -89.3833565,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -3600,6 +3453,52 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "63615a0a7f6e",
+   "title": "Magic Rob EVERY Friday – tableside magic and family FUN!",
+   "start": "2026-12-04T18:00-06:00",
+   "end": "2026-12-04T20:00-06:00",
+   "all_day": false,
+   "category": "food",
+   "price": 0.0,
+   "description": "Madison’s Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he’ll magically appear… be ready! Enjoy all-day Fish Fry Every Friday!",
+   "url": "https://thelonegirl.com/event/magic-rob-every-friday-tableside-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2023/08/Magic-Rob-Inside.jpg",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "4e985beb73a7",
+   "title": "Live Music: Yard Dogs",
+   "start": "2026-12-04T18:30-06:00",
+   "end": "2026-12-04T21:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Formed in 2018, The Yard Dogs are a Madison-area cover band built on a shared passion for great music. What began as an online call for musicians evolved into a dedicated five-member group known for high-energy performances and an eclectic sound.",
+   "url": "https://onesocialmadison.com/event/live-music-yard-dogs/",
+   "image": "",
+   "venue": "One Social Bar",
+   "venue_id": "osm:node/13312456631",
+   "venue_kind": "bar",
+   "address": "",
+   "lat": 43.0738511,
+   "lon": -89.378883,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   },
   {
    "id": "da56398f6194",
@@ -4553,6 +4452,29 @@
    "link_ok": true
   },
   {
+   "id": "5d65bc12c85d",
+   "title": "OPERATION: EDELWEISS (a panto)",
+   "start": "2026-12-05T19:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "Panto performance at Bartell Theatre.",
+   "url": "https://bartelltheatre.org/",
+   "image": "",
+   "venue": "Bartell Theatre",
+   "venue_id": "osm:way/265137656",
+   "venue_kind": "venue",
+   "address": "113 East Mifflin Street",
+   "lat": 43.0765271,
+   "lon": -89.3833565,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "1cbcd8c04e54",
    "title": "Harmonious Wail: Gypsy Jazz",
    "start": "2026-12-05T20:00-06:00",
@@ -4592,6 +4514,29 @@
    "address": "3116 Commercial Avenue",
    "lat": 43.1071484,
    "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "361bbdc04e97",
+   "title": "Clean Room, Big Slide, The Scratch-Offs",
+   "start": "2026-12-05T21:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": 10.0,
+   "description": "Skate punk, stoner rock, dream pop and alt country bill.",
+   "url": "https://thecrystalcornerbar.com/",
+   "image": "",
+   "venue": "Crystal Corner Bar",
+   "venue_id": "osm:node/567936558",
+   "venue_kind": "bar",
+   "address": "1302 Williamson Street",
+   "lat": 43.0846749,
+   "lon": -89.36254,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -4714,6 +4659,29 @@
    "link_ok": true
   },
   {
+   "id": "d5781a71a0a9",
+   "title": "No Bingo",
+   "start": "2026-12-06T00:00-06:00",
+   "end": "2026-12-06T23:59-06:00",
+   "all_day": true,
+   "category": "bingo",
+   "price": null,
+   "description": "No Bingo this week. Better not pout, Santa’s watching",
+   "url": "https://thelonegirl.com/event/no-bingo/",
+   "image": "",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "a6682af5001a",
    "title": "Online Write-In (Zoom)",
    "start": "2026-12-06T09:00-06:00",
@@ -4733,6 +4701,29 @@
    "source": "ai",
    "sources": [
     "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "85165fafda25",
+   "title": "Santa Brunch – reserve your seats",
+   "start": "2026-12-06T09:00-06:00",
+   "end": "2026-12-06T14:00-06:00",
+   "all_day": false,
+   "category": "food",
+   "price": 10.0,
+   "description": "Come see Santa! Enjoy brunch specials, holiday movies, and, of course, SANTA! Complimentary photos with Santa are included. Reservations required for guaranteed seating. Starters: Cinnamon Rolls $10 A warm jumbo cinnamon roll topped with gooey icing. Big enough to share, but you don’t have to! Biscu",
+   "url": "https://thelonegirl.com/event/santa-brunch-2025-2-2/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2026/09/2024-22.png",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -4852,6 +4843,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "8c496218c470",
+   "title": "Meat Raffle and Fundraiser at The Lone Girl",
+   "start": "2026-12-06T15:00-06:00",
+   "end": "2026-12-06T16:30-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "Meat Raffle at The Lone Girl Brewing Company in Waunakee. From brats to ribeyes, the prizes are stacked, the beer is cold, and your luck might just be championship-level. Even better? Every paddle supports local! Meat Raffle: 3 PM Cold craft beer: always flowing Premium cuts: ready to be won Good ca",
+   "url": "https://thelonegirl.com/event/meat-raffle-126/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2026/09/SPCT-12.6.png",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   },
   {
    "id": "3726d64833e1",
@@ -5020,6 +5034,29 @@
    "link_ok": null
   },
   {
+   "id": "cf37ff323128",
+   "title": "Karaoke Sunday Night",
+   "start": "2026-12-06T19:00-06:00",
+   "end": "2026-12-06T22:00-06:00",
+   "all_day": false,
+   "category": "karaoke",
+   "price": 0.0,
+   "description": "Sunday nights are for…KARAOKE! Stop through and sing your heart out for free on stage from 7PM to 10PM. Karaoke by Stankaraoke!",
+   "url": "https://www.fullmilebeercompany.com/events/2026/12/06-karaoke",
+   "image": "https://images.squarespace-cdn.com/content/v1/5550e9f7e4b0f794fc68c1bf/1773433244547-5QO38AFFEC5VN0SL0TOF/WEB_KARAOKE_SUNDAY_BANNER_020126.jpg",
+   "venue": "Full Mile Beer Company & Kitchen",
+   "venue_id": "osm:way/754652382",
+   "venue_kind": "brewery",
+   "address": "132 Market Street",
+   "lat": 43.181916,
+   "lon": -89.2114487,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "45a3c20efba6",
    "title": "Anthony Gomes",
    "start": "2026-12-06T19:00-06:00",
@@ -5116,6 +5153,52 @@
    "link_ok": true
   },
   {
+   "id": "a037319dcf07",
+   "title": "Monday Madness",
+   "start": "2026-12-07T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Discounted token pricing and special deals every Monday.",
+   "url": "https://www.aftershockclassicarcade.com/",
+   "image": "",
+   "venue": "Aftershock Classic Arcade",
+   "venue_id": "osm:node/6431684446",
+   "venue_kind": "bar",
+   "address": "1444 East Washington Avenue",
+   "lat": 43.0897796,
+   "lon": -89.3632278,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "fccd9b7c4819",
+   "title": "Grandpa's Elixir",
+   "start": "2026-12-07T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "music",
+   "price": null,
+   "description": "Acoustic Music Monday, 1st Monday (Bluegrassy)",
+   "url": "http://malthousetavern.com/",
+   "image": "",
+   "venue": "The Malt House",
+   "venue_id": "osm:way/592859743",
+   "venue_kind": "bar",
+   "address": "2609 East Washington Avenue",
+   "lat": 43.1005011,
+   "lon": -89.3482198,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "cf556afb9fbe",
    "title": "Meatball Monday",
    "start": "2026-12-07T11:00-06:00",
@@ -5183,6 +5266,29 @@
    "via": "Isthmus",
    "sources": [
     "Isthmus"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "8a191e332fbc",
+   "title": "Board Game Night with Game & Gather",
+   "start": "2026-12-07T17:00-06:00",
+   "end": "2026-12-07T21:00-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": null,
+   "description": "Game night One Social Food Hall November 2nd at 5:00pm! Board games, Trading card games, and more available!",
+   "url": "https://onesocialmadison.com/event/board-game-night-with-game-gather/",
+   "image": "",
+   "venue": "One Social Bar",
+   "venue_id": "osm:node/13312456631",
+   "venue_kind": "bar",
+   "address": "",
+   "lat": 43.0738511,
+   "lon": -89.378883,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -5446,6 +5552,29 @@
    "address": "1617 North Stoughton Road",
    "lat": 43.1199361,
    "lon": -89.3244342,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "8e62ec5b8223",
+   "title": "Birds, Birds, Birds",
+   "start": "2026-12-08T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "music",
+   "price": null,
+   "description": "Tuesday Music, 2nd Tuesday (folky and bluegrassy)",
+   "url": "http://malthousetavern.com/",
+   "image": "",
+   "venue": "The Malt House",
+   "venue_id": "osm:way/592859743",
+   "venue_kind": "bar",
+   "address": "2609 East Washington Avenue",
+   "lat": 43.1005011,
+   "lon": -89.3482198,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -6432,6 +6561,29 @@
    "link_ok": true
   },
   {
+   "id": "ea82c0530a4c",
+   "title": "Trivia Nights • Every Wednesday at The Lone Girl with King Trivia",
+   "start": "2026-12-09T18:30-06:00",
+   "end": "2026-12-09T20:30-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": 0.0,
+   "description": "PUB TRIVIA with King Trivia every Wednesday night at LG-Waunakee at 6:30PM! Free to Play! Grab your crew. Let the bragging rights begin. Drink Up. Dig In. Have Fun. Repeat weekly. Through the end of December, join the Lone Girl Trivia Challenge for even more chances to win cool prizes!",
+   "url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2026/04/Lone-Girl-Social-Square.jpg",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "214da7cb615a",
    "title": "Belles & Chimes: Ladies' Pinball Night!",
    "start": "2026-12-09T18:30-06:00",
@@ -6664,6 +6816,29 @@
    "link_ok": true
   },
   {
+   "id": "bf56664d6fa6",
+   "title": "Thursday Meat Raffle",
+   "start": "2026-12-10T16:30-06:00",
+   "end": "2026-12-10T18:00-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "Weekly Thursday meat raffle at Monkeyshines.",
+   "url": "http://www.monkeyshinesbarandgrill.com/",
+   "image": "",
+   "venue": "Monkeyshines Bar & Grill",
+   "venue_id": "osm:way/107655168",
+   "venue_kind": "bar",
+   "address": "6209 McKee Road",
+   "lat": 43.0146693,
+   "lon": -89.4753418,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "5368cd83e5a6",
    "title": "Playin' the Standards: A Jam Session Hosted by Jan Hora",
    "start": "2026-12-10T17:00-06:00",
@@ -6731,6 +6906,29 @@
    "source": "ai",
    "sources": [
     "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "985569692d88",
+   "title": "Trivia with King Trivia",
+   "start": "2026-12-10T18:30-06:00",
+   "end": "2026-12-10T20:00-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": 0.0,
+   "description": "Put your knowledge to the test at Trivia Night at One Social Food Hall, hosted by King Trivia! Gather your team, grab a drink, and dive into a fun, fast-paced evening of questions spanning pop culture, history, music, and more. With great food vendors, craft cocktails, and a lively atmosphere, it’s ",
+   "url": "https://onesocialmadison.com/event/trivia-with-king-trivia-5/",
+   "image": "",
+   "venue": "One Social Bar",
+   "venue_id": "osm:node/13312456631",
+   "venue_kind": "bar",
+   "address": "",
+   "lat": 43.0738511,
+   "lon": -89.378883,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -7155,6 +7353,29 @@
    "link_ok": true
   },
   {
+   "id": "e8f965947143",
+   "title": "Magic Rob EVERY Friday – tableside magic and family FUN!",
+   "start": "2026-12-11T18:00-06:00",
+   "end": "2026-12-11T20:00-06:00",
+   "all_day": false,
+   "category": "food",
+   "price": 0.0,
+   "description": "Madison’s Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he’ll magically appear… be ready! Enjoy all-day Fish Fry Every Friday!",
+   "url": "https://thelonegirl.com/event/magic-rob-every-friday-tableside-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2023/08/Magic-Rob-Inside.jpg",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "851c58fb7f6c",
    "title": "Elmo's Got the Moves",
    "start": "2026-12-11T18:00-06:00",
@@ -7201,6 +7422,29 @@
    "link_ok": true
   },
   {
+   "id": "494f0dc0bd78",
+   "title": "Live Music: Mountain Music for Flatlanders",
+   "start": "2026-12-11T18:30-06:00",
+   "end": "2026-12-11T21:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "All original music with a rootsy heart.",
+   "url": "https://onesocialmadison.com/event/live-music-mountain-music-for-flatlanders-3/",
+   "image": "",
+   "venue": "One Social Bar",
+   "venue_id": "osm:node/13312456631",
+   "venue_kind": "bar",
+   "address": "",
+   "lat": 43.0738511,
+   "lon": -89.378883,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "cae65f3588c4",
    "title": "The Cardinal Summer",
    "start": "2026-12-11T19:00-06:00",
@@ -7220,6 +7464,29 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "c088c99bea36",
+   "title": "Ball Drop Blitz 2026",
+   "start": "2026-12-11T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "Ball Drop Blitz 2026 event at Bartell Theatre.",
+   "url": "https://bartelltheatre.org/",
+   "image": "",
+   "venue": "Bartell Theatre",
+   "venue_id": "osm:way/265137656",
+   "venue_kind": "venue",
+   "address": "113 East Mifflin Street",
+   "lat": 43.0765271,
+   "lon": -89.3833565,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -8012,6 +8279,29 @@
    "link_ok": true
   },
   {
+   "id": "e13a4cc3eff0",
+   "title": "Loving Cup, Rolling Stones Tribute, Pantherforsale",
+   "start": "2026-12-12T20:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": 10.0,
+   "description": "Rock bill featuring Loving Cup, a Rolling Stones tribute and Pantherforsale (listed at 10PM).",
+   "url": "https://thecrystalcornerbar.com/",
+   "image": "",
+   "venue": "Crystal Corner Bar",
+   "venue_id": "osm:node/567936558",
+   "venue_kind": "bar",
+   "address": "1302 Williamson Street",
+   "lat": 43.0846749,
+   "lon": -89.36254,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "782b1e1bf438",
    "title": "HONEYCOMB and LAERZ",
    "start": "2026-12-12T20:00-06:00",
@@ -8102,6 +8392,29 @@
    "source": "ai",
    "sources": [
     "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "78b6d9ac2797",
+   "title": "Bingo 10:30am and 1:00pm, Beer & Bloodies – #SundayFunday",
+   "start": "2026-12-13T10:30-06:00",
+   "end": "2026-12-13T10:30-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": 0.0,
+   "description": "Double the Bingo, Double the FUN! Your #SundayFunday just leveled up — we’re serving up two rounds of Bingo mayhem every Sunday: 10:30AM and 1:00PM! Sip on bloodies, mimosas, or a cold craft beer while you munch, mingle, and shout BINGO! for awesome prizes. It’s F REE TO PLAY , family friendly, 10 r",
+   "url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2025/01/20231112_130804-e1737130911633.jpg",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -8197,6 +8510,75 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "03249b3fb93d",
+   "title": "A Christmas Carol 2026",
+   "start": "2026-12-13T14:00-06:00",
+   "end": "2026-12-13T16:00-06:00",
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "",
+   "url": "https://ctmtheater.org/event/a-christmas-carol-2026-2/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "40f4e0fe7e7f",
+   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
+   "start": "2026-12-13T16:00-06:00",
+   "end": "2026-12-13T17:30-06:00",
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "",
+   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-11-2/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "1d5173a2ad7f",
+   "title": "A John Waters Christmas",
+   "start": "2026-12-13T19:00-06:00",
+   "end": "2026-12-13T20:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 55.0,
+   "description": "Doors 6:30PM Show 7:30PM Seated Show General Admission Seating: $50ADV / $55DOS Group Therapy VIP Tickets : $125 – Includes first entry to the venue, a signed show poster, a selfie from distance, and a small group post show Group Therapy Session with John Waters",
+   "url": "https://www.theatwoodmusichall.com/shows/2026-12-13",
+   "image": "https://images.squarespace-cdn.com/content/v1/62cacf3906240b03a9e7209f/1780287683607-7NDC40B8U48JKQRM4IDJ/12.13.26+john+waters.jpg",
+   "venue": "Atwood Music Hall",
+   "venue_id": "osm:way/440518288",
+   "venue_kind": "venue",
+   "address": "1925 Winnebago Street",
+   "lat": 43.0909399,
+   "lon": -89.3556544,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   }
  ]
 }

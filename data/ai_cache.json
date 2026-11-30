@@ -1137,22 +1137,6 @@
   "on": "2026-11-26",
   "events": []
  },
- "https://thekickback.bar/drag-bingo-nov/": {
-  "hash": "0f15806481b975da6fc7857ee3ab08ac4e2ca69c",
-  "asked": "2026-10-30T21:23:17-05:00",
-  "on": "2026-10-30",
-  "events": [
-   {
-    "title": "Drag Bingo w/ Cynthia Mooseknuckle",
-    "date": "2026-11-01",
-    "start": "13:00",
-    "end": null,
-    "price": 5,
-    "description": "Drag Bingo games with five rounds and a live performance by Cynthia Mooseknuckle. Prizes from The Kickback and New Glarus Brewing.",
-    "category": "music"
-   }
-  ]
- },
  "https://www.mymonona.com/1587/Special-Events": {
   "hash": "767403c421b8e22a7a018d0e2faed366ac25a309",
   "asked": "2026-11-27T13:57:10-06:00",
@@ -1270,8 +1254,8 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "bce5e8a9efbe01a2cf04bc774891702af8a3e601",
-  "asked": "2026-11-29T13:15:08-06:00",
+  "hash": "48fce810d95e47df791d9a1d546ba7068f1bd981",
+  "asked": "2026-11-29T22:15:00-06:00",
   "on": "2026-11-29",
   "events": []
  },
@@ -1627,10 +1611,47 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "e176f3122d32d765288a3753af0d9ce60286361b",
-  "asked": "2026-11-29T13:15:54-06:00",
+  "hash": "e71bf13acffa1462a8fd6a7b5b4d80d5c9c4d920",
+  "asked": "2026-11-29T22:15:28-06:00",
   "on": "2026-11-29",
-  "events": []
+  "events": [
+   {
+    "title": "Toddler Time",
+    "date": "2026-11-30",
+    "start": "10:30",
+    "end": "11:15",
+    "price": null,
+    "description": "Short storytime with rhymes, songs and movement for little ones, followed by play time, at Alicia Ashman Library.",
+    "category": "other"
+   },
+   {
+    "title": "Baby Time",
+    "date": "2026-11-30",
+    "start": "11:30",
+    "end": "12:15",
+    "price": null,
+    "description": "Short storytime with rhymes, songs and bounces for babies, followed by play time, at Alicia Ashman Library.",
+    "category": "other"
+   },
+   {
+    "title": "Chair Yoga at Alicia Ashman",
+    "date": "2026-11-30",
+    "start": "13:15",
+    "end": "14:00",
+    "price": null,
+    "description": "Chair yoga led by Sarah Dimick of Zen Ed, safe and accessible for all ages. Held on Mondays.",
+    "category": "other"
+   },
+   {
+    "title": "Chair Yoga at Alicia Ashman",
+    "date": "2026-12-07",
+    "start": "13:15",
+    "end": "14:00",
+    "price": null,
+    "description": "Chair yoga led by Sarah Dimick of Zen Ed, safe and accessible for all ages. Held on Mondays.",
+    "category": "other"
+   }
+  ]
  },
  "https://artlitlab.org/calendar": {
   "hash": "52e2db207f6e57dd596e849c9c6771cab7d7fb02",
@@ -1677,8 +1698,8 @@
  },
  "https://bartelltheatre.org/": {
   "hash": "1ec525fe2f56e0b4f158ed806010d4393656957f",
-  "asked": "2026-11-25T23:03:59-06:00",
-  "on": "2026-11-25",
+  "asked": "2026-11-29T22:15:39-06:00",
+  "on": "2026-11-29",
   "events": [
    {
     "title": "Under A Rest Winter Concert",
@@ -1686,7 +1707,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Winter concert by the UW-Madison a cappella group Under A-Rest, with holiday spirit and songs from their repertoire.",
+    "description": "UW-Madison mixed-voice a cappella group's winter concert, with holiday songs from its repertoire.",
     "category": "music"
    },
    {
@@ -1695,8 +1716,17 @@
     "start": "19:30",
     "end": null,
     "price": null,
-    "description": "Panto performance at the Bartell Theatre.",
+    "description": "Panto performance at Bartell Theatre.",
     "category": "theater"
+   },
+   {
+    "title": "Ball Drop Blitz 2026",
+    "date": "2026-12-11",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Ball Drop Blitz 2026 event at Bartell Theatre.",
+    "category": "other"
    }
   ]
  },
@@ -1852,15 +1882,15 @@
   "events": []
  },
  "https://rootedwi.org/get-involved/events-calendar/": {
-  "hash": "59d9a48cb5b951b3a69b2bf816c82a98c13e1e40",
-  "asked": "2026-11-26T23:04:07-06:00",
-  "on": "2026-11-26",
+  "hash": "35dd7890c3aedecaa1159c53e954bc336f2c3e7d",
+  "asked": "2026-11-29T22:15:21-06:00",
+  "on": "2026-11-29",
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "7556cbeb9e16cf07381258a4f0a592a0c432e980",
-  "asked": "2026-11-28T12:58:39-06:00",
-  "on": "2026-11-28",
+  "hash": "20aeb1c620becd02118abfad3c5d2f1bfb256640",
+  "asked": "2026-11-29T22:15:29-06:00",
+  "on": "2026-11-29",
   "events": []
  },
  "https://www.waunakee.gov/calendar.aspx?CID=25": {
@@ -1888,10 +1918,20 @@
   "events": []
  },
  "https://high-noon.com/event/dogpark/": {
-  "hash": "2751545dc09d8acd62cd838d2899594ca9a4df6d",
-  "asked": "2026-11-29T13:14:43-06:00",
+  "hash": "9f767a3cbc823e565c8df74cf2c0a89f69e1fb96",
+  "asked": "2026-11-29T22:14:37-06:00",
   "on": "2026-11-29",
-  "events": []
+  "events": [
+   {
+    "title": "Daisy Grenade with Boyish",
+    "date": "2026-12-03",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "Doors 7:00 pm, show 8:00 pm at High Noon Saloon. 18+ unless accompanied by a parent or guardian.",
+    "category": "music"
+   }
+  ]
  },
  "https://thekickback.bar/premier-trivia-tuesday-nov-3/": {
   "hash": "25992f3a707c36f4ebbe1a9a479acec37b4b7959",
