@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-29T22:15:48-06:00",
+ "generated_at": "2026-11-30T18:06:54-06:00",
  "venues_checked": 234,
  "venues_with_events": 61,
  "venues_with_feeds": 83,
- "events": 364,
- "filtered_out": 164,
+ "events": 367,
+ "filtered_out": 183,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -13,8 +13,8 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 176,
-   "error": "used today's copy (read once a day)"
+   "raw_events": 165,
+   "error": ""
   },
   {
    "name": "AI page reading",
@@ -23,12 +23,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 155,
+   "raw_events": 158,
    "error": "",
-   "calls": 6,
-   "tokens_in": 13166,
-   "tokens_out": 2651,
-   "est_cost_usd": 0.0026
+   "calls": 71,
+   "tokens_in": 114362,
+   "tokens_out": 31255,
+   "est_cost_usd": 0.0271
   },
   {
    "name": "Bayview Community Center",
@@ -38,7 +38,7 @@
     "tribe",
     "jsonld"
    ],
-   "raw_events": 75,
+   "raw_events": 83,
    "error": ""
   },
   {
@@ -105,6 +105,17 @@
    "error": ""
   },
   {
+   "name": "Bridge Lakepoint Waunona Neighborhood Center",
+   "kind": "community",
+   "website": "https://www.blwcenter.org/",
+   "feeds": [
+    "squarespace",
+    "jsonld"
+   ],
+   "raw_events": 28,
+   "error": ""
+  },
+  {
    "name": "Cafe CODA",
    "kind": "bar",
    "website": "https://www.cafecoda.club",
@@ -115,7 +126,7 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 21,
+   "raw_events": 22,
    "error": ""
   },
   {
@@ -126,16 +137,6 @@
     "ai"
    ],
    "raw_events": 16,
-   "error": ""
-  },
-  {
-   "name": "Children's Theater of Madison",
-   "kind": "venue",
-   "website": "https://ctmtheater.org/",
-   "feeds": [
-    "tribe"
-   ],
-   "raw_events": 13,
    "error": ""
   },
   {
@@ -153,13 +154,13 @@
    "error": ""
   },
   {
-   "name": "Crucible",
-   "kind": "bar",
-   "website": "https://www.cruciblemadison.com/",
+   "name": "Children's Theater of Madison",
+   "kind": "venue",
+   "website": "https://ctmtheater.org/",
    "feeds": [
-    "ai"
+    "tribe"
    ],
-   "raw_events": 10,
+   "raw_events": 11,
    "error": ""
   },
   {
@@ -183,20 +184,6 @@
    "error": ""
   },
   {
-   "name": "Lone Girl Tap Room And Pizza Company",
-   "kind": "bar",
-   "website": "https://thelonegirl.com",
-   "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 10,
-   "error": ""
-  },
-  {
    "name": "Sun Prairie Public Library",
    "kind": "library",
    "website": "https://www.sunprairiepubliclibrary.org/",
@@ -207,13 +194,37 @@
    "error": ""
   },
   {
+   "name": "Crucible",
+   "kind": "bar",
+   "website": "https://www.cruciblemadison.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 9,
+   "error": ""
+  },
+  {
+   "name": "Lone Girl Tap Room And Pizza Company",
+   "kind": "bar",
+   "website": "https://thelonegirl.com",
+   "feeds": [
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 9,
+   "error": ""
+  },
+  {
    "name": "High Noon Saloon",
    "kind": "bar",
    "website": "https://high-noon.com/",
    "feeds": [
     "ai"
    ],
-   "raw_events": 9,
+   "raw_events": 8,
    "error": ""
   },
   {
@@ -223,7 +234,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 8,
+   "raw_events": 7,
    "error": ""
   },
   {
@@ -233,7 +244,7 @@
    "feeds": [
     "squarespace"
    ],
-   "raw_events": 8,
+   "raw_events": 7,
    "error": ""
   },
   {
@@ -264,13 +275,53 @@
     "tribe",
     "jsonld"
    ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Imagination Center",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
+   "feeds": [
+    "ai"
+   ],
    "raw_events": 5,
    "error": ""
   },
   {
-   "name": "Verona Community Center",
-   "kind": "community",
-   "website": "https://www.veronawi.gov/941/Community-Center",
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "The Malt House",
+   "kind": "bar",
+   "website": "http://malthousetavern.com/",
    "feeds": [
     "ai"
    ],
@@ -288,9 +339,9 @@
    "error": ""
   },
   {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
+   "name": "Capital Brewery",
+   "kind": "brewery",
+   "website": "https://www.capital-brewery.com/",
    "feeds": [
     "ai"
    ],
@@ -308,9 +359,9 @@
    "error": ""
   },
   {
-   "name": "Imagination Center",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
+   "name": "Doundrins Distilling",
+   "kind": "brewery",
+   "website": "https://doundrinsdistilling.com/",
    "feeds": [
     "ai"
    ],
@@ -318,39 +369,9 @@
    "error": ""
   },
   {
-   "name": "Monroe Street Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
-   "name": "The Malt House",
+   "name": "Laurel Tavern",
    "kind": "bar",
-   "website": "http://malthousetavern.com/",
+   "website": "http://www.thelaureltavern.com",
    "feeds": [
     "ai"
    ],
@@ -388,6 +409,17 @@
    "feeds": [
     "tribe",
     "jsonld"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "D'Vino",
+   "kind": "bar",
+   "website": "https://www.dvinomadison.com/",
+   "feeds": [
+    "squarespace",
+    "ai"
    ],
    "raw_events": 3,
    "error": ""
@@ -476,27 +508,6 @@
    "error": ""
   },
   {
-   "name": "D'Vino",
-   "kind": "bar",
-   "website": "https://www.dvinomadison.com/",
-   "feeds": [
-    "squarespace",
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Doundrins Distilling",
-   "kind": "brewery",
-   "website": "https://doundrinsdistilling.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
    "name": "Gamma Ray Bar",
    "kind": "bar",
    "website": "https://gammaray.bar",
@@ -507,29 +518,9 @@
    "error": ""
   },
   {
-   "name": "Grey Market",
-   "kind": "bar",
-   "website": "https://www.madisongreymarket.com",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
    "name": "Lakeside Street Coffee House",
    "kind": "cafe",
    "website": "https://lakesidestcoffeehouse.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Laurel Tavern",
-   "kind": "bar",
-   "website": "http://www.thelaureltavern.com",
    "feeds": [
     "ai"
    ],
@@ -557,9 +548,9 @@
    "error": ""
   },
   {
-   "name": "Oscar Rennebohm Library",
-   "kind": "library",
-   "website": "https://library.edgewood.edu/home",
+   "name": "Old Sugar Distillery",
+   "kind": "brewery",
+   "website": "https://oldsugardistillery.com/",
    "feeds": [
     "ai"
    ],
@@ -599,12 +590,11 @@
    "error": ""
   },
   {
-   "name": "Bridge Lakepoint Waunona Neighborhood Center",
-   "kind": "community",
-   "website": "https://www.blwcenter.org/",
+   "name": "Double Tap",
+   "kind": "bar",
+   "website": "https://www.doubletapbeercade.com/location/madison/",
    "feeds": [
-    "squarespace",
-    "jsonld"
+    "ai"
    ],
    "raw_events": 1,
    "error": ""
@@ -643,6 +633,16 @@
    "name": "Madison Youth Arts (MYArts)",
    "kind": "venue",
    "website": "https://madisonyoutharts.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
+   "name": "Oscar Rennebohm Library",
+   "kind": "library",
+   "website": "https://library.edgewood.edu/home",
    "feeds": [
     "ai"
    ],
@@ -830,20 +830,20 @@
    "error": ""
   },
   {
-   "name": "Capital Brewery",
-   "kind": "brewery",
-   "website": "https://www.capital-brewery.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Cargo Coffee",
    "kind": "cafe",
    "website": "https://www.facebook.com/cargocoffeeeast/",
    "feeds": [],
    "raw_events": 0,
    "error": "PermissionError: robots.txt disallows https://www.facebook.com/cargocoffeeeast/"
+  },
+  {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
   },
   {
    "name": "Centro",
@@ -944,14 +944,6 @@
    "feeds": [
     "squarespace"
    ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Double Tap",
-   "kind": "bar",
-   "website": "https://www.doubletapbeercade.com/location/madison/",
-   "feeds": [],
    "raw_events": 0,
    "error": ""
   },
@@ -1141,6 +1133,14 @@
    "name": "Great Dane Pub & Brewing Co.",
    "kind": "brewery",
    "website": "https://www.greatdanepub.com/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Grey Market",
+   "kind": "bar",
+   "website": "https://www.madisongreymarket.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1483,14 +1483,6 @@
    "error": ""
   },
   {
-   "name": "Old Sugar Distillery",
-   "kind": "brewery",
-   "website": "https://oldsugardistillery.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "OutReach LGBT Community Center",
    "kind": "community",
    "website": "https://www.lgbtoutreach.org/",
@@ -1657,7 +1649,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/1010275/greenway-boulevard-8230-greenway-boulevard-middleton-wi-535623579-us",
+   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1673,7 +1665,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
+   "website": "https://www.starbucks.com/store-locator/store/1010275/greenway-boulevard-8230-greenway-boulevard-middleton-wi-535623579-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1958,6 +1950,14 @@
     "squarespace",
     "squarespace"
    ],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Verona Community Center",
+   "kind": "community",
+   "website": "https://www.veronawi.gov/941/Community-Center",
+   "feeds": [],
    "raw_events": 0,
    "error": ""
   },
