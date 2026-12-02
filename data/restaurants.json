@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-16T23:06:19-06:00",
- "count": 499,
- "with_hours": 245,
- "with_website": 249,
+ "generated_at": "2026-12-02T03:04:40-06:00",
+ "count": 501,
+ "with_hours": 260,
+ "with_website": 248,
  "restaurants": [
   {
    "group": "american",
@@ -283,7 +283,7 @@
    "address": "1980 Atwood Avenue",
    "lat": 43.092425,
    "lon": -89.355398,
-   "website": "http://www.alchemycafe.net/",
+   "website": "https://www.alchemycafe.net/",
    "menu": "https://www.alchemymadison.com/menus.html",
    "hours": [
     [
@@ -1002,7 +1002,7 @@
    "address": "44 West Johnson Street",
    "lat": 43.072509,
    "lon": -89.393561,
-   "website": "https://brunchclubmadison.com/menus/",
+   "website": "https://www.brunchclubmadison.com/menus/",
    "menu": "https://www.brunchclubmadison.com/menus/",
    "hours": [
     [
@@ -1157,9 +1157,31 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "http://static1.squarespace.com/static/6a21e4c03d712b3bcbddeddf/t/6a344fa71890a327487b2fb6/1781813159435/begonia+logo+Indigo+RGB+3000x1180.png?format=1500w",
-   "website_ok": true,
    "new_since": "2026-08-19",
-   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting",
+   "website_ok": true
+  },
+  {
+   "group": "american",
+   "dinner": true,
+   "alcohol": false,
+   "alcohol_src": "name/type rule",
+   "id": "osm:node/8156777957",
+   "name": "Below Deck Concession Stand",
+   "cuisine": "american, ice cream",
+   "fast": true,
+   "price": 12,
+   "vibes": [
+    "classic"
+   ],
+   "address": "1011 Nichols Road",
+   "lat": 43.064092,
+   "lon": -89.341228,
+   "website": "https://www.mymonona.com/1395/Below-Deck-Concession-Stand",
+   "menu": "",
+   "hours": null,
+   "bar": false,
+   "website_ok": true
   },
   {
    "group": "american",
@@ -1430,11 +1452,11 @@
    "address": "749 South Gammon Road",
    "lat": 43.048005,
    "lon": -89.502613,
-   "website": "https://www.brotherscafeandrestaurant.com/",
+   "website": "",
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "asian",
@@ -1472,7 +1494,7 @@
    "address": "804 Liberty Boulevard",
    "lat": 43.199691,
    "lon": -89.226224,
-   "website": "https://sunprairie.buckandhoneys.com/",
+   "website": "https://www.buckandhoneys.com/",
    "menu": "https://www.buckandhoneys.com/order-online",
    "hours": null,
    "bar": false,
@@ -1518,7 +1540,7 @@
    "address": "1370 Water Wheel Drive",
    "lat": 43.167626,
    "lon": -89.461088,
-   "website": "https://waunakee.buckandhoneys.com/",
+   "website": "https://www.buckandhoneys.com/",
    "menu": "https://www.buckandhoneys.com/order-online",
    "hours": null,
    "bar": false,
@@ -1723,8 +1745,8 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:way/1134399548",
    "name": "Cafe Hollander",
    "cuisine": "belgian",
@@ -1733,14 +1755,36 @@
    "vibes": [
     "chill"
    ],
-   "address": "",
+   "address": "701 Hilldale Way",
    "lat": 43.073043,
    "lon": -89.453843,
-   "website": "",
-   "menu": "",
-   "hours": null,
+   "website": "https://cafehollander.com/",
+   "menu": "https://cafehollander.com/menus",
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      6
+     ],
+     "08:00",
+     "22:00"
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     "08:00",
+     "23:00"
+    ]
+   ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://cafehollander.com/wp-content/uploads/sites/2/2022/07/hollander-brookfield-21-scaled.jpg",
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -1821,7 +1865,7 @@
    "address": "1501 Regent Street",
    "lat": 43.067534,
    "lon": -89.412873,
-   "website": "https://camp-cantina.com/",
+   "website": "",
    "menu": "https://order.toasttab.com/online/camp-cantina-1503-monroe-street",
    "hours": [
     [
@@ -1845,7 +1889,7 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -1969,8 +2013,8 @@
   {
    "group": "latin",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:node/14175474601",
    "name": "Casa Zaragoza",
    "cuisine": "mexican",
@@ -1980,8 +2024,8 @@
    "address": "1824 South Park Street",
    "lat": 43.045539,
    "lon": -89.394636,
-   "website": "http://://www.casazaragozamadison.com",
-   "menu": "http://://www.casazaragozamadison.com",
+   "website": "https://www.casazaragozamadison.com",
+   "menu": "https://www.casazaragozamadison.com",
    "hours": [
     [
      [
@@ -2011,7 +2055,7 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -2622,19 +2666,21 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:node/13064704464",
    "name": "CIRC",
-   "cuisine": "",
+   "cuisine": "american",
    "fast": false,
    "price": 24,
-   "vibes": [],
-   "address": "",
+   "vibes": [
+    "classic"
+   ],
+   "address": "1 West Dayton Street",
    "lat": 43.075572,
    "lon": -89.38677,
-   "website": "",
-   "menu": "",
+   "website": "https://www.concoursehotel.com/circ/",
+   "menu": "https://www.concoursehotel.com/breakfast-menu/",
    "hours": [
     [
      [
@@ -2651,7 +2697,9 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://www.concoursehotel.com/wp-content/uploads/2026/10/CIRC.jpg",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -2711,7 +2759,7 @@
    "address": "439 North Frances Street",
    "lat": 43.074473,
    "lon": -89.395544,
-   "website": "https://www.eatcomfortfuel.com/",
+   "website": "https://eatcomfortfuel.com/",
    "menu": "https://eatcomfortfuel.com/menu",
    "hours": [
     [
@@ -2747,26 +2795,6 @@
    "address": "1914 Aurora Street",
    "lat": 43.096092,
    "lon": -89.513044,
-   "website": "",
-   "menu": "",
-   "hours": null,
-   "bar": false,
-   "website_ok": null
-  },
-  {
-   "group": "american",
-   "dinner": true,
-   "alcohol": false,
-   "alcohol_src": "name/type rule",
-   "id": "osm:node/8156777957",
-   "name": "Concession Stand",
-   "cuisine": "",
-   "fast": true,
-   "price": 12,
-   "vibes": [],
-   "address": "",
-   "lat": 43.064092,
-   "lon": -89.341228,
    "website": "",
    "menu": "",
    "hours": null,
@@ -2815,7 +2843,7 @@
    "address": "20 West Mifflin Street",
    "lat": 43.075126,
    "lon": -89.386153,
-   "website": "https://thecooperstavern.com/",
+   "website": "https://www.thecooperstavern.com/",
    "menu": "https://www.thecooperstavern.com/menus/",
    "hours": [
     [
@@ -2860,7 +2888,7 @@
    "address": "5501 Schroeder Road",
    "lat": 43.045381,
    "lon": -89.4739,
-   "website": "https://www.coppertoprestaurantmadison.com/",
+   "website": "",
    "menu": "",
    "hours": [
     [
@@ -2878,7 +2906,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "italian",
@@ -3037,7 +3065,7 @@
    "lat": 43.102879,
    "lon": -89.350019,
    "website": "http://www.crostinisandwiches.com/",
-   "menu": "https://crostinimadison.com/-food-menu?source=header&spot_id=267320&destination=food_menu&promotion=chocolate_day",
+   "menu": "https://crostinimadison.com/madison-maple-bluff-crostini-sandwiches-food-menu",
    "hours": [
     [
      [
@@ -3084,7 +3112,7 @@
    "address": "2007 Atwood Avenue",
    "lat": 43.091714,
    "lon": -89.35492,
-   "website": "https://www.cubaricanscocina.com/",
+   "website": "",
    "menu": "",
    "hours": [
     [
@@ -3100,7 +3128,7 @@
     ]
    ],
    "bar": true,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -3311,7 +3339,7 @@
    "address": "1006 E Broadway",
    "lat": 43.047837,
    "lon": -89.315245,
-   "website": "https://davidsjamaicancuisine.com/",
+   "website": "https://www.davidsjamaicancuisine.com/",
    "menu": "https://www.davidsjamaicancuisine.com/menu.html",
    "hours": null,
    "bar": false,
@@ -3414,7 +3442,21 @@
    "lon": -89.399831,
    "website": "",
    "menu": "",
-   "hours": null,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "11:00",
+     "22:00"
+    ]
+   ],
    "bar": false,
    "website_ok": null
   },
@@ -3830,7 +3872,7 @@
    "address": "238,291 East Main Street",
    "lat": 43.183235,
    "lon": -89.211469,
-   "website": "https://www.eddiesalehouse.com/",
+   "website": "",
    "menu": "",
    "hours": [
     [
@@ -3848,7 +3890,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -4101,7 +4143,7 @@
    "address": "",
    "lat": 43.083786,
    "lon": -89.303353,
-   "website": "https://www.elranchogrill2.com/",
+   "website": "https://elranchogrill2.com/",
    "menu": "https://elranchodos1.getbento.com/online-ordering/el-rancho-dos/menu?source=pop_up&spot_id=712543&destination=order&promotion=order_online",
    "hours": null,
    "bar": false,
@@ -4368,7 +4410,7 @@
    "address": "2701 Monroe Street",
    "lat": 43.056774,
    "lon": -89.428853,
-   "website": "http://www.bluephies.com",
+   "website": "",
    "menu": "",
    "hours": [
     [
@@ -4404,7 +4446,6 @@
     ]
    ],
    "bar": false,
-   "image": "https://static.hugedomains.com/images/hdv3-img/og_hugedomains.png",
    "website_ok": null
   },
   {
@@ -4600,7 +4641,7 @@
    "address": "815 West Main Street",
    "lat": 43.181446,
    "lon": -89.227275,
-   "website": "http://finsushigoodsushi.com",
+   "website": "https://www.finsushigoodsushi.com",
    "menu": "https://www.finsushigoodsushi.com/menus",
    "hours": [
     [
@@ -4796,24 +4837,51 @@
    "website_ok": true
   },
   {
-   "group": "american",
+   "group": "latin",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": false,
+   "alcohol_src": "AI website check",
    "id": "osm:node/3702223839",
    "name": "Four Lakes Market",
-   "cuisine": "",
+   "cuisine": "pizza, italian, mexican, american, asian",
    "fast": false,
-   "price": 24,
-   "vibes": [],
-   "address": "",
+   "price": 16,
+   "vibes": [
+    "cheap",
+    "chill",
+    "date",
+    "classic"
+   ],
+   "address": "640 Elm Drive",
    "lat": 43.077917,
    "lon": -89.417851,
-   "website": "",
-   "menu": "",
-   "hours": null,
+   "website": "https://www.housing.wisc.edu/dining/locations/four-lakes/",
+   "menu": "https://wisc-housingdining.nutrislice.com/menu/",
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "07:00",
+     "20:30"
+    ],
+    [
+     [
+      5,
+      6
+     ],
+     "09:00",
+     "20:30"
+    ]
+   ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://www.housing.wisc.edu/wp-content/uploads/sites/168/2019/06/2012-08-21-four-lakes-dining-stations-hubert-3-1509x1000.jpg",
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -4912,7 +4980,7 @@
    "address": "",
    "lat": 43.073375,
    "lon": -89.394044,
-   "website": "https://www.freshfinpoke.com/",
+   "website": "https://freshfinpoke.com/",
    "menu": "https://freshfinpoke.com/menu/",
    "hours": [
     [
@@ -5115,8 +5183,8 @@
    "address": "1925 Monroe Street",
    "lat": 43.064062,
    "lon": -89.418214,
-   "website": "https://www.fyasydekitchen.com",
-   "menu": "https://www.fyasydekitchen.com/menu",
+   "website": "https://fyasydekitchen.com",
+   "menu": "https://fyasydekitchen.com/menu",
    "hours": [
     [
      [
@@ -5186,7 +5254,19 @@
    "lon": -89.408204,
    "website": "https://union.wisc.edu/gingerroot.htm",
    "menu": "",
-   "hours": null,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "11:00",
+     "19:00"
+    ]
+   ],
    "bar": false,
    "website_ok": false
   },
@@ -5197,20 +5277,36 @@
    "alcohol_src": "name/type rule",
    "id": "osm:way/497353874",
    "name": "Glacier Grille",
-   "cuisine": "",
+   "cuisine": "american",
    "fast": true,
    "price": 12,
    "vibes": [
+    "classic",
     "dive"
    ],
    "address": "",
    "lat": 43.059221,
    "lon": -89.40953,
-   "website": "",
+   "website": "https://www.henryvilaszoo.gov/visit/",
    "menu": "",
-   "hours": null,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "10:30",
+     "16:00"
+    ]
+   ],
    "bar": false,
-   "website_ok": null
+   "image": "https://www.henryvilaszoo.gov/wp-content/uploads/Zoo-Map.png",
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -5890,7 +5986,7 @@
    "address": "630 North Westmount Drive",
    "lat": 43.189079,
    "lon": -89.27771,
-   "website": "https://www.gussdiner.com/location/guss-diner-sun-prairie/",
+   "website": "https://gussdiner.com/location/guss-diner-sun-prairie/",
    "menu": "https://gussdiner.com/food-menu",
    "hours": [
     [
@@ -5996,7 +6092,7 @@
    "address": "1353 Williamson Street",
    "lat": 43.085596,
    "lon": -89.360778,
-   "website": "http://www.halongbaymadison.com/",
+   "website": "https://www.halongbaymadison.com/",
    "menu": "http://www.halongbaymadison.com/#new-page-section",
    "hours": [
     [
@@ -6290,19 +6386,20 @@
    "website_ok": true
   },
   {
-   "group": "pub",
+   "group": "american",
    "dinner": true,
    "alcohol": true,
    "alcohol_src": "AI website check",
    "id": "osm:node/3711907488",
    "name": "Highland Corner Grill",
-   "cuisine": "",
+   "cuisine": "american",
    "fast": false,
    "price": 24,
    "vibes": [
+    "classic",
     "dive"
    ],
-   "address": "",
+   "address": "2424 University Avenue",
    "lat": 43.072265,
    "lon": -89.428003,
    "website": "https://inntowner.com/dining",
@@ -6333,25 +6430,39 @@
    "website_ok": true
   },
   {
-   "group": "american",
+   "group": "pub",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "name/type rule",
    "id": "osm:node/3380577540",
-   "name": "Highway Cafe",
+   "name": "Highway Dhaba Bar & Grill",
    "cuisine": "",
    "fast": false,
    "price": 24,
    "vibes": [
-    "chill"
+    "dive"
    ],
-   "address": "",
+   "address": "6162 US-51",
    "lat": 43.184513,
    "lon": -89.323202,
-   "website": "",
+   "website": "https://highwaydhababarandgrill.com/",
    "menu": "",
-   "hours": null,
-   "bar": false,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "07:00",
+     "22:00"
+    ]
+   ],
+   "bar": true,
    "website_ok": null
   },
   {
@@ -6391,9 +6502,9 @@
     ]
    ],
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-06-17",
-   "new_evidence": "New alcohol license approved at the 2026-06-17 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-06-17 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "asian",
@@ -7008,40 +7119,6 @@
    "website_ok": true
   },
   {
-   "group": "indian",
-   "dinner": true,
-   "alcohol": true,
-   "alcohol_src": "AI website check",
-   "id": "osm:node/11874818969",
-   "name": "Jardin",
-   "cuisine": "",
-   "fast": false,
-   "price": 24,
-   "vibes": [],
-   "address": "829 East Washington Avenue",
-   "lat": 43.081474,
-   "lon": -89.373593,
-   "website": "https://www.jardin-madison.com/",
-   "menu": "https://www.jardin-madison.com/menu",
-   "hours": [
-    [
-     [
-      1,
-      2,
-      3,
-      4,
-      5
-     ],
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "bar": false,
-   "menu_src": "restaurant homepage",
-   "image": "https://www.jardin-madison.com/static/5a1034e6d74cffd6f6acdaa2/t/5aaacb5b8a922d7ea750c3a3/1521142620620/Jardin-Logo-Horizontal_format-1500w.jpg",
-   "website_ok": null
-  },
-  {
    "group": "italian",
    "dinner": true,
    "alcohol": null,
@@ -7058,11 +7135,11 @@
    "address": "1086 Emerald Terrace",
    "lat": 43.186448,
    "lon": -89.2322,
-   "website": "https://www.jbsitaliangrille.com",
+   "website": "",
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "american",
@@ -7123,27 +7200,28 @@
    "website_ok": null
   },
   {
-   "group": "american",
+   "group": "italian",
    "dinner": true,
    "alcohol": true,
    "alcohol_src": "name/type rule",
    "id": "osm:node/7485565399",
    "name": "Johnny's Steakhouse",
-   "cuisine": "",
+   "cuisine": "steak house, italian",
    "fast": false,
-   "price": 24,
+   "price": 40,
    "vibes": [
     "date",
     "chill"
    ],
-   "address": "",
+   "address": "1220 South Grand Avenue",
    "lat": 43.165074,
    "lon": -89.270113,
-   "website": "",
-   "menu": "",
+   "website": "https://johnnysitaliansteakhouse.com/sun-prairie/",
+   "menu": "https://johnnysitaliansteakhouse.com/locations/",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -7191,38 +7269,74 @@
    "alcohol_src": "",
    "id": "osm:way/1441901390",
    "name": "Justveggiez",
-   "cuisine": "",
+   "cuisine": "american",
    "fast": false,
    "price": 24,
-   "vibes": [],
+   "vibes": [
+    "classic"
+   ],
    "address": "542 State Street",
    "lat": 43.075108,
    "lon": -89.394442,
-   "website": "",
+   "website": "https://www.justveggiez.com/home",
    "menu": "",
    "hours": [
     [
      [
       1,
       2,
-      3
-     ],
-     "11:00",
-     "21:00"
-    ],
-    [
-     [
+      3,
       4
      ],
-     "11:00",
-     "22:00"
+     "13:00",
+     "23:00"
     ],
     [
      [
       5
      ],
-     "12:00",
-     "22:00"
+     "11:00",
+     "23:00"
+    ]
+   ],
+   "bar": false,
+   "image": "https://www.justveggiez.com/uploads/b/fceb2020-a134-11ef-a8e0-d350a1f9bece/Just%20Veggiez%20(isolated%20JV).png",
+   "website_ok": true
+  },
+  {
+   "group": "asian",
+   "dinner": true,
+   "alcohol": null,
+   "alcohol_src": "",
+   "id": "osm:node/4439281800",
+   "name": "K-Peppers",
+   "cuisine": "korean",
+   "fast": false,
+   "price": 24,
+   "vibes": [],
+   "address": "1901 Cayuga Street",
+   "lat": 43.096289,
+   "lon": -89.513639,
+   "website": "https://k-peppers.com",
+   "menu": "",
+   "hours": [
+    [
+     [
+      0,
+      5
+     ],
+     "17:00",
+     "20:30"
+    ],
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     "11:00",
+     "20:30"
     ]
    ],
    "bar": false,
@@ -7249,13 +7363,13 @@
    "website_ok": null
   },
   {
-   "group": "american",
+   "group": "asian",
    "dinner": true,
    "alcohol": false,
    "alcohol_src": "name/type rule",
    "id": "osm:way/1135060563",
    "name": "Kato's Cajun",
-   "cuisine": "",
+   "cuisine": "asian",
    "fast": true,
    "price": 12,
    "vibes": [],
@@ -7412,7 +7526,7 @@
    "address": "1437 Regent Street",
    "lat": 43.067634,
    "lon": -89.410607,
-   "website": "https://www.kosharie.com/",
+   "website": "",
    "menu": "",
    "hours": [
     [
@@ -7448,7 +7562,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "american",
@@ -7486,7 +7600,7 @@
    "address": "1 South Pinckney Street",
    "lat": 43.075216,
    "lon": -89.382322,
-   "website": "http://www.letoile-restaurant.com",
+   "website": "https://www.letoile-restaurant.com",
    "menu": "https://www.letoile-restaurant.com/menus",
    "hours": null,
    "bar": false,
@@ -8025,22 +8139,42 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "name/type rule",
    "id": "osm:way/951289460",
    "name": "Liberty Station",
-   "cuisine": "",
+   "cuisine": "american, steak house, seafood",
    "fast": false,
-   "price": 24,
-   "vibes": [],
-   "address": "",
+   "price": 40,
+   "vibes": [
+    "date",
+    "classic",
+    "chill"
+   ],
+   "address": "2161 Rimrock Road",
    "lat": 43.041702,
    "lon": -89.377082,
-   "website": "",
-   "menu": "",
-   "hours": null,
+   "website": "https://libertystationtavern.com/",
+   "menu": "https://libertystationtavern.com/all-day-menu-madison/",
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "11:00",
+     "26:00"
+    ]
+   ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://libertystationtavern.com/wp-content/uploads/2017/02/LibertyStation-logo.png",
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -8078,16 +8212,19 @@
    "website_ok": true
   },
   {
-   "group": "pub",
+   "group": "latin",
    "dinner": true,
    "alcohol": true,
    "alcohol_src": "name/type rule",
    "id": "osm:node/2143517150",
    "name": "Lola's Hi/Lo Lounge",
-   "cuisine": "",
+   "cuisine": "mexican, grill, italian",
    "fast": false,
-   "price": 24,
-   "vibes": [],
+   "price": 16,
+   "vibes": [
+    "date",
+    "dive"
+   ],
    "address": "617 North Sherman Avenue",
    "lat": 43.107772,
    "lon": -89.363426,
@@ -8402,28 +8539,6 @@
    "website_ok": null
   },
   {
-   "group": "pub",
-   "dinner": true,
-   "alcohol": true,
-   "alcohol_src": "name/type rule",
-   "id": "osm:way/1135060567",
-   "name": "Lulu's 13 Pub",
-   "cuisine": "",
-   "fast": false,
-   "price": 24,
-   "vibes": [
-    "dive"
-   ],
-   "address": "232 E Towne Mall",
-   "lat": 43.125738,
-   "lon": -89.306033,
-   "website": "",
-   "menu": "",
-   "hours": null,
-   "bar": true,
-   "website_ok": null
-  },
-  {
    "group": "latin",
    "dinner": true,
    "alcohol": null,
@@ -8662,11 +8777,11 @@
    "address": "",
    "lat": 43.071728,
    "lon": -89.388933,
-   "website": "https://www.maharaniindianrestaurant.com",
+   "website": "",
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "american",
@@ -9269,7 +9384,27 @@
    "lon": -89.270982,
    "website": "https://www.monksbarandgrill.com",
    "menu": "https://www.monksbarandgrill.com/sun-prairie-menus/",
-   "hours": null,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      6
+     ],
+     "11:00",
+     "22:00"
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     "11:00",
+     "23:00"
+    ]
+   ],
    "bar": true,
    "menu_src": "OpenStreetMap tag",
    "image": "https://images.getbento.com/accounts/c039f461ff61bb50ca3e698d66e3ea0b/media/images/12066logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=ffffff&pad=100",
@@ -9414,6 +9549,44 @@
    "website_ok": null
   },
   {
+   "group": "american",
+   "dinner": true,
+   "alcohol": null,
+   "alcohol_src": "",
+   "id": "osm:node/2969012433",
+   "name": "Naan Stop South",
+   "cuisine": "",
+   "fast": false,
+   "price": 24,
+   "vibes": [],
+   "address": "",
+   "lat": 43.071885,
+   "lon": -89.408126,
+   "website": "",
+   "menu": "",
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3
+     ],
+     "11:00",
+     "16:00"
+    ],
+    [
+     [
+      4
+     ],
+     "11:00",
+     "15:00"
+    ]
+   ],
+   "bar": false,
+   "website_ok": null
+  },
+  {
    "group": "asian",
    "dinner": true,
    "alcohol": true,
@@ -9536,7 +9709,7 @@
    "address": "211 King Street",
    "lat": 43.074506,
    "lon": -89.379736,
-   "website": "https://www.nattspil.com/",
+   "website": "https://nattspil.com/",
    "menu": "https://nattspil.com/dinner-menu/",
    "hours": null,
    "bar": false,
@@ -10103,7 +10276,7 @@
    "address": "2903 University Avenue",
    "lat": 43.07461,
    "lon": -89.439031,
-   "website": "https://osterianovella.com/",
+   "website": "https://www.osterianovella.com/",
    "menu": "https://cdn.prod.website-files.com/688e4869abcb5db8c508256c/690e74cdebaf0eda57c79d30_abfdfa6c02101bfb4e89e2a76d293b98_osteria-novella-menu.pdf",
    "hours": [
     [
@@ -10521,7 +10694,7 @@
    "address": "",
    "lat": 43.035959,
    "lon": -89.405102,
-   "website": "https://www.parkwayfamilyrestaurant.com/",
+   "website": "https://parkwayfamilyrestaurant.com/",
    "menu": "https://parkwayfamilyrestaurant.com/madison-fish-hatchery-rd-parkway-family-restaurant-food-menu",
    "hours": null,
    "bar": false,
@@ -10904,6 +11077,47 @@
    "website_ok": null
   },
   {
+   "group": "asian",
+   "dinner": true,
+   "alcohol": null,
+   "alcohol_src": "",
+   "id": "osm:node/14428815692",
+   "name": "Poke Bay",
+   "cuisine": "poke, hawaiian",
+   "fast": false,
+   "price": 24,
+   "vibes": [],
+   "address": "2831 Parmenter Street",
+   "lat": 43.105356,
+   "lon": -89.510065,
+   "website": "https://www.pokebayhawaiian.com/",
+   "menu": "https://www.pokebayhawaiian.com/menu-1",
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      6
+     ],
+     "11:00",
+     "20:30"
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     "11:00",
+     "21:00"
+    ]
+   ],
+   "bar": false,
+   "menu_src": "restaurant homepage",
+   "website_ok": true
+  },
+  {
    "group": "sushi",
    "dinner": true,
    "alcohol": false,
@@ -11042,11 +11256,11 @@
    "address": "401 East Washington Avenue",
    "lat": 43.077348,
    "lon": -89.379908,
-   "website": "https://www.letsprost.com",
+   "website": "",
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "american",
@@ -11534,12 +11748,12 @@
    "address": "",
    "lat": 43.08163,
    "lon": -89.373532,
-   "website": "https://robiniacourtyard.com/",
+   "website": "",
    "menu": "",
    "hours": null,
    "bar": false,
    "image": "https://kembartogell.org/img/situsgacor.png",
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "american",
@@ -11931,7 +12145,7 @@
    "address": "10 North Livingston Street",
    "lat": 43.081131,
    "lon": -89.37559,
-   "website": "https://www.salvatorestomatopies.com/location/dark-horse/",
+   "website": "https://www.salvatorestomatopies.com/",
    "menu": "",
    "hours": [
     [
@@ -11960,7 +12174,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": false
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -12046,7 +12260,7 @@
    "lat": 43.075381,
    "lon": -89.39314,
    "website": "https://sambabraziliangrill.com/",
-   "menu": "https://sambabraziliangrill.com/-food-menu?source=header&spot_id=3360&destination=food_menu&promotion=chocolate_day",
+   "menu": "https://sambabraziliangrill.com/madison-downtown-samba-brazilian-grill-food-menu",
    "hours": [
     [
      [
@@ -12163,11 +12377,11 @@
    "address": "",
    "lat": 43.064831,
    "lon": -89.416906,
-   "website": "https://www.seequoia.com/",
+   "website": "",
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "asian",
@@ -12222,7 +12436,7 @@
    "address": "121 East Main Street",
    "lat": 43.075057,
    "lon": -89.381029,
-   "website": "https://senormachetes.com/",
+   "website": "https://www.senormachetes.com/",
    "menu": "https://www.senormachetes.com/menu-1",
    "hours": [
     [
@@ -12271,7 +12485,7 @@
    "address": "",
    "lat": 43.075436,
    "lon": -89.393101,
-   "website": "http://thesidedoorgrill.com/",
+   "website": "https://thesidedoorgrill.com/",
    "menu": "https://eatstreet.com/the-side-door-grill-and-tap-madison/menu?order-source=ORDER_NOW_IFRAME",
    "hours": null,
    "bar": false,
@@ -12306,16 +12520,31 @@
    "alcohol_src": "",
    "id": "osm:way/683380808",
    "name": "Sir Hobo's Restaurant",
-   "cuisine": "",
+   "cuisine": "american",
    "fast": false,
    "price": 24,
-   "vibes": [],
+   "vibes": [
+    "classic"
+   ],
    "address": "710 West Main Street",
    "lat": 43.18233,
    "lon": -89.225602,
    "website": "",
    "menu": "",
-   "hours": null,
+   "hours": [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "07:30",
+     "14:00"
+    ]
+   ],
    "bar": false,
    "website_ok": null
   },
@@ -12600,7 +12829,7 @@
    "address": "2701 Atwood Avenue",
    "lat": 43.09373,
    "lon": -89.344879,
-   "website": "https://www.stalzysdeli.com/",
+   "website": "https://stalzysdeli.com/",
    "menu": "https://stalzysdeli.com/catering/",
    "hours": null,
    "bar": false,
@@ -13073,7 +13302,7 @@
    "address": "707 North High Point Road",
    "lat": 43.075279,
    "lon": -89.517533,
-   "website": "http://www.swagatindianrestaurant.com/",
+   "website": "https://www.swagatindianrestaurant.com/",
    "menu": "",
    "hours": [
     [
@@ -13214,9 +13443,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-07-15",
-   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -13645,7 +13874,7 @@
    "address": "2623 Monroe Street",
    "lat": 43.057026,
    "lon": -89.428073,
-   "website": "https://tasteofindiamadison.com/",
+   "website": "https://www.tasteofindiamadison.com/",
    "menu": "https://www.tasteofindiamadison.com/menu.php",
    "hours": [
     [
@@ -13982,6 +14211,48 @@
    "website_ok": null
   },
   {
+   "group": "american",
+   "dinner": true,
+   "alcohol": true,
+   "alcohol_src": "AI website check",
+   "id": "osm:node/3151821565",
+   "name": "The Boathouse",
+   "cuisine": "american",
+   "fast": false,
+   "price": 24,
+   "vibes": [
+    "classic"
+   ],
+   "address": "1001 Wisconsin Place",
+   "lat": 43.079333,
+   "lon": -89.390621,
+   "website": "https://boathousemadison.com/",
+   "menu": "https://boathousemadison.com/menu/",
+   "hours": [
+    [
+     [
+      2,
+      3
+     ],
+     "16:00",
+     "22:00"
+    ],
+    [
+     [
+      4,
+      5,
+      6
+     ],
+     "11:00",
+     "22:00"
+    ]
+   ],
+   "bar": false,
+   "menu_src": "restaurant homepage",
+   "image": "https://boathousemadison.com/wp-content/uploads/2026/11/Edgewater-Boathouse-Sunset-1.jpg",
+   "website_ok": true
+  },
+  {
    "group": "indian",
    "dinner": true,
    "alcohol": false,
@@ -14139,7 +14410,7 @@
    "lat": 43.079133,
    "lon": -89.389989,
    "website": "https://www.icehousemadison.com/slice-house/",
-   "menu": "https://www.icehousemadison.com/wp-content/uploads/2025/12/Ice-House-Menu-Winter-2026.pdf",
+   "menu": "https://www.icehousemadison.com/wp-content/uploads/2026/11/Ice-House-Winter-2026.pdf",
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
@@ -14166,9 +14437,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-09-16",
-   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "med",
@@ -14260,9 +14531,9 @@
     ]
    ],
    "bar": false,
+   "menu_src": "restaurant homepage",
    "image": "https://images.getbento.com/accounts/e4822fbaf7aad9e143030840d27381a3/media/images/44557NG.logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=fff&pad=100",
-   "website_ok": true,
-   "menu_src": "restaurant homepage"
+   "website_ok": true
   },
   {
    "group": "american",
@@ -14328,7 +14599,7 @@
    "address": "",
    "lat": 43.073022,
    "lon": -89.384479,
-   "website": "https://thepostmadison.com",
+   "website": "https://www.thepostmadison.com",
    "menu": "https://www.thepostmadison.com/menus",
    "hours": [
     [
@@ -14393,7 +14664,7 @@
    "lat": 43.009345,
    "lon": -89.478797,
    "website": "https://www.quiveysgrove.com/stone-house-restaurant",
-   "menu": "https://www.quiveysgrove.com/_files/ugd/735b12_a8142e2deaf849f689496c5e3617bea5.pdf",
+   "menu": "https://www.quiveysgrove.com/_files/ugd/735b12_1d07f7f00caf4861be1446a3f0841919.pdf",
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
@@ -14544,22 +14815,49 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:node/7486288103",
-   "name": "Tipsy Cow",
-   "cuisine": "",
+   "name": "Tipsy Cow Sun Prairie",
+   "cuisine": "american",
    "fast": false,
    "price": 24,
-   "vibes": [],
-   "address": "",
+   "vibes": [
+    "classic"
+   ],
+   "address": "2816 Prairie Lakes Drive",
    "lat": 43.168787,
    "lon": -89.267932,
-   "website": "",
+   "website": "https://tipsycowmadison.com/food",
    "menu": "",
-   "hours": null,
+   "hours": [
+    [
+     [
+      1,
+      2,
+      3
+     ],
+     "11:00",
+     "20:30"
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     "11:00",
+     "21:00"
+    ],
+    [
+     [
+      6
+     ],
+     "11:00",
+     "15:30"
+    ]
+   ],
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -14670,7 +14968,7 @@
    "lat": 43.072575,
    "lon": -89.384617,
    "website": "https://www.tornadosteakhouse.com",
-   "menu": "https://www.tornadosteakhouse.com/s/166983-Tornado_Dinner-Menu_UPDATED-10-1-25_P2.pdf",
+   "menu": "https://www.tornadosteakhouse.com/s/174592-Tornado_Dinner-Menu_UPDATED-10-13-26_P1.pdf",
    "hours": [
     [
      [
@@ -14709,11 +15007,31 @@
    "price": 24,
    "vibes": [],
    "address": "2831 Parmenter Street",
-   "lat": 43.105632,
-   "lon": -89.510061,
+   "lat": 43.105607,
+   "lon": -89.510028,
    "website": "https://www.trioramen.com/",
    "menu": "https://www.trioramen.com/menu",
-   "hours": null,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      6
+     ],
+     "11:00",
+     "20:30"
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     "11:00",
+     "21:00"
+    ]
+   ],
    "bar": false,
    "menu_src": "restaurant homepage",
    "website_ok": true
@@ -14806,11 +15124,10 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
+   "menu_src": "OpenStreetMap tag",
    "image": "http://static1.squarespace.com/static/63323ae875e692009222a204/t/643371ccdf29aa1cf679e373/1681093073569/turnkey_tuesday_chicken.jpg?format=1500w",
    "menu_broken": "https://www.turnkeymadison.com/eat",
-   "website_ok": true,
-   "menu": "https://www.turnkeymadison.com/working-menu"
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -15025,31 +15342,47 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
-   "website_ok": true,
+   "menu_src": "OpenStreetMap tag",
+   "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdcPSNt584jiaUa-6CEaKtbLJLEhhwKscO0MjOKbqDHoS49OCvC2A27DFujCztj8_MtHft_zxgGr2AUPfFzUqBxd4ACucLHx2Zt2tgjtEJQSRrlkfczeMAKx6nN5UnukWCCAl5oIKa8dTLBbLZcjtNYZMbJLnZjAnDZnVQH_JRlG3YjZaGYFheQUDqv2lc=w16383",
    "menu_broken": "https://www.viettownmadison.com/category/all-products",
-   "menu": "https://skiplinow.com/shop/286936z",
-   "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdcPSNt584jiaUa-6CEaKtbLJLEhhwKscO0MjOKbqDHoS49OCvC2A27DFujCztj8_MtHft_zxgGr2AUPfFzUqBxd4ACucLHx2Zt2tgjtEJQSRrlkfczeMAKx6nN5UnukWCCAl5oIKa8dTLBbLZcjtNYZMbJLnZjAnDZnVQH_JRlG3YjZaGYFheQUDqv2lc=w16383"
+   "website_ok": true
   },
   {
    "group": "italian",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:way/97601681",
    "name": "Villa Dolce",
-   "cuisine": "",
+   "cuisine": "italian",
    "fast": false,
    "price": 24,
-   "vibes": [],
+   "vibes": [
+    "date"
+   ],
    "address": "1828 Parmenter Street",
    "lat": 43.095667,
    "lon": -89.511816,
-   "website": "",
-   "menu": "",
-   "hours": null,
+   "website": "https://villadolcecafe.com/",
+   "menu": "https://villadolcecafe.com/middleton-middleton-villa-dolce-food-menu",
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "17:00",
+     "20:30"
+    ]
+   ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://static.spotapps.co/website_images/ab_websites/267357_website_v1/events_back.jpg",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -15114,13 +15447,12 @@
    "lat": 43.083219,
    "lon": -89.364,
    "website": "https://www.wearytravelerfreehouse.com/",
+   "menu": "https://www.wearytravelerfreehouse.com/menu",
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "https://irp.cdn-website.com/216cf164/dms3rep/multi/WTF-LOGO%28500-x-500-px%29.png",
-   "menu_broken": "https://wearytravelerfreehouse.com/weary-traveler-catering-menu/",
-   "website_ok": true,
-   "menu": "https://www.wearytravelerfreehouse.com/menu"
+   "website_ok": true
   },
   {
    "group": "american",
@@ -15585,5 +15917,5 @@
    "website_ok": true
   }
  ],
- "with_menu": 175
+ "with_menu": 182
 }

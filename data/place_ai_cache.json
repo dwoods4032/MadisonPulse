@@ -740,7 +740,7 @@
  },
  "osm:node/4439281800": {
   "group": "latin",
-  "alcohol_checked": "2026-10-28T12:10:06.373440-05:00"
+  "alcohol_checked": "2026-12-02T03:04:34.887579-06:00"
  },
  "osm:way/345753996": {
   "alcohol_checked": "2026-11-02T14:47:22.174456-06:00"
@@ -765,5 +765,49 @@
  "osm:node/8415475188": {
   "group": "med",
   "alcohol_checked": "2026-11-29T13:14:25.412918-06:00"
+ },
+ "osm:way/1134399548": {
+  "alcohol": true,
+  "alcohol_how": "keywords"
+ },
+ "osm:node/14175474601": {
+  "alcohol": true,
+  "alcohol_how": "keywords"
+ },
+ "osm:node/13064704464": {
+  "group": "american",
+  "alcohol": true,
+  "alcohol_how": "AI"
+ },
+ "osm:node/3702223839": {
+  "group": "latin",
+  "alcohol": false,
+  "alcohol_how": "AI"
+ },
+ "osm:way/1441901390": {
+  "group": "american",
+  "alcohol_checked": "2026-12-02T03:04:34.390485-06:00"
+ },
+ "osm:node/14428815692": {
+  "group": "sushi",
+  "alcohol_checked": "2026-12-02T03:04:36.979914-06:00"
+ },
+ "osm:node/5631141342": {
+  "group": "italian",
+  "alcohol_checked": "2026-12-02T03:04:40.701091-06:00"
+ },
+ "osm:node/3151821565": {
+  "group": "american",
+  "alcohol": true,
+  "alcohol_how": "AI"
+ },
+ "osm:node/7486288103": {
+  "alcohol": true,
+  "alcohol_how": "keywords"
+ },
+ "osm:way/97601681": {
+  "group": "italian",
+  "alcohol": true,
+  "alcohol_how": "AI"
  }
 }
