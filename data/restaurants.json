@@ -6031,9 +6031,9 @@
     ]
    ],
    "bar": false,
+   "website_ok": null,
    "new_since": "2026-06-17",
-   "new_evidence": "New alcohol license approved at the 2026-06-17 ALRC meeting",
-   "website_ok": null
+   "new_evidence": "New alcohol license approved at the 2026-06-17 ALRC meeting"
   },
   {
    "group": "asian",
@@ -11974,7 +11974,7 @@
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "pub",
@@ -12560,9 +12560,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
+   "website_ok": null,
    "new_since": "2026-07-15",
-   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting",
-   "website_ok": null
+   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting"
   },
   {
    "group": "latin",
@@ -12989,7 +12989,7 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -13305,7 +13305,7 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "https://thalaivasindiankitchen.com/og-default-v2.jpg",
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -13467,9 +13467,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
+   "website_ok": null,
    "new_since": "2026-09-16",
-   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting",
-   "website_ok": null
+   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting"
   },
   {
    "group": "med",
@@ -13573,7 +13573,7 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "https://assets.milestoneinternet.com/cdn-cgi/image/f=auto/park-hotel-madison-best-western-premiere/menu-11-25/lunch-and-dinner/untitled-81.jpg?width=1200&height=630",
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -14022,10 +14022,11 @@
     ]
    ],
    "bar": false,
-   "menu_src": "OpenStreetMap tag",
+   "menu_src": "restaurant homepage",
    "image": "http://static1.squarespace.com/static/63323ae875e692009222a204/t/643371ccdf29aa1cf679e373/1681093073569/turnkey_tuesday_chicken.jpg?format=1500w",
    "menu_broken": "https://www.turnkeymadison.com/eat",
-   "website_ok": true
+   "website_ok": true,
+   "menu": "https://www.turnkeymadison.com/working-menu"
   },
   {
    "group": "asian",
@@ -14240,10 +14241,11 @@
     ]
    ],
    "bar": false,
-   "menu_src": "OpenStreetMap tag",
+   "menu_src": "restaurant homepage",
    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdcPSNt584jiaUa-6CEaKtbLJLEhhwKscO0MjOKbqDHoS49OCvC2A27DFujCztj8_MtHft_zxgGr2AUPfFzUqBxd4ACucLHx2Zt2tgjtEJQSRrlkfczeMAKx6nN5UnukWCCAl5oIKa8dTLBbLZcjtNYZMbJLnZjAnDZnVQH_JRlG3YjZaGYFheQUDqv2lc=w16383",
    "menu_broken": "https://www.viettownmadison.com/category/all-products",
-   "website_ok": true
+   "website_ok": true,
+   "menu": "https://www.google.com/url?q=https%3A%2F%2Fskiplinow.com%2Fshop%2F286936z&sa=D&sntz=1&usg=AOvVaw2Wjyjpa_Wj_r-pE33DO4lY"
   },
   {
    "group": "italian",
