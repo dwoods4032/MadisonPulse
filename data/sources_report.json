@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-04T05:34:22-06:00",
- "total_events": 379,
- "in_more_than_one_source": 10,
+ "generated_at": "2026-12-04T22:23:07-06:00",
+ "total_events": 381,
+ "in_more_than_one_source": 12,
  "sources": {
   "AI page reading": {
-   "events": 146,
-   "unique_events": 138,
+   "events": 142,
+   "unique_events": 132,
    "overlap": {
     "Isthmus": 2,
-    "Ticketmaster": 7,
+    "Ticketmaster": 9,
     "Venue websites": 0
    },
    "venues": 33,
@@ -16,7 +16,6 @@
     "Aftershock Classic Arcade",
     "Alicia Ashman Library",
     "Bartell Theatre",
-    "Central Library",
     "Crystal Corner Bar",
     "Delta Beer Lab",
     "Double Tap",
@@ -24,6 +23,7 @@
     "Flight Wine & Bourbon Bar",
     "Grey Market",
     "Harmony Bar & Grill",
+    "Karben4 Brewing",
     "Laurel Tavern",
     "Lazy Oaf Lounge",
     "Madison Youth Arts (MYArts)",
@@ -43,14 +43,14 @@
    ]
   },
   "Isthmus": {
-   "events": 147,
-   "unique_events": 145,
+   "events": 142,
+   "unique_events": 139,
    "overlap": {
     "AI page reading": 2,
     "Ticketmaster": 1,
-    "Venue websites": 0
+    "Venue websites": 1
    },
-   "venues": 78,
+   "venues": 76,
    "unique_venues": [
     "Alliant Energy Center",
     "Atlas Improv Company",
@@ -66,7 +66,6 @@
     "Crucible",
     "Essen Haus",
     "Fairway Lounge",
-    "First Unitarian Society",
     "Garver Feed Mill",
     "Gates of Heaven",
     "Goodman Community Center-Ironworks",
@@ -118,43 +117,42 @@
     "UW Vilas Hall-Mitchell Theatre",
     "VFW Post 7591-Cottage Grove Road",
     "Village Park",
-    "Warner Park Community Recreation Center",
     "Wil-Mar Center",
     "Yahara Bay Distillers"
    ]
   },
   "Ticketmaster": {
    "events": 29,
-   "unique_events": 20,
+   "unique_events": 19,
    "overlap": {
-    "AI page reading": 7,
+    "AI page reading": 9,
     "Isthmus": 1,
-    "Venue websites": 2
+    "Venue websites": 1
    },
-   "venues": 10,
+   "venues": 9,
    "unique_venues": [
     "Kohl Center",
     "LaBahn Arena",
     "Legacy20 Arena at Deforest Yards",
     "Majestic",
-    "UW Field House",
     "Veterans Memorial Coliseum at Alliant Energy Center"
    ]
   },
   "Venue websites": {
-   "events": 68,
-   "unique_events": 66,
+   "events": 81,
+   "unique_events": 79,
    "overlap": {
     "AI page reading": 0,
-    "Isthmus": 0,
-    "Ticketmaster": 2
+    "Isthmus": 1,
+    "Ticketmaster": 1
    },
-   "venues": 12,
+   "venues": 13,
    "unique_venues": [
     "Atwood Music Hall",
     "Bayview Community Center",
     "Bridge Lakepoint Waunona Neighborhood Center",
     "Children's Theater of Madison",
+    "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
     "Lone Girl Tap Room And Pizza Company",
     "One Social Bar",

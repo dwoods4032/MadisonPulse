@@ -2582,7 +2582,7 @@
  "https://www.cafecoda.club/events-1/reggae-night-dj-sneaky-gator-8gnpe-lan8j": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-27T13:58:34.819577-06:00"
+  "checked": "2026-12-04T22:23:08.795137-06:00"
  },
  "https://www.theatwoodmusichall.com/shows/2026-12-45": {
   "ok": true,
@@ -2754,11 +2754,6 @@
   "why": "",
   "checked": "2026-12-02T03:12:33.165251-06:00"
  },
- "https://www.cafecoda.club/events-1/happy-hour-gerri-dimaggio-trio-free-g7kkl-chk7g-yhjxd": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-02T03:12:34.514569-06:00"
- },
  "https://bayviewfoundation.org/event/zumba/2026-12-08/": {
   "ok": true,
   "why": "",
@@ -2822,7 +2817,7 @@
  "https://www.cafecoda.club/events-1/night-of-the-improvisor-benefit-z75az": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-27T13:58:34.819571-06:00"
+  "checked": "2026-12-04T22:23:08.795111-06:00"
  },
  "https://www.cafecoda.club/events-1/deep-house-music-dj-wayne-wonder-3bs82": {
   "ok": true,
@@ -3414,30 +3409,10 @@
   "why": "",
   "checked": "2026-12-03T07:26:59.093986-06:00"
  },
- "https://statestreetbrats.com/event/wisconsin-minnesota-20261204/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-04T05:34:24.177644-06:00"
- },
- "https://statestreetbrats.com/event/creighton-wisconsin-20261204/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-04T05:34:24.177674-06:00"
- },
- "https://www.ticketmaster.com/event/Z7r9jZ1AAAE0d": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-04T05:34:24.177682-06:00"
- },
  "https://www.northstreetcabaret.com/": {
   "ok": null,
   "why": "robots.txt asks bots not to visit",
   "checked": "2026-12-04T05:34:24.177689-06:00"
- },
- "https://www.madisonpubliclibrary.org/central": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-04T05:34:24.177695-06:00"
  },
  "https://www.cafecoda.club/events-1/marcus-robert-johnson-for-mayor-campaign-fundraiser": {
   "ok": true,
@@ -3548,5 +3523,75 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-04T05:34:34.606685-06:00"
+ },
+ "https://www.madisoncomedy.com/event/trevor-wallace26/2026-12-04/1/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:07.929236-06:00"
+ },
+ "https://www.mcfarlandlibrary.org/home": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:08.795145-06:00"
+ },
+ "https://statestreetbrats.com/event/wisconsin-marquette-20261205/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:08.795151-06:00"
+ },
+ "https://www.madisoncomedy.com/event/mic-on-state/2026-12-09/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:09.977318-06:00"
+ },
+ "https://www.ticketmaster.com/meateater-live-the-christmas-tour-madison-wisconsin-12-16-2026/event/07006511B7483FE4": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-04T22:23:09.977346-06:00"
+ },
+ "https://www.cafecoda.club/events-1/tani-diakite-and-afrofunkstarks-2m2he-l9nje-t7e27-a45p2-awpcc": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:09.977353-06:00"
+ },
+ "https://www.theatwoodmusichall.com/shows/2026-12-18": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:09.977358-06:00"
+ },
+ "https://www.madisoncomedy.com/event/jamie-lissow26/2026-12-18/1/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:09.977363-06:00"
+ },
+ "https://thelonegirl.com/event/magic-rob-every-friday-tableside-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:09.977367-06:00"
+ },
+ "https://www.karben4.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:09.977372-06:00"
+ },
+ "https://onesocialmadison.com/event/live-music-pollywog/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:10.738591-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026-3/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:10.738616-06:00"
+ },
+ "https://barrymorelive.com/event/found-footage-fests-holiday-spectacular-2026/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-04T22:23:10.738622-06:00"
+ },
+ "https://www.ticketmaster.com/a-very-merry-porch-beers-madison-wisconsin-12-18-2026/event/07006578D7C05F0E": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-04T22:23:10.738628-06:00"
  }
 }
