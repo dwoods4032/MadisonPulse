@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T22:23:07-06:00",
+ "generated_at": "2026-12-05T13:16:55-06:00",
  "venues_checked": 224,
- "venues_with_events": 57,
- "venues_with_feeds": 78,
- "events": 381,
- "filtered_out": 154,
+ "venues_with_events": 56,
+ "venues_with_feeds": 77,
+ "events": 233,
+ "filtered_out": 155,
  "venues": [
   {
    "name": "AI page reading",
@@ -13,22 +13,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 168,
+   "raw_events": 162,
    "error": "",
-   "calls": 22,
-   "tokens_in": 55789,
-   "tokens_out": 24744,
-   "est_cost_usd": 0.018
-  },
-  {
-   "name": "Isthmus calendar",
-   "kind": "source",
-   "website": "https://isthmus.com/search/event/calendar-of-events/calendar.ics",
-   "feeds": [
-    "calendar"
-   ],
-   "raw_events": 152,
-   "error": "used today's copy (read once a day)"
+   "calls": 38,
+   "tokens_in": 79999,
+   "tokens_out": 28632,
+   "est_cost_usd": 0.0223
   },
   {
    "name": "Bayview Community Center",
@@ -38,7 +28,7 @@
     "tribe",
     "jsonld"
    ],
-   "raw_events": 81,
+   "raw_events": 75,
    "error": ""
   },
   {
@@ -67,16 +57,6 @@
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
-   "name": "Ticketmaster",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ticketmaster"
-   ],
-   "raw_events": 36,
-   "error": ""
-  },
-  {
    "name": "Comedy Club on State",
    "kind": "venue",
    "website": "https://www.madisoncomedy.com/",
@@ -88,6 +68,16 @@
     "jsonld"
    ],
    "raw_events": 33,
+   "error": ""
+  },
+  {
+   "name": "Ticketmaster",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ticketmaster"
+   ],
+   "raw_events": 32,
    "error": ""
   },
   {
@@ -115,7 +105,7 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 25,
+   "raw_events": 23,
    "error": ""
   },
   {
@@ -131,13 +121,23 @@
    "error": ""
   },
   {
+   "name": "Children's Theater of Madison",
+   "kind": "venue",
+   "website": "https://ctmtheater.org/",
+   "feeds": [
+    "tribe"
+   ],
+   "raw_events": 16,
+   "error": ""
+  },
+  {
    "name": "Harmony Bar & Grill",
    "kind": "bar",
    "website": "https://www.harmonybarandgrill.com/",
    "feeds": [
     "ai"
    ],
-   "raw_events": 15,
+   "raw_events": 16,
    "error": ""
   },
   {
@@ -150,16 +150,6 @@
     "jsonld",
     "jsonld",
     "jsonld"
-   ],
-   "raw_events": 12,
-   "error": ""
-  },
-  {
-   "name": "Children's Theater of Madison",
-   "kind": "venue",
-   "website": "https://ctmtheater.org/",
-   "feeds": [
-    "tribe"
    ],
    "raw_events": 12,
    "error": ""
@@ -215,6 +205,16 @@
    "error": ""
   },
   {
+   "name": "Full Mile Beer Company & Kitchen",
+   "kind": "brewery",
+   "website": "https://www.fullmilebeercompany.com/",
+   "feeds": [
+    "squarespace"
+   ],
+   "raw_events": 8,
+   "error": ""
+  },
+  {
    "name": "Lone Girl Tap Room And Pizza Company",
    "kind": "bar",
    "website": "https://thelonegirl.com",
@@ -225,26 +225,15 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Delta Beer Lab",
-   "kind": "brewery",
-   "website": "https://www.delta.beer/",
-   "feeds": [
-    "squarespace",
-    "ai"
-   ],
    "raw_events": 8,
    "error": ""
   },
   {
-   "name": "Full Mile Beer Company & Kitchen",
-   "kind": "brewery",
-   "website": "https://www.fullmilebeercompany.com/",
+   "name": "Veterans Memorial Park",
+   "kind": "veterans",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "feeds": [
-    "squarespace"
+    "ai"
    ],
    "raw_events": 8,
    "error": ""
@@ -260,21 +249,11 @@
    "error": ""
   },
   {
-   "name": "One Social Bar",
-   "kind": "bar",
-   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
+   "name": "Delta Beer Lab",
+   "kind": "brewery",
+   "website": "https://www.delta.beer/",
    "feeds": [
-    "tribe",
-    "jsonld"
-   ],
-   "raw_events": 7,
-   "error": ""
-  },
-  {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
+    "squarespace",
     "ai"
    ],
    "raw_events": 7,
@@ -291,19 +270,44 @@
    "error": ""
   },
   {
-   "name": "Veterans Memorial Park",
-   "kind": "veterans",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
+   "name": "Barrymore Theatre",
+   "kind": "venue",
+   "website": "https://barrymorelive.com/",
    "feeds": [
-    "ai"
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
    ],
-   "raw_events": 7,
+   "raw_events": 6,
    "error": ""
   },
   {
-   "name": "Doundrins Distilling",
-   "kind": "brewery",
-   "website": "https://doundrinsdistilling.com/",
+   "name": "One Social Bar",
+   "kind": "bar",
+   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
+   "feeds": [
+    "tribe",
+    "jsonld"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [
     "ai"
    ],
@@ -321,23 +325,9 @@
    "error": ""
   },
   {
-   "name": "Barrymore Theatre",
-   "kind": "venue",
-   "website": "https://barrymorelive.com/",
-   "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 5,
-   "error": ""
-  },
-  {
-   "name": "Capital Brewery",
+   "name": "Doundrins Distilling",
    "kind": "brewery",
-   "website": "https://www.capital-brewery.com/",
+   "website": "https://doundrinsdistilling.com/",
    "feeds": [
     "ai"
    ],
@@ -355,6 +345,16 @@
    "error": ""
   },
   {
+   "name": "Capital Brewery",
+   "kind": "brewery",
+   "website": "https://www.capital-brewery.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
    "name": "Flight Wine & Bourbon Bar",
    "kind": "bar",
    "website": "https://flightwi.com/",
@@ -365,11 +365,14 @@
    "error": ""
   },
   {
-   "name": "Laurel Tavern",
-   "kind": "bar",
-   "website": "http://www.thelaureltavern.com",
+   "name": "Waunakee Public Library",
+   "kind": "library",
+   "website": "https://www.waunakeepubliclibrary.org/",
    "feeds": [
-    "ai"
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
    ],
    "raw_events": 4,
    "error": ""
@@ -396,39 +399,9 @@
    "error": ""
   },
   {
-   "name": "Gamma Ray Bar",
+   "name": "Laurel Tavern",
    "kind": "bar",
-   "website": "https://gammaray.bar",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
-   "name": "Monroe Street Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
-   "name": "Orpheum Theatre",
-   "kind": "venue",
-   "website": "https://madisonorpheum.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "website": "http://www.thelaureltavern.com",
    "feeds": [
     "ai"
    ],
@@ -458,9 +431,9 @@
    "error": ""
   },
   {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "name": "Gamma Ray Bar",
+   "kind": "bar",
+   "website": "https://gammaray.bar",
    "feeds": [
     "ai"
    ],
@@ -488,9 +461,9 @@
    "error": ""
   },
   {
-   "name": "Mother Fool's",
-   "kind": "cafe",
-   "website": "https://www.motherfools.com/",
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
    "feeds": [
     "ai"
    ],
@@ -501,6 +474,16 @@
    "name": "Old Sugar Distillery",
    "kind": "brewery",
    "website": "https://oldsugardistillery.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Orpheum Theatre",
+   "kind": "venue",
+   "website": "https://madisonorpheum.com/",
    "feeds": [
     "ai"
    ],
@@ -545,6 +528,16 @@
    "website": "https://www.arthouse360.com/",
    "feeds": [
     "jsonld"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [
+    "ai"
    ],
    "raw_events": 1,
    "error": ""
@@ -623,6 +616,14 @@
    "name": "Alice Good",
    "kind": "cafe",
    "website": "https://alicegood.co/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -804,14 +805,6 @@
    "feeds": [],
    "raw_events": 0,
    "error": "PermissionError: robots.txt disallows https://www.facebook.com/cargocoffeeeast/"
-  },
-  {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
   },
   {
    "name": "Centro",
@@ -1147,6 +1140,16 @@
    "error": ""
   },
   {
+   "name": "Isthmus calendar",
+   "kind": "source",
+   "website": "https://isthmus.com/search/event/calendar-of-events/calendar.ics",
+   "feeds": [
+    "calendar"
+   ],
+   "raw_events": 0,
+   "error": "could not connect (ReadTimeout)"
+  },
+  {
    "name": "Java Cat",
    "kind": "cafe",
    "website": "https://javacatmadison.com/",
@@ -1375,6 +1378,14 @@
    "error": ""
   },
   {
+   "name": "Mother Fool's",
+   "kind": "cafe",
+   "website": "https://www.motherfools.com/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Muskellounge and Sporting Club (Musky)",
    "kind": "bar",
    "website": "https://www.muskellounge.com",
@@ -1562,7 +1573,7 @@
    "website": "https://www.shamrockbarandgrille.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "error": "SSLError: HTTPSConnectionPool(host='www.shamrockbarandgrille.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v"
   },
   {
    "name": "Slow Food UW Student Cafe",
@@ -1904,19 +1915,6 @@
    "kind": "bar",
    "website": "https://wandosbar.com/",
    "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Waunakee Public Library",
-   "kind": "library",
-   "website": "https://www.waunakeepubliclibrary.org/",
-   "feeds": [
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
    "raw_events": 0,
    "error": ""
   },

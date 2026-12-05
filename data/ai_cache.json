@@ -97,26 +97,17 @@
  },
  "https://flightwi.com/events": {
   "hash": "2ef2390bf8835f74ecd25edd61dd088f6337f514",
-  "asked": "2026-12-02T03:08:15-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:20-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "Bingo, Brunch & Bevvies",
     "date": "2026-12-06",
-    "start": "11:00",
-    "end": "15:00",
-    "price": 0,
-    "description": "First Sunday bingo at Flight; bingo starts at 12pm, free to play, first come first served with no reservations.",
-    "category": "bingo"
-   },
-   {
-    "title": "Trivia Tuesdays",
-    "date": "2026-12-01",
-    "start": "18:00",
+    "start": "12:00",
     "end": null,
     "price": 0,
-    "description": "Free weekly trivia at Flight Wine & Bourbon Bar, run with Wi Premier Trivia.",
-    "category": "trivia"
+    "description": "First Sunday bingo at Flight, open 11am-3pm with bingo starting at 12pm. Seating first come, first served; free to play.",
+    "category": "bingo"
    },
    {
     "title": "Trivia Tuesdays",
@@ -124,8 +115,17 @@
     "start": "18:00",
     "end": null,
     "price": 0,
-    "description": "Free weekly trivia at Flight Wine & Bourbon Bar, run with Wi Premier Trivia.",
+    "description": "Free weekly trivia at Flight Wine & Bourbon Bar, partnered with Wi Premier Trivia.",
     "category": "trivia"
+   },
+   {
+    "title": "Monday Mingle",
+    "date": "2026-12-07",
+    "start": "18:00",
+    "end": null,
+    "price": null,
+    "description": "Pre-dating event to meet up to 12 potential matches. Listed as sold out.",
+    "category": "other"
    },
    {
     "title": "Trivia Tuesdays",
@@ -133,17 +133,8 @@
     "start": "18:00",
     "end": null,
     "price": 0,
-    "description": "Free weekly trivia at Flight Wine & Bourbon Bar, run with Wi Premier Trivia.",
+    "description": "Free weekly trivia at Flight Wine & Bourbon Bar, partnered with Wi Premier Trivia.",
     "category": "trivia"
-   },
-   {
-    "title": "Monday Mingle (pre-dating event)",
-    "date": "2026-12-07",
-    "start": "18:00",
-    "end": null,
-    "price": null,
-    "description": "Pre-dating event where you meet up to 12 potential matches. Listed as sold out.",
-    "category": "other"
    }
   ]
  },
@@ -548,26 +539,17 @@
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "8b903e27f8b8c54ff6a25732d1c6d03ae1d5a8bd",
-  "asked": "2026-12-04T22:21:59-06:00",
-  "on": "2026-12-04",
+  "hash": "7c188d4c17f07a86ebad009c5502de2893a07aaf",
+  "asked": "2026-12-05T13:15:26-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Varsity Mac + Scorched Waves with Velvet Blue and In Ropes",
-    "date": "2026-12-04",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm.",
-    "category": "music"
-   },
    {
     "title": "Anthony Gomes",
     "date": "2026-12-06",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 6:00 pm.",
+    "description": "FPC Live presents Anthony Gomes. Doors 6:00 pm.",
     "category": "music"
    },
    {
@@ -576,16 +558,25 @@
     "start": "19:00",
     "end": null,
     "price": 0,
-    "description": "FPC Live presents. Free show. Doors 6:00 pm.",
+    "description": "FPC Live presents Nerd Nite. Doors 6:00 pm. Free show.",
     "category": "other"
    },
    {
-    "title": "Creepfunk Christmas with Modern Joey",
+    "title": "Temples [POSTPONED] with GIFT",
+    "date": "2026-12-10",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "Presented by The Resistance 106.7. Doors 7:00 pm. Postponed; no new date listed.",
+    "category": "music"
+   },
+   {
+    "title": "Steez Presents: Creepfunk Christmas with Modern Joey",
     "date": "2026-12-11",
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Steez presents, FPC Live. Featuring liquid lights by the Liquid Lights Chef. Doors 7:00 pm.",
+    "description": "FPC Live presents. Featuring liquid lights by the Liquid Lights Chef. Doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -594,7 +585,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live and Creating.A.Movement present. With Harrrison, Manthom Phenace, and Ziimba. Doors 8:00 pm.",
+    "description": "FPC Live and Creating.A.Movement present, with Harrrison, Manthom Phenace, and Ziimba.",
     "category": "music"
    },
    {
@@ -603,16 +594,16 @@
     "start": "11:00",
     "end": null,
     "price": 0,
-    "description": "FPC Live presents. Free show. Doors 10:30 am.",
+    "description": "FPC Live presents. Doors 10:30 am. Free show.",
     "category": "music"
    },
    {
-    "title": "Madison StorySLAM (Anything Goes)",
+    "title": "Madison StorySLAM",
     "date": "2026-12-14",
     "start": "19:30",
     "end": null,
     "price": null,
-    "description": "The Moth presents a storytelling event. Doors 6:30 pm.",
+    "description": "The Moth presents. Anything goes theme. Doors 6:30 pm.",
     "category": "other"
    },
    {
@@ -634,8 +625,17 @@
     "category": "music"
    },
    {
-    "title": "Social Cig & Paperback with James Norcross",
+    "title": "Social Cig & Paperback",
     "date": "2026-12-17",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "FPC Live presents, with James Norcross. Doors 7:00 pm.",
+    "category": "music"
+   },
+   {
+    "title": "A Very Merry Porch / Beer Vol. 2",
+    "date": "2026-12-18",
     "start": "20:00",
     "end": null,
     "price": null,
@@ -643,8 +643,8 @@
     "category": "music"
    },
    {
-    "title": "A Very Merry Porch / Beer Vol. 2",
-    "date": "2026-12-18",
+    "title": "Waylan St. Palan & The Magic Elves",
+    "date": "2026-12-19",
     "start": "20:00",
     "end": null,
     "price": null,
@@ -724,9 +724,9 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
-  "hash": "a927f717315bee4bda59ac61f521616785c00873",
-  "asked": "2026-12-02T03:08:32-06:00",
-  "on": "2026-12-02",
+  "hash": "a8658e2d9e4be3c10195551623672ea0c74211a1",
+  "asked": "2026-12-05T13:15:25-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "David Landau Kids Show",
@@ -734,7 +734,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Kids show with David Landau, listed as a weekly Monday event.",
+    "description": "Kids show with David Landau, $5.00, listed as every Monday.",
     "category": "music"
    },
    {
@@ -743,7 +743,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Kids show with David Landau, listed as a weekly Monday event.",
+    "description": "Kids show with David Landau, $5.00, listed as every Monday.",
     "category": "music"
    },
    {
@@ -752,8 +752,17 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mixed mic night, listed on the page as the first Tuesday of the month.",
+    "description": "Mixed mic night. Page says every first Tuesday of the month but lists this date as Tuesday, December 8th.",
     "category": "open_mic"
+   },
+   {
+    "title": "Friday Fish Fry",
+    "date": "2026-12-11",
+    "start": "11:00",
+    "end": "22:00",
+    "price": null,
+    "description": "Friday fish fry.",
+    "category": "food"
    }
   ]
  },
@@ -776,19 +785,10 @@
   "events": []
  },
  "https://www.capitalbrewery.com/events-2/": {
-  "hash": "806749f20564a651cd933bffa9c79ed4dc619cad",
-  "asked": "2026-12-04T22:22:04-06:00",
-  "on": "2026-12-04",
+  "hash": "6d463a0cb28d494ad79b8e2367eb3a122aaf16ae",
+  "asked": "2026-12-05T13:15:29-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "barre3 Middleton – Free Pop-Up Class",
-    "date": "2026-12-05",
-    "start": "08:00",
-    "end": "09:00",
-    "price": 0,
-    "description": "Free pop-up barre3 class at Middleton Market.",
-    "category": "other"
-   },
    {
     "title": "LIVE MUSIC w/ Wild Cardz",
     "date": "2026-12-11",
@@ -885,8 +885,8 @@
  },
  "https://doundrins.com/pages/events": {
   "hash": "34fcd5c615e9639e4d98be54ad5b474dcccd2609",
-  "asked": "2026-12-02T03:08:49-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:31-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "Holiday Wreath Workshop",
@@ -894,7 +894,7 @@
     "start": null,
     "end": null,
     "price": 50.0,
-    "description": "Holiday wreath workshop at the tasting room (sale price $50).",
+    "description": "Holiday wreath workshop at Doundrins Distilling.",
     "category": "other"
    },
    {
@@ -903,7 +903,7 @@
     "start": null,
     "end": null,
     "price": 50.0,
-    "description": "Holiday wreath workshop at the tasting room (sale price $50).",
+    "description": "Holiday wreath workshop at Doundrins Distilling.",
     "category": "other"
    },
    {
@@ -939,7 +939,7 @@
     "start": null,
     "end": null,
     "price": 35.0,
-    "description": "Paint and sip session painting \"Baby Rudolph\".",
+    "description": "Paint and sip session painting \"Baby Rudolph.\"",
     "category": "other"
    }
   ]
@@ -1072,8 +1072,8 @@
  },
  "https://www.garthsbrewbar.com/": {
   "hash": "cc8d8eafdd76964ab5afa272b19306092ae68ff2",
-  "asked": "2026-12-02T03:08:44-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:30-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://www.statelinedistillery.com/cocktail-lounge/events": {
@@ -1148,8 +1148,8 @@
  },
  "https://www.youngbloodbeerco.com/": {
   "hash": "83a1f0d585808418d93aea6afa5495330bf1ad85",
-  "asked": "2026-12-02T03:08:51-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:31-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://yaharabay.com/pages/event-space": {
@@ -1159,9 +1159,9 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "5df37d64f71926587595a14b8eb73091f3f77284",
-  "asked": "2026-12-04T22:22:04-06:00",
-  "on": "2026-12-04",
+  "hash": "23c5ca72138d46548da4a98151351061084a4012",
+  "asked": "2026-12-05T13:15:34-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "Ultimate @ the Kickback SUMMIT QUALIFIER",
@@ -1169,8 +1169,8 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Ultimate Super Smash Bros tournament",
-    "category": "sports"
+    "description": "Ultimate Super Smash Bros tournament qualifier.",
+    "category": "other"
    },
    {
     "title": "Drag Bingo w/ Cynthia Mooseknuckle",
@@ -1178,7 +1178,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Drag bingo with Cynthia Mooseknuckle, with New Glarus Brewing Co.",
+    "description": "Drag bingo hosted by Cynthia Mooseknuckle, with New Glarus Brewing Co.",
     "category": "bingo"
    },
    {
@@ -1187,7 +1187,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Tuesday trivia night",
+    "description": "Premier Trivia Tuesday.",
     "category": "trivia"
    },
    {
@@ -1196,7 +1196,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Ladies' pinball night, league night and match play",
+    "description": "Ladies' pinball night with craft beer, ladies night and league play.",
     "category": "other"
    },
    {
@@ -1205,7 +1205,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday night pinball league with craft beer",
+    "description": "Friday Night Strikes pinball and craft beer night.",
     "category": "other"
    },
    {
@@ -1214,7 +1214,7 @@
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "Pinball event",
+    "description": "Pinball event, Strikes for State.",
     "category": "other"
    },
    {
@@ -1223,7 +1223,7 @@
     "start": "11:00",
     "end": null,
     "price": null,
-    "description": "Youth pinball free-play and tournament",
+    "description": "Youth pinball free-play and tournament.",
     "category": "other"
    },
    {
@@ -1232,7 +1232,7 @@
     "start": "12:00",
     "end": null,
     "price": null,
-    "description": "Kickback9 pin-golf tour session, Wisconsin Pin-Golf league",
+    "description": "Kickback9 Pin-Golf tour session sponsored by Yuengling.",
     "category": "other"
    },
    {
@@ -1241,7 +1241,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Tuesday trivia night",
+    "description": "Premier Trivia Tuesday.",
     "category": "trivia"
    },
    {
@@ -1250,7 +1250,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Holiday craft beer pinball league night with Bell's Brewery",
+    "description": "Holiday craft beer pinball league night with Bell's Brewery.",
     "category": "other"
    },
    {
@@ -1259,7 +1259,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday night pinball league with craft beer",
+    "description": "Friday Night Strikes pinball and craft beer night.",
     "category": "other"
    }
   ]
@@ -1272,8 +1272,8 @@
  },
  "https://barriquesmarket.com/pages/events": {
   "hash": "8982757f1bea0d4d390c5241829834e7157131ba",
-  "asked": "2026-12-02T03:09:26-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:32-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://www.ancoracafes.com/monona-drive/": {
@@ -1342,8 +1342,8 @@
  },
  "https://colectivo.com/pages/on-the-square": {
   "hash": "3ae5f26864a3bf3596a39c57df708278495ce5df",
-  "asked": "2026-12-02T03:09:07-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:38-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://union.wisc.edu/events-and-activities": {
@@ -1354,14 +1354,14 @@
  },
  "https://barriquesmarket.com/pages/tastings-events": {
   "hash": "7a2edf789e1e2625cec2f1c0794d2f90f49deedc",
-  "asked": "2026-12-02T03:09:35-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:41-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://colectivo.com/pages/monroe-street": {
   "hash": "9892b266187b17da7f1159e8259f5ca702113a62",
-  "asked": "2026-12-02T03:09:10-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:39-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://colectivo.com/pages/madison-cafes": {
@@ -1402,9 +1402,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "e4b3b59350d1418beccca2e21554fcc8333e0d4b",
-  "asked": "2026-12-04T22:22:16-06:00",
-  "on": "2026-12-04",
+  "hash": "092c7669c27ec363f1c608d4e9b7a893ba01bf57",
+  "asked": "2026-12-05T13:15:47-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://motherfools.com/event/20261106/mad-city-story-slam-rebellion": {
@@ -1481,8 +1481,8 @@
  },
  "https://iwcmadison.com/calendar/": {
   "hash": "d36217d17019fb3b8d8e606398a250c485770061",
-  "asked": "2026-12-02T03:10:48-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:16:12-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "Council Meeting",
@@ -1490,7 +1490,7 @@
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Council meeting at the Italian Workmen's Club.",
+    "description": "Council meeting listed on the IWC events calendar.",
     "category": "other"
    }
   ]
@@ -1567,8 +1567,8 @@
  },
  "https://www.cityofmadison.com/parks/events": {
   "hash": "f2723d46109459d4286f110eda1823e9e9ac0769",
-  "asked": "2026-12-02T03:10:58-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:16:33-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "HolidayFest Arts & Crafts Fair",
@@ -1585,7 +1585,7 @@
     "start": "13:30",
     "end": "15:00",
     "price": null,
-    "description": "Nature walk; meet at Tenney Park beach parking lot, 1330 Sherman Ave.",
+    "description": "Meet at Tenney Park beach parking lot, 1330 Sherman Ave.",
     "category": "other"
    },
    {
@@ -1594,7 +1594,7 @@
     "start": "13:30",
     "end": "15:00",
     "price": null,
-    "description": "Nature walk; meet at Cherokee Marsh North Unit parking lot, 6098 North Sherman Avenue.",
+    "description": "Meet at the Cherokee Marsh North Unit Parking Lot, 6098 North Sherman Avenue.",
     "category": "other"
    },
    {
@@ -1603,7 +1603,7 @@
     "start": "17:30",
     "end": "19:30",
     "price": null,
-    "description": "Family event at Warner Park Community Recreation Center, 1625 Northport Drive.",
+    "description": "Family fun night at Warner Park Community Recreation Center, 1625 Northport Drive.",
     "category": "other"
    },
    {
@@ -1632,6 +1632,15 @@
     "price": null,
     "description": "Virtual public meeting about Odana Hills Golf Course and Park.",
     "category": "other"
+   },
+   {
+    "title": "Bird & Nature Adventures | Starkweather Creek Area",
+    "date": "2026-12-19",
+    "start": "10:00",
+    "end": "11:30",
+    "price": null,
+    "description": "Nature walk outside Goodman Community Center by the bike path, 214 Waubesa St.",
+    "category": "other"
    }
   ]
  },
@@ -1642,9 +1651,9 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "4ae9896e1a1771f673b74966e2c6d5bc6114b5b0",
-  "asked": "2026-12-04T22:22:49-06:00",
-  "on": "2026-12-04",
+  "hash": "fc8ba5b4755a36e7f71de5ba5ccd7b5d128fda2b",
+  "asked": "2026-12-05T13:16:21-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://ebling.library.wisc.edu/ebling-library-classes-events/": {
@@ -1682,32 +1691,23 @@
   ]
  },
  "https://www.library.wisc.edu/music/": {
-  "hash": "413e24c91e8701e29daa55449e7bf28c8d1bd4fc",
-  "asked": "2026-12-04T05:33:41-06:00",
-  "on": "2026-12-04",
+  "hash": "0db5e6634415b9f27ca582ac72a1a6f6d713ce18",
+  "asked": "2026-12-05T13:16:14-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "6a9fd63a803a323a717a6c829b716a82eb6702b5",
-  "asked": "2026-12-04T22:22:45-06:00",
-  "on": "2026-12-04",
+  "hash": "05453a4dd18a46301d264a8cf5fb9c176ae30aca",
+  "asked": "2026-12-05T13:16:17-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-05",
-    "start": "10:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
-    "category": "other"
-   },
    {
     "title": "Winter Craft Workshop",
     "date": "2026-12-05",
     "start": "14:00",
     "end": "15:30",
     "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5 and 5-8.",
     "category": "other"
    },
    {
@@ -1716,7 +1716,7 @@
     "start": "10:00",
     "end": "12:00",
     "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5 and 5-8.",
     "category": "other"
    },
    {
@@ -1725,7 +1725,7 @@
     "start": "14:00",
     "end": "16:00",
     "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5 and 5-8.",
     "category": "other"
    },
    {
@@ -1734,15 +1734,24 @@
     "start": "18:30",
     "end": "20:00",
     "price": null,
-    "description": "Documentary screening at Sun Prairie Public Library. Age group: teens and adults.",
-    "category": "film"
+    "description": "Library program on the documentary history of Dungeons & Dragons. Age group: teens and adults.",
+    "category": "other"
+   },
+   {
+    "title": "Virtual Author Talk with Ana Hebra Flaster",
+    "date": "2026-12-08",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Virtual author talk with Ana Hebra Flaster. Age group: adults.",
+    "category": "other"
    }
   ]
  },
  "https://library.edgewood.edu/home": {
   "hash": "c15c3448547a39dcfba0751109f9c38ba3f443d2",
-  "asked": "2026-12-02T03:11:12-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:16:16-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://wil-mar.org/weekly-events": {
@@ -1786,25 +1795,16 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "172015a8f386b60e6fb8f3316d90c4ee23a426b6",
-  "asked": "2026-12-04T22:22:59-06:00",
-  "on": "2026-12-04",
+  "hash": "175a07cf6bad0fc3fba08269ab2b31757246e367",
+  "asked": "2026-12-05T13:16:32-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://artlitlab.org/calendar": {
-  "hash": "242659f2d1fc5ba28c99440ac6c8a3dedab471a3",
-  "asked": "2026-12-04T22:22:48-06:00",
-  "on": "2026-12-04",
+  "hash": "66655e34f1d6ffe07df2fc722de331c1870de8c7",
+  "asked": "2026-12-05T13:16:21-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Bridge Work: Madison Opening Reception",
-    "date": "2026-12-04",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Opening reception for the Bridge Work exhibition, which runs November 19, 2026 to January 9, 2027.",
-    "category": "other"
-   },
    {
     "title": "Monsters of Poetry",
     "date": "2026-12-05",
@@ -1829,7 +1829,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Auricle New Music Series presentation featuring The Counterculture Collective.",
+    "description": "Auricle series presentation featuring The Counterculture Collective.",
     "category": "music"
    },
    {
@@ -1838,7 +1838,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Book launch for Quiet Eccentricities with Lewis Koch and Jill Sterrett.",
+    "description": "Book launch with authors Lewis Koch and Jill Sterrett.",
     "category": "other"
    },
    {
@@ -1847,7 +1847,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Event listed on the Arts + Literature Laboratory calendar.",
+    "description": "Arts + Literature Laboratory event titled EMOJI: The Hieroglyphs Of Our Time.",
     "category": "other"
    },
    {
@@ -1862,9 +1862,9 @@
   ]
  },
  "https://bartelltheatre.org/": {
-  "hash": "a6dace584b8473852567216f65eec781ea0364b3",
-  "asked": "2026-12-04T22:22:57-06:00",
-  "on": "2026-12-04",
+  "hash": "bde3b032868280b19595cb2b7921b4e2b2304c4b",
+  "asked": "2026-12-05T13:16:28-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "Under A-Rest Winter Concert",
@@ -1872,7 +1872,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "UW-Madison competitive mixed a cappella group's winter holiday concert.",
+    "description": "UW-Madison a cappella group Under A-Rest's winter concert with holiday-themed music.",
     "category": "music"
    },
    {
@@ -1881,7 +1881,7 @@
     "start": "19:30",
     "end": null,
     "price": null,
-    "description": "UW-Madison treble a cappella group's new repertoire, joined by Illinois State's Clef Hangers.",
+    "description": "UW-Madison treble a cappella group Pitches & Notes debuts new repertoire, joined by Illinois State's Clef Hangers.",
     "category": "music"
    },
    {
@@ -1890,7 +1890,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Holiday panto production at Bartell Theatre.",
+    "description": "Holiday panto production at the Bartell Theatre.",
     "category": "theater"
    }
   ]
@@ -1908,26 +1908,17 @@
   "events": []
  },
  "https://madisonorpheum.com/calendar/": {
-  "hash": "bbc07c866d3e3738930c39fce3486deca873ec7e",
-  "asked": "2026-12-03T07:26:11-06:00",
-  "on": "2026-12-03",
+  "hash": "864955a8a1ae90022bc65ae9ce9390e339b4adab",
+  "asked": "2026-12-05T13:16:31-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Steely Dane",
-    "date": "2026-12-04",
-    "start": "19:30",
-    "end": null,
-    "price": null,
-    "description": "94.9 WOLX presents Steely Dane. Doors 6:30 pm.",
-    "category": "music"
-   },
    {
     "title": "Sesame Street Live! Elmo's Got the Moves",
     "date": "2026-12-11",
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents Sesame Street Live! Elmo's Got the Moves. Doors 5:00 pm.",
+    "description": "FPC Live presents Sesame Street Live! Doors 5:00 pm.",
     "category": "theater"
    },
    {
@@ -1942,51 +1933,42 @@
   ]
  },
  "https://www.overture.org/tickets-events/": {
-  "hash": "61590534d253e5aae9d0f21b8e9b2cd194ecbd61",
-  "asked": "2026-12-04T05:33:57-06:00",
-  "on": "2026-12-04",
+  "hash": "e8dfd77e4d094e8e566eae1a6c842cc878cfa425",
+  "asked": "2026-12-05T13:16:32-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Yid Vicious",
-    "date": "2026-12-05",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Multiple showtimes at Overture Center for the Arts.",
-    "category": "music"
-   },
    {
     "title": "The Handphibians",
     "date": "2026-12-12",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Multiple showtimes at Overture Center for the Arts.",
+    "description": "Multiple showtimes at Overture Center.",
+    "category": "music"
+   },
+   {
+    "title": "Ken Lonnquist",
+    "date": "2026-12-19",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Multiple showtimes at Overture Center.",
     "category": "music"
    }
   ]
  },
  "https://artlitlab.org/events/write-ins": {
   "hash": "6210adc3de4fc79c738094a150fdaefec53d7b85",
-  "asked": "2026-12-02T03:11:41-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:16:25-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Online Write-In (Zoom)",
-    "date": "2026-12-03",
-    "start": "10:00",
-    "end": null,
-    "price": 0,
-    "description": "Virtual Pomodoro write-in via Zoom with brief check-in and check-out; registration free.",
-    "category": "other"
-   },
    {
     "title": "Online Write-In (Zoom)",
     "date": "2026-12-06",
     "start": "09:00",
     "end": null,
     "price": 0,
-    "description": "Virtual Pomodoro write-in via Zoom with brief check-in and check-out; registration free.",
+    "description": "Online Pomodoro write-in via Zoom with brief check-in and check-out. Registration is free; donations welcome.",
     "category": "other"
    },
    {
@@ -1995,7 +1977,7 @@
     "start": "10:00",
     "end": null,
     "price": 0,
-    "description": "Virtual Pomodoro write-in via Zoom with brief check-in and check-out; registration free.",
+    "description": "Online Pomodoro write-in via Zoom with brief check-in and check-out. Registration is free; donations welcome.",
     "category": "other"
    },
    {
@@ -2004,15 +1986,24 @@
     "start": "09:00",
     "end": null,
     "price": 0,
-    "description": "Virtual Pomodoro write-in via Zoom with brief check-in and check-out; registration free.",
+    "description": "Online Pomodoro write-in via Zoom with brief check-in and check-out. Registration is free; donations welcome.",
+    "category": "other"
+   },
+   {
+    "title": "Online Write-In (Zoom)",
+    "date": "2026-12-17",
+    "start": "10:00",
+    "end": null,
+    "price": 0,
+    "description": "Online Pomodoro write-in via Zoom with brief check-in and check-out. Registration is free; donations welcome.",
     "category": "other"
    }
   ]
  },
  "https://madisonyoutharts.org/upcoming-events/": {
   "hash": "e98367ea7c89a4187ba5bb283f24192993c8c1cb",
-  "asked": "2026-12-02T03:12:07-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:16:28-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "Black Box Bandstand",
@@ -2020,7 +2011,7 @@
     "start": "18:00",
     "end": null,
     "price": 10,
-    "description": "Live rock, pop en español and classic heavy metal at the Sunrise Theater. Doors 5:30 PM; $10 online, $20 at door; raffle between sets.",
+    "description": "Live music at the Sunrise Theater with Clandestino (rock and pop en español) and Bon Scorpion (classic heavy metal). $10 online, $20 at the door; free for ages 18 and under. Raffle with $300 in prizes between sets.",
     "category": "music"
    }
   ]
@@ -2044,9 +2035,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "ddb5a6db460a9dc6313831d8cfb06667b6d9c7ad",
-  "asked": "2026-12-04T22:22:44-06:00",
-  "on": "2026-12-04",
+  "hash": "ff5e901c158d558edc4639d738e46d403c240d33",
+  "asked": "2026-12-05T13:16:16-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -2244,8 +2235,8 @@
  },
  "https://gammaray.bar/show/almost-a-m-moony-tba/": {
   "hash": "fd4bb3c02aaae3f1da3e5f3317975f21ce80c449",
-  "asked": "2026-12-02T03:08:22-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:15:20-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://thekickback.bar/premier-trivia-tuesday-nov-10/": {
@@ -2286,26 +2277,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "bee1de4d15ab0a40a7812c43a3c86ac892fb9626",
-  "asked": "2026-12-04T22:22:48-06:00",
-  "on": "2026-12-04",
+  "hash": "381ce807dcd32678951e1fb15b5aa36c527caac0",
+  "asked": "2026-12-05T13:16:21-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-05",
-    "start": "10:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Winter craft workshop for family and children ages 0-8.",
-    "category": "other"
-   },
    {
     "title": "Winter Craft Workshop",
     "date": "2026-12-05",
     "start": "14:00",
     "end": "15:30",
     "price": null,
-    "description": "Winter craft workshop for family and children ages 0-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Ages: family, children 0-5 and 5-8.",
     "category": "other"
    },
    {
@@ -2314,7 +2296,7 @@
     "start": "10:00",
     "end": "12:00",
     "price": null,
-    "description": "Winter craft workshop for family and children ages 0-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Ages: family, children 0-5 and 5-8.",
     "category": "other"
    },
    {
@@ -2323,7 +2305,7 @@
     "start": "14:00",
     "end": "16:00",
     "price": null,
-    "description": "Winter craft workshop for family and children ages 0-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Ages: family, children 0-5 and 5-8.",
     "category": "other"
    },
    {
@@ -2332,8 +2314,17 @@
     "start": "18:30",
     "end": "20:00",
     "price": null,
-    "description": "Documentary presentation on the history of Dungeons & Dragons, for teens and adults.",
+    "description": "Documentary screening and discussion on the history of Dungeons & Dragons. Ages: teens and adults.",
     "category": "film"
+   },
+   {
+    "title": "Virtual Author Talk with Ana Hebra Flaster",
+    "date": "2026-12-08",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Virtual author talk with Ana Hebra Flaster. Ages: adults.",
+    "category": "other"
    }
   ]
  },
@@ -2387,9 +2378,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "29bc9a2e99fabd06bd1130b3987bb5aa46ee78fc",
-  "asked": "2026-12-04T05:32:56-06:00",
-  "on": "2026-12-04",
+  "hash": "4dfcf39c2354ef1334004f731b7fe27e33888cc6",
+  "asked": "2026-12-05T13:15:29-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://thekickback.bar/premier-trivia-tuesday-nov-17/": {
@@ -2902,8 +2893,8 @@
  },
  "https://madisonorpheum.com/event/kenny-g/": {
   "hash": "7022c76a987c64fec6ece17ce6b91e63f6f5b664",
-  "asked": "2026-12-02T03:12:14-06:00",
-  "on": "2026-12-02",
+  "asked": "2026-12-05T13:16:32-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://indiecoffee.net/index.html": {
@@ -2919,9 +2910,9 @@
   "events": []
  },
  "https://high-noon.com/event/temples/": {
-  "hash": "254c5764ec4a87d1d9be5becdf13fe214a784975",
-  "asked": "2026-12-04T22:22:03-06:00",
-  "on": "2026-12-04",
+  "hash": "dfee01949de1681eb96c15327d1fc25b2794c92e",
+  "asked": "2026-12-05T13:15:30-06:00",
+  "on": "2026-12-05",
   "events": [
    {
     "title": "A Very Merry Porch / Beer Vol. 2",
@@ -2929,8 +2920,8 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Listed as Just Announced on the High Noon Saloon site; ticket link available. No time given.",
-    "category": "music"
+    "description": "Listed as 'Just Announced' at High Noon Saloon; no time or details given on the page.",
+    "category": "other"
    }
   ]
  },
