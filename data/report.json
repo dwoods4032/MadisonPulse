@@ -1,25 +1,11 @@
 {
- "generated_at": "2026-12-05T21:58:26-06:00",
+ "generated_at": "2026-12-06T13:18:20-06:00",
  "venues_checked": 224,
- "venues_with_events": 56,
- "venues_with_feeds": 78,
- "events": 384,
- "filtered_out": 180,
+ "venues_with_events": 55,
+ "venues_with_feeds": 76,
+ "events": 357,
+ "filtered_out": 163,
  "venues": [
-  {
-   "name": "AI page reading",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 176,
-   "error": "",
-   "calls": 16,
-   "tokens_in": 36742,
-   "tokens_out": 11972,
-   "est_cost_usd": 0.0097
-  },
   {
    "name": "Isthmus calendar",
    "kind": "source",
@@ -27,8 +13,22 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 166,
+   "raw_events": 164,
    "error": ""
+  },
+  {
+   "name": "AI page reading",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 135,
+   "error": "",
+   "calls": 15,
+   "tokens_in": 24600,
+   "tokens_out": 9227,
+   "est_cost_usd": 0.0071
   },
   {
    "name": "Bayview Community Center",
@@ -52,7 +52,7 @@
     "squarespace",
     "jsonld"
    ],
-   "raw_events": 40,
+   "raw_events": 39,
    "error": ""
   },
   {
@@ -63,18 +63,8 @@
     "ical",
     "ical"
    ],
-   "raw_events": 39,
+   "raw_events": 38,
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
-  },
-  {
-   "name": "Ticketmaster",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ticketmaster"
-   ],
-   "raw_events": 34,
-   "error": ""
   },
   {
    "name": "Comedy Club on State",
@@ -88,6 +78,16 @@
     "jsonld"
    ],
    "raw_events": 33,
+   "error": ""
+  },
+  {
+   "name": "Ticketmaster",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ticketmaster"
+   ],
+   "raw_events": 32,
    "error": ""
   },
   {
@@ -127,7 +127,7 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 22,
+   "raw_events": 20,
    "error": ""
   },
   {
@@ -137,17 +137,7 @@
    "feeds": [
     "tribe"
    ],
-   "raw_events": 16,
-   "error": ""
-  },
-  {
-   "name": "Harmony Bar & Grill",
-   "kind": "bar",
-   "website": "https://www.harmonybarandgrill.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 16,
+   "raw_events": 17,
    "error": ""
   },
   {
@@ -185,6 +175,20 @@
    "error": ""
   },
   {
+   "name": "Lone Girl Tap Room And Pizza Company",
+   "kind": "bar",
+   "website": "https://thelonegirl.com",
+   "feeds": [
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 10,
+   "error": ""
+  },
+  {
    "name": "Sun Prairie Public Library",
    "kind": "library",
    "website": "https://www.sunprairiepubliclibrary.org/",
@@ -215,13 +219,14 @@
    "error": ""
   },
   {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "name": "Delta Beer Lab",
+   "kind": "brewery",
+   "website": "https://www.delta.beer/",
    "feeds": [
+    "squarespace",
     "ai"
    ],
-   "raw_events": 8,
+   "raw_events": 9,
    "error": ""
   },
   {
@@ -235,58 +240,14 @@
    "error": ""
   },
   {
-   "name": "Lone Girl Tap Room And Pizza Company",
+   "name": "One Social Bar",
    "kind": "bar",
-   "website": "https://thelonegirl.com",
+   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
    "feeds": [
     "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
     "jsonld"
    ],
-   "raw_events": 8,
-   "error": ""
-  },
-  {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 8,
-   "error": ""
-  },
-  {
-   "name": "Crystal Corner Bar",
-   "kind": "bar",
-   "website": "https://thecrystalcornerbar.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 7,
-   "error": ""
-  },
-  {
-   "name": "Delta Beer Lab",
-   "kind": "brewery",
-   "website": "https://www.delta.beer/",
-   "feeds": [
-    "squarespace",
-    "ai"
-   ],
-   "raw_events": 7,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 7,
+   "raw_events": 6,
    "error": ""
   },
   {
@@ -295,41 +256,6 @@
    "website": "https://www.statelinedistillery.com/",
    "feeds": [
     "ai"
-   ],
-   "raw_events": 7,
-   "error": ""
-  },
-  {
-   "name": "Veterans Memorial Park",
-   "kind": "veterans",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 7,
-   "error": ""
-  },
-  {
-   "name": "Barrymore Theatre",
-   "kind": "venue",
-   "website": "https://barrymorelive.com/",
-   "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 6,
-   "error": ""
-  },
-  {
-   "name": "One Social Bar",
-   "kind": "bar",
-   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
-   "feeds": [
-    "tribe",
-    "jsonld"
    ],
    "raw_events": 6,
    "error": ""
@@ -345,19 +271,33 @@
    "error": ""
   },
   {
-   "name": "Doundrins Distilling",
-   "kind": "brewery",
-   "website": "https://doundrinsdistilling.com/",
+   "name": "Veterans Memorial Park",
+   "kind": "veterans",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "feeds": [
     "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Barrymore Theatre",
+   "kind": "venue",
+   "website": "https://barrymorelive.com/",
+   "feeds": [
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
    ],
    "raw_events": 5,
    "error": ""
   },
   {
-   "name": "Monroe Street Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
+   "name": "Crystal Corner Bar",
+   "kind": "bar",
+   "website": "https://thecrystalcornerbar.com/",
    "feeds": [
     "ai"
    ],
@@ -385,6 +325,16 @@
    "error": ""
   },
   {
+   "name": "Doundrins Distilling",
+   "kind": "brewery",
+   "website": "https://doundrinsdistilling.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
    "name": "Flight Wine & Bourbon Bar",
    "kind": "bar",
    "website": "https://flightwi.com/",
@@ -395,21 +345,22 @@
    "error": ""
   },
   {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
+   "name": "Harmony Bar & Grill",
+   "kind": "bar",
+   "website": "https://www.harmonybarandgrill.com/",
    "feeds": [
     "ai"
    ],
-   "raw_events": 3,
+   "raw_events": 4,
    "error": ""
   },
   {
-   "name": "Gamma Ray Bar",
+   "name": "Come Back Inn",
    "kind": "bar",
-   "website": "https://gammaray.bar",
+   "website": "https://comebackintavern.com/",
    "feeds": [
-    "ai"
+    "tribe",
+    "jsonld"
    ],
    "raw_events": 3,
    "error": ""
@@ -437,9 +388,29 @@
    "error": ""
   },
   {
-   "name": "Aftershock Classic Arcade",
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Gamma Ray Bar",
    "kind": "bar",
-   "website": "https://www.aftershockclassicarcade.com/",
+   "website": "https://gammaray.bar",
    "feeds": [
     "ai"
    ],
@@ -467,9 +438,9 @@
    "error": ""
   },
   {
-   "name": "Old Sugar Distillery",
-   "kind": "brewery",
-   "website": "https://oldsugardistillery.com/",
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
    "feeds": [
     "ai"
    ],
@@ -490,6 +461,26 @@
    "name": "Overture Center for the Arts",
    "kind": "venue",
    "website": "http://overturecenter.com",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [
     "ai"
    ],
@@ -589,9 +580,9 @@
    "error": ""
   },
   {
-   "name": "Madison Youth Arts (MYArts)",
-   "kind": "venue",
-   "website": "https://www.madisonyoutharts.org/",
+   "name": "Old Sugar Distillery",
+   "kind": "brewery",
+   "website": "https://oldsugardistillery.com/",
    "feeds": [
     "ai"
    ],
@@ -607,6 +598,14 @@
    ],
    "raw_events": 1,
    "error": ""
+  },
+  {
+   "name": "Aftershock Classic Arcade",
+   "kind": "bar",
+   "website": "https://www.aftershockclassicarcade.com/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": "ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /events/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassicar; ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /specials/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassic"
   },
   {
    "name": "Alice Good",
@@ -728,7 +727,7 @@
    "website": "https://bowlavard.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ReadTimeout: HTTPSConnectionPool(host='letsbowl.com', port=443): Read timed out. (read timeout=15)"
+   "error": ""
   },
   {
    "name": "Bradbury's Coffee",
@@ -841,17 +840,6 @@
    "kind": "cafe",
    "website": "https://colectivo.com/pages/madison-cafes",
    "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Come Back Inn",
-   "kind": "bar",
-   "website": "https://comebackintavern.com/",
-   "feeds": [
-    "tribe",
-    "jsonld"
-   ],
    "raw_events": 0,
    "error": ""
   },
@@ -999,7 +987,7 @@
    "website": "https://gatesandbrovi.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='gatesandbrovi.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='gatesandbrovi.com', port=443) at 0x7"
+   "error": ""
   },
   {
    "name": "Genna's Cocktail Lounge",
@@ -1271,6 +1259,14 @@
    "error": ""
   },
   {
+   "name": "Madison Youth Arts (MYArts)",
+   "kind": "venue",
+   "website": "https://www.madisonyoutharts.org/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Masjid Us-Sunnah",
    "kind": "community",
    "website": "https://madisonmuslims.org/",
@@ -1520,7 +1516,7 @@
    "website": "https://redroostermadison.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectionError: HTTPSConnectionPool(host='redroostermadison.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='redroostermadison.com', port=443"
   },
   {
    "name": "Right Bauer Brewing",
@@ -1575,14 +1571,6 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Starbucks",
-   "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
    "feeds": [],
    "raw_events": 0,
@@ -1592,6 +1580,14 @@
    "name": "Starbucks",
    "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/16495/south-gammon-mineral-point-434-gammon-place-3-madison-wi-537191090-us",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Starbucks",
+   "kind": "cafe",
+   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
