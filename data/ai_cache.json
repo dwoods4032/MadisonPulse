@@ -145,35 +145,35 @@
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "b5d810bf5cf97da65fc863a66dd39a89d0d00628",
-  "asked": "2026-12-04T22:21:54-06:00",
-  "on": "2026-12-04",
+  "hash": "932ade13d070c602ee3d5c263502fc29644c8f91",
+  "asked": "2026-12-05T21:56:32-06:00",
+  "on": "2026-12-05",
   "events": [
-   {
-    "title": "Lowboy // Charlieboy // Dad Bods",
-    "date": "2026-12-04",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "Show at 8pm, doors 7pm.",
-    "category": "music"
-   },
    {
     "title": "Country & Bluegrass Holiday Showcase ft. Ed Dave, This Is Gary, Run Of The Mill",
     "date": "2026-12-05",
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "Show at 6pm, doors 5:30pm.",
+    "description": "Country and bluegrass holiday showcase with Ed Dave, This Is Gary, and Run Of The Mill. Doors 5:30pm.",
     "category": "music"
    },
    {
-    "title": "Otis Redding Christmas Ft. Don't Mess With Cupid",
+    "title": "Otis Redding Christmas ft. Don't Mess With Cupid",
     "date": "2026-12-11",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Show at 7pm, doors 6pm.",
+    "description": "Otis Redding Christmas show featuring Don't Mess With Cupid. Doors 6pm.",
+    "category": "music"
+   },
+   {
+    "title": "The Local Honeys w/ Jack Klatt",
+    "date": "2026-12-19",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "The Local Honeys with Jack Klatt. Doors 7pm.",
     "category": "music"
    }
   ]
@@ -1159,26 +1159,17 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "23c5ca72138d46548da4a98151351061084a4012",
-  "asked": "2026-12-05T13:15:34-06:00",
+  "hash": "2e3a77e720414ba7fc406ed50d9a4c14722a5d9e",
+  "asked": "2026-12-05T21:56:47-06:00",
   "on": "2026-12-05",
   "events": [
-   {
-    "title": "Ultimate @ the Kickback SUMMIT QUALIFIER",
-    "date": "2026-12-05",
-    "start": "13:00",
-    "end": null,
-    "price": null,
-    "description": "Ultimate Super Smash Bros tournament qualifier.",
-    "category": "other"
-   },
    {
     "title": "Drag Bingo w/ Cynthia Mooseknuckle",
     "date": "2026-12-06",
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Drag bingo hosted by Cynthia Mooseknuckle, with New Glarus Brewing Co.",
+    "description": "Drag bingo with Cynthia Mooseknuckle",
     "category": "bingo"
    },
    {
@@ -1187,7 +1178,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Premier Trivia Tuesday.",
+    "description": "Tuesday trivia night",
     "category": "trivia"
    },
    {
@@ -1196,7 +1187,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Ladies' pinball night with craft beer, ladies night and league play.",
+    "description": "Ladies' pinball night, league night and match play",
     "category": "other"
    },
    {
@@ -1205,7 +1196,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday Night Strikes pinball and craft beer night.",
+    "description": "Friday night pinball and craft beer",
     "category": "other"
    },
    {
@@ -1214,7 +1205,7 @@
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "Pinball event, Strikes for State.",
+    "description": "Pinball event",
     "category": "other"
    },
    {
@@ -1223,7 +1214,7 @@
     "start": "11:00",
     "end": null,
     "price": null,
-    "description": "Youth pinball free-play and tournament.",
+    "description": "Youth pinball free-play and tournament",
     "category": "other"
    },
    {
@@ -1232,7 +1223,7 @@
     "start": "12:00",
     "end": null,
     "price": null,
-    "description": "Kickback9 Pin-Golf tour session sponsored by Yuengling.",
+    "description": "Kickback9 pin-golf tour session",
     "category": "other"
    },
    {
@@ -1241,7 +1232,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Premier Trivia Tuesday.",
+    "description": "Tuesday trivia night",
     "category": "trivia"
    },
    {
@@ -1250,7 +1241,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Holiday craft beer pinball league night with Bell's Brewery.",
+    "description": "Holiday craft beer pinball league night with Bell's Brewery",
     "category": "other"
    },
    {
@@ -1259,7 +1250,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday Night Strikes pinball and craft beer night.",
+    "description": "Friday night pinball and craft beer",
     "category": "other"
    }
   ]
@@ -1402,8 +1393,8 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "092c7669c27ec363f1c608d4e9b7a893ba01bf57",
-  "asked": "2026-12-05T13:15:47-06:00",
+  "hash": "0cac484bc03ea66a1daf14c514bee881ab9b12a0",
+  "asked": "2026-12-05T21:57:03-06:00",
   "on": "2026-12-05",
   "events": []
  },
@@ -1651,8 +1642,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "fc8ba5b4755a36e7f71de5ba5ccd7b5d128fda2b",
-  "asked": "2026-12-05T13:16:21-06:00",
+  "hash": "7f1ccd252f55bb8953a45c90910dc45b47ba5d0d",
+  "asked": "2026-12-05T21:57:34-06:00",
   "on": "2026-12-05",
   "events": []
  },
@@ -1697,26 +1688,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "05453a4dd18a46301d264a8cf5fb9c176ae30aca",
-  "asked": "2026-12-05T13:16:17-06:00",
+  "hash": "150937a390b82ca1ebc95790148f322f5b96391a",
+  "asked": "2026-12-05T21:57:31-06:00",
   "on": "2026-12-05",
   "events": [
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-05",
-    "start": "14:00",
-    "end": "15:30",
-    "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5 and 5-8.",
-    "category": "other"
-   },
    {
     "title": "Winter Craft Workshop",
     "date": "2026-12-07",
     "start": "10:00",
     "end": "12:00",
     "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5 and 5-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
     "category": "other"
    },
    {
@@ -1725,7 +1707,7 @@
     "start": "14:00",
     "end": "16:00",
     "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5 and 5-8.",
+    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
     "category": "other"
    },
    {
@@ -1734,8 +1716,8 @@
     "start": "18:30",
     "end": "20:00",
     "price": null,
-    "description": "Library program on the documentary history of Dungeons & Dragons. Age group: teens and adults.",
-    "category": "other"
+    "description": "Documentary history program at Sun Prairie Public Library. Age group: teens, adults.",
+    "category": "film"
    },
    {
     "title": "Virtual Author Talk with Ana Hebra Flaster",
@@ -1743,7 +1725,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Virtual author talk with Ana Hebra Flaster. Age group: adults.",
+    "description": "Virtual author talk at Sun Prairie Public Library. Age group: adults.",
+    "category": "other"
+   },
+   {
+    "title": "Kinusaiga Workshop with Alexis Johnson",
+    "date": "2026-12-08",
+    "start": "18:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Kinusaiga workshop at Sun Prairie Public Library. Age group: adults.",
     "category": "other"
    }
   ]
@@ -1795,10 +1786,29 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "175a07cf6bad0fc3fba08269ab2b31757246e367",
-  "asked": "2026-12-05T13:16:32-06:00",
+  "hash": "4c3f933cb0c14aa395366e8f1be57fef98fd4a33",
+  "asked": "2026-12-05T21:57:39-06:00",
   "on": "2026-12-05",
-  "events": []
+  "events": [
+   {
+    "title": "Monday Meetup",
+    "date": "2026-12-07",
+    "start": "14:00",
+    "end": "15:30",
+    "price": null,
+    "description": "Afternoon library fun with projects chosen for school-age children; all ages welcome with adult help.",
+    "category": "other"
+   },
+   {
+    "title": "Storytime for the Very Young",
+    "date": "2026-12-08",
+    "start": "10:00",
+    "end": "10:30",
+    "price": null,
+    "description": "Read and play with babies and toddlers, with books, songs and playful experiences.",
+    "category": "other"
+   }
+  ]
  },
  "https://artlitlab.org/calendar": {
   "hash": "66655e34f1d6ffe07df2fc722de331c1870de8c7",
@@ -1862,35 +1872,17 @@
   ]
  },
  "https://bartelltheatre.org/": {
-  "hash": "bde3b032868280b19595cb2b7921b4e2b2304c4b",
-  "asked": "2026-12-05T13:16:28-06:00",
+  "hash": "61a7a191e05afa33afa179e55d8da2189cf87140",
+  "asked": "2026-12-05T21:57:40-06:00",
   "on": "2026-12-05",
   "events": [
-   {
-    "title": "Under A-Rest Winter Concert",
-    "date": "2026-12-05",
-    "start": "13:00",
-    "end": null,
-    "price": null,
-    "description": "UW-Madison a cappella group Under A-Rest's winter concert with holiday-themed music.",
-    "category": "music"
-   },
-   {
-    "title": "Pitches & Notes Winter Concert with Clef Hangers",
-    "date": "2026-12-05",
-    "start": "19:30",
-    "end": null,
-    "price": null,
-    "description": "UW-Madison treble a cappella group Pitches & Notes debuts new repertoire, joined by Illinois State's Clef Hangers.",
-    "category": "music"
-   },
    {
     "title": "OPERATION: EDELWEISS (a panto)",
     "date": "2026-12-11",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Holiday panto production at the Bartell Theatre.",
+    "description": "A spoof panto in which an undercover agent poses as a singing nanny to infiltrate a retired Captain's home, paying tribute to a classic movie musical.",
     "category": "theater"
    }
   ]
@@ -2035,8 +2027,8 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "ff5e901c158d558edc4639d738e46d403c240d33",
-  "asked": "2026-12-05T13:16:16-06:00",
+  "hash": "27e5bc2fda99042985db731a1a9a6dc3c19c4e68",
+  "asked": "2026-12-05T21:57:30-06:00",
   "on": "2026-12-05",
   "events": [
    {
@@ -2045,7 +2037,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app at the library on Tuesdays.",
+    "description": "Drop-in help with your device or app on Tuesdays.",
     "category": "other"
    },
    {
@@ -2054,21 +2046,21 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app at the library on Tuesdays.",
+    "description": "Drop-in help with your device or app on Tuesdays.",
     "category": "other"
    }
   ]
  },
  "https://comebackintavern.com/events/": {
   "hash": "31d87c3411648855f79e5de9d2d3cb1b51c195e6",
-  "asked": "2026-11-24T15:11:20-06:00",
-  "on": "2026-11-24",
+  "asked": "2026-12-05T21:56:33-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://comebackintavern.com/events/category/events/": {
   "hash": "c47f0cb54889b41f9e1f43c5239935df27cba668",
-  "asked": "2026-11-24T15:11:21-06:00",
-  "on": "2026-11-24",
+  "asked": "2026-12-05T21:56:35-06:00",
+  "on": "2026-12-05",
   "events": []
  },
  "https://high-noon.com/event/dogpark/": {
@@ -2277,26 +2269,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "381ce807dcd32678951e1fb15b5aa36c527caac0",
-  "asked": "2026-12-05T13:16:21-06:00",
+  "hash": "a9eee6cc1c5bcf1cd90c6389e456a69d49b8b010",
+  "asked": "2026-12-05T21:57:35-06:00",
   "on": "2026-12-05",
   "events": [
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-05",
-    "start": "14:00",
-    "end": "15:30",
-    "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Ages: family, children 0-5 and 5-8.",
-    "category": "other"
-   },
    {
     "title": "Winter Craft Workshop",
     "date": "2026-12-07",
     "start": "10:00",
     "end": "12:00",
     "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Ages: family, children 0-5 and 5-8.",
+    "description": "Winter craft workshop at the Sun Prairie Public Library. Age group: family, children ages 0-8.",
     "category": "other"
    },
    {
@@ -2305,7 +2288,7 @@
     "start": "14:00",
     "end": "16:00",
     "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Ages: family, children 0-5 and 5-8.",
+    "description": "Second session of the winter craft workshop at the Sun Prairie Public Library. Age group: family, children ages 0-8.",
     "category": "other"
    },
    {
@@ -2314,8 +2297,8 @@
     "start": "18:30",
     "end": "20:00",
     "price": null,
-    "description": "Documentary screening and discussion on the history of Dungeons & Dragons. Ages: teens and adults.",
-    "category": "film"
+    "description": "Documentary history program about the origins of Dungeons & Dragons. Age group: teens and adults.",
+    "category": "other"
    },
    {
     "title": "Virtual Author Talk with Ana Hebra Flaster",
@@ -2323,7 +2306,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Virtual author talk with Ana Hebra Flaster. Ages: adults.",
+    "description": "Virtual author talk with Ana Hebra Flaster. Age group: adults.",
+    "category": "other"
+   },
+   {
+    "title": "Kinusaiga Workshop with Alexis Johnson",
+    "date": "2026-12-08",
+    "start": "18:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Kinusaiga workshop led by Alexis Johnson. Age group: adults.",
     "category": "other"
    }
   ]
@@ -2910,8 +2902,8 @@
   "events": []
  },
  "https://high-noon.com/event/temples/": {
-  "hash": "dfee01949de1681eb96c15327d1fc25b2794c92e",
-  "asked": "2026-12-05T13:15:30-06:00",
+  "hash": "80f930fdf6a4aaf2ea2e87897204a99113080db5",
+  "asked": "2026-12-05T21:56:38-06:00",
   "on": "2026-12-05",
   "events": [
    {
@@ -2920,7 +2912,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Listed as 'Just Announced' at High Noon Saloon; no time or details given on the page.",
+    "description": "Listed on High Noon Saloon's site with a December 18, 2026 date. No time or lineup given.",
     "category": "other"
    }
   ]
