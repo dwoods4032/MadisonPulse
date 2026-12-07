@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T13:18:20-06:00",
+ "generated_at": "2026-12-06T22:17:41-06:00",
  "window": {
-  "from": "2026-12-06T07:16-06:00",
-  "to": "2026-12-20T13:16-06:00"
+  "from": "2026-12-06T16:16-06:00",
+  "to": "2026-12-20T22:16-06:00"
  },
- "count": 357,
+ "count": 324,
  "events": [
   {
    "id": "d5781a71a0a9",
@@ -17,52 +17,6 @@
    "description": "No Bingo this week. Better not pout, Santa’s watching",
    "url": "https://thelonegirl.com/event/no-bingo/",
    "image": "",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "a6682af5001a",
-   "title": "Online Write-In (Zoom)",
-   "start": "2026-12-06T09:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "Online Pomodoro write-in via Zoom with brief check-in and check-out. Registration is free; donations welcome.",
-   "url": "https://artlitlab.org/",
-   "image": "",
-   "venue": "Arts + Literature Laboratory",
-   "venue_id": "osm:node/10815180247",
-   "venue_kind": "venue",
-   "address": "111 South Livingston Street",
-   "lat": 43.0804026,
-   "lon": -89.3734803,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "85165fafda25",
-   "title": "Santa Brunch – reserve your seats",
-   "start": "2026-12-06T09:00-06:00",
-   "end": "2026-12-06T14:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "price": 10.0,
-   "description": "Come see Santa! Enjoy brunch specials, holiday movies, and, of course, SANTA! Complimentary photos with Santa are included. Reservations required for guaranteed seating. Starters: Cinnamon Rolls $10 A warm jumbo cinnamon roll topped with gooey icing. Big enough to share, but you don’t have to! Biscu",
-   "url": "https://thelonegirl.com/event/santa-brunch-2025-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2026/09/2024-22.png",
    "venue": "Lone Girl Tap Room And Pizza Company",
    "venue_id": "osm:node/12641566168",
    "venue_kind": "bar",
@@ -99,217 +53,6 @@
    "link_ok": true
   },
   {
-   "id": "9b260eabda6c",
-   "title": "Bingo, Brunch & Bevvies",
-   "start": "2026-12-06T12:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "bingo",
-   "price": 0.0,
-   "description": "First Sunday bingo at Flight, open 11am-3pm with bingo starting at 12pm. Seating first come, first served; free to play.",
-   "url": "https://flightwi.com/",
-   "image": "",
-   "venue": "Flight Wine & Bourbon Bar",
-   "venue_id": "osm:node/11537268930",
-   "venue_kind": "bar",
-   "address": "4893 Lacy Road",
-   "lat": 43.0112712,
-   "lon": -89.3736621,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "0d41761f765a",
-   "title": "Marcus Robert Johnson for Mayor - Campaign Fundraiser",
-   "start": "2026-12-06T13:00-06:00",
-   "end": "2026-12-06T17:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "https://www.cafecoda.club/events-1/marcus-robert-johnson-for-mayor-campaign-fundraiser",
-   "image": "https://images.squarespace-cdn.com/content/v1/6914abebeed4305fd5ea6ea5/1796307223688-DASMX3GWIMFQZPHL5279/IMG_9529.jpeg",
-   "venue": "Cafe CODA",
-   "venue_id": "osm:way/385639191",
-   "venue_kind": "bar",
-   "address": "1224 Williamson Street",
-   "lat": 43.0839938,
-   "lon": -89.3638172,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "237377572b57",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-06T13:00-06:00",
-   "end": "2026-12-06T14:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "Girl Scout Day!",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-6/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "be784b90b87d",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-   "start": "2026-12-06T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Youth Arts",
-   "venue_id": "cal:madison-youth-arts",
-   "venue_kind": "venue",
-   "address": "1055 East Mifflin Street",
-   "lat": 43.085128,
-   "lon": -89.371081,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "2094ff108ec6",
-   "title": "Drag Bingo w/ Cynthia Mooseknuckle",
-   "start": "2026-12-06T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "bingo",
-   "price": null,
-   "description": "Drag bingo with Cynthia Mooseknuckle",
-   "url": "https://thekickback.bar/",
-   "image": "",
-   "venue": "The Kickback",
-   "venue_id": "osm:node/12292190391",
-   "venue_kind": "bar",
-   "address": "7622 Lisa Lane",
-   "lat": 43.1092621,
-   "lon": -89.5123266,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "5e571bec94c2",
-   "title": "Bird & Nature Adventure",
-   "start": "2026-12-06T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Cherokee Marsh-North Unit",
-   "venue_id": "cal:cherokee-marsh-north-unit",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.161849,
-   "lon": -89.361578,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "c86636f65a23",
-   "title": "Family Nature Walk",
-   "start": "2026-12-06T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "UW Arboretum Visitor Center",
-   "venue_id": "cal:uw-arboretum-visitor-center",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "029fbbd352e9",
-   "title": "Bird & Nature Adventures | Cherokee Marsh Conservation Park",
-   "start": "2026-12-06T13:30-06:00",
-   "end": "2026-12-06T15:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Bird and nature walk meeting at the Cherokee Marsh North Unite Parking Lot, 6098 North Sherman Avenue.",
-   "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
-   "image": "",
-   "venue": "Veterans Memorial Park",
-   "venue_id": "osm:way/406680688",
-   "venue_kind": "veterans",
-   "address": "4601 Star Spangled Trail",
-   "lat": 43.0324635,
-   "lon": -89.2926519,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "fa1b651448a8",
-   "title": "PingPongParkinson",
-   "start": "2026-12-06T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "East Madison Community Center",
-   "venue_id": "osm:node/6431373787",
-   "venue_kind": "community",
-   "address": "",
-   "lat": 43.1183548,
-   "lon": -89.3286211,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "52a7076b5800",
    "title": "DIY Cat Toy Making",
    "start": "2026-12-06T14:00-06:00",
@@ -322,199 +65,6 @@
    "image": "",
    "venue": "Madison Cat Project",
    "venue_id": "cal:madison-cat-project",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "b923840ab8ba",
-   "title": "Madison Area Jugglers",
-   "start": "2026-12-06T14:00-06:00",
-   "end": "2026-12-06T16:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Circus Space",
-   "venue_id": "cal:madison-circus-space",
-   "venue_kind": "venue",
-   "address": "2100 Winnebago Street",
-   "lat": 43.094214,
-   "lon": -89.354309,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "31f27a81bb4e",
-   "title": "A Christmas Story",
-   "start": "2026-12-06T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Mineral Point Opera House",
-   "venue_id": "cal:mineral-point-opera-house",
-   "venue_kind": "venue",
-   "address": "139 High Street",
-   "lat": 42.860048,
-   "lon": -90.179116,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Mineral Point",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "24e1c6e49295",
-   "title": "Kanopy Dance Company",
-   "start": "2026-12-06T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": 32.22,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Overture Center-Promenade Hall",
-   "venue_id": "cal:overture-center-promenade-hall",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "db49e9008b4d",
-   "title": "UW Chorale, University Chorus, Treble Choir, Concert Choir, Chamber Singers",
-   "start": "2026-12-06T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 20.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "UW Hamel Music Center-Mead Witter Hall",
-   "venue_id": "cal:uw-hamel-music-center-mead-witter-hall",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "18bcf785a449",
-   "title": "Urinetown",
-   "start": "2026-12-06T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": 12.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "UW Vilas Hall-Mitchell Theatre",
-   "venue_id": "cal:uw-vilas-hall-mitchell-theatre",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "02576a563329",
-   "title": "Philharmonic Chorus of Madison",
-   "start": "2026-12-06T14:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 15.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Monona Terrace",
-   "venue_id": "cal:monona-terrace",
-   "venue_kind": "venue",
-   "address": "Monona Terrace",
-   "lat": 43.07167,
-   "lon": -89.380023,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "4db38ee587fe",
-   "title": "Madison Symphony Orchestra",
-   "start": "2026-12-06T14:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": 24.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Overture Center-Overture Hall",
-   "venue_id": "cal:overture-center-overture-hall",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "7a6c6d96d316",
-   "title": "UW Dance Department",
-   "start": "2026-12-06T14:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 13.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "UW Lathrop Hall",
-   "venue_id": "cal:uw-lathrop-hall",
    "venue_kind": "venue",
    "address": "",
    "lat": null,
@@ -574,53 +124,6 @@
    "link_ok": true
   },
   {
-   "id": "3726d64833e1",
-   "title": "Madison Capitols vs. Dubuque Fighting Saints",
-   "start": "2026-12-06T15:05-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "Hockey / Ice Hockey",
-   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvFGF",
-   "image": "https://s1.ticketm.net/dam/c/61c/37e6dc36-b80c-45a5-9bc5-960c7a98161c_106321_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Legacy20 Arena at Deforest Yards",
-   "venue_id": "tm:Z7r9jZak-N",
-   "venue_kind": "venue",
-   "address": "6251 Monticello Drive",
-   "lat": 43.233799,
-   "lon": -89.331802,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "1bfdf1d36495",
-   "title": "Madison Capitols",
-   "start": "2026-12-06T15:05-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Wings Arena at DeForest Yards",
-   "venue_id": "cal:wings-arena-at-deforest-yards",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "eb6461d8cfe9",
    "title": "Open Mic with Dana Perry",
    "start": "2026-12-06T16:00-06:00",
@@ -643,29 +146,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "716a8db41107",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-06T16:00-06:00",
-   "end": "2026-12-06T17:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-7/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "1b021a769664",
@@ -735,174 +215,6 @@
    "lon": -89.453124,
    "source": "extra",
    "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "5477c8ae581e",
-   "title": "iRest Yoga Nidra",
-   "start": "2026-12-06T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 37.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Holy Wisdom Monastery",
-   "venue_id": "cal:holy-wisdom-monastery",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "863ed0d7f663",
-   "title": "John Gay",
-   "start": "2026-12-06T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "KurNiki's",
-   "venue_id": "cal:kurniki-s",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "cf92424725ee",
-   "title": "Doug White & Austin Cebulske",
-   "start": "2026-12-06T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Location not listed",
-   "venue_id": "cal:unknown",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "565d11a9b5ac",
-   "title": "AMA with J&J",
-   "start": "2026-12-06T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Location not listed",
-   "venue_id": "cal:unknown",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "5cc231456bef",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-   "start": "2026-12-06T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Youth Arts",
-   "venue_id": "cal:madison-youth-arts",
-   "venue_kind": "venue",
-   "address": "1055 East Mifflin Street",
-   "lat": 43.085128,
-   "lon": -89.371081,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "962d472c0713",
-   "title": "Bucks @ Jazz",
-   "start": "2026-12-06T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "https://statestreetbrats.com/event/bucks-jazz-20261206/",
-   "image": "",
-   "venue": "State Street Brats",
-   "venue_id": "osm:way/886357869",
-   "venue_kind": "bar",
-   "address": "603 State Street",
-   "lat": 43.0746889,
-   "lon": -89.395998,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "5af83eeae8c7",
-   "title": "Stoughton Festival Choir, City Band",
-   "start": "2026-12-06T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Stoughton Opera House",
-   "venue_id": "cal:stoughton-opera-house",
-   "venue_kind": "venue",
-   "address": "East Main Street",
-   "lat": 42.916503,
-   "lon": -89.216888,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Stoughton",
    "sources": [
     "Isthmus"
    ],
@@ -1251,6 +563,29 @@
    "link_ok": true
   },
   {
+   "id": "a037319dcf07",
+   "title": "Monday Madness",
+   "start": "2026-12-07T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Discounted token pricing and special deals every Monday.",
+   "url": "https://www.aftershockclassicarcade.com/",
+   "image": "",
+   "venue": "Aftershock Classic Arcade",
+   "venue_id": "osm:node/6431684446",
+   "venue_kind": "bar",
+   "address": "1444 East Washington Avenue",
+   "lat": 43.0897796,
+   "lon": -89.3632278,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "fccd9b7c4819",
    "title": "Grandpa's Elixir",
    "start": "2026-12-07T00:00-06:00",
@@ -1488,6 +823,52 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "a29389dd0037",
+   "title": "First Monday, First Person",
+   "start": "2026-12-07T18:30-06:00",
+   "end": "2026-12-07T20:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": 0.0,
+   "description": "Memoir coach Sarah White facilitates a free read-and-share event with group feedback on first-person writing.",
+   "url": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "image": "",
+   "venue": "Pinney Library",
+   "venue_id": "osm:node/7234376294",
+   "venue_kind": "library",
+   "address": "516 Cottage Grove Road",
+   "lat": 43.0841729,
+   "lon": -89.3176486,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "2230fde036f5",
+   "title": "Pen Pals Writing Group",
+   "start": "2026-12-07T18:30-06:00",
+   "end": "2026-12-07T20:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Writing group for people working on novels, screenplays or other fiction, with feedback and support.",
+   "url": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "image": "",
+   "venue": "Pinney Library",
+   "venue_id": "osm:node/7234376294",
+   "venue_kind": "library",
+   "address": "516 Cottage Grove Road",
+   "lat": 43.0841729,
+   "lon": -89.3176486,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
   },
   {
    "id": "ea56ee1ca74f",
@@ -1908,7 +1289,7 @@
    "all_day": true,
    "category": "theater",
    "price": null,
-   "description": "Performance by Falconbridge Players, listed on the Arts + Literature Laboratory calendar.",
+   "description": "Performance by Falconbridge Players.",
    "url": "https://artlitlab.org/",
    "image": "",
    "venue": "Arts + Literature Laboratory",
@@ -2354,29 +1735,6 @@
    "link_ok": null
   },
   {
-   "id": "e2b21dd6d8c5",
-   "title": "Zumba",
-   "start": "2026-12-08T18:00-06:00",
-   "end": "2026-12-08T19:00-06:00",
-   "all_day": false,
-   "category": "dance",
-   "price": null,
-   "description": "Join us for a high-energy Zumba class, where you can dance, sweat, and have fun while getting fit with a great group of people! Pre-registration is not required.",
-   "url": "https://bayviewfoundation.org/event/zumba/2026-12-08/",
-   "image": "https://bayviewfoundation.org/wp-content/uploads/2024/12/health-wellness.png",
-   "venue": "Bayview Community Center",
-   "venue_id": "osm:way/1323648187",
-   "venue_kind": "community",
-   "address": "103 La Mariposa Lane",
-   "lat": 43.0663858,
-   "lon": -89.3975076,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "58855d23a7f2",
    "title": "Trivia Tuesdays",
    "start": "2026-12-08T18:00-06:00",
@@ -2719,7 +2077,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Tuesday trivia night",
+   "description": "Premier Trivia Tuesday at The Kickback",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -2949,6 +2307,29 @@
    "link_ok": null
   },
   {
+   "id": "22e588c8e00d",
+   "title": "Purdue @ Wisconsin",
+   "start": "2026-12-08T20:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/purdue-wisconsin-20261208/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "b29954eae54f",
    "title": "Wine Wednesday - Half Price Wine Night",
    "start": "2026-12-09T00:00-06:00",
@@ -3113,6 +2494,29 @@
    "link_ok": true
   },
   {
+   "id": "0ed459887b5b",
+   "title": "New Hampshire @ Marquette",
+   "start": "2026-12-09T18:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/new-hampshire-marquette-20261209/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "214da7cb615a",
    "title": "Belles & Chimes: Ladies' Pinball Night!",
    "start": "2026-12-09T18:30-06:00",
@@ -3120,7 +2524,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Ladies' pinball night, league night and match play",
+   "description": "Ladies' pinball night with Belles & Chimes",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -3282,7 +2686,7 @@
    "all_day": true,
    "category": "music",
    "price": null,
-   "description": "Auricle presents The Counterculture Collective.",
+   "description": "Auricle New Music Series presentation featuring The Counterculture Collective.",
    "url": "https://artlitlab.org/",
    "image": "",
    "venue": "Arts + Literature Laboratory",
@@ -4114,13 +3518,13 @@
   },
   {
    "id": "b56ed6565b91",
-   "title": "Otis Redding Christmas ft. Don't Mess With Cupid",
+   "title": "Otis Redding Christmas Ft. Don't Mess With Cupid",
    "start": "2026-12-11T19:00-06:00",
    "end": null,
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Otis Redding Christmas show featuring Don't Mess With Cupid. Doors 6pm.",
+   "description": "Show at 7pm; doors at 6pm.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -4166,7 +3570,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Friday night pinball and craft beer",
+   "description": "Friday Night Strikes with craft beer and pinball",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -4350,7 +3754,7 @@
    "all_day": true,
    "category": "other",
    "price": null,
-   "description": "EMOJI: The Hieroglyphs Of Our Time, listed on the calendar.",
+   "description": "Arts + Literature Laboratory event titled EMOJI: The Hieroglyphs Of Our Time.",
    "url": "https://artlitlab.org/",
    "image": "",
    "venue": "Arts + Literature Laboratory",
@@ -4528,29 +3932,6 @@
    "link_ok": true
   },
   {
-   "id": "4202df37d40a",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-12T13:00-06:00",
-   "end": "2026-12-12T14:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-8/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "fc3a88031221",
    "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
    "start": "2026-12-12T13:00-06:00",
@@ -4617,29 +3998,6 @@
    "source": "ai",
    "sources": [
     "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "d23c8dc671bc",
-   "title": "A Christmas Carol 2026",
-   "start": "2026-12-12T14:00-06:00",
-   "end": "2026-12-12T16:00-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/a-christmas-carol-2026/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
    ],
    "link_ok": true
   },
@@ -4733,29 +4091,6 @@
    "source": "ai",
    "sources": [
     "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "be0eb324a2b6",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-12T16:00-06:00",
-   "end": "2026-12-12T17:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-16-2/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
    ],
    "link_ok": true
   },
@@ -4861,9 +4196,9 @@
    "start": "2026-12-12T18:00-06:00",
    "end": null,
    "all_day": false,
-   "category": "trivia",
+   "category": "other",
    "price": null,
-   "description": "Pinball event",
+   "description": "Strikes for State event",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -4925,29 +4260,6 @@
    "link_ok": true
   },
   {
-   "id": "43f3d440d4ee",
-   "title": "A Christmas Carol 2026",
-   "start": "2026-12-12T19:00-06:00",
-   "end": "2026-12-12T21:00-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/a-christmas-carol-2026-8/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "9d14360ebcd9",
    "title": "Madison Capitols vs. Cedar Rapids Roughriders",
    "start": "2026-12-12T19:05-06:00",
@@ -5001,7 +4313,7 @@
    "all_day": false,
    "category": "music",
    "price": 10.0,
-   "description": "Rolling Stones tribute band",
+   "description": "Rolling Stones tribute show; Pantherforsale also listed at 10PM.",
    "url": "https://thecrystalcornerbar.com/",
    "image": "",
    "venue": "Crystal Corner Bar",
@@ -5084,29 +4396,6 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "df71dba4cb6e",
-   "title": "Pantherforsale",
-   "start": "2026-12-12T22:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 10.0,
-   "description": "Rock show listed on the same night as the Rolling Stones tribute",
-   "url": "https://thecrystalcornerbar.com/",
-   "image": "",
-   "venue": "Crystal Corner Bar",
-   "venue_id": "osm:node/567936558",
-   "venue_kind": "bar",
-   "address": "1302 Williamson Street",
-   "lat": 43.0846749,
-   "lon": -89.36254,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -5233,7 +4522,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Kickback9 pin-golf tour session",
+   "description": "Kickback9 Pin-Golf Tour, Session 3, presented by Yuengling",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -5265,29 +4554,6 @@
    "address": "1129 East Wilson Street",
    "lat": 43.0833378,
    "lon": -89.3652802,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "398733d6d386",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-13T13:00-06:00",
-   "end": "2026-12-13T14:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-11/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -5338,29 +4604,6 @@
    "source": "ai",
    "sources": [
     "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "03249b3fb93d",
-   "title": "A Christmas Carol 2026",
-   "start": "2026-12-13T14:00-06:00",
-   "end": "2026-12-13T16:00-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/a-christmas-carol-2026-2/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
    ],
    "link_ok": true
   },
@@ -5435,29 +4678,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "40f4e0fe7e7f",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-13T16:00-06:00",
-   "end": "2026-12-13T17:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-11-2/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "ebfeac4ca010",
@@ -5625,6 +4845,29 @@
    "city": "Madison",
    "sources": [
     "Isthmus"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "16827a94e663",
+   "title": "Monday Madness",
+   "start": "2026-12-14T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Discounted token pricing and special deals every Monday.",
+   "url": "https://www.aftershockclassicarcade.com/",
+   "image": "",
+   "venue": "Aftershock Classic Arcade",
+   "venue_id": "osm:node/6431684446",
+   "venue_kind": "bar",
+   "address": "1444 East Washington Avenue",
+   "lat": 43.0897796,
+   "lon": -89.3632278,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -5996,7 +5239,7 @@
    "all_day": true,
    "category": "other",
    "price": null,
-   "description": "Open gallery night with an emerging collectors art market.",
+   "description": "Open gallery night and art market featuring emerging collectors.",
    "url": "https://artlitlab.org/",
    "image": "",
    "venue": "Arts + Literature Laboratory",
@@ -6247,29 +5490,6 @@
    "link_ok": null
   },
   {
-   "id": "8db442b1db1e",
-   "title": "Zumba",
-   "start": "2026-12-15T18:00-06:00",
-   "end": "2026-12-15T19:00-06:00",
-   "all_day": false,
-   "category": "dance",
-   "price": null,
-   "description": "Join us for a high-energy Zumba class, where you can dance, sweat, and have fun while getting fit with a great group of people! Pre-registration is not required.",
-   "url": "https://bayviewfoundation.org/event/zumba/2026-12-15/",
-   "image": "https://bayviewfoundation.org/wp-content/uploads/2024/12/health-wellness.png",
-   "venue": "Bayview Community Center",
-   "venue_id": "osm:way/1323648187",
-   "venue_kind": "community",
-   "address": "103 La Mariposa Lane",
-   "lat": 43.0663858,
-   "lon": -89.3975076,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "6a689b5e8ba0",
    "title": "Legends & Lore of Winter",
    "start": "2026-12-15T18:00-06:00",
@@ -6443,7 +5663,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Tuesday trivia night",
+   "description": "Premier Trivia Tuesday at The Kickback",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -6634,7 +5854,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "American roots, R&B, reggae, Latin and funk from a Mid-West quartet",
+   "description": "American roots, R&B, reggae, Latin and funk from a quartet.",
    "url": "https://thecrystalcornerbar.com/",
    "image": "",
    "venue": "Crystal Corner Bar",
@@ -6890,7 +6110,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Holiday craft beer pinball league night with Bell's Brewery",
+   "description": "Bell's Xmas special craft beer pinball league night",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -7333,7 +6553,7 @@
    "all_day": true,
    "category": "music",
    "price": null,
-   "description": "Listed on the High Noon Saloon site under Just Announced. No time or details given on the page.",
+   "description": "Listed as Just Announced on the High Noon Saloon site. No time given on the page.",
    "url": "https://www.high-noon.com/",
    "image": "",
    "venue": "High Noon Saloon",
@@ -7653,29 +6873,6 @@
    "link_ok": true
   },
   {
-   "id": "90a4e38738c3",
-   "title": "A Christmas Carol 2026",
-   "start": "2026-12-18T19:00-06:00",
-   "end": "2026-12-18T21:00-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/a-christmas-carol-2026-3/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "d068c5411ea3",
    "title": "Friday Night Strikes",
    "start": "2026-12-18T19:00-06:00",
@@ -7683,7 +6880,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Friday night pinball and craft beer",
+   "description": "Friday Night Strikes with craft beer and pinball",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -7932,29 +7129,6 @@
    "link_ok": true
   },
   {
-   "id": "146cbc638403",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-19T13:00-06:00",
-   "end": "2026-12-19T14:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-12/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "c1940199284f",
    "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
    "start": "2026-12-19T13:00-06:00",
@@ -7979,29 +7153,6 @@
    "link_ok": null
   },
   {
-   "id": "57a2d6314d95",
-   "title": "A Christmas Carol 2026",
-   "start": "2026-12-19T14:00-06:00",
-   "end": "2026-12-19T16:00-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/a-christmas-carol-2026-4/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "682fc4ea89d9",
    "title": "Santa on State",
    "start": "2026-12-19T15:00-06:00",
@@ -8024,29 +7175,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "931b0d3f179b",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-19T16:00-06:00",
-   "end": "2026-12-19T17:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-13/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "16921ff363ee",
@@ -8168,29 +7296,6 @@
    "link_ok": true
   },
   {
-   "id": "a0edda6e813e",
-   "title": "A Christmas Carol 2026",
-   "start": "2026-12-19T19:00-06:00",
-   "end": "2026-12-19T21:00-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/a-christmas-carol-2026-5/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "970a4fa049a1",
    "title": "Ben Knox & Friends",
    "start": "2026-12-19T20:00-06:00",
@@ -8221,7 +7326,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "The Local Honeys with Jack Klatt. Doors 7pm.",
+   "description": "Show at 8pm; doors at 7pm.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -8376,29 +7481,6 @@
    "link_ok": true
   },
   {
-   "id": "d54d13814b02",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza",
-   "start": "2026-12-20T13:00-06:00",
-   "end": "2026-12-20T14:30-06:00",
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "",
-   "url": "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-14/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "bc6020c71bf0",
    "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
    "start": "2026-12-20T13:00-06:00",
@@ -8421,6 +7503,144 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "bc6592ebff12",
+   "title": "Meat Raffle at The Kickback with SANTA!!",
+   "start": "2026-12-20T13:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "Meat raffle with Santa, with prizes from Jenny St Market and New Belgium Brewing",
+   "url": "https://thekickback.bar/",
+   "image": "",
+   "venue": "The Kickback",
+   "venue_id": "osm:node/12292190391",
+   "venue_kind": "bar",
+   "address": "7622 Lisa Lane",
+   "lat": 43.1092621,
+   "lon": -89.5123266,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "d9d02451db94",
+   "title": "Bird & Nature Adventures | Warner Park",
+   "start": "2026-12-20T13:30-06:00",
+   "end": "2026-12-20T15:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Bird and nature walk at Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
+   "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
+   "image": "",
+   "venue": "Veterans Memorial Park",
+   "venue_id": "osm:way/406680688",
+   "venue_kind": "veterans",
+   "address": "4601 Star Spangled Trail",
+   "lat": 43.0324635,
+   "lon": -89.2926519,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "b18f4f9441cb",
+   "title": "Meat Raffle Sunday December 20th",
+   "start": "2026-12-20T14:00-06:00",
+   "end": "2026-12-20T15:30-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "",
+   "url": "https://www.workingdraftbeer.com/events/2026/12/27/meat-raffle-sunday-nov-27th",
+   "image": "https://images.squarespace-cdn.com/content/v1/595aac69414fb51e2857d8af/1773003163401-L0IM60M7QS409JT1O31S/Meat+Raffle+-+934x1200.png",
+   "venue": "Working Draft Beer Company",
+   "venue_id": "osm:node/5501718844",
+   "venue_kind": "brewery",
+   "address": "1129 East Wilson Street",
+   "lat": 43.0833378,
+   "lon": -89.3652802,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "0152fe11b4e7",
+   "title": "Meat Raffle and Fundraiser at The Lone Girl",
+   "start": "2026-12-20T15:00-06:00",
+   "end": "2026-12-20T16:30-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "FILL YOUR FREEZER. HELP FILL SOME BELLIES. ❤️ This Meat Raffle is serving up a whole lotta good. Come take your shot at steaks, brats and other glorious meaty prizes while helping support Food For Kidz Waunakee and their work fighting hunger in our community and beyond. Every paddle gives you a chan",
+   "url": "https://thelonegirl.com/event/meat-raffle-126-3/",
+   "image": "https://thelonegirl.com/wp-content/uploads/2026/09/Food4Kidz-1220.png",
+   "venue": "Lone Girl Tap Room And Pizza Company",
+   "venue_id": "osm:node/12641566168",
+   "venue_kind": "bar",
+   "address": "1817 East Washington Avenue",
+   "lat": 43.0907077,
+   "lon": -89.3608921,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "1e67e9b1c0ca",
+   "title": "Wheelhouse and Lucas Cates Band 12th Annual Ugly Sweater Party",
+   "start": "2026-12-20T16:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Country / Bluegrass",
+   "url": "https://www.ticketmaster.com/wheelhouse-and-lucas-cates-band-12th-madison-wisconsin-12-20-2026/event/0700653123D8BD28",
+   "image": "https://s1.ticketm.net/dam/e/1b6/232c84e9-df9d-4208-9515-f337ecad11b6_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "High Noon Saloon",
+   "venue_id": "osm:node/1348850872",
+   "venue_kind": "bar",
+   "address": "701 E Washington Ave",
+   "lat": 43.0797191,
+   "lon": -89.3762962,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "d95112482258",
+   "title": "Karaoke Sunday Night",
+   "start": "2026-12-20T19:00-06:00",
+   "end": "2026-12-20T22:00-06:00",
+   "all_day": false,
+   "category": "karaoke",
+   "price": 0.0,
+   "description": "Sunday nights are for…KARAOKE! Stop through and sing your heart out for free on stage from 7PM to 10PM. Karaoke by Stankaraoke!",
+   "url": "https://www.fullmilebeercompany.com/events/2026/12/20-karaoke",
+   "image": "https://images.squarespace-cdn.com/content/v1/5550e9f7e4b0f794fc68c1bf/1773433244547-5QO38AFFEC5VN0SL0TOF/WEB_KARAOKE_SUNDAY_BANNER_020126.jpg",
+   "venue": "Full Mile Beer Company & Kitchen",
+   "venue_id": "osm:way/754652382",
+   "venue_kind": "brewery",
+   "address": "132 Market Street",
+   "lat": 43.181916,
+   "lon": -89.2114487,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   }
  ]
 }

@@ -1,18 +1,19 @@
 {
- "generated_at": "2026-12-06T13:18:20-06:00",
- "total_events": 357,
+ "generated_at": "2026-12-06T22:17:41-06:00",
+ "total_events": 324,
  "in_more_than_one_source": 9,
  "sources": {
   "AI page reading": {
-   "events": 106,
-   "unique_events": 98,
+   "events": 107,
+   "unique_events": 99,
    "overlap": {
     "Isthmus": 2,
     "Ticketmaster": 7,
     "Venue websites": 0
    },
-   "venues": 26,
+   "venues": 28,
    "unique_venues": [
+    "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
     "Bartell Theatre",
     "Capital Brewery",
@@ -28,6 +29,7 @@
     "Monkeyshines Bar & Grill",
     "Old Sugar Distillery",
     "Overture Center for the Arts",
+    "Pinney Library",
     "Sun Prairie Public Library",
     "Verona Community Center",
     "Verona Public Library",
@@ -35,20 +37,19 @@
    ]
   },
   "Isthmus": {
-   "events": 157,
-   "unique_events": 155,
+   "events": 138,
+   "unique_events": 136,
    "overlap": {
     "AI page reading": 2,
     "Ticketmaster": 1,
     "Venue websites": 0
    },
-   "venues": 69,
+   "venues": 58,
    "unique_venues": [
     "100state",
     "Buck and Honey's",
     "Cargo Coffee-East Washington",
     "Cave of the Mounds",
-    "Cherokee Marsh-North Unit",
     "City-County Building",
     "Dairyland Dessert Cafe",
     "Dancesport",
@@ -61,9 +62,7 @@
     "Headquarters",
     "Henry Vilas Zoo",
     "Hilldale",
-    "Holy Wisdom Monastery",
     "Hosto Hoci",
-    "KurNiki's",
     "Lake Louie Brewing/Wisconsin Brewing Co.",
     "Location not listed",
     "Locker Room Sports Bar",
@@ -73,29 +72,22 @@
     "Madison Labor Temple",
     "Madison Youth Arts",
     "Mickey's Tavern",
-    "Mineral Point Opera House",
     "Monona Terrace",
     "Muskellounge and Sporting Club",
     "Muso",
     "Oakwood Village-Prairie Ridge (East)",
     "Oakwood Village-University Woods Center for Arts & Education",
     "Octopi Brewing",
-    "Overture Center-Overture Hall",
-    "Overture Center-Promenade Hall",
     "Public Parking",
     "River Arts on Water",
     "Schwoegler's Park Towne Lanes",
     "Shambhala Meditation Center",
     "Slowpoke Lounge & Cabaret",
-    "Stoughton Opera House",
     "The Neighborhood House",
     "The North Street Cabaret",
     "The Perch",
-    "UW Arboretum Visitor Center",
     "UW Hamel Music Center-Collins Recital Hall",
     "UW Hamel Music Center-Mead Witter Hall",
-    "UW Lathrop Hall",
-    "UW Vilas Hall-Mitchell Theatre",
     "Up North Pub",
     "VFW Post 7591-Cottage Grove Road",
     "Verona Library",
@@ -103,7 +95,6 @@
     "Village Park",
     "Vintage Brewing Company Capitol East",
     "Wil-Mar Center",
-    "Wings Arena at DeForest Yards",
     "Wisconsin Executive Residence"
    ]
   },
@@ -125,19 +116,17 @@
    ]
   },
   "Venue websites": {
-   "events": 79,
-   "unique_events": 78,
+   "events": 64,
+   "unique_events": 63,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 0,
     "Ticketmaster": 1
    },
-   "venues": 13,
+   "venues": 11,
    "unique_venues": [
     "Atwood Music Hall",
-    "Bayview Community Center",
     "Bridge Lakepoint Waunona Neighborhood Center",
-    "Children's Theater of Madison",
     "Comedy Club on State",
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
