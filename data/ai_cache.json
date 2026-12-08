@@ -1,14 +1,14 @@
 {
  "https://www.dvinomadison.com/events": {
   "hash": "c7b112b80a65704cdfbf2fbcdc796e283a80c493",
-  "asked": "2026-12-04T05:32:39-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:02-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://aftershockclassicarcade.com/specials/": {
   "hash": "b49a17dae8ef2e5b65f0a891af566a794ebb29e0",
-  "asked": "2026-12-04T05:32:40-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:03-06:00",
+  "on": "2026-12-07",
   "events": [
    {
     "title": "Monday Madness",
@@ -22,6 +22,15 @@
    {
     "title": "Monday Madness",
     "date": "2026-12-14",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Discounted token pricing and special deals every Monday.",
+    "category": "other"
+   },
+   {
+    "title": "Monday Madness",
+    "date": "2026-12-21",
     "start": null,
     "end": null,
     "price": null,
@@ -57,24 +66,24 @@
  },
  "https://www.doubletapbeercade.com/location/madison/": {
   "hash": "3f5acd04079a8422d52cbb49dd575fe18941130d",
-  "asked": "2026-12-04T05:32:40-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:01-06:00",
+  "on": "2026-12-07",
   "events": [
    {
-    "title": "Christmas Quest (holiday festive menu and bingo promotion)",
+    "title": "Christmas Quest (holiday promotion with bingo)",
     "date": "2026-12-14",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Limited-time festive cocktails, shots, sliders and sweet treats, running December 14-27. Complete a bingo during your visit to earn a $5 game credit for each completed bingo.",
+    "description": "Limited-time festive cocktails, shots, sliders and sweet treats running December 14-27. Complete a bingo during your visit to earn a $5 game credit for each completed bingo.",
     "category": "other"
    }
   ]
  },
  "https://www.dexterspubmadison.com/fish-fry": {
   "hash": "12ee55c61daa9adecccc650475b15c1112f3c8e9",
-  "asked": "2026-12-04T05:32:42-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:03-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://flightwi.com/events": {
@@ -122,8 +131,8 @@
  },
  "https://www.greatdanepub.com/large-party-events/": {
   "hash": "851330dc3de1f0495c03c46f1a6c8b213975d643",
-  "asked": "2026-12-04T05:32:42-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:03-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://gammaray.bar/shows/": {
@@ -178,43 +187,16 @@
  },
  "http://www.thelaureltavern.com/specials-1.html": {
   "hash": "e29b32223cc2e13aeda50e66a0d9672eccc0dada",
-  "asked": "2026-12-04T05:32:45-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:07-06:00",
+  "on": "2026-12-07",
   "events": [
-   {
-    "title": "Friday Night Fish Fry",
-    "date": "2026-12-04",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly fish fry with choice of fried or baked cod or walleye pike, a potato, soup or salad or coleslaw, and roll and butter.",
-    "category": "food"
-   },
    {
     "title": "Friday Night Fish Fry",
     "date": "2026-12-11",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly fish fry with choice of fried or baked cod or walleye pike, a potato, soup or salad or coleslaw, and roll and butter.",
-    "category": "food"
-   },
-   {
-    "title": "Friday Night Fish Fry",
-    "date": "2026-12-18",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly fish fry with choice of fried or baked cod or walleye pike, a potato, soup or salad or coleslaw, and roll and butter.",
-    "category": "food"
-   },
-   {
-    "title": "Saturday Night Prime Rib",
-    "date": "2026-12-05",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly roast prime rib of beef with au jus and horseradish sauce, with choice of potato, soup or salad or coleslaw, and roll and butter.",
+    "description": "Weekly Friday fish fry: fried or baked cod or walleye pike with choice of potato, soup, salad or coleslaw, roll and butter.",
     "category": "food"
    },
    {
@@ -223,93 +205,192 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly roast prime rib of beef with au jus and horseradish sauce, with choice of potato, soup or salad or coleslaw, and roll and butter.",
+    "description": "Weekly Saturday roast prime rib with au jus and horseradish, choice of potato, soup, salad or coleslaw, roll and butter.",
+    "category": "food"
+   },
+   {
+    "title": "Friday Night Fish Fry",
+    "date": "2026-12-18",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Weekly Friday fish fry: fried or baked cod or walleye pike with choice of potato, soup, salad or coleslaw, roll and butter.",
+    "category": "food"
+   },
+   {
+    "title": "Saturday Night Prime Rib",
+    "date": "2026-12-19",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Weekly Saturday roast prime rib with au jus and horseradish, choice of potato, soup, salad or coleslaw, roll and butter.",
     "category": "food"
    }
   ]
  },
  "https://www.madisongreymarket.com/schedule": {
   "hash": "844721c54672b70d90c49d8df79664186255d7e5",
-  "asked": "2026-12-04T05:32:43-06:00",
-  "on": "2026-12-04",
-  "events": [
-   {
-    "title": "Wine Wednesday - Half Price Wine Night",
-    "date": "2026-12-09",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Half price wine night at Grey Market, held every Wednesday.",
-    "category": "food"
-   },
-   {
-    "title": "Wine Wednesday - Half Price Wine Night",
-    "date": "2026-12-16",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Half price wine night at Grey Market, held every Wednesday.",
-    "category": "food"
-   }
-  ]
+  "asked": "2026-12-07T18:31:04-06:00",
+  "on": "2026-12-07",
+  "events": []
  },
  "https://www.mickeysmadison.com/": {
   "hash": "e02d5769890e7d8de6396bf007f716baa059e289",
-  "asked": "2026-12-04T05:32:44-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:05-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://mondaysbar.com/": {
   "hash": "7a513894a41487013056bc26674d05fe4b624b38",
-  "asked": "2026-12-04T05:32:45-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:05-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "4b75cc41e9187a56e2bdfd8ded84f2be3e659419",
-  "asked": "2026-12-06T13:17:01-06:00",
-  "on": "2026-12-06",
-  "events": []
+  "hash": "0a9f8487f14008461150b4e38049d52231f0d8c3",
+  "asked": "2026-12-07T18:31:12-06:00",
+  "on": "2026-12-07",
+  "events": [
+   {
+    "title": "David Landau Kid Show",
+    "date": "2026-12-07",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5,
+    "description": "Kids music show with David Landau, with the kid menu in full swing. $5 cover.",
+    "category": "music"
+   },
+   {
+    "title": "Lou Shields",
+    "date": "2026-12-08",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Americana and Golden Age blues solo performance with vintage guitars and foot percussion. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Annie & the Oakies",
+    "date": "2026-12-09",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Bluegrass band whose members came from the Oak Street Ramblers. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Richard Wiegel",
+    "date": "2026-12-10",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Wisconsin roots musician playing country blues and Piedmont fingerpicking. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Electric Spanking / Sunshine Daydrink",
+    "date": "2026-12-11",
+    "start": "21:00",
+    "end": "23:59",
+    "price": 10,
+    "description": "Madison funky jam band Electric Spanking, with Sunshine Daydrink. 21+.",
+    "category": "music"
+   },
+   {
+    "title": "Honoring the Memory of Chuck Bayuk",
+    "date": "2026-12-12",
+    "start": "14:00",
+    "end": "17:00",
+    "price": 15,
+    "description": "All-star tribute concert for Chuck Bayuk; proceeds benefit Goodman Community Center. $15 suggested donation.",
+    "category": "music"
+   },
+   {
+    "title": "O'Darby Irish Pub Band",
+    "date": "2026-12-13",
+    "start": "19:30",
+    "end": null,
+    "price": 10,
+    "description": "Traditional Irish pub songs, ballads and originals. $10 suggested donation. Page text gives a 7:30 start, but the schedule block lists 4:00 PM.",
+    "category": "music"
+   },
+   {
+    "title": "Madison Bluegrass Roundabout",
+    "date": "2026-12-15",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Monthly Tuesday bluegrass series hosted by Soggy Prairie, with a guest act TBA. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Smarter Than You Trivia",
+    "date": "2026-12-16",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Trivia night hosted by Paul, held the 1st and 3rd Wednesday of the month. Free.",
+    "category": "trivia"
+   },
+   {
+    "title": "Harmonious: A Songwriters' Showcase",
+    "date": "2026-12-17",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Season 2, Episode 3 songwriters' round-robin showcase hosted by JT Spartz, featuring Kelly Hepper, Paige Kleber and JT Spartz. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Dusty Struggles Band",
+    "date": "2026-12-19",
+    "start": "20:00",
+    "end": "22:00",
+    "price": 0,
+    "description": "Milwaukee four-piece blending bluegrass with blues, rock, jazz and folk. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Cajun Strangers w/ Josh Baca & the Hot Tamales",
+    "date": "2026-12-20",
+    "start": "16:00",
+    "end": null,
+    "price": 10,
+    "description": "Madison Cajun dance band Cajun Strangers, with special guest Josh Baca & the Hot Tamales at 6pm. $10 suggested donation.",
+    "category": "music"
+   }
+  ]
  },
  "https://www.fivenightclubmadison.com/": {
   "hash": "1d1a9fb10ebac90570eae6e01438ce4fd6578497",
-  "asked": "2026-12-04T05:32:45-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:08-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://theplazatavern.com/": {
   "hash": "1a9fb85ec59388bea20a7b73e3dfe797a196f594",
-  "asked": "2026-12-04T05:32:47-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:08-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://parchedeaglebrewpub.com/category/events/": {
   "hash": "9515457b50759b9d37cdf54356fecb0f89b2ca97",
-  "asked": "2026-12-04T05:32:47-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:07-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "http://www.monkeyshinesbarandgrill.com/events/": {
   "hash": "166312ea2b4df53011098a651bf1fe0f38aa10b0",
-  "asked": "2026-12-04T05:32:47-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:08-06:00",
+  "on": "2026-12-07",
   "events": [
-   {
-    "title": "Thursday Meat Raffle",
-    "date": "2026-12-03",
-    "start": "16:30",
-    "end": "18:00",
-    "price": null,
-    "description": "Weekly Thursday meat raffle at Monkeyshines.",
-    "category": "other"
-   },
    {
     "title": "Thursday Meat Raffle",
     "date": "2026-12-10",
     "start": "16:30",
     "end": "18:00",
     "price": null,
-    "description": "Weekly Thursday meat raffle at Monkeyshines.",
+    "description": "Weekly meat raffle, Thursdays 4:30 pm to 6:00 pm.",
     "category": "other"
    },
    {
@@ -318,7 +399,7 @@
     "start": "16:30",
     "end": "18:00",
     "price": null,
-    "description": "Weekly Thursday meat raffle at Monkeyshines.",
+    "description": "Weekly meat raffle, Thursdays 4:30 pm to 6:00 pm.",
     "category": "other"
    }
   ]
@@ -385,119 +466,10 @@
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "7c188d4c17f07a86ebad009c5502de2893a07aaf",
-  "asked": "2026-12-05T13:15:26-06:00",
-  "on": "2026-12-05",
-  "events": [
-   {
-    "title": "Anthony Gomes",
-    "date": "2026-12-06",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents Anthony Gomes. Doors 6:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "Nerd Nite",
-    "date": "2026-12-09",
-    "start": "19:00",
-    "end": null,
-    "price": 0,
-    "description": "FPC Live presents Nerd Nite. Doors 6:00 pm. Free show.",
-    "category": "other"
-   },
-   {
-    "title": "Temples [POSTPONED] with GIFT",
-    "date": "2026-12-10",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "Presented by The Resistance 106.7. Doors 7:00 pm. Postponed; no new date listed.",
-    "category": "music"
-   },
-   {
-    "title": "Steez Presents: Creepfunk Christmas with Modern Joey",
-    "date": "2026-12-11",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents. Featuring liquid lights by the Liquid Lights Chef. Doors 7:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "HONEYCOMB and LAERZ",
-    "date": "2026-12-12",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live and Creating.A.Movement present, with Harrrison, Manthom Phenace, and Ziimba.",
-    "category": "music"
-   },
-   {
-    "title": "Madison Music Foundry Student Showcase",
-    "date": "2026-12-13",
-    "start": "11:00",
-    "end": null,
-    "price": 0,
-    "description": "FPC Live presents. Doors 10:30 am. Free show.",
-    "category": "music"
-   },
-   {
-    "title": "Madison StorySLAM",
-    "date": "2026-12-14",
-    "start": "19:30",
-    "end": null,
-    "price": null,
-    "description": "The Moth presents. Anything goes theme. Doors 6:30 pm.",
-    "category": "other"
-   },
-   {
-    "title": "An Evening With Patterson Hood (of Drive-By Truckers)",
-    "date": "2026-12-15",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "Solshade, Geoff Palmer, JF Zastrow & Bitter Tiger",
-    "date": "2026-12-16",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents. Doors 6:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "Social Cig & Paperback",
-    "date": "2026-12-17",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents, with James Norcross. Doors 7:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "A Very Merry Porch / Beer Vol. 2",
-    "date": "2026-12-18",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "Waylan St. Palan & The Magic Elves",
-    "date": "2026-12-19",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm.",
-    "category": "music"
-   }
-  ]
+  "hash": "c2a51eccd496fa01930f3936edcdbc967afb5755",
+  "asked": "2026-12-07T18:31:13-06:00",
+  "on": "2026-12-07",
+  "events": []
  },
  "https://www.thedoubleubar.com/": {
   "hash": "9ea472ce039b72fb12fc092fdf121db1bf9fa6eb",
@@ -513,8 +485,8 @@
  },
  "https://www.lazyoaflounge.com/specials": {
   "hash": "4a2d517e6293fd98262af8eca6d9f981c4e79283",
-  "asked": "2026-12-04T05:32:47-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:08-06:00",
+  "on": "2026-12-07",
   "events": [
    {
     "title": "Taco Tuesday",
@@ -522,16 +494,16 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Taco Tuesday special at Lazy Oaf Lounge (time not listed).",
+    "description": "Weekly Taco Tuesday special at Lazy Oaf Lounge.",
     "category": "food"
    },
    {
-    "title": "Fish Fry Friday",
-    "date": "2026-12-04",
+    "title": "Friday Fish Fry",
+    "date": "2026-12-11",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Friday fish fry special at Lazy Oaf Lounge (time not listed).",
+    "description": "Weekly Friday fish fry special at Lazy Oaf Lounge.",
     "category": "food"
    },
    {
@@ -540,25 +512,16 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Taco Tuesday special at Lazy Oaf Lounge (time not listed).",
+    "description": "Weekly Taco Tuesday special at Lazy Oaf Lounge.",
     "category": "food"
    },
    {
-    "title": "Fish Fry Friday",
-    "date": "2026-12-11",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Friday fish fry special at Lazy Oaf Lounge (time not listed).",
-    "category": "food"
-   },
-   {
-    "title": "Fish Fry Friday",
+    "title": "Friday Fish Fry",
     "date": "2026-12-18",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Friday fish fry special at Lazy Oaf Lounge (time not listed).",
+    "description": "Weekly Friday fish fry special at Lazy Oaf Lounge.",
     "category": "food"
    }
   ]
@@ -614,20 +577,20 @@
  },
  "https://wandosbar.com/madison-downtown-wando-s-events-happenings": {
   "hash": "969820a5d66b6e583a005e08e32bf533d3c4e81b",
-  "asked": "2026-12-04T05:32:52-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:13-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://tipsycowmadison.com/": {
   "hash": "b27fbdcf56b172bb5012f44d59314c6f8a76bd35",
-  "asked": "2026-12-04T05:32:53-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:15-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://whiskeyjacksmadtown.com/calendar/": {
   "hash": "8369bb8764d25462e5af6d2c153c96c0804ed0f1",
-  "asked": "2026-12-04T05:32:54-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:16-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.capitalbrewery.com/events-2/": {
@@ -673,14 +636,14 @@
  },
  "https://tinystaphouse.com/": {
   "hash": "98d6224705f931ea24049dc812df1e157a75b11d",
-  "asked": "2026-12-04T05:32:54-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:14-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "http://malthousetavern.com/": {
   "hash": "be2225c7f9001b32e2e9124d18e36aabc17946f2",
-  "asked": "2026-12-04T05:32:54-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:14-06:00",
+  "on": "2026-12-07",
   "events": [
    {
     "title": "Grandpa's Elixir",
@@ -688,16 +651,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Acoustic Music Mondays, 1st Monday. Bluegrassy.",
-    "category": "music"
-   },
-   {
-    "title": "Birds, Birds, Birds",
-    "date": "2026-12-08",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Tuesday Music, 2nd Tuesday. Folky, bluegrassy and fun.",
+    "description": "Acoustic Music Monday, 1st Monday (bluegrassy)",
     "category": "music"
    },
    {
@@ -706,7 +660,25 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Acoustic Music Mondays, 2nd Monday. Traditional set, Irish trad/pub.",
+    "description": "Acoustic Music Monday, 2nd Monday (Irish trad/pub, traditional set)",
+    "category": "music"
+   },
+   {
+    "title": "Material Boys",
+    "date": "2026-12-21",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Acoustic Music Monday, 3rd Monday (bluegrass)",
+    "category": "music"
+   },
+   {
+    "title": "Birds, Birds, Birds",
+    "date": "2026-12-08",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Tuesday Music, 2nd Tuesday (folky, bluegrassy)",
     "category": "music"
    },
    {
@@ -715,7 +687,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Tuesday Music, 3rd Tuesday. Irish trad/pub.",
+    "description": "Tuesday Music, 3rd Tuesday (Irish trad/pub)",
     "category": "music"
    },
    {
@@ -724,7 +696,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Wednesday Music, 3rd Wednesday. Acoustic merrymaking.",
+    "description": "Wednesday Music, 3rd Wednesday (acoustic merrymaking)",
     "category": "music"
    }
   ]
@@ -792,8 +764,8 @@
  },
  "https://whiskeyjacksmadtown.com/weekly-specials/": {
   "hash": "92355b3a18cd4383d591b74f0b3c8c1e2817d99f",
-  "asked": "2026-12-04T05:32:57-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:18-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.karben4.com/events": {
@@ -814,25 +786,25 @@
  },
  "https://oldsugardistillery.com/private-events/": {
   "hash": "84cba732ced6ecb8f6a0b7047c48ae7e951eb5de",
-  "asked": "2026-12-04T05:32:57-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:19-06:00",
+  "on": "2026-12-07",
   "events": [
-   {
-    "title": "Distillery Tour",
-    "date": "2026-12-05",
-    "start": "13:30",
-    "end": null,
-    "price": null,
-    "description": "Weekly Saturday distillery tour listed on the page at 1:30PM.",
-    "category": "other"
-   },
    {
     "title": "Distillery Tour",
     "date": "2026-12-12",
     "start": "13:30",
     "end": null,
     "price": null,
-    "description": "Weekly Saturday distillery tour listed on the page at 1:30PM.",
+    "description": "Recurring Saturday tour at Old Sugar Distillery, listed as Saturdays 1:30PM.",
+    "category": "other"
+   },
+   {
+    "title": "Distillery Tour",
+    "date": "2026-12-19",
+    "start": "13:30",
+    "end": null,
+    "price": null,
+    "description": "Recurring Saturday tour at Old Sugar Distillery, listed as Saturdays 1:30PM.",
     "category": "other"
    }
   ]
@@ -932,26 +904,17 @@
   "events": []
  },
  "https://www.statelinedistillery.com/cocktail-lounge/events": {
-  "hash": "99355a9b5e208838bbeec26dd1874963506689a9",
-  "asked": "2026-12-06T13:17:11-06:00",
-  "on": "2026-12-06",
+  "hash": "1011c364e478c16a0753d113e497b2bfe7fe274f",
+  "asked": "2026-12-07T18:31:20-06:00",
+  "on": "2026-12-07",
   "events": [
-   {
-    "title": "Oracle-Prov Comedy Show",
-    "date": "2026-12-06",
-    "start": "19:00",
-    "end": "20:30",
-    "price": null,
-    "description": "Oracle-Prov comedy show at State Line Distillery.",
-    "category": "comedy"
-   },
    {
     "title": "Lochanside Show",
     "date": "2026-12-11",
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Lochanside show at State Line Distillery.",
+    "description": "Lochanside show at State Line Distillery cocktail lounge.",
     "category": "music"
    },
    {
@@ -960,7 +923,7 @@
     "start": "17:00",
     "end": "21:00",
     "price": null,
-    "description": "Ugly sweater party at State Line Distillery.",
+    "description": "Ugly Sweater Party at State Line Distillery.",
     "category": "other"
    },
    {
@@ -1000,8 +963,8 @@
  },
  "https://yaharabay.com/pages/event-space": {
   "hash": "ab0083685df964a49e2728a03f0fc5e1342898d7",
-  "asked": "2026-12-04T05:32:57-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:18-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
@@ -1103,8 +1066,8 @@
  },
  "https://madwoofs.com/specials.html": {
   "hash": "7962231257d0bcd2c3b1bdaa1adf5c38bfd2d02e",
-  "asked": "2026-12-04T05:33:02-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:22-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://barriquesmarket.com/pages/events": {
@@ -1115,8 +1078,8 @@
  },
  "https://www.ancoracafes.com/monona-drive/": {
   "hash": "75afbaac06e471277b909d6f26584855a11d14c6",
-  "asked": "2026-12-04T05:32:57-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:18-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.statelinedistillery.com/cocktail-lounge/private-events": {
@@ -1127,8 +1090,8 @@
  },
  "https://vintagemadison.com/specials/": {
   "hash": "ab89aa5c43cf7a512c6382c4442688f725417cd6",
-  "asked": "2026-12-04T05:32:53-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:13-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.mymonona.com/1587/Special-Events": {
@@ -1149,20 +1112,20 @@
  },
  "https://www.candycloudcompany.com/locations/madison": {
   "hash": "56675790ccda038c9f50b89482a9d58682ffa44f",
-  "asked": "2026-12-04T05:33:02-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:23-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "http://www.cafedomestiquemadison.com/": {
   "hash": "d996454ebb3f52e26eaa5c7339f2f17ca8d1e156",
-  "asked": "2026-12-04T05:33:01-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:22-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.cafedomestiquemadison.com/": {
   "hash": "d996454ebb3f52e26eaa5c7339f2f17ca8d1e156",
-  "asked": "2026-12-04T05:33:03-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:23-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.mymonona.com/2781/Trivia-Nights": {
@@ -1203,14 +1166,14 @@
  },
  "https://colectivo.com/pages/madison-cafes": {
   "hash": "a570608bd11c5d3be1bff0eae968cc9ff8c0d604",
-  "asked": "2026-12-04T05:33:08-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:29-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.lazyjanes.com/": {
   "hash": "49105d1f49595c33fa9c4e052c327824a2259e47",
-  "asked": "2026-12-04T05:33:09-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:30-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://lakesidestcoffeehouse.com/music-calendar": {
@@ -1239,9 +1202,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "4a6c5938e606b85276ad7f4584e94db206974f0a",
-  "asked": "2026-12-06T13:17:24-06:00",
-  "on": "2026-12-06",
+  "hash": "b5a658689efaa91723d34cd6653b0fe3c0481529",
+  "asked": "2026-12-07T18:31:34-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://motherfools.com/event/20261106/mad-city-story-slam-rebellion": {
@@ -1258,8 +1221,8 @@
  },
  "https://mymokacoffee.com/pages/events": {
   "hash": "3c9c5dfd06b3c34cb02c9f43cd9a7ce2108ca0a2",
-  "asked": "2026-12-04T05:33:12-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:33-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.livsdrinks.com/events/": {
@@ -1270,8 +1233,8 @@
  },
  "https://slowfood-uw.org/calendar/": {
   "hash": "05ee6db98061d4a74acae6e1d9783f9fb20c25b2",
-  "asked": "2026-12-04T05:33:14-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:36-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.motherfools.com/event/20261106/mad-city-story-slam-rebellion": {
@@ -1282,14 +1245,14 @@
  },
  "https://tacomadrewi.com/": {
   "hash": "112c80b18ffdc42710dec5ce81385ce5df090c7a",
-  "asked": "2026-12-04T05:33:26-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:48-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.teasider.com/": {
   "hash": "2be54b0c416721a2ed360deb0ca7135fe5f1aa08",
-  "asked": "2026-12-04T05:33:28-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:50-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://wakenbakery.net/events/": {
@@ -1300,8 +1263,8 @@
  },
  "https://thesowsearwi.com/blogs/news/autumn-2025-events-classes-at-the-sows-ear": {
   "hash": "6855314d2cd76d6fc388bd230f5ea19d13de47f0",
-  "asked": "2026-12-04T05:33:30-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:51-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.micentro.org/events": {
@@ -1312,8 +1275,8 @@
  },
  "https://www.madisonmuslims.org/events": {
   "hash": "ac97f1be534939d321950145c577a3f3669933aa",
-  "asked": "2026-12-04T05:33:35-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:57-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://iwcmadison.com/calendar/": {
@@ -1334,88 +1297,70 @@
  },
  "https://www.veronawi.gov/513/Schedules": {
   "hash": "24ccda5d62a8bb9cfc97c77b44deda271f1a0f51",
-  "asked": "2026-12-04T05:33:42-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:32:02-06:00",
+  "on": "2026-12-07",
   "events": [
    {
-    "title": "Adult Volleyball: Thursday Men's Power",
-    "date": "2026-12-03",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Thursday men's power league volleyball. Times are in the linked 26-27 schedule, not on this page.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball: Tuesday Women's Intermediate",
+    "title": "Tuesday Women's Intermediate Volleyball",
     "date": "2026-12-08",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Tuesday women's intermediate league volleyball (12 teams). Times are in the linked 26-27 schedule, not on this page.",
+    "description": "12-team women's intermediate adult volleyball league. Cancelled if Verona schools close or afterschool activities are cancelled.",
     "category": "sports"
    },
    {
-    "title": "Adult Volleyball: Wednesday Co-ed Intermediate",
-    "date": "2026-12-09",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Wednesday co-ed intermediate league volleyball. Times are in the linked 26-27 schedule, not on this page.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball: Thursday Men's Power",
-    "date": "2026-12-10",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Thursday men's power league volleyball. Times are in the linked 26-27 schedule, not on this page.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball: Tuesday Women's Intermediate",
+    "title": "Tuesday Women's Intermediate Volleyball",
     "date": "2026-12-15",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Tuesday women's intermediate league volleyball (12 teams). Times are in the linked 26-27 schedule, not on this page.",
+    "description": "12-team women's intermediate adult volleyball league. Cancelled if Verona schools close or afterschool activities are cancelled.",
     "category": "sports"
    },
    {
-    "title": "Adult Volleyball: Wednesday Co-ed Intermediate",
+    "title": "Wednesday Co-ed Intermediate Volleyball",
+    "date": "2026-12-09",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Co-ed intermediate adult volleyball league. Cancelled if Verona schools close or afterschool activities are cancelled.",
+    "category": "sports"
+   },
+   {
+    "title": "Wednesday Co-ed Intermediate Volleyball",
     "date": "2026-12-16",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Wednesday co-ed intermediate league volleyball. Times are in the linked 26-27 schedule, not on this page.",
+    "description": "Co-ed intermediate adult volleyball league. Cancelled if Verona schools close or afterschool activities are cancelled.",
     "category": "sports"
    },
    {
-    "title": "Adult Volleyball: Thursday Men's Power",
+    "title": "Thursday Men's Power Volleyball",
+    "date": "2026-12-10",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Men's power adult volleyball league. Cancelled if Verona schools close or afterschool activities are cancelled.",
+    "category": "sports"
+   },
+   {
+    "title": "Thursday Men's Power Volleyball",
     "date": "2026-12-17",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Thursday men's power league volleyball. Times are in the linked 26-27 schedule, not on this page.",
+    "description": "Men's power adult volleyball league. Cancelled if Verona schools close or afterschool activities are cancelled.",
     "category": "sports"
    }
   ]
  },
  "https://www.cityofmadison.com/parks/events": {
-  "hash": "fd6b7728673ad48cef4711d71426a6a589f64c4b",
-  "asked": "2026-12-06T13:18:05-06:00",
-  "on": "2026-12-06",
+  "hash": "20f26d56f536e8597f5185e9c90bb238d21063ef",
+  "asked": "2026-12-07T18:32:22-06:00",
+  "on": "2026-12-07",
   "events": [
-   {
-    "title": "Bird & Nature Adventures | Cherokee Marsh Conservation Park",
-    "date": "2026-12-06",
-    "start": "13:30",
-    "end": "15:00",
-    "price": null,
-    "description": "Bird and nature walk meeting at the Cherokee Marsh North Unite Parking Lot, 6098 North Sherman Avenue.",
-    "category": "other"
-   },
    {
     "title": "Warner Family Fun Night",
     "date": "2026-12-11",
@@ -1474,14 +1419,14 @@
  },
  "https://www.madisonmuslims.org/events/lesson-on-delivering-the-friday-khutbah": {
   "hash": "9490797fa2fb2bb85e8d1c173402c1acdd2dbae6",
-  "asked": "2026-12-04T05:33:38-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:31:58-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "7f1ccd252f55bb8953a45c90910dc45b47ba5d0d",
-  "asked": "2026-12-05T21:57:34-06:00",
-  "on": "2026-12-05",
+  "hash": "8d04075c829bc97e5b0f860f9ed8fd0bc7ebd160",
+  "asked": "2026-12-07T18:32:09-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://ebling.library.wisc.edu/ebling-library-classes-events/": {
@@ -1519,42 +1464,24 @@
   ]
  },
  "https://www.library.wisc.edu/music/": {
-  "hash": "5f5571ba90da728def20430f5e7ef6ba86c839cb",
-  "asked": "2026-12-06T13:17:51-06:00",
-  "on": "2026-12-06",
+  "hash": "c91c08465b99814a2e04f6ee829c358318f6e506",
+  "asked": "2026-12-07T18:32:03-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "150937a390b82ca1ebc95790148f322f5b96391a",
-  "asked": "2026-12-05T21:57:31-06:00",
-  "on": "2026-12-05",
+  "hash": "b357aad55063bd5d0f708e8e6bd9a83e98117e13",
+  "asked": "2026-12-07T18:32:06-06:00",
+  "on": "2026-12-07",
   "events": [
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-07",
-    "start": "10:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
-    "category": "other"
-   },
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-07",
-    "start": "14:00",
-    "end": "16:00",
-    "price": null,
-    "description": "Winter craft workshop at Sun Prairie Public Library. Age group: family, children 0-5, children 5-8.",
-    "category": "other"
-   },
    {
     "title": "How Dungeons & Dragons Got Started: A Documentary History",
     "date": "2026-12-07",
     "start": "18:30",
     "end": "20:00",
     "price": null,
-    "description": "Documentary history program at Sun Prairie Public Library. Age group: teens, adults.",
-    "category": "film"
+    "description": "Program for teens and adults. Age group: Teens, Adults.",
+    "category": "other"
    },
    {
     "title": "Virtual Author Talk with Ana Hebra Flaster",
@@ -1562,7 +1489,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Virtual author talk at Sun Prairie Public Library. Age group: adults.",
+    "description": "Virtual author talk for adults.",
     "category": "other"
    },
    {
@@ -1571,7 +1498,25 @@
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Kinusaiga workshop at Sun Prairie Public Library. Age group: adults.",
+    "description": "Workshop for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Afternoon Book Club",
+    "date": "2026-12-09",
+    "start": "13:30",
+    "end": "14:30",
+    "price": null,
+    "description": "Book club for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Read to a Dog",
+    "date": "2026-12-09",
+    "start": "15:15",
+    "end": "16:15",
+    "price": null,
+    "description": "Reading program for children ages 5-12.",
     "category": "other"
    }
   ]
@@ -1584,8 +1529,8 @@
  },
  "https://wil-mar.org/weekly-events": {
   "hash": "e0359c79dbdba34d3edecb2c542be1f51739d413",
-  "asked": "2026-12-04T05:33:48-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:32:09-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://escmadison.com/events": {
@@ -1623,9 +1568,9 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "00f53605d78f25be739565613b0c3202930b00be",
-  "asked": "2026-12-06T22:17:37-06:00",
-  "on": "2026-12-06",
+  "hash": "af3914ffa497a02676b47fc43326ca46b48980ca",
+  "asked": "2026-12-07T18:32:22-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://artlitlab.org/calendar": {
@@ -1698,20 +1643,20 @@
  },
  "https://www.tenpinalleys.com/childrens-entertainment-oregon-wi": {
   "hash": "534d736f209fd1960e246d3cb5c42fba2eb9d990",
-  "asked": "2026-12-04T05:33:55-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:32:18-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://www.monroestreetarts.org/private-music": {
   "hash": "aa2d67560356ab03cc351d6759d57b8eafe6c6c0",
-  "asked": "2026-12-04T05:33:55-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:32:18-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://madisonorpheum.com/calendar/": {
-  "hash": "864955a8a1ae90022bc65ae9ce9390e339b4adab",
-  "asked": "2026-12-05T13:16:31-06:00",
-  "on": "2026-12-05",
+  "hash": "e641ecb7f4662d149e7f32042b9311b7677abc48",
+  "asked": "2026-12-07T18:32:20-06:00",
+  "on": "2026-12-07",
   "events": [
    {
     "title": "Sesame Street Live! Elmo's Got the Moves",
@@ -1719,7 +1664,7 @@
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents Sesame Street Live! Doors 5:00 pm.",
+    "description": "Live Sesame Street show presented by FPC Live. Doors 5:00 pm.",
     "category": "theater"
    },
    {
@@ -1728,7 +1673,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents Kip Moore with Alyssa Flaherty. Doors 7:00 pm. Listed as sold out.",
+    "description": "Concert by Kip Moore with opener Alyssa Flaherty, presented by FPC Live. Listed as sold out. Doors 7:00 pm.",
     "category": "music"
    }
   ]
@@ -1819,8 +1764,8 @@
  },
  "https://madisonyoutharts.org/upcoming-events/news/": {
   "hash": "d5f0a03c7b9473c6f2850a66cb87b3229e3f6e73",
-  "asked": "2026-12-04T05:33:56-06:00",
-  "on": "2026-12-04",
+  "asked": "2026-12-07T18:32:19-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://madisonorpheum.com/event/kip-moore/": {
@@ -1836,9 +1781,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "27e5bc2fda99042985db731a1a9a6dc3c19c4e68",
-  "asked": "2026-12-05T21:57:30-06:00",
-  "on": "2026-12-05",
+  "hash": "f31dd526abd30b63fc2ec173bafff3d6c8215e5c",
+  "asked": "2026-12-07T18:32:05-06:00",
+  "on": "2026-12-07",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -1846,7 +1791,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in with your device for help with a device or app.",
     "category": "other"
    },
    {
@@ -1855,7 +1800,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in with your device for help with a device or app.",
     "category": "other"
    }
   ]
@@ -2016,12 +1961,6 @@
    }
   ]
  },
- "https://ctmtheater.org/": {
-  "hash": "5a6015b629542259ab374349bfec835140d8a9a4",
-  "asked": "2026-11-07T10:52:09-06:00",
-  "on": "2026-11-07",
-  "events": []
- },
  "https://www.waunakeepubliclibrary.org/events/month": {
   "hash": "b81584417f260f49b8adb3038e402c4b76e00c0d",
   "asked": "2026-12-06T13:17:59-06:00",
@@ -2072,35 +2011,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "a9eee6cc1c5bcf1cd90c6389e456a69d49b8b010",
-  "asked": "2026-12-05T21:57:35-06:00",
-  "on": "2026-12-05",
+  "hash": "eebf065091a0c88fb748008822a6e58853126fe7",
+  "asked": "2026-12-07T18:32:09-06:00",
+  "on": "2026-12-07",
   "events": [
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-07",
-    "start": "10:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Winter craft workshop at the Sun Prairie Public Library. Age group: family, children ages 0-8.",
-    "category": "other"
-   },
-   {
-    "title": "Winter Craft Workshop",
-    "date": "2026-12-07",
-    "start": "14:00",
-    "end": "16:00",
-    "price": null,
-    "description": "Second session of the winter craft workshop at the Sun Prairie Public Library. Age group: family, children ages 0-8.",
-    "category": "other"
-   },
    {
     "title": "How Dungeons & Dragons Got Started: A Documentary History",
     "date": "2026-12-07",
     "start": "18:30",
     "end": "20:00",
     "price": null,
-    "description": "Documentary history program about the origins of Dungeons & Dragons. Age group: teens and adults.",
+    "description": "Library program for teens and adults on the history of Dungeons & Dragons.",
     "category": "other"
    },
    {
@@ -2109,7 +2030,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Virtual author talk with Ana Hebra Flaster. Age group: adults.",
+    "description": "Virtual author talk for adults.",
     "category": "other"
    },
    {
@@ -2118,7 +2039,25 @@
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Kinusaiga workshop led by Alexis Johnson. Age group: adults.",
+    "description": "Kinusaiga workshop for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Afternoon Book Club",
+    "date": "2026-12-09",
+    "start": "13:30",
+    "end": "14:30",
+    "price": null,
+    "description": "Library book club for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Read to a Dog",
+    "date": "2026-12-09",
+    "start": "15:15",
+    "end": "16:15",
+    "price": null,
+    "description": "Reading program for children ages 5 to 12 with a dog.",
     "category": "other"
    }
   ]
@@ -2531,35 +2470,15 @@
  },
  "https://motherfools.com/event/20261204/mad-city-story-slam-surprise": {
   "hash": "e33eb9adb1bcec571cee214ea2346af0e828e332",
-  "asked": "2026-12-04T05:33:13-06:00",
-  "on": "2026-12-04",
-  "events": [
-   {
-    "title": "Mad City Story Slam: Surprise",
-    "date": "2026-12-04",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Share a 5-minute true, personal story at the mic, or just listen. Theme: surprises and twists. Sign-up starts at 6:30.",
-    "category": "open_mic"
-   }
-  ]
+  "asked": "2026-12-07T18:31:34-06:00",
+  "on": "2026-12-07",
+  "events": []
  },
  "https://www.motherfools.com/event/20261204/mad-city-story-slam-surprise": {
   "hash": "e33eb9adb1bcec571cee214ea2346af0e828e332",
-  "asked": "2026-12-04T05:33:14-06:00",
-  "on": "2026-12-04",
-  "events": [
-   {
-    "title": "Mad City Story Slam: Surprise",
-    "date": "2026-12-04",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Share a 5-minute true, personal story at the mic, or come to listen. Theme: surprises and twists. Sign-up at 6:30pm.",
-    "category": "open_mic"
-   }
-  ]
+  "asked": "2026-12-07T18:31:35-06:00",
+  "on": "2026-12-07",
+  "events": []
  },
  "https://www.fitchburgwi.gov/m/calendar?cat=25,42,26,43,27": {
   "hash": "b86fefae3d93a4947d427d6c6a16375ac978a6f2",
@@ -2687,9 +2606,9 @@
   ]
  },
  "https://madisonorpheum.com/event/kenny-g/": {
-  "hash": "7022c76a987c64fec6ece17ce6b91e63f6f5b664",
-  "asked": "2026-12-05T13:16:32-06:00",
-  "on": "2026-12-05",
+  "hash": "3a9c29fe7ff3505dbce0a6d6f43e6e38dcc8b014",
+  "asked": "2026-12-07T18:32:22-06:00",
+  "on": "2026-12-07",
   "events": []
  },
  "https://indiecoffee.net/index.html": {
@@ -2705,17 +2624,26 @@
   "events": []
  },
  "https://high-noon.com/event/temples/": {
-  "hash": "cd95f6302b63e824a1a6741b94d76ef90b72eebd",
-  "asked": "2026-12-06T22:16:34-06:00",
-  "on": "2026-12-06",
+  "hash": "438ee4851d1ff863f005b5344e5dc45e050b3ecf",
+  "asked": "2026-12-07T18:31:18-06:00",
+  "on": "2026-12-07",
   "events": [
+   {
+    "title": "Temples [POSTPONED] with GIFT (The BLISS Tour)",
+    "date": "2026-12-10",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "Postponed. Doors 7:00 pm, show 8:00 pm, ages 18+. The band says the US dates will be rescheduled; previously purchased tickets will be honored.",
+    "category": "music"
+   },
    {
     "title": "A Very Merry Porch / Beer Vol. 2",
     "date": "2026-12-18",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Listed as Just Announced on the High Noon Saloon site. No time given on the page.",
+    "description": "Listed in the Just Announced section at High Noon Saloon. No time or details given on the page.",
     "category": "other"
    }
   ]

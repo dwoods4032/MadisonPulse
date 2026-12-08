@@ -2572,7 +2572,7 @@
  "https://doundrinsdistilling.com/": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-30T18:06:57.092166-06:00"
+  "checked": "2026-12-07T18:32:42.112196-06:00"
  },
  "https://gammaray.bar": {
   "ok": true,
@@ -2648,11 +2648,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-05T13:17:40.805006-06:00"
- },
- "https://www.ticketmaster.com/anthony-gomes-madison-wisconsin-12-06-2026/event/070064E6D77D338E": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-06T22:17:44.272626-06:00"
  },
  "https://www.sunprairiepubliclibrary.org/": {
   "ok": true,
@@ -2829,21 +2824,6 @@
   "why": "",
   "checked": "2026-12-06T22:17:50.461457-06:00"
  },
- "https://thelonegirl.com/event/no-bingo/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-06T22:17:42.730569-06:00"
- },
- "https://thelonegirl.com/event/meat-raffle-126/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-06T22:17:44.272585-06:00"
- },
- "https://www.fullmilebeercompany.com/events/2026/12/06-karaoke": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-06T22:17:44.272619-06:00"
- },
  "https://onesocialmadison.com/event/board-game-night-with-game-gather/": {
   "ok": true,
   "why": "",
@@ -2882,22 +2862,22 @@
  "https://www.capital-brewery.com/": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-30T18:06:57.092184-06:00"
+  "checked": "2026-12-07T18:32:43.017979-06:00"
  },
  "https://oldsugardistillery.com/": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-30T18:07:00.584014-06:00"
+  "checked": "2026-12-07T18:32:43.277924-06:00"
  },
  "https://www.blwcenter.org/events/community-night-x-capitals-hockey": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-30T18:07:00.584020-06:00"
+  "checked": "2026-12-07T18:32:45.934752-06:00"
  },
  "https://onesocialmadison.com/event/euchre-social-a-euchre-competition/": {
   "ok": true,
   "why": "",
-  "checked": "2026-11-30T18:07:00.584025-06:00"
+  "checked": "2026-12-07T18:32:51.485880-06:00"
  },
  "https://www.workingdraftbeer.com/events/2026/12/12/walking-in-a-willy-wonderland": {
   "ok": true,
@@ -3214,11 +3194,6 @@
   "why": "",
   "checked": "2026-12-04T05:34:24.177712-06:00"
  },
- "https://www.madisongreymarket.com": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-04T05:34:24.177718-06:00"
- },
  "https://www.ticketmaster.com/event/Z7r9jZ1AA7eog": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
@@ -3389,25 +3364,10 @@
   "why": "",
   "checked": "2026-12-05T21:58:28.213160-06:00"
  },
- "https://www.northstreetcabaret.com/": {
-  "ok": null,
-  "why": "robots.txt asks bots not to visit",
-  "checked": "2026-12-05T21:58:28.213175-06:00"
- },
  "https://www.mickeysmadison.com/": {
   "ok": true,
   "why": "",
   "checked": "2026-12-05T21:58:28.213179-06:00"
- },
- "https://www.fivenightclubmadison.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-05T21:58:28.213183-06:00"
- },
- "https://neighborhoodhousemadison.org": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-05T21:58:28.213191-06:00"
  },
  "https://www.theatwoodmusichall.com/shows/2026-12-19": {
   "ok": true,
@@ -3488,5 +3448,130 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-06T22:17:50.543762-06:00"
+ },
+ "https://bayviewfoundation.org/event/zumba/2026-12-08/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:42.212774-06:00"
+ },
+ "https://madisonlocalmotive.com": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:42.212798-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/central": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:42.212803-06:00"
+ },
+ "https://javacatmadison.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:42.212808-06:00"
+ },
+ "https://www.settledownmadison.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:42.212813-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/about/ashman.html": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:43.277894-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-8/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:43.277919-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:44.585125-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/monroe-street": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:44.585151-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/sequoya": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:45.934718-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-16-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:45.934746-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026-8/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:47.512161-06:00"
+ },
+ "https://www.workingdraftbeer.com/events/2026/12/12/cuban-salsa-social": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:47.512192-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-11/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:49.309396-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:50.396955-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-11-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:51.485854-06:00"
+ },
+ "https://bayviewfoundation.org/event/zumba/2026-12-15/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:51.485886-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026-3/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:52.573055-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-12/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:53.660927-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026-4/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:55.482579-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-13/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:57.297270-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026-5/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:58.384696-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-14/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:32:59.472440-06:00"
+ },
+ "https://ctmtheater.org/event/a-christmas-carol-2026-6/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:33:00.559744-06:00"
+ },
+ "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-15/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-07T18:33:01.647668-06:00"
  }
 }
