@@ -2824,11 +2824,6 @@
   "why": "",
   "checked": "2026-12-06T22:17:50.461457-06:00"
  },
- "https://onesocialmadison.com/event/board-game-night-with-game-gather/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-06T22:17:46.598787-06:00"
- },
  "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2/": {
   "ok": true,
   "why": "",
@@ -3414,11 +3409,6 @@
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
   "checked": "2026-12-06T13:18:22.833659-06:00"
  },
- "https://www.madisonpubliclibrary.org/locations/pinney-library": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-06T22:17:46.598815-06:00"
- },
  "https://statestreetbrats.com/event/purdue-wisconsin-20261208/": {
   "ok": true,
   "why": "",
@@ -3473,11 +3463,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-07T18:32:42.212813-06:00"
- },
- "https://www.madisonpubliclibrary.org/about/ashman.html": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-07T18:32:43.277894-06:00"
  },
  "https://ctmtheater.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza-8/": {
   "ok": true,
@@ -3573,5 +3558,25 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-07T18:33:01.647668-06:00"
+ },
+ "https://www.youngbloodbeerco.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-08T16:25:28.314126-06:00"
+ },
+ "https://thebrassringmadison.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-08T16:25:29.431303-06:00"
+ },
+ "https://www.madisonyoutharts.org/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-08T16:25:29.622146-06:00"
+ },
+ "https://www.ticketmaster.com/lovb-madison-v-lovb-nebraska-madison-wisconsin-12-21-2026/event/07006557C1187F80": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-08T16:25:29.622170-06:00"
  }
 }
