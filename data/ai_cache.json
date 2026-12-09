@@ -1077,26 +1077,17 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "a58f4f4018cb5e69a066d4a554147def9d1ba62e",
-  "asked": "2026-12-06T22:16:41-06:00",
-  "on": "2026-12-06",
+  "hash": "4ebfc9700b397cdcdcabc0e7c2d1e491e1784de7",
+  "asked": "2026-12-09T01:41:29-06:00",
+  "on": "2026-12-09",
   "events": [
-   {
-    "title": "Premier Trivia Tuesday!",
-    "date": "2026-12-08",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Premier Trivia Tuesday at The Kickback",
-    "category": "trivia"
-   },
    {
     "title": "Belles & Chimes: Ladies' Pinball Night!",
     "date": "2026-12-09",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Ladies' pinball night with Belles & Chimes",
+    "description": "Ladies' pinball night with craft beer and league play at The Kickback.",
     "category": "other"
    },
    {
@@ -1105,16 +1096,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday Night Strikes with craft beer and pinball",
-    "category": "other"
-   },
-   {
-    "title": "Youth Pinball Free-Play & Tourney!",
-    "date": "2026-12-12",
-    "start": "11:00",
-    "end": null,
-    "price": null,
-    "description": "Youth pinball free-play and tournament",
+    "description": "Friday night pinball and craft beer event.",
     "category": "other"
    },
    {
@@ -1123,7 +1105,16 @@
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "Strikes for State event",
+    "description": "Pinball event at The Kickback.",
+    "category": "other"
+   },
+   {
+    "title": "Youth Pinball Free-Play & Tourney",
+    "date": "2026-12-12",
+    "start": "11:00",
+    "end": null,
+    "price": null,
+    "description": "Youth pinball free-play and tournament.",
     "category": "other"
    },
    {
@@ -1132,8 +1123,8 @@
     "start": "12:00",
     "end": null,
     "price": null,
-    "description": "Kickback9 Pin-Golf Tour, Session 3, presented by Yuengling",
-    "category": "other"
+    "description": "Session 3 of the Kickback9 Pin-Golf Tour, presented by Yuengling.",
+    "category": "sports"
    },
    {
     "title": "Premier Trivia Tuesday!",
@@ -1141,7 +1132,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Premier Trivia Tuesday at The Kickback",
+    "description": "Premier trivia night at The Kickback.",
     "category": "trivia"
    },
    {
@@ -1150,7 +1141,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Bell's Xmas special craft beer pinball league night",
+    "description": "Holiday craft beer pinball league night featuring Bell's Brewery.",
     "category": "other"
    },
    {
@@ -1159,16 +1150,16 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday Night Strikes with craft beer and pinball",
+    "description": "Friday night pinball and craft beer event.",
     "category": "other"
    },
    {
-    "title": "Meat Raffle at The Kickback with SANTA!!",
+    "title": "Meat Raffle with SANTA!!",
     "date": "2026-12-20",
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Meat raffle with Santa, with prizes from Jenny St Market and New Belgium Brewing",
+    "description": "Meat raffle with Santa at The Kickback, with prizes from Jenny St Market and New Belgium Brewing.",
     "category": "other"
    }
   ]
@@ -1463,9 +1454,9 @@
   ]
  },
  "https://www.cityofmadison.com/parks/events": {
-  "hash": "182ac27824b29326207d4b156da1d563290fad26",
-  "asked": "2026-12-08T16:25:11-06:00",
-  "on": "2026-12-08",
+  "hash": "562db821bf5cf9144a191d419ef248248bce91a2",
+  "asked": "2026-12-09T01:42:24-06:00",
+  "on": "2026-12-09",
   "events": [
    {
     "title": "Warner Family Fun Night",
@@ -1482,7 +1473,7 @@
     "start": "13:30",
     "end": "15:00",
     "price": null,
-    "description": "Guided bird and nature walk at Owen Conservation Park, 6021 Old Sauk Road.",
+    "description": "Bird and nature walk at Owen Conservation Park, 6021 Old Sauk Road.",
     "category": "other"
    },
    {
@@ -1491,7 +1482,7 @@
     "start": "13:30",
     "end": "14:30",
     "price": null,
-    "description": "Guided bird and nature walk at Turville Point Conservation Park, 1202 Olin Turville Court.",
+    "description": "Bird and nature walk at Turville Point Conservation Park, 1202 Olin Turville Court.",
     "category": "other"
    },
    {
@@ -1509,7 +1500,7 @@
     "start": "10:00",
     "end": "11:30",
     "price": null,
-    "description": "Guided bird and nature walk meeting outside Goodman Community Center by the bike path, 214 Waubesa St.",
+    "description": "Bird and nature walk meeting outside Goodman Community Center by the bike path, 214 Waubesa St.",
     "category": "other"
    },
    {
@@ -1518,7 +1509,7 @@
     "start": "13:30",
     "end": "15:00",
     "price": null,
-    "description": "Guided bird and nature walk at Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
+    "description": "Bird and nature walk at Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
     "category": "other"
    }
   ]
@@ -1530,9 +1521,9 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "f61b255805345a658c0551e93e7ba3ce98a16874",
-  "asked": "2026-12-08T16:24:59-06:00",
-  "on": "2026-12-08",
+  "hash": "71e1adeca579a8a69fe15c298df85eed8b943526",
+  "asked": "2026-12-09T01:42:13-06:00",
+  "on": "2026-12-09",
   "events": []
  },
  "https://ebling.library.wisc.edu/ebling-library-classes-events/": {
@@ -1576,26 +1567,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "5a28b4c698d0126dbb422a42ec0aa2da0a6ae71d",
-  "asked": "2026-12-08T16:24:54-06:00",
-  "on": "2026-12-08",
+  "hash": "b4c5d9a50ff886a592753ad729914b405383fd6e",
+  "asked": "2026-12-09T01:42:09-06:00",
+  "on": "2026-12-09",
   "events": [
-   {
-    "title": "Kinusaiga Workshop with Alexis Johnson",
-    "date": "2026-12-08",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Kinusaiga workshop with Alexis Johnson, for adults.",
-    "category": "other"
-   },
    {
     "title": "Afternoon Book Club",
     "date": "2026-12-09",
     "start": "13:30",
     "end": "14:30",
     "price": null,
-    "description": "Library book club for adults.",
+    "description": "Book club for adults at Sun Prairie Public Library.",
     "category": "other"
    },
    {
@@ -1604,7 +1586,7 @@
     "start": "15:15",
     "end": "16:15",
     "price": null,
-    "description": "Children read to a dog at the library, for ages 5 to 12.",
+    "description": "Children ages 5-12 read to a dog at the library.",
     "category": "other"
    },
    {
@@ -1613,7 +1595,7 @@
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Author event with Mercury Stardust, for adults.",
+    "description": "Author event for adults at Sun Prairie Public Library.",
     "category": "other"
    },
    {
@@ -1622,7 +1604,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Virtual author talk with Robin Ha, for adults.",
+    "description": "Virtual author talk for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
+    "date": "2026-12-10",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Mobile library visit at Creekside and Westside Elementary for families, children, teens and adults.",
     "category": "other"
    }
   ]
@@ -1674,32 +1665,23 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "26ddf3737ead58184cbacf17ebd39ee1884ceca2",
-  "asked": "2026-12-08T16:25:12-06:00",
-  "on": "2026-12-08",
+  "hash": "21a7bc0a31fd3af5f8c445492785a0850ba4b1c4",
+  "asked": "2026-12-09T01:42:24-06:00",
+  "on": "2026-12-09",
   "events": []
  },
  "https://artlitlab.org/calendar": {
-  "hash": "04120ef3a79c70dca5169adb67645a31d4d8ea24",
-  "asked": "2026-12-06T22:17:24-06:00",
-  "on": "2026-12-06",
+  "hash": "8b03f2f94e7fe25ff34c3c0c0068949516a3c97f",
+  "asked": "2026-12-09T01:42:13-06:00",
+  "on": "2026-12-09",
   "events": [
-   {
-    "title": "Falconbridge Players: Conscience",
-    "date": "2026-12-08",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Performance by Falconbridge Players.",
-    "category": "theater"
-   },
    {
     "title": "Auricle Presents The Counterculture Collective",
     "date": "2026-12-10",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Auricle New Music Series presentation featuring The Counterculture Collective.",
+    "description": "Auricle New Music Series presentation by The Counterculture Collective.",
     "category": "music"
    },
    {
@@ -1708,7 +1690,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Book launch with authors Lewis Koch and Jill Sterrett.",
+    "description": "Book launch afternoon with authors Lewis Koch and Jill Sterrett.",
     "category": "other"
    },
    {
@@ -1726,7 +1708,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Open gallery night and art market featuring emerging collectors.",
+    "description": "Open gallery night and art market for emerging collectors.",
     "category": "other"
    }
   ]
@@ -1905,9 +1887,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "04d55b3d7e6225c6b963c0bb9661d423e36037ea",
-  "asked": "2026-12-08T16:24:54-06:00",
-  "on": "2026-12-08",
+  "hash": "fd25b922fb98d2087a1ca7c788d395fe15a193fd",
+  "asked": "2026-12-09T01:42:08-06:00",
+  "on": "2026-12-09",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -1915,7 +1897,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in with your device on Tuesdays for help with a device or app.",
     "category": "other"
    },
    {
@@ -1924,7 +1906,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in with your device on Tuesdays for help with a device or app.",
     "category": "other"
    },
    {
@@ -1933,7 +1915,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in with your device on Tuesdays for help with a device or app.",
     "category": "other"
    }
   ]
@@ -1955,22 +1937,6 @@
   "asked": "2026-11-30T18:05:26-06:00",
   "on": "2026-11-30",
   "events": []
- },
- "https://madisonorpheum.com/event/eric-andre/": {
-  "hash": "ed00ac3847472b469ecae8e20b32fdc78e3f9261",
-  "asked": "2026-11-08T20:41:30-06:00",
-  "on": "2026-11-08",
-  "events": [
-   {
-    "title": "Nurse John – 2 Shows!",
-    "date": "2026-11-21",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "FPC Live Presents Nurse John, listed as a related event at the Orpheum Theatre; page says 2 shows.",
-    "category": "music"
-   }
-  ]
  },
  "https://www.cruciblemadison.com/calendar": {
   "hash": "60820e9f154d92a7dc3dc12bd442c34379aa69fb",
@@ -2144,26 +2110,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "cf80d3eb6af784cc4b72580f9fe010765b1a55f0",
-  "asked": "2026-12-08T16:24:57-06:00",
-  "on": "2026-12-08",
+  "hash": "e35866bd3e3fbf18a08dd977fd39158ac0931719",
+  "asked": "2026-12-09T01:42:12-06:00",
+  "on": "2026-12-09",
   "events": [
-   {
-    "title": "Kinusaiga Workshop with Alexis Johnson",
-    "date": "2026-12-08",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Kinusaiga workshop with Alexis Johnson. Age group: adults.",
-    "category": "other"
-   },
    {
     "title": "Afternoon Book Club",
     "date": "2026-12-09",
     "start": "13:30",
     "end": "14:30",
     "price": null,
-    "description": "Library book club. Age group: adults.",
+    "description": "Library book club for adults.",
     "category": "other"
    },
    {
@@ -2172,7 +2129,7 @@
     "start": "15:15",
     "end": "16:15",
     "price": null,
-    "description": "Children read to a dog. Age group: children ages 5-12.",
+    "description": "Children ages 5-12 read to a dog. Age group listed as Children (5 - 8) and (8-12).",
     "category": "other"
    },
    {
@@ -2181,7 +2138,7 @@
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Author event with Mercury Stardust. Age group: adults.",
+    "description": "Author event for adults.",
     "category": "other"
    },
    {
@@ -2190,7 +2147,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Virtual author talk with Robin Ha. Age group: adults.",
+    "description": "Virtual author talk for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
+    "date": "2026-12-10",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Mobile library visit at Creekside and Westside Elementary for families, children, teens and adults.",
     "category": "other"
    }
   ]
@@ -2277,9 +2243,118 @@
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
   "hash": "b1b3b6035af2423890f081d4a8da64d2b25ab7cf",
-  "asked": "2026-12-03T07:25:54-06:00",
-  "on": "2026-12-03",
-  "events": []
+  "asked": "2026-12-09T01:42:13-06:00",
+  "on": "2026-12-09",
+  "events": [
+   {
+    "title": "Breakfast with Vivre le Reve",
+    "date": "2026-12-14",
+    "start": "07:00",
+    "end": "12:00",
+    "price": null,
+    "description": "Vivre le Rêve food truck at the library for coffee, crepes and croissants.",
+    "category": "food"
+   },
+   {
+    "title": "Breakfast with Vivre le Reve",
+    "date": "2026-12-21",
+    "start": "07:00",
+    "end": "12:00",
+    "price": null,
+    "description": "Vivre le Rêve food truck at the library for coffee, crepes and croissants.",
+    "category": "food"
+   },
+   {
+    "title": "Virtual Author Visit: Ana Hebra Flaster",
+    "date": "2026-12-08",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Online conversation with author Ana Hebra Flaster about her memoir Property of the Revolution.",
+    "category": "other"
+   },
+   {
+    "title": "Afternoon Book Club",
+    "date": "2026-12-09",
+    "start": "14:00",
+    "end": null,
+    "price": null,
+    "description": "Monthly book club in the Library Community Room. December book: The Bean Trees by Barbara Kingsolver.",
+    "category": "other"
+   },
+   {
+    "title": "Virtual Author Visit: Robin Ha",
+    "date": "2026-12-10",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Virtual conversation with Robin Ha about Cook Korean!: A Comic Book Cookbook.",
+    "category": "other"
+   },
+   {
+    "title": "Bridge Club",
+    "date": "2026-12-10",
+    "start": "12:30",
+    "end": "14:30",
+    "price": null,
+    "description": "Weekly bridge club. Everyone welcome, no registration required.",
+    "category": "other"
+   },
+   {
+    "title": "Adult Writer's Group",
+    "date": "2026-12-11",
+    "start": "09:30",
+    "end": null,
+    "price": null,
+    "description": "Adult writer's group in the Library Community Room, 2nd and 4th Fridays of the month unless otherwise noted.",
+    "category": "other"
+   },
+   {
+    "title": "Bridge Club",
+    "date": "2026-12-17",
+    "start": "12:30",
+    "end": "14:30",
+    "price": null,
+    "description": "Weekly bridge club. Everyone welcome, no registration required.",
+    "category": "other"
+   },
+   {
+    "title": "Craft Club",
+    "date": "2026-12-16",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Monthly craft club in the Library Community Room.",
+    "category": "other"
+   },
+   {
+    "title": "Legends & Lore of Winter",
+    "date": "2026-12-15",
+    "start": "18:00",
+    "end": "19:00",
+    "price": null,
+    "description": "Chad Lewis shares winter legends, lore and superstitions. Registration required.",
+    "category": "other"
+   },
+   {
+    "title": "Conversaciones en Español",
+    "date": "2026-12-19",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Informal one-hour conversation in Spanish for those with basic Spanish skills. Not a teaching class.",
+    "category": "other"
+   },
+   {
+    "title": "D&D for Adults",
+    "date": "2026-12-21",
+    "start": "17:30",
+    "end": "19:30",
+    "price": null,
+    "description": "Monthly Dungeons & Dragons group for adults in the Library Community Room. Registration is full.",
+    "category": "other"
+   }
+  ]
  },
  "https://www.waunakeepubliclibrary.org/": {
   "hash": "77b21c2f30dd4dfe0c12e9cb1ef9e237f5db1173",
@@ -2739,9 +2814,9 @@
   ]
  },
  "https://madisonorpheum.com/event/kenny-g/": {
-  "hash": "456940e91b059f7da21fa9ff1c7a03cb24021770",
-  "asked": "2026-12-08T16:25:10-06:00",
-  "on": "2026-12-08",
+  "hash": "61a60c0dda154264929debfe3cbadae08c692bce",
+  "asked": "2026-12-09T01:42:23-06:00",
+  "on": "2026-12-09",
   "events": []
  },
  "https://indiecoffee.net/index.html": {
@@ -2757,10 +2832,20 @@
   "events": []
  },
  "https://high-noon.com/event/temples/": {
-  "hash": "981e033d94a6b715deb4cd561c4b7ef613084d1f",
-  "asked": "2026-12-08T16:24:09-06:00",
-  "on": "2026-12-08",
-  "events": []
+  "hash": "6582c005bd66c87e5b2b1f357f08fbae987851f9",
+  "asked": "2026-12-09T01:41:22-06:00",
+  "on": "2026-12-09",
+  "events": [
+   {
+    "title": "Social Cig & Paperback with James Norcross",
+    "date": "2026-12-17",
+    "start": "20:00",
+    "end": null,
+    "price": null,
+    "description": "FPC Live presents Social Cig & Paperback with James Norcross at High Noon Saloon. Doors 7:00 pm, show 8:00 pm.",
+    "category": "music"
+   }
+  ]
  },
  "https://rootedwi.org/events-calendar/": {
   "hash": "d330f6fd9e0d041d1f695aa9db2bef93140d170a",
