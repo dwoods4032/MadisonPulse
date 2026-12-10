@@ -1,250 +1,11 @@
 {
- "generated_at": "2026-12-09T01:42:49-06:00",
+ "generated_at": "2026-12-09T19:33:58-06:00",
  "window": {
-  "from": "2026-12-08T19:41-06:00",
-  "to": "2026-12-23T01:41-06:00"
+  "from": "2026-12-09T13:30-06:00",
+  "to": "2026-12-23T19:30-06:00"
  },
- "count": 335,
+ "count": 324,
  "events": [
-  {
-   "id": "079c1490a7d7",
-   "title": "Rotary Lights",
-   "start": "2026-12-08T17:00-06:00",
-   "end": "2026-12-08T21:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Village Park",
-   "venue_id": "cal:village-park",
-   "venue_kind": "venue",
-   "address": "400",
-   "lat": 43.189401,
-   "lon": -89.448877,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Waunakee",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "47d67509ac88",
-   "title": "Drag Bingo with Bianca Lynn Breeze & Loretta Love Lee",
-   "start": "2026-12-08T18:30-06:00",
-   "end": "2026-12-08T20:30-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": 15.0,
-   "description": "Join us for a night of lighthearted fun for drag bingo hosted by the talented Bianca Lynn Breeze & Loretta Love Lee! Pre-sale tickets available online only are $15 (which […] \\n",
-   "url": "https://www.madisoncomedy.com/event/dragbingodec26/",
-   "image": "https://www.madisoncomedy.com/wp-content/uploads/DRAG-BINGO-DEC26-1-2-2.png",
-   "venue": "Comedy Club on State",
-   "venue_id": "osm:node/5661434234",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "641531e68867",
-   "title": "Lou Shields",
-   "start": "2026-12-08T18:30-06:00",
-   "end": "2026-12-08T20:30-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "Solo American roots and Golden Age blues performance on vintage guitars, with stories shared with the audience.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "420676fc1e85",
-   "title": "Jim Ripp",
-   "start": "2026-12-08T20:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Ivory Room",
-   "venue_id": "cal:ivory-room",
-   "venue_kind": "venue",
-   "address": "116 West Mifflin Street",
-   "lat": 43.074402,
-   "lon": -89.387146,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "463c67dde519",
-   "title": "Wednesday Co-ed Intermediate Volleyball",
-   "start": "2026-12-09T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "sports",
-   "price": null,
-   "description": "Co-ed intermediate adult volleyball league. Cancelled if Verona schools close or afterschool activities are cancelled.",
-   "url": "https://www.veronawi.gov/941/Community-Center",
-   "image": "",
-   "venue": "Verona Community Center",
-   "venue_id": "osm:way/675800916",
-   "venue_kind": "community",
-   "address": "130 North Franklin Street",
-   "lat": 42.9935325,
-   "lon": -89.5330812,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "d130edc31a05",
-   "title": "Holiday Market",
-   "start": "2026-12-09T09:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "River Arts on Water",
-   "venue_id": "cal:river-arts-on-water",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "43b3f703a6f3",
-   "title": "Expressions Toastmasters Club",
-   "start": "2026-12-09T11:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "City Center West",
-   "venue_id": "cal:city-center-west",
-   "venue_kind": "venue",
-   "address": "7211,7213 West Greenfield Avenue",
-   "lat": 43.016492,
-   "lon": -88.002886,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "West Allis",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "2a2cf8bd6689",
-   "title": "Meditation",
-   "start": "2026-12-09T12:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 5.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Kadampa Meditation Center Madison",
-   "venue_id": "cal:kadampa-meditation-center-madison",
-   "venue_kind": "venue",
-   "address": "Beld Street",
-   "lat": 43.046981,
-   "lon": -89.393448,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "9a4ab3870906",
-   "title": "CANCELED: Can the Service Sector Lead Structural Transformation in Africa? Evidence from Côte d’Ivoire",
-   "start": "2026-12-09T12:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "UW Ingraham Hall",
-   "venue_id": "cal:uw-ingraham-hall",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "85598557d71a",
-   "title": "Capitol Walkers",
-   "start": "2026-12-09T12:15-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Capitol Theater",
-   "venue_id": "osm:node/5017012836",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0742723,
-   "lon": -89.3886214,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
   {
    "id": "991723aef2f4",
    "title": "Bluegrass Jam",
@@ -269,30 +30,6 @@
     "Isthmus"
    ],
    "link_ok": true
-  },
-  {
-   "id": "9e2e55d97579",
-   "title": "Memory Cafe",
-   "start": "2026-12-09T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Jewish Social Services",
-   "venue_id": "cal:jewish-social-services",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
   },
   {
    "id": "8d4e47b9b998",
@@ -497,7 +234,7 @@
    "all_day": false,
    "category": "food",
    "price": null,
-   "description": "Welcoming happy hour open to LGBTQIA+ community members, friends and allies.",
+   "description": "Open to LGBTQIA+ community members, friends and allies. Come as you are.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -740,7 +477,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Author event for adults at Sun Prairie Public Library.",
+   "description": "Author event for adults.",
    "url": "https://www.sunprairiepubliclibrary.org/",
    "image": "",
    "venue": "Sun Prairie Public Library",
@@ -749,6 +486,29 @@
    "address": "1350 Linnerud Drive",
    "lat": 43.1757782,
    "lon": -89.2353415,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "6792b300b71c",
+   "title": "Dean Robbins discusses Wisconsin Idols: 100 Heroes Who Changed the State, the World, and Me",
+   "start": "2026-12-09T18:00-06:00",
+   "end": "2026-12-09T19:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Author talk at Rosemary Garfoot Public Library in Cross Plains celebrating Wisconsin icons.",
+   "url": "https://www.wisconsinhistory.org",
+   "image": "",
+   "venue": "Wisconsin Historical Society",
+   "venue_id": "osm:way/37804099",
+   "venue_kind": "library",
+   "address": "816 State Street",
+   "lat": 43.0754043,
+   "lon": -89.4000767,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -862,7 +622,7 @@
    "all_day": false,
    "category": "bingo",
    "price": null,
-   "description": "Weekly music bingo night.",
+   "description": "Weekly music bingo starting at 6:30PM.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -900,29 +660,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "ea82c0530a4c",
-   "title": "Trivia Nights • Every Wednesday at The Lone Girl with King Trivia",
-   "start": "2026-12-09T18:30-06:00",
-   "end": "2026-12-09T20:30-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "PUB TRIVIA with King Trivia every Wednesday night at LG-Waunakee at 6:30PM! Free to Play! Grab your crew. Let the bragging rights begin. Drink Up. Dig In. Have Fun. Repeat weekly. Through the end of December, join the Lone Girl Trivia Challenge for even more chances to win cool prizes!",
-   "url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2026/04/Lone-Girl-Social-Square.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "e9b355740787",
@@ -969,29 +706,6 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "214da7cb615a",
-   "title": "Belles & Chimes: Ladies' Pinball Night!",
-   "start": "2026-12-09T18:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Ladies' pinball night with craft beer and league play at The Kickback.",
-   "url": "https://thekickback.bar/",
-   "image": "",
-   "venue": "The Kickback",
-   "venue_id": "osm:node/12292190391",
-   "venue_kind": "bar",
-   "address": "7622 Lisa Lane",
-   "lat": 43.1092621,
-   "lon": -89.5123266,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -1125,7 +839,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Live hosted trivia with teams of all sizes; prizes are Delta Beer Lab gift certificates. Come early to sign up your team.",
+   "description": "Live hosted trivia with musical hints and media clips. Teams of all sizes welcome; come early to sign up. Hosted by Premier Trivia.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -1208,8 +922,7 @@
    "source": "extra",
    "via": "Isthmus",
    "sources": [
-    "Isthmus",
-    "AI page reading"
+    "Isthmus"
    ],
    "link_ok": true
   },
@@ -1341,7 +1054,7 @@
    "end": null,
    "all_day": false,
    "category": "theater",
-   "price": 5.0,
+   "price": 10.0,
    "description": "",
    "url": "",
    "image": "",
@@ -2248,6 +1961,29 @@
    "link_ok": null
   },
   {
+   "id": "6145eafe4a99",
+   "title": "Stitching in Sun Prairie",
+   "start": "2026-12-10T18:00-06:00",
+   "end": "2026-12-10T20:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Stitching group for teens and adults.",
+   "url": "https://www.sunprairiepubliclibrary.org/",
+   "image": "",
+   "venue": "Sun Prairie Public Library",
+   "venue_id": "osm:way/600866560",
+   "venue_kind": "library",
+   "address": "1350 Linnerud Drive",
+   "lat": 43.1757782,
+   "lon": -89.2353415,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "ef59078a1ce2",
    "title": "Archery Practice",
    "start": "2026-12-10T18:00-06:00",
@@ -2340,8 +2076,7 @@
    "via": "Isthmus",
    "city": "Madison",
    "sources": [
-    "Isthmus",
-    "AI page reading"
+    "Isthmus"
    ],
    "link_ok": true
   },
@@ -2684,7 +2419,7 @@
    "all_day": false,
    "category": "karaoke",
    "price": null,
-   "description": "Sing your heart out or dress up for a lively themed celebration.",
+   "description": "Thursday karaoke with occasional themed celebrations; dress up optional.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -2793,29 +2528,6 @@
    "link_ok": null
   },
   {
-   "id": "c572d91dfabe",
-   "title": "Friday Fish Fry",
-   "start": "2026-12-11T11:00-06:00",
-   "end": "2026-12-11T22:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "price": null,
-   "description": "Friday fish fry special.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "b1dd6b4a3188",
    "title": "Doug White Quartet",
    "start": "2026-12-11T17:00-06:00",
@@ -2917,7 +2629,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Family fun night at Warner Park Community Recreation Center, 1625 Northport Drive.",
+   "description": "Warner Park Community Recreation Center, 1625 Northport Drive",
    "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "image": "",
    "venue": "Veterans Memorial Park",
@@ -2929,6 +2641,29 @@
    "source": "ai",
    "sources": [
     "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "d9fd3e2065f8",
+   "title": "The Cardinal Summer",
+   "start": "2026-12-11T18:00-06:00",
+   "end": "2026-12-11T22:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 20.0,
+   "description": "Doors 7PM Show 8pm $17ADV / $20 DOS",
+   "url": "https://www.theatwoodmusichall.com/shows/2026-12-11",
+   "image": "https://images.squarespace-cdn.com/content/v1/62cacf3906240b03a9e7209f/1788455577883-AATW9B4Y43ANFF6469AT/Website+Event+Press+Photo+1200+x+600.png",
+   "venue": "Atwood Music Hall",
+   "venue_id": "osm:way/440518288",
+   "venue_kind": "venue",
+   "address": "1925 Winnebago Street",
+   "lat": 43.0909399,
+   "lon": -89.3556544,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -2952,29 +2687,6 @@
    "source": "ai",
    "sources": [
     "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "e8f965947143",
-   "title": "Magic Rob EVERY Friday – tableside magic and family FUN!",
-   "start": "2026-12-11T18:00-06:00",
-   "end": "2026-12-11T20:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "price": 0.0,
-   "description": "Madison’s Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he’ll magically appear… be ready! Enjoy all-day Fish Fry Every Friday!",
-   "url": "https://thelonegirl.com/event/magic-rob-every-friday-tableside-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2023/08/Magic-Rob-Inside.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
    ],
    "link_ok": true
   },
@@ -3009,7 +2721,7 @@
    "all_day": false,
    "category": "theater",
    "price": null,
-   "description": "FPC Live presents Sesame Street Live! Doors 5:00 pm, show 6:00 pm. Tickets available.",
+   "description": "Family show presented by FPC Live. Doors 5:00 pm.",
    "url": "https://madisonorpheum.com/",
    "image": "",
    "venue": "Orpheum Theatre",
@@ -3032,7 +2744,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
+   "description": "Good old fashioned euchre, first 32 folks to sign up. Email deltaeuchre@gmail.com to join. Some Fridays are excluded for other programming.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -3071,29 +2783,6 @@
    "link_ok": true
   },
   {
-   "id": "cae65f3588c4",
-   "title": "The Cardinal Summer",
-   "start": "2026-12-11T19:00-06:00",
-   "end": "2026-12-11T20:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 20.0,
-   "description": "Doors 7PM Show 8pm $17ADV / $20 DOS",
-   "url": "https://www.theatwoodmusichall.com/shows/2026-12-11",
-   "image": "https://images.squarespace-cdn.com/content/v1/62cacf3906240b03a9e7209f/1788455577883-AATW9B4Y43ANFF6469AT/Website+Event+Press+Photo+1200+x+600.png",
-   "venue": "Atwood Music Hall",
-   "venue_id": "osm:way/440518288",
-   "venue_kind": "venue",
-   "address": "1925 Winnebago Street",
-   "lat": 43.0909399,
-   "lon": -89.3556544,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "5dfe0cd634a0",
    "title": "Operation: Edelweiss (a panto)",
    "start": "2026-12-11T19:00-06:00",
@@ -3117,6 +2806,29 @@
    "link_ok": true
   },
   {
+   "id": "4527f7b2a75c",
+   "title": "Sam Morril",
+   "start": "2026-12-11T19:00-06:00",
+   "end": "2026-12-11T20:30-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Sam Morril […] \\n",
+   "url": "https://www.madisoncomedy.com/event/sam-morril26/2026-12-11/1/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/SamMorril26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "b56ed6565b91",
    "title": "Otis Redding Christmas Ft. Don't Mess With Cupid",
    "start": "2026-12-11T19:00-06:00",
@@ -3124,7 +2836,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Doors at 6pm.",
+   "description": "Doors 6pm. Show 7pm.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -3170,7 +2882,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Friday night pinball and craft beer event.",
+   "description": "Friday Night Strikes with craft beer and pinball",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -3255,29 +2967,6 @@
    "link_ok": null
   },
   {
-   "id": "0ff2369f50fc",
-   "title": "Steez Presents: Creepfunk Christmas with Modern Joey",
-   "start": "2026-12-11T20:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "Featuring liquid lights by the Liquid Lights Chef; doors 7:00 pm.",
-   "url": "https://www.high-noon.com/",
-   "image": "",
-   "venue": "High Noon Saloon",
-   "venue_id": "osm:node/1348850872",
-   "venue_kind": "bar",
-   "address": "701 E Washington Ave",
-   "lat": 43.0797191,
-   "lon": -89.3762962,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "dc1570f2fe18",
    "title": "Wisconsin Badgers Hockey vs. Nebraska Omaha Mavericks Hockey",
    "start": "2026-12-11T20:00-06:00",
@@ -3301,29 +2990,6 @@
    "link_ok": null
   },
   {
-   "id": "cb7a7b1739e1",
-   "title": "Electric Spanking / Sunshine Daydrink",
-   "start": "2026-12-11T21:00-06:00",
-   "end": "2026-12-11T23:59-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 10.0,
-   "description": "Madison four-piece funky jam band with originals and unpredictable covers. 21+.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "1ab893e36548",
    "title": "Gasolina Party (Ages 18+)",
    "start": "2026-12-11T21:00-06:00",
@@ -3345,6 +3011,29 @@
     "Ticketmaster"
    ],
    "link_ok": null
+  },
+  {
+   "id": "4adf9d6cd9db",
+   "title": "Sam Morril",
+   "start": "2026-12-11T21:30-06:00",
+   "end": "2026-12-11T23:00-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Sam Morril […] \\n",
+   "url": "https://www.madisoncomedy.com/event/sam-morril26/2026-12-11/2/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/SamMorril26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   },
   {
    "id": "1217ce664495",
@@ -3469,7 +3158,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Gift wrap workshop in the Meeting Room at Alicia Ashman Library.",
+   "description": "Gift wrap workshop at Alicia Ashman Library, Meeting Room.",
    "url": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "image": "",
    "venue": "Alicia Ashman Library",
@@ -3485,6 +3174,52 @@
    "link_ok": true
   },
   {
+   "id": "bce1c220aab7",
+   "title": "Gift Wrap Workshop",
+   "start": "2026-12-12T09:00-06:00",
+   "end": "2026-12-12T16:45-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Gift wrap workshop at Alicia Ashman Library, Meeting Room.",
+   "url": "https://www.madisonpubliclibrary.org/central",
+   "image": "",
+   "venue": "Central Library",
+   "venue_id": "osm:way/102316433",
+   "venue_kind": "library",
+   "address": "201 West Mifflin Street",
+   "lat": 43.0736214,
+   "lon": -89.3875186,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "c263cf9cf3c8",
+   "title": "Gift Wrap Workshop",
+   "start": "2026-12-12T09:00-06:00",
+   "end": "2026-12-12T16:45-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Gift wrap workshop at Alicia Ashman Library, Meeting Room.",
+   "url": "https://www.madisonpubliclibrary.org/monroe-street",
+   "image": "",
+   "venue": "Monroe Street Library",
+   "venue_id": "osm:way/241508509",
+   "venue_kind": "library",
+   "address": "1705 Monroe Street",
+   "lat": 43.0659388,
+   "lon": -89.4152059,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "7d83a9acd505",
    "title": "Gift Wrap Workshop",
    "start": "2026-12-12T09:00-06:00",
@@ -3492,7 +3227,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Gift wrap workshop in the Meeting Room at Alicia Ashman Library.",
+   "description": "Gift wrap workshop at Alicia Ashman Library, Meeting Room.",
    "url": "https://www.madisonpubliclibrary.org/locations/pinney-library",
    "image": "",
    "venue": "Pinney Library",
@@ -3539,7 +3274,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Gift wrap workshop in the Meeting Room at Alicia Ashman Library.",
+   "description": "Gift wrap workshop at Alicia Ashman Library, Meeting Room.",
    "url": "https://www.madisonpubliclibrary.org/sequoya",
    "image": "",
    "venue": "Sequoya Library",
@@ -3551,6 +3286,29 @@
    "source": "ai",
    "sources": [
     "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "68819a114dc8",
+   "title": "Silent Santa",
+   "start": "2026-12-12T09:30-06:00",
+   "end": "2026-12-12T12:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Event Description Visiting Santa can be overwhelming. This December the library is happy to offer a sensory friendly visit with Santa. Families can schedule a 10 minute visit with Santa. You can take pictures with Santa and visit without worries about loud noises, flashing lights, and crowds. Famili",
+   "url": "https://www.mcfarlandlibrary.org/home",
+   "image": "",
+   "venue": "E.D. Locke Public Library",
+   "venue_id": "osm:way/386578862",
+   "venue_kind": "library",
+   "address": "5920 Milwaukee Street",
+   "lat": 43.0136038,
+   "lon": -89.2883391,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -3601,6 +3359,29 @@
    "link_ok": true
   },
   {
+   "id": "964ede6e62a8",
+   "title": "Meet Susan Apps-Bodilly and Renée Graef, signing copies of The ABCs of Wisconsin Cheese and Old Farm Country Christmas",
+   "start": "2026-12-12T13:00-06:00",
+   "end": "2026-12-12T15:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Book signing with author Susan Apps-Bodilly and illustrator Renée Graef at Orange Tree Imports, Madison.",
+   "url": "https://www.wisconsinhistory.org",
+   "image": "",
+   "venue": "Wisconsin Historical Society",
+   "venue_id": "osm:way/37804099",
+   "venue_kind": "library",
+   "address": "816 State Street",
+   "lat": 43.0754043,
+   "lon": -89.4000767,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "68394059e296",
    "title": "Distillery Tour",
    "start": "2026-12-12T13:30-06:00",
@@ -3631,7 +3412,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Bird and nature walk at Owen Conservation Park, 6021 Old Sauk Road.",
+   "description": "Owen Conservation Park, 6021 Old Sauk Road",
    "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "image": "",
    "venue": "Veterans Memorial Park",
@@ -3640,29 +3421,6 @@
    "address": "4601 Star Spangled Trail",
    "lat": 43.0324635,
    "lon": -89.2926519,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "1d937d10a51c",
-   "title": "Honoring the Memory of Chuck Bayuk",
-   "start": "2026-12-12T14:00-06:00",
-   "end": "2026-12-12T17:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 15.0,
-   "description": "All-star tribute concert celebrating Chuck Bayuk, with proceeds benefiting Goodman Community Center. $15 suggested donation.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -3691,29 +3449,6 @@
     "Ticketmaster"
    ],
    "link_ok": null
-  },
-  {
-   "id": "5e13e27b19a6",
-   "title": "Book Discussion of UW-Madison's Go Big Read \"Custodians of Wonder\"",
-   "start": "2026-12-12T14:00-06:00",
-   "end": "2026-12-12T15:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Book discussion of UW-Madison's Go Big Read \"Custodians of Wonder\" in the Meeting Room.",
-   "url": "https://www.madisonpubliclibrary.org/monroe-street",
-   "image": "",
-   "venue": "Monroe Street Library",
-   "venue_id": "osm:way/241508509",
-   "venue_kind": "library",
-   "address": "1705 Monroe Street",
-   "lat": 43.0659388,
-   "lon": -89.4152059,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "3a53644daf16",
@@ -3785,6 +3520,29 @@
    "link_ok": true
   },
   {
+   "id": "5dea86f9691a",
+   "title": "Sam Morril",
+   "start": "2026-12-12T16:30-06:00",
+   "end": "2026-12-12T18:00-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Sam Morril […] \\n",
+   "url": "https://www.madisoncomedy.com/event/sam-morril26/2026-12-12/3/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/SamMorril26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "f6a7e83aa7c7",
    "title": "Rotary Lights",
    "start": "2026-12-12T17:00-06:00",
@@ -3840,7 +3598,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Pinball event at The Kickback.",
+   "description": "Strikes for State pinball event",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -3883,7 +3641,7 @@
    "id": "d7236f86d6fd",
    "title": "Rev Peyton’s Big Damn Band with Adrian & Meredith",
    "start": "2026-12-12T19:00-06:00",
-   "end": "2026-12-12T20:00-06:00",
+   "end": "2026-12-12T22:00-06:00",
    "all_day": false,
    "category": "music",
    "price": 25.0,
@@ -3919,6 +3677,29 @@
    "address": "",
    "lat": 43.0480488,
    "lon": -89.3471392,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "4792556e892f",
+   "title": "Sam Morril",
+   "start": "2026-12-12T19:00-06:00",
+   "end": "2026-12-12T20:30-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Sam Morril […] \\n",
+   "url": "https://www.madisoncomedy.com/event/sam-morril26/2026-12-12/1/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/SamMorril26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -4025,7 +3806,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Doors at 7pm.",
+   "description": "Doors 7pm. Show 8pm.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -4059,8 +3840,7 @@
    "lon": -89.3762962,
    "source": "ticketmaster",
    "sources": [
-    "Ticketmaster",
-    "AI page reading"
+    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -4087,6 +3867,29 @@
     "AI page reading"
    ],
    "link_ok": null
+  },
+  {
+   "id": "c14fc959a22d",
+   "title": "Sam Morril",
+   "start": "2026-12-12T21:30-06:00",
+   "end": "2026-12-12T23:00-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Sam Morril […] \\n",
+   "url": "https://www.madisoncomedy.com/event/sam-morril26/2026-12-12/2/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/SamMorril26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   },
   {
    "id": "209a0c71c80d",
@@ -4135,29 +3938,6 @@
    "link_ok": true
   },
   {
-   "id": "78b6d9ac2797",
-   "title": "Bingo 10:30am and 1:00pm, Beer & Bloodies – #SundayFunday",
-   "start": "2026-12-13T10:30-06:00",
-   "end": "2026-12-13T10:30-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": 0.0,
-   "description": "Double the Bingo, Double the FUN! Your #SundayFunday just leveled up — we’re serving up two rounds of Bingo mayhem every Sunday: 10:30AM and 1:00PM! Sip on bloodies, mimosas, or a cold craft beer while you munch, mingle, and shout BINGO! for awesome prizes. It’s F REE TO PLAY , family friendly, 10 r",
-   "url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2025/01/20231112_130804-e1737130911633.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "205588037a7e",
    "title": "Holiday Mini Flea Market",
    "start": "2026-12-13T11:00-06:00",
@@ -4181,37 +3961,14 @@
    "link_ok": true
   },
   {
-   "id": "65b141f7b88a",
-   "title": "Madison Music Foundry Student Showcase",
-   "start": "2026-12-13T11:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "Free show; doors 10:30 am.",
-   "url": "https://www.high-noon.com/",
-   "image": "",
-   "venue": "High Noon Saloon",
-   "venue_id": "osm:node/1348850872",
-   "venue_kind": "bar",
-   "address": "701 E Washington Ave",
-   "lat": 43.0797191,
-   "lon": -89.3762962,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "201b8bb173ed",
-   "title": "Sundays for the Dogs",
+   "id": "de382f7824d2",
+   "title": "Sundays are for the Dogs",
    "start": "2026-12-13T12:00-06:00",
    "end": "2026-12-13T18:00-06:00",
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Well-behaved leashed dogs welcome inside the taproom on Sundays, noon to 6.",
+   "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -4232,9 +3989,9 @@
    "start": "2026-12-13T12:00-06:00",
    "end": null,
    "all_day": false,
-   "category": "sports",
+   "category": "music",
    "price": null,
-   "description": "Session 3 of the Kickback9 Pin-Golf Tour, presented by Yuengling.",
+   "description": "Kickback9 Pin-Golf Tour session with Yuengling, part of Wisconsin Pin-Golf",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -4280,7 +4037,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Bird and nature walk at Turville Point Conservation Park, 1202 Olin Turville Court.",
+   "description": "Turville Point Conservation Park, 1202 Olin Turville Court",
    "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "image": "",
    "venue": "Veterans Memorial Park",
@@ -4289,6 +4046,29 @@
    "address": "4601 Star Spangled Trail",
    "lat": 43.0324635,
    "lon": -89.2926519,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "f5285cf915a4",
+   "title": "Art Reception for Heather Logic",
+   "start": "2026-12-13T15:00-06:00",
+   "end": "2026-12-13T17:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Art reception for Heather Logic's show 'for the love of Life'; come check out the show and meet the artist.",
+   "url": "https://www.motherfools.com/",
+   "image": "",
+   "venue": "Mother Fool's",
+   "venue_id": "osm:node/567937911",
+   "venue_kind": "cafe",
+   "address": "1101 Williamson Street",
+   "lat": 43.0819904,
+   "lon": -89.3658896,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -4321,10 +4101,33 @@
    "link_ok": null
   },
   {
+   "id": "f03aeff6a123",
+   "title": "Zameen: Pakistani Roots, Wisconsin Soil",
+   "start": "2026-12-13T18:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "food",
+   "price": null,
+   "description": "Chef Sultan Ahmed reads from his debut cookbook Zameen, with samples provided.",
+   "url": "https://www.motherfools.com/",
+   "image": "",
+   "venue": "Mother Fool's",
+   "venue_id": "osm:node/567937911",
+   "venue_kind": "cafe",
+   "address": "1101 Williamson Street",
+   "lat": 43.0819904,
+   "lon": -89.3658896,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "1d5173a2ad7f",
    "title": "A John Waters Christmas",
    "start": "2026-12-13T19:00-06:00",
-   "end": "2026-12-13T20:00-06:00",
+   "end": "2026-12-13T22:00-06:00",
    "all_day": false,
    "category": "music",
    "price": 55.0,
@@ -4366,52 +4169,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "6f1447613be9",
-   "title": "O'Darby Irish Pub Band",
-   "start": "2026-12-13T19:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 10.0,
-   "description": "Traditional Irish pub songs, ballads, improvisation and humor, plus original songs in the old style. $10 suggested donation. Page lists both a 4:00-6:30 PM block and a 7:30 start.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "16827a94e663",
-   "title": "Monday Madness",
-   "start": "2026-12-14T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "food",
-   "price": null,
-   "description": "Discounted token pricing and special deals every Monday.",
-   "url": "https://www.aftershockclassicarcade.com/",
-   "image": "",
-   "venue": "Aftershock Classic Arcade",
-   "venue_id": "osm:node/6431684446",
-   "venue_kind": "bar",
-   "address": "1444 East Washington Avenue",
-   "lat": 43.0897796,
-   "lon": -89.3632278,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "6f834f7acda7",
@@ -4515,7 +4272,7 @@
    "all_day": false,
    "category": "trivia",
    "price": 0.0,
-   "description": "Test your knowledge with friends. Free to play, with great prizes.",
+   "description": "Free weekly trivia with prizes.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -4524,29 +4281,6 @@
    "address": "1617 North Stoughton Road",
    "lat": 43.1199361,
    "lon": -89.3244342,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "9734129fe091",
-   "title": "Madison StorySLAM",
-   "start": "2026-12-14T19:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "open_mic",
-   "price": null,
-   "description": "The Moth presents an anything-goes storytelling event; doors 6:30 pm.",
-   "url": "https://www.high-noon.com/",
-   "image": "",
-   "venue": "High Noon Saloon",
-   "venue_id": "osm:node/1348850872",
-   "venue_kind": "bar",
-   "address": "701 E Washington Ave",
-   "lat": 43.0797191,
-   "lon": -89.3762962,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -4676,7 +4410,7 @@
    "all_day": true,
    "category": "other",
    "price": null,
-   "description": "Drop-in with your device on Tuesdays for help with a device or app.",
+   "description": "Drop-in help with your device or app on Tuesdays.",
    "url": "https://www.veronapubliclibrary.org/",
    "image": "",
    "venue": "Verona Public Library",
@@ -4771,7 +4505,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Chad Lewis shares winter legends, lore and superstitions. Registration required.",
+   "description": "Event Description Winter may seem like a quiet time, but it is actually filled with bizarre tales and stories of superstitions. There are odd Santa Claus tales, stories of little people, the deadly Wendigo, Krampus the Christmas monster, the twelve days of Christmas, werewolves, witches, and numerou",
    "url": "https://www.mcfarlandlibrary.org/home",
    "image": "",
    "venue": "E.D. Locke Public Library",
@@ -4780,9 +4514,9 @@
    "address": "5920 Milwaukee Street",
    "lat": 43.0136038,
    "lon": -89.2883391,
-   "source": "ai",
+   "source": "scraped",
    "sources": [
-    "AI page reading"
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -4810,37 +4544,14 @@
    "link_ok": true
   },
   {
-   "id": "19dec9a9950a",
-   "title": "Madison Bluegrass Roundabout",
-   "start": "2026-12-15T18:30-06:00",
-   "end": "2026-12-15T20:30-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "Monthly Tuesday bluegrass series hosted by Soggy Prairie, featuring a set from Soggy Prairie and a guest artist set (TBA).",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "06a6ba2b6484",
-   "title": "Premier Trivia Tuesday!",
+   "title": "Premier Trivia Tuesday",
    "start": "2026-12-15T18:30-06:00",
    "end": null,
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Premier trivia night at The Kickback.",
+   "description": "Premier Trivia Tuesday",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -4879,6 +4590,29 @@
    "link_ok": true
   },
   {
+   "id": "0f16d1511b7e",
+   "title": "Mixed Mic",
+   "start": "2026-12-15T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "open_mic",
+   "price": null,
+   "description": "Mixed mic listed for Tuesday Dec 15; page describes it as every first Tuesday of the month, and the end time is cut off on the page.",
+   "url": "https://www.harmonybarandgrill.com/",
+   "image": "",
+   "venue": "Harmony Bar & Grill",
+   "venue_id": "osm:way/345773988",
+   "venue_kind": "bar",
+   "address": "2201 Atwood Avenue",
+   "lat": 43.0930561,
+   "lon": -89.3492054,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "a0b6bc7ca303",
    "title": "Astronomy on Tap @ WDBC 12/15",
    "start": "2026-12-15T19:00-06:00",
@@ -4888,7 +4622,7 @@
    "price": null,
    "description": "",
    "url": "https://www.workingdraftbeer.com/events/2026/12/15/astronomy-on-tap",
-   "image": "https://images.squarespace-cdn.com/content/v1/595aac69414fb51e2857d8af/1795634909638-44SXVCYMN71WGF2HX5N5/BOT+Flyer+Template+%288%29.png",
+   "image": "https://images.squarespace-cdn.com/content/v1/595aac69414fb51e2857d8af/1796833910790-2COD9IX717IHQT25TXW8/flyer_dec_2026.png",
    "venue": "Working Draft Beer Company",
    "venue_id": "osm:node/5501718844",
    "venue_kind": "brewery",
@@ -4920,8 +4654,7 @@
    "lon": -89.3762962,
    "source": "ticketmaster",
    "sources": [
-    "Ticketmaster",
-    "AI page reading"
+    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -5289,14 +5022,14 @@
    "link_ok": null
   },
   {
-   "id": "d8799416d08a",
-   "title": "Craft Club",
+   "id": "41ed469a98c4",
+   "title": "Adult Craft Club",
    "start": "2026-12-16T18:30-06:00",
-   "end": null,
+   "end": "2026-12-16T19:30-06:00",
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Monthly craft club in the Library Community Room.",
+   "description": "Event Description Come join us for a night of crafting! We'll be making pinecone snowy owls. SPACE IS LIMITED, REGISTRATION IS REQUIRED. SIGN UP HERE [https://docs.google.com/forms/d/e/1FAIpQLSclmydwnwe0sf5qIWasZgsCVifWtMlK2E_rIYNqvsJFFd9gPQ/viewform?usp=sharing&ouid=103671199815136992872].",
    "url": "https://www.mcfarlandlibrary.org/home",
    "image": "",
    "venue": "E.D. Locke Public Library",
@@ -5305,32 +5038,9 @@
    "address": "5920 Milwaukee Street",
    "lat": 43.0136038,
    "lon": -89.2883391,
-   "source": "ai",
+   "source": "scraped",
    "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "c573d9728b79",
-   "title": "Smarter Than You Trivia",
-   "start": "2026-12-16T18:30-06:00",
-   "end": "2026-12-16T20:30-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "Free trivia night hosted by Paul, held the 1st and 3rd Wednesday of the month.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -5356,29 +5066,6 @@
     "Ticketmaster"
    ],
    "link_ok": null
-  },
-  {
-   "id": "7f7fa1278e3c",
-   "title": "Solshade, Geoff Palmer, JF Zastrow & Bitter Tiger",
-   "start": "2026-12-16T18:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "Doors 6:00 pm.",
-   "url": "https://www.high-noon.com/",
-   "image": "",
-   "venue": "High Noon Saloon",
-   "venue_id": "osm:node/1348850872",
-   "venue_kind": "bar",
-   "address": "701 E Washington Ave",
-   "lat": 43.0797191,
-   "lon": -89.3762962,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "72b8728d5abc",
@@ -5412,7 +5099,7 @@
    "all_day": false,
    "category": "bingo",
    "price": null,
-   "description": "Weekly music bingo night.",
+   "description": "Weekly music bingo starting at 6:30PM.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -5452,29 +5139,6 @@
    "link_ok": null
   },
   {
-   "id": "97580f772078",
-   "title": "Trivia Nights • Every Wednesday at The Lone Girl with King Trivia",
-   "start": "2026-12-16T18:30-06:00",
-   "end": "2026-12-16T20:30-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "PUB TRIVIA with King Trivia every Wednesday night at LG-Waunakee at 6:30PM! Free to Play! Grab your crew. Let the bragging rights begin. Drink Up. Dig In. Have Fun. Repeat weekly. Through the end of December, join the Lone Girl Trivia Challenge for even more chances to win cool prizes!",
-   "url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2026/04/Lone-Girl-Social-Square.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "c40aa4fe1a27",
    "title": "Open Mic",
    "start": "2026-12-16T18:30-06:00",
@@ -5507,7 +5171,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Holiday craft beer pinball league night featuring Bell's Brewery.",
+   "description": "Bell's Brewery Christmas special pinball league night",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -5627,7 +5291,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Live hosted trivia with teams of all sizes; prizes are Delta Beer Lab gift certificates. Come early to sign up your team.",
+   "description": "Live hosted trivia with musical hints and media clips. Teams of all sizes welcome; come early to sign up. Hosted by Premier Trivia.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -5831,6 +5495,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "a2a2b749d8fa",
+   "title": "Mic on State",
+   "start": "2026-12-16T20:00-06:00",
+   "end": "2026-12-16T22:30-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": null,
+   "description": "Click HERE to sign up! One of the largest open mics in the country, the Mic on State takes place every Wednesday at Comedy on State! Doors open to the […] \\n",
+   "url": "https://www.madisoncomedy.com/event/mic-on-state/2026-12-16/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/MicOnState.web_.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   },
   {
    "id": "d430a6ebf05c",
@@ -6093,6 +5780,29 @@
    "link_ok": null
   },
   {
+   "id": "45625c18fe90",
+   "title": "Meet the authors! Jesse Brookstein & Robin Shepard",
+   "start": "2026-12-17T17:00-06:00",
+   "end": "2026-12-17T19:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Authors share and sign \"A Keg of their Best\" and \"Best of the Wurst\" at Full Mile Beer Co. & Kitchen, Sun Prairie.",
+   "url": "https://www.wisconsinhistory.org",
+   "image": "",
+   "venue": "Wisconsin Historical Society",
+   "venue_id": "osm:way/37804099",
+   "venue_kind": "library",
+   "address": "816 State Street",
+   "lat": 43.0754043,
+   "lon": -89.4000767,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "eb63570ce949",
    "title": "Samba Night",
    "start": "2026-12-17T17:00-06:00",
@@ -6261,29 +5971,6 @@
    "link_ok": null
   },
   {
-   "id": "617f15dd388f",
-   "title": "Harmonious: A Songwriters' Showcase",
-   "start": "2026-12-17T18:30-06:00",
-   "end": "2026-12-17T20:30-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "Season 2, Episode 3 round-robin songwriter showcase hosted by JT Spartz, featuring Kelly Hepper, Paige Kleber and JT Spartz.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "5489666a615b",
    "title": "Buddhist Wisdom for Daily Life",
    "start": "2026-12-17T18:30-06:00",
@@ -6404,6 +6091,29 @@
    "link_ok": true
   },
   {
+   "id": "1448d2f5ec03",
+   "title": "The Naughty List: A Holiday Showcase",
+   "start": "2026-12-17T19:00-06:00",
+   "end": "2026-12-17T20:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Come see who will sleigh our stage this holiday season! FAQ If unable to attend please contact box office by 4pm day of show for ticket options All tickets are […] \\n",
+   "url": "https://www.madisoncomedy.com/event/the-naughty-list-a-holiday-showcase/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/NAUGHTY-LIST.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "e26e80c1dff0",
    "title": "Indie Holiday Bash w/ The Night Painters, Sam Farber, Andreas and Eunoia",
    "start": "2026-12-17T19:00-06:00",
@@ -6411,7 +6121,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Doors at 6pm.",
+   "description": "Doors 6pm. Show 7pm.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -6468,8 +6178,7 @@
    "lon": -89.3762962,
    "source": "ticketmaster",
    "sources": [
-    "Ticketmaster",
-    "AI page reading"
+    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -6481,7 +6190,7 @@
    "all_day": false,
    "category": "karaoke",
    "price": null,
-   "description": "Sing your heart out or dress up for a lively themed celebration.",
+   "description": "Thursday karaoke with occasional themed celebrations; dress up optional.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -6661,29 +6370,6 @@
    "link_ok": true
   },
   {
-   "id": "0a1cccf0e595",
-   "title": "Magic Rob EVERY Friday – tableside magic and family FUN!",
-   "start": "2026-12-18T18:00-06:00",
-   "end": "2026-12-18T20:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "price": 0.0,
-   "description": "Madison’s Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he’ll magically appear… be ready! Enjoy all-day Fish Fry Every Friday!",
-   "url": "https://thelonegirl.com/event/magic-rob-every-friday-tableside-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2023/08/Magic-Rob-Inside.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "84aa6a6c71b6",
    "title": "Euchre Night",
    "start": "2026-12-18T18:30-06:00",
@@ -6691,7 +6377,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
+   "description": "Good old fashioned euchre, first 32 folks to sign up. Email deltaeuchre@gmail.com to join. Some Fridays are excluded for other programming.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -6760,7 +6446,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Friday night pinball and craft beer event.",
+   "description": "Friday Night Strikes with craft beer and pinball",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -6817,31 +6503,30 @@
    "lon": -89.3762962,
    "source": "ticketmaster",
    "sources": [
-    "Ticketmaster",
-    "AI page reading"
+    "Ticketmaster"
    ],
    "link_ok": null
   },
   {
-   "id": "b2c268bbe814",
-   "title": "Conversaciones en Español",
-   "start": "2026-12-19T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "other",
-   "price": null,
-   "description": "Informal one-hour conversation in Spanish for those with basic Spanish skills. Not a teaching class.",
-   "url": "https://www.mcfarlandlibrary.org/home",
-   "image": "",
-   "venue": "E.D. Locke Public Library",
-   "venue_id": "osm:way/386578862",
-   "venue_kind": "library",
-   "address": "5920 Milwaukee Street",
-   "lat": 43.0136038,
-   "lon": -89.2883391,
-   "source": "ai",
+   "id": "02c6148e0511",
+   "title": "Jamie Lissow: The Marriage Material Comedy Tour",
+   "start": "2026-12-18T20:30-06:00",
+   "end": "2026-12-18T22:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Actor and comedian Jamie Lissow is currently a regular weekly guest on the #1 rated late night talk show, Gutfeld! on Fox. Jamie […] \\n",
+   "url": "https://www.madisoncomedy.com/event/jamie-lissow26/2026-12-18/2/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/Lissow26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
    "sources": [
-    "AI page reading"
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -6969,7 +6654,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Bird and nature walk meeting outside Goodman Community Center by the bike path, 214 Waubesa St.",
+   "description": "Goodman Community Center (outside by bike path), 214 Waubesa St.",
    "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "image": "",
    "venue": "Veterans Memorial Park",
@@ -6981,6 +6666,29 @@
    "source": "ai",
    "sources": [
     "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "2ad434ba8f22",
+   "title": "Conversaciones en Espanol",
+   "start": "2026-12-19T11:00-06:00",
+   "end": "2026-12-19T12:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Event Description Join us the first and third Saturdays of the month for an hour-long informal conversation in Spanish. Each meeting will have a number of suggested topics to discuss and attendees should have at least a basic ability to carry out simple conversations in Spanish. This is not a teachi",
+   "url": "https://www.mcfarlandlibrary.org/home",
+   "image": "",
+   "venue": "E.D. Locke Public Library",
+   "venue_id": "osm:way/386578862",
+   "venue_kind": "library",
+   "address": "5920 Milwaukee Street",
+   "lat": 43.0136038,
+   "lon": -89.2883391,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -7079,6 +6787,29 @@
    "link_ok": null
   },
   {
+   "id": "e69da4a30afb",
+   "title": "Jamie Lissow: The Marriage Material Comedy Tour",
+   "start": "2026-12-19T18:00-06:00",
+   "end": "2026-12-19T19:30-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Actor and comedian Jamie Lissow is currently a regular weekly guest on the #1 rated late night talk show, Gutfeld! on Fox. Jamie […] \\n",
+   "url": "https://www.madisoncomedy.com/event/jamie-lissow26/2026-12-19/1/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/Lissow26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "6d3d58aa0ca6",
    "title": "Lesbian Pop Up Bar",
    "start": "2026-12-19T18:00-06:00",
@@ -7105,7 +6836,7 @@
    "id": "8942270f504d",
    "title": "The Bad Plus Farewell Tour",
    "start": "2026-12-19T19:00-06:00",
-   "end": "2026-12-19T20:00-06:00",
+   "end": "2026-12-19T22:00-06:00",
    "all_day": false,
    "category": "music",
    "price": 35.0,
@@ -7178,7 +6909,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Doors at 7pm.",
+   "description": "Doors 7pm. Show 8pm.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -7187,29 +6918,6 @@
    "address": "121 West Main Street",
    "lat": 43.072436,
    "lon": -89.3848247,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "2de908c56d82",
-   "title": "Dusty Struggles Band",
-   "start": "2026-12-19T20:00-06:00",
-   "end": "2026-12-19T22:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "Milwaukee four-piece blending bluegrass with blues, rock, jazz, jam and folk.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -7235,8 +6943,7 @@
    "lon": -89.3762962,
    "source": "ticketmaster",
    "sources": [
-    "Ticketmaster",
-    "AI page reading"
+    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -7264,6 +6971,29 @@
    "link_ok": null
   },
   {
+   "id": "a407bded1afe",
+   "title": "Jamie Lissow: The Marriage Material Comedy Tour",
+   "start": "2026-12-19T20:30-06:00",
+   "end": "2026-12-19T22:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Actor and comedian Jamie Lissow is currently a regular weekly guest on the #1 rated late night talk show, Gutfeld! on Fox. Jamie […] \\n",
+   "url": "https://www.madisoncomedy.com/event/jamie-lissow26/2026-12-19/2/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/Lissow26.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "cb84493f253d",
    "title": "Online Write-In (Sunday)",
    "start": "2026-12-20T09:00-06:00",
@@ -7283,29 +7013,6 @@
    "source": "ai",
    "sources": [
     "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "2958b6df52cd",
-   "title": "Bingo 10:30am and 1:00pm, Beer & Bloodies – #SundayFunday",
-   "start": "2026-12-20T10:30-06:00",
-   "end": "2026-12-20T10:30-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": 0.0,
-   "description": "Double the Bingo, Double the FUN! Your #SundayFunday just leveled up — we’re serving up two rounds of Bingo mayhem every Sunday: 10:30AM and 1:00PM! Sip on bloodies, mimosas, or a cold craft beer while you munch, mingle, and shout BINGO! for awesome prizes. It’s F REE TO PLAY , family friendly, 10 r",
-   "url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2025/01/20231112_130804-e1737130911633.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
    ],
    "link_ok": true
   },
@@ -7356,14 +7063,14 @@
    "link_ok": null
   },
   {
-   "id": "2d04415799de",
-   "title": "Sundays for the Dogs",
+   "id": "1bdc6591ba04",
+   "title": "Sundays are for the Dogs",
    "start": "2026-12-20T12:00-06:00",
    "end": "2026-12-20T18:00-06:00",
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Well-behaved leashed dogs welcome inside the taproom on Sundays, noon to 6.",
+   "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -7379,14 +7086,37 @@
    "link_ok": true
   },
   {
+   "id": "f8e5bc837398",
+   "title": "Belles & Chimes: Ladies' Pinball",
+   "start": "2026-12-20T12:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "trivia",
+   "price": null,
+   "description": "Ladies' pinball league night with Belles & Chimes",
+   "url": "https://thekickback.bar/",
+   "image": "",
+   "venue": "The Kickback",
+   "venue_id": "osm:node/12292190391",
+   "venue_kind": "bar",
+   "address": "7622 Lisa Lane",
+   "lat": 43.1092621,
+   "lon": -89.5123266,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "95468b844c1b",
-   "title": "Meat Raffle with SANTA!!",
+   "title": "Meat Raffle with SANTA",
    "start": "2026-12-20T13:00-06:00",
    "end": null,
    "all_day": false,
    "category": "bingo",
    "price": null,
-   "description": "Meat raffle with Santa at The Kickback, with prizes from Jenny St Market and New Belgium Brewing.",
+   "description": "Meat raffle at The Kickback with Santa, prizes from Jenny St Market and New Belgium Brewing",
    "url": "https://thekickback.bar/",
    "image": "",
    "venue": "The Kickback",
@@ -7409,7 +7139,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Bird and nature walk at Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
+   "description": "Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
    "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "image": "",
    "venue": "Veterans Memorial Park",
@@ -7448,52 +7178,6 @@
    "link_ok": true
   },
   {
-   "id": "0152fe11b4e7",
-   "title": "Meat Raffle and Fundraiser at The Lone Girl",
-   "start": "2026-12-20T15:00-06:00",
-   "end": "2026-12-20T16:30-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": null,
-   "description": "FILL YOUR FREEZER. HELP FILL SOME BELLIES. ❤️ This Meat Raffle is serving up a whole lotta good. Come take your shot at steaks, brats and other glorious meaty prizes while helping support Food For Kidz Waunakee and their work fighting hunger in our community and beyond. Every paddle gives you a chan",
-   "url": "https://thelonegirl.com/event/meat-raffle-126-3/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2026/09/Food4Kidz-1220.png",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "f9c8b6a4a093",
-   "title": "Cajun Strangers w/ special guests Josh Baca & the Hot Tamales",
-   "start": "2026-12-20T16:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 10.0,
-   "description": "Madison Cajun dance band the Cajun Strangers, with accordionist Josh Baca & the Hot Tamales playing conjunto, zydeco, swamp pop and cumbia. Josh Baca starts at 6pm. $10 suggested donation.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "1e67e9b1c0ca",
    "title": "Wheelhouse and Lucas Cates Band 12th Annual Ugly Sweater Party",
    "start": "2026-12-20T16:00-06:00",
@@ -7512,8 +7196,7 @@
    "lon": -89.3762962,
    "source": "ticketmaster",
    "sources": [
-    "Ticketmaster",
-    "AI page reading"
+    "Ticketmaster"
    ],
    "link_ok": null
   },
@@ -7590,29 +7273,6 @@
    "link_ok": null
   },
   {
-   "id": "bf7feeea3bd3",
-   "title": "Monday Madness",
-   "start": "2026-12-21T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "food",
-   "price": null,
-   "description": "Discounted token pricing and special deals every Monday.",
-   "url": "https://www.aftershockclassicarcade.com/",
-   "image": "",
-   "venue": "Aftershock Classic Arcade",
-   "venue_id": "osm:node/6431684446",
-   "venue_kind": "bar",
-   "address": "1444 East Washington Avenue",
-   "lat": 43.0897796,
-   "lon": -89.3632278,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "2772a1095f95",
    "title": "Material Boys",
    "start": "2026-12-21T00:00-06:00",
@@ -7668,7 +7328,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Monthly Dungeons & Dragons group for adults in the Library Community Room. Registration is full.",
+   "description": "Event Description NEW CAMPAIGN STARTS AUGUST 17! Join us the 3rd Monday of the month as we work our way through our next D&D campaign! Players are encouraged to bring personal devices to use D&D Beyond, although paper sheets will be provided if you'd prefer not to use a device. You may bring your ow",
    "url": "https://www.mcfarlandlibrary.org/home",
    "image": "",
    "venue": "E.D. Locke Public Library",
@@ -7677,6 +7337,29 @@
    "address": "5920 Milwaukee Street",
    "lat": 43.0136038,
    "lon": -89.2883391,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "0161f203b93a",
+   "title": "Trivia Night",
+   "start": "2026-12-21T19:00-06:00",
+   "end": "2026-12-21T21:00-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": 0.0,
+   "description": "Free weekly trivia with prizes.",
+   "url": "https://www.lazyoaflounge.com/",
+   "image": "",
+   "venue": "Lazy Oaf Lounge",
+   "venue_id": "osm:node/1743291684",
+   "venue_kind": "bar",
+   "address": "1617 North Stoughton Road",
+   "lat": 43.1199361,
+   "lon": -89.3244342,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -7714,7 +7397,7 @@
    "all_day": true,
    "category": "other",
    "price": null,
-   "description": "Drop-in with your device on Tuesdays for help with a device or app.",
+   "description": "Drop-in help with your device or app on Tuesdays.",
    "url": "https://www.veronapubliclibrary.org/",
    "image": "",
    "venue": "Verona Public Library",
@@ -7825,29 +7508,6 @@
    "link_ok": true
   },
   {
-   "id": "70d473b17ba7",
-   "title": "Bigtooth",
-   "start": "2026-12-22T18:30-06:00",
-   "end": "2026-12-22T20:30-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "Bluegrass-inspired band blending standards with original songwriting; this month joined by a TBD guest.",
-   "url": "https://www.harmonybarandgrill.com/",
-   "image": "",
-   "venue": "Harmony Bar & Grill",
-   "venue_id": "osm:way/345773988",
-   "venue_kind": "bar",
-   "address": "2201 Atwood Avenue",
-   "lat": 43.0930561,
-   "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "dc41edf65df8",
    "title": "Italian Language Conversation",
    "start": "2026-12-22T18:30-06:00",
@@ -7915,6 +7575,75 @@
     "Ticketmaster"
    ],
    "link_ok": null
+  },
+  {
+   "id": "62c69e3c3551",
+   "title": "Music Bingo",
+   "start": "2026-12-23T18:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "Weekly music bingo starting at 6:30PM.",
+   "url": "https://www.lazyoaflounge.com/",
+   "image": "",
+   "venue": "Lazy Oaf Lounge",
+   "venue_id": "osm:node/1743291684",
+   "venue_kind": "bar",
+   "address": "1617 North Stoughton Road",
+   "lat": 43.1199361,
+   "lon": -89.3244342,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "314b42e0c86f",
+   "title": "Premier Trivia Night",
+   "start": "2026-12-23T19:00-06:00",
+   "end": "2026-12-23T21:00-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": null,
+   "description": "Live hosted trivia with musical hints and media clips. Teams of all sizes welcome; come early to sign up. Hosted by Premier Trivia.",
+   "url": "https://www.delta.beer/",
+   "image": "",
+   "venue": "Delta Beer Lab",
+   "venue_id": "osm:node/7006164854",
+   "venue_kind": "brewery",
+   "address": "167 East Badger Road",
+   "lat": 43.0373542,
+   "lon": -89.3823463,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "d85306e62fef",
+   "title": "Jumptown Swing",
+   "start": "2026-12-23T19:30-06:00",
+   "end": "2026-12-23T22:00-06:00",
+   "all_day": false,
+   "category": "food",
+   "price": null,
+   "description": "Neither snow nor rain nor sleet nor flurries nor gloom of night stays these dancers from Jumptown's weekly Wednesday Social at Cafe Coda! New to Swing dancing? No problem! There's a beginner-friendly 6-count Lindy lesson at 7:30 pm! Then stay for the social and a flurry of dancing with your cool new",
+   "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-nme6t",
+   "image": "https://images.squarespace-cdn.com/content/v1/6914abebeed4305fd5ea6ea5/1791993152176-P6JRMYXMBRV7T8R6ZPY3/swing+dance+1.jpg",
+   "venue": "Cafe CODA",
+   "venue_id": "osm:way/385639191",
+   "venue_kind": "bar",
+   "address": "1224 Williamson Street",
+   "lat": 43.0839938,
+   "lon": -89.3638172,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   }
  ]
 }
