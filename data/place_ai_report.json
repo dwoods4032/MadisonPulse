@@ -1,23 +1,23 @@
 {
  "venue": {
   "what": "venue",
-  "to_check": 3,
+  "to_check": 2,
   "answered": 0,
-  "no_page": 3,
+  "no_page": 2,
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-09T19:30:10.099830-06:00"
+  "at": "2026-12-10T22:25:17.994718-06:00"
  },
  "restaurant": {
   "what": "restaurant",
-  "to_check": 32,
+  "to_check": 28,
   "answered": 0,
-  "no_page": 32,
+  "no_page": 28,
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-09T19:30:14.598628-06:00"
+  "at": "2026-12-10T22:25:25.172901-06:00"
  },
  "activity": {
   "what": "activity",
@@ -27,6 +27,6 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-09T19:30:17.734027-06:00"
+  "at": "2026-12-10T22:25:31.307714-06:00"
  }
 }

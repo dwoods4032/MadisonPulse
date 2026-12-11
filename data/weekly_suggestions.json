@@ -104,13 +104,23 @@
  },
  {
   "venue": "Lone Girl Tap Room And Pizza Company",
+  "activity": "bingo",
+  "days": [
+   6
+  ],
+  "time": "10:30",
+  "text": "two rounds of Bingo mayhem every Sunday: 10:30AM and 1:00PM!",
+  "source_url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2/"
+ },
+ {
+  "venue": "Lone Girl Tap Room And Pizza Company",
   "activity": "trivia",
   "days": [
    2
   ],
   "time": "18:30",
   "text": "PUB TRIVIA with King Trivia every Wednesday night at LG-Waunakee at 6:30PM!",
-  "source_url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2/"
+  "source_url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2/"
  },
  {
   "venue": "The Kickback",
@@ -143,27 +153,7 @@
   "source_url": "https://www.cafecoda.club/events-1"
  },
  {
-  "venue": "Cafe CODA",
-  "activity": "dj",
-  "days": [
-   4
-  ],
-  "time": "23:00",
-  "text": "Get ready to move, groove, and lose yourself in the music! Join us THIS FRIDAY from 11 PM – 2 AM for an unforgettable night of DEEP HOUSE with DJ WAYNE WONDER!",
-  "source_url": "https://www.cafecoda.club/events-1"
- },
- {
-  "venue": "Madison Youth Arts (MYArts)",
-  "activity": "live music",
-  "days": [
-   5
-  ],
-  "time": "18:00",
-  "text": "Get ready for a night of live music at MYArts Blackbox Bandstand on Saturday, December 5, 2026, at 6:00 p.m. in the Sunrise Theater at Madison Youth Arts Center, 1055 E. Mifflin Street, Madison.",
-  "source_url": "https://madisonyoutharts.org/upcoming-events/"
- },
- {
-  "venue": "osm:node/14072692008",
+  "venue": "Textile Arts Center of Madison",
   "activity": "live music",
   "days": [
    4
