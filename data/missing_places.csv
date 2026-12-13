@@ -50,6 +50,7 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,It's Just Wings,7301 Mineral Point,Madison,chicken wings restaurant,https://itsjustwings.com/,yes,,ovt:921199cc-71aa-4dcc-803e-4be351f4f2b7
 ,J&J Fish & Chicken,2835 E Washington Ave,Madison,american restaurant,http://www.jjfishchicken.com/,yes,,ovt:c7462f1b-04ed-4367-9d23-a09c98e861b4
 ,Jamerica Carribean Restaurant,1236 Williamson St,Madison,caribbean restaurant,http://jamericarestaurant.com,yes,,ovt:079a9284-6c2d-4273-a102-d27615a3e64f
+,Jardin,829 E Washington Ave,Madison,vegan restaurant,https://www.jardin-madison.com,yes,,ovt:305c2eb6-27eb-4894-8c76-d742040fe4b0
 ,Jolly Bob's,1210 Williamson St,Madison,restaurant,http://www.jollybobs.com,yes,,ovt:443b42b0-8526-467e-abf0-a665275d9d27
 ,Karahis & BBQ,705 S Gammon Rd,Madison,barbecue restaurant,http://www.karahisandbbq.com,yes,,ovt:9b1acbc7-7324-44da-be2e-e6493a3059f7
 ,La Bonita,4915 COMMERCIAL Ave,MADISON,mexican restaurant,https://www.taquerialabonitawi.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search,yes,,ovt:e35bcc69-d075-40fb-bc93-0a0dfe4e3c58
@@ -62,6 +63,7 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Melted,709 Atlas Ave,Madison,restaurant,https://www.meltedmadison.com,yes,,ovt:f3705c2d-b180-4c30-acc5-eafe9c6e6201
 ,MOD Pizza,2249 Zeier Rd,Madison,pizza restaurant,https://modpizza.com,yes,,ovt:52a62ef8-2dc6-46f7-be22-6232c9bbcc0a
 ,Monsoon Siam,2045 Atwood Ave,Madison,thai restaurant,http://monsoonsiam-wi.com,yes,,ovt:a2c4ef35-2f78-459f-a27d-46e763998065
+,My Sister's Kitchen,2227 Parmenter St,Middleton,breakfast and brunch restaurant,https://my-sisters-kitchen.com,yes,,ovt:23aab2ba-b39d-46ac-93ba-b396e99bc558
 ,Nitty Gritty-sun Prairie,315 E Linnerud Dr,Sun Prairie,american restaurant,http://www.thegritty.com,yes,,ovt:ed6b6e87-8a13-405a-8f46-1b7cdc62fc5f
 ,Novanta,2903 University Avenue,Madison,pizza restaurant,http://www.novanta.biz/,yes,,ovt:0e0d017b-498b-44d4-b937-205155ee8d1d
 ,Old Chicago,7202 Mineral Point Rd,Madison,pizza restaurant,http://oldchicago.com,yes,,ovt:183dd250-e364-4eac-a1cc-bfb2663097ca
@@ -74,6 +76,7 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Rosati's Pizza,355 E Linnerud Dr,Sun Prairie,pizza restaurant,https://www.myrosatis.com,yes,,ovt:6cdc0319-307d-4abb-a4fe-1152962705c2
 ,Rossario's,6001 Monona Dr,Monona,italian restaurant,http://www.explorewisconsin.com,yes,,ovt:2baff573-7915-4c68-bc8d-d0ed418a460b
 ,Smokin Hot Backyard BBQ Competition,203 Grove St,Cottage Grove,barbecue restaurant,http://cottagegrovefire.org,yes,,ovt:90a90a96-530d-432b-88f7-a1160567f9a5
+,Sofra Family Bistro,7457 Elmwood Ave,Middleton,eastern european restaurant,https://www.sofrabistro.com,yes,,ovt:9e352a0e-d1b4-4579-a845-98f63984b779
 ,Sunroom Cafe,638 State St,Madison,breakfast and brunch restaurant,http://sunroomcafe.com,yes,,ovt:04a4bf26-f370-4301-94ed-b1743b9afed1
 ,Surfaces In Biomaterials Foundation,6000 Gisholt Dr,Monona,restaurant,https://www.surfaces.org/contact,yes,,ovt:4c98d426-a543-42f5-9461-482c58fa5a95
 ,Taco Local,811 Williamson St,Madison,restaurant,https://tacolocal.com,yes,,ovt:36b6662c-ec7f-4ddb-86d1-800ac5410b1d
@@ -139,7 +142,6 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,House Of Flavas,4905 Commercial Ave,Madison,fast food restaurant,https://www.house-of-flavas.business.site,not checked yet,,ovt:59398846-2304-43ff-a94b-45391c2b2ce5
 ,HuHot Mongolian Grill,610 Junction Rd,Madison,mongolian restaurant,https://www.huhot.com/location/madison-wi,no,,ovt:74913b91-7c83-40a3-ab03-5107861348d6
 ,HuHot Mongolian Grill,190 N Grand Ave,Sun Prairie,mongolian restaurant,https://www.huhot.com/location/sun-prairie-wi/,no,,ovt:4ca3f0ac-7928-49e0-a0b8-b69efec05e55
-,Jardin,829 E Washington Ave,Madison,vegan restaurant,https://www.jardin-madison.com,not checked yet,,ovt:305c2eb6-27eb-4894-8c76-d742040fe4b0
 ,Juicy Organics,1726 Eagan Rd,Madison,restaurant,juicyorganics.us,not checked yet,,ovt:24f04ef6-0cdd-41ff-bb7b-3db2110954b9
 ,Kabul Restaurant,540 State St,Madison,restaurant,https://kabulmadison.com,not checked yet,,ovt:76eb7719-ab79-44ba-b976-746b10599341
 ,Kettle Black Kitchen,1835 Monroe St,Madison,restaurant,https://kettleblackkitchen.com,not checked yet,,ovt:327da872-52da-45d5-a651-d78d2eb5ab08
@@ -157,7 +159,6 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Minerva Indian Cuisine,515 Junction Rd,Madison,restaurant,https://www.minervaindiancuisine.com,no,,ovt:9b2cd0e1-f326-4f2e-b90c-fcad4405751c
 ,Mishqui Peruvian Cuisine,4604 Monona Dr,Madison,restaurant,http://www.takeout.mishquiperu.com,no,,ovt:cb0f5d4e-3a25-4e28-be24-296b9fbc437a
 ,Morris Ramen,106 King St,Madison,ramen restaurant,https://morrisramen.com,no,,ovt:6bb40bcf-2d6e-494c-b09f-8d728a6ece98
-,My Sister's Kitchen,2227 Parmenter St,Middleton,breakfast and brunch restaurant,https://my-sisters-kitchen.com,not checked yet,,ovt:23aab2ba-b39d-46ac-93ba-b396e99bc558
 ,New Orleans Take Out,1920 Fordem Ave,Madison,restaurant,eatmobettah.com,not checked yet,,ovt:46c092ac-c87c-487f-975b-c79117fad87d
 ,Nile,6119 Odana Rd,Madison,mediterranean restaurant,http://nilemadison.com,no,,ovt:db6023d0-628e-469a-b081-10029ad185b9
 ,Ocean Grill,117 Martin Luther King Jr Blvd,Madison,seafood restaurant,http://oceangrillmadison.com/,no,,ovt:32cd3cf8-3f86-4267-971a-c89e1b6ee911
@@ -182,7 +183,6 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,S2pizzabar,558 State St,Madison,restaurant,s2pizzabar.com,not checked yet,,ovt:d83548dc-bbd4-43a3-a6b3-f630c4856c09
 ,Sass,10 W Mifflin St  Ste 110,Madison,seafood restaurant,https://www.sassgc.com,not checked yet,,ovt:451b092e-ef54-4345-b45a-b9fa83692d00
 ,Slackjack's,420 State St,Madison,restaurant,https://slackjacks.com/,no,,ovt:cd582170-422c-45b4-be2a-5c0b30f7db7d
-,Sofra Family Bistro,7457 Elmwood Ave,Middleton,eastern european restaurant,https://www.sofrabistro.com,not checked yet,,ovt:9e352a0e-d1b4-4579-a845-98f63984b779
 ,Soup Factory Etc,1901 Cayuga St,Middleton,restaurant,http://soupfactoryetc.com/,no,,ovt:1c897adc-04a0-4cde-960c-8f6bce74db1e
 ,Szechuan Garden,6654 Mineral Point Rd,Madison,seafood restaurant,https://www.szechuangardenmadisonwi.com/?utm_source=bing&utm_medium=websiteurl&utm_campaign=search,no,,ovt:32c08b75-1590-4ba1-9a36-eb53e171392f
 ,T J Cinnamons,4 Collins Ct,Madison,restaurant,http://www.tjcinnamons.com,no,,ovt:39eb7bca-4c85-4948-9bca-8c0be3e77765
