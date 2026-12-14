@@ -1,21 +1,11 @@
 {
- "generated_at": "2026-12-12T20:55:17-06:00",
+ "generated_at": "2026-12-13T20:31:50-06:00",
  "venues_checked": 236,
  "venues_with_events": 60,
  "venues_with_feeds": 84,
- "events": 347,
- "filtered_out": 123,
+ "events": 323,
+ "filtered_out": 196,
  "venues": [
-  {
-   "name": "Isthmus calendar",
-   "kind": "source",
-   "website": "https://isthmus.com/search/event/calendar-of-events/calendar.ics",
-   "feeds": [
-    "calendar"
-   ],
-   "raw_events": 183,
-   "error": ""
-  },
   {
    "name": "AI page reading",
    "kind": "source",
@@ -23,12 +13,22 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 178,
+   "raw_events": 173,
    "error": "",
-   "calls": 29,
-   "tokens_in": 53738,
-   "tokens_out": 20235,
-   "est_cost_usd": 0.0155
+   "calls": 18,
+   "tokens_in": 39800,
+   "tokens_out": 14057,
+   "est_cost_usd": 0.011
+  },
+  {
+   "name": "Isthmus calendar",
+   "kind": "source",
+   "website": "https://isthmus.com/search/event/calendar-of-events/calendar.ics",
+   "feeds": [
+    "calendar"
+   ],
+   "raw_events": 167,
+   "error": ""
   },
   {
    "name": "Comedy Club on State",
@@ -45,6 +45,17 @@
    "error": ""
   },
   {
+   "name": "Bayview Community Center",
+   "kind": "community",
+   "website": "https://bayviewfoundation.org",
+   "feeds": [
+    "tribe",
+    "jsonld"
+   ],
+   "raw_events": 75,
+   "error": ""
+  },
+  {
    "name": "Atwood Music Hall",
    "kind": "venue",
    "website": "https://www.theatwoodmusichall.com/",
@@ -55,7 +66,7 @@
     "squarespace",
     "jsonld"
    ],
-   "raw_events": 37,
+   "raw_events": 36,
    "error": ""
   },
   {
@@ -70,6 +81,16 @@
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
+   "name": "Ticketmaster",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ticketmaster"
+   ],
+   "raw_events": 22,
+   "error": ""
+  },
+  {
    "name": "Working Draft Beer Company",
    "kind": "brewery",
    "website": "https://www.workingdraftbeer.com/",
@@ -80,17 +101,19 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 26,
+   "raw_events": 22,
    "error": ""
   },
   {
-   "name": "Ticketmaster",
-   "kind": "source",
-   "website": "",
+   "name": "Bridge Lakepoint Waunona Neighborhood Center",
+   "kind": "community",
+   "website": "https://www.blwcenter.org/",
    "feeds": [
-    "ticketmaster"
+    "squarespace",
+    "jsonld",
+    "jsonld"
    ],
-   "raw_events": 21,
+   "raw_events": 13,
    "error": ""
   },
   {
@@ -104,25 +127,13 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 15,
+   "raw_events": 13,
    "error": ""
   },
   {
-   "name": "Bridge Lakepoint Waunona Neighborhood Center",
-   "kind": "community",
-   "website": "https://www.blwcenter.org/",
-   "feeds": [
-    "squarespace",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 14,
-   "error": ""
-  },
-  {
-   "name": "Harmony Bar & Grill",
-   "kind": "bar",
-   "website": "https://www.harmonybarandgrill.com/",
+   "name": "Children's Theater of Madison",
+   "kind": "venue",
+   "website": "https://ctmtheater.org/",
    "feeds": [
     "ai"
    ],
@@ -144,9 +155,9 @@
    "error": ""
   },
   {
-   "name": "Crucible",
+   "name": "Harmony Bar & Grill",
    "kind": "bar",
-   "website": "https://www.cruciblemadison.com/",
+   "website": "https://www.harmonybarandgrill.com/",
    "feeds": [
     "ai"
    ],
@@ -154,9 +165,9 @@
    "error": ""
   },
   {
-   "name": "High Noon Saloon",
+   "name": "Crucible",
    "kind": "bar",
-   "website": "https://high-noon.com/",
+   "website": "https://www.cruciblemadison.com/",
    "feeds": [
     "ai"
    ],
@@ -177,6 +188,16 @@
    "name": "Alicia Ashman Library",
    "kind": "library",
    "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 9,
+   "error": ""
+  },
+  {
+   "name": "High Noon Saloon",
+   "kind": "bar",
+   "website": "https://high-noon.com/",
    "feeds": [
     "ai"
    ],
@@ -224,26 +245,6 @@
    "error": ""
   },
   {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Full Mile Beer Company & Kitchen",
-   "kind": "brewery",
-   "website": "https://www.fullmilebeercompany.com/",
-   "feeds": [
-    "squarespace"
-   ],
-   "raw_events": 7,
-   "error": ""
-  },
-  {
    "name": "Lone Girl Tap Room And Pizza Company",
    "kind": "bar",
    "website": "https://thelonegirl.com",
@@ -254,15 +255,15 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 7,
+   "raw_events": 8,
    "error": ""
   },
   {
-   "name": "The Kickback",
-   "kind": "bar",
-   "website": "https://thekickback.bar/",
+   "name": "Full Mile Beer Company & Kitchen",
+   "kind": "brewery",
+   "website": "https://www.fullmilebeercompany.com/",
    "feeds": [
-    "ai"
+    "squarespace"
    ],
    "raw_events": 7,
    "error": ""
@@ -279,33 +280,9 @@
    "error": ""
   },
   {
-   "name": "Barrymore Theatre",
-   "kind": "venue",
-   "website": "https://barrymorelive.com/",
-   "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 6,
-   "error": ""
-  },
-  {
-   "name": "Reindahl Park Pavillion",
-   "kind": "community",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 6,
-   "error": ""
-  },
-  {
-   "name": "Veterans Memorial Park",
-   "kind": "veterans",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
+   "name": "The Kickback",
+   "kind": "bar",
+   "website": "https://thekickback.bar/",
    "feeds": [
     "ai"
    ],
@@ -323,11 +300,15 @@
    "error": ""
   },
   {
-   "name": "Gamma Ray Bar",
-   "kind": "bar",
-   "website": "https://gammaray.bar",
+   "name": "Barrymore Theatre",
+   "kind": "venue",
+   "website": "https://barrymorelive.com/",
    "feeds": [
-    "ai"
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
    ],
    "raw_events": 5,
    "error": ""
@@ -344,9 +325,29 @@
    "error": ""
   },
   {
+   "name": "Reindahl Park Pavillion",
+   "kind": "community",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
    "name": "The Malt House",
    "kind": "bar",
    "website": "http://malthousetavern.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "Veterans Memorial Park",
+   "kind": "veterans",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
    "feeds": [
     "ai"
    ],
@@ -364,9 +365,19 @@
    "error": ""
   },
   {
-   "name": "Crystal Corner Bar",
+   "name": "Gamma Ray Bar",
    "kind": "bar",
-   "website": "https://thecrystalcornerbar.com/",
+   "website": "https://gammaray.bar",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [
     "ai"
    ],
@@ -404,16 +415,6 @@
    "error": ""
   },
   {
-   "name": "Madison Youth Arts (MYArts)",
-   "kind": "venue",
-   "website": "https://madisonyoutharts.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
    "name": "State Street Brats",
    "kind": "bar",
    "website": "https://statestreetbrats.com/",
@@ -426,21 +427,19 @@
    "error": ""
   },
   {
-   "name": "Waunakee Public Library",
-   "kind": "library",
-   "website": "https://www.waunakeepubliclibrary.org/",
-   "feeds": [
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
    "name": "Aftershock Classic Arcade",
    "kind": "bar",
    "website": "https://www.aftershockclassicarcade.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Crystal Corner Bar",
+   "kind": "bar",
+   "website": "https://thecrystalcornerbar.com/",
    "feeds": [
     "ai"
    ],
@@ -488,6 +487,16 @@
    "error": ""
   },
   {
+   "name": "Madison Youth Arts (MYArts)",
+   "kind": "venue",
+   "website": "https://madisonyoutharts.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
    "name": "Monkeyshines Bar & Grill",
    "kind": "bar",
    "website": "http://www.monkeyshinesbarandgrill.com/",
@@ -501,16 +510,6 @@
    "name": "Mother Fool's",
    "kind": "cafe",
    "website": "https://www.motherfools.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Old Sugar Distillery",
-   "kind": "brewery",
-   "website": "https://oldsugardistillery.com/",
    "feeds": [
     "ai"
    ],
@@ -599,9 +598,9 @@
    "error": ""
   },
   {
-   "name": "Orpheum Theatre",
-   "kind": "venue",
-   "website": "https://madisonorpheum.com/",
+   "name": "Old Sugar Distillery",
+   "kind": "brewery",
+   "website": "https://oldsugardistillery.com/",
    "feeds": [
     "ai"
    ],
@@ -747,17 +746,6 @@
    "error": ""
   },
   {
-   "name": "Bayview Community Center",
-   "kind": "community",
-   "website": "https://bayviewfoundation.org",
-   "feeds": [
-    "tribe",
-    "jsonld"
-   ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Below Deck Concession Stand",
    "kind": "cafe",
    "website": "https://www.mymonona.com/1395/Below-Deck-Concession-Stand",
@@ -867,14 +855,6 @@
    "name": "Chazen Cafe",
    "kind": "cafe",
    "website": "https://union.wisc.edu/dine/find-food-and-drink/chazen-cafe",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Children's Theater of Madison",
-   "kind": "venue",
-   "website": "https://ctmtheater.org/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1419,7 +1399,7 @@
    "website": "https://www.midlibrary.org/",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.midlibrary.org', port=443): Max retries exceeded with url: /Events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.midlibrary.org', port=443; ai: ConnectTimeout: HTTPSConnectionPool(host='www.midlibrary.org', port=443): Max retries exceeded with url: /Events-for-Kids (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.midlibrary.org',"
   },
   {
    "name": "Moka",
@@ -1515,6 +1495,14 @@
    "name": "Ohio Tavern",
    "kind": "bar",
    "website": "https://www.theohiotavern.com/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Orpheum Theatre",
+   "kind": "venue",
+   "website": "https://madisonorpheum.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -2027,6 +2015,18 @@
    "kind": "cafe",
    "website": "https://www.waltzingmatildasmadison.com/",
    "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Waunakee Public Library",
+   "kind": "library",
+   "website": "https://www.waunakeepubliclibrary.org/",
+   "feeds": [
+    "jsonld",
+    "jsonld",
+    "jsonld"
+   ],
    "raw_events": 0,
    "error": ""
   },

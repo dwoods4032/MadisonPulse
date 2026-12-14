@@ -109,26 +109,17 @@
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "f27c55b2e4436fc057fe56f4668f6ba1eb05c661",
-  "asked": "2026-12-12T20:53:42-06:00",
-  "on": "2026-12-12",
+  "hash": "c5c538e4d080f1aad1a3ff34478f725f35f98384",
+  "asked": "2026-12-13T20:29:10-06:00",
+  "on": "2026-12-13",
   "events": [
-   {
-    "title": "Jeff Patlingrao // Headgamer // Gentle Brontosaurus",
-    "date": "2026-12-12",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "Doors 7pm. Show at 8pm.",
-    "category": "music"
-   },
    {
     "title": "Indie Holiday Bash w/ The Night Painters, Sam Farber, Andreas and Eunoia",
     "date": "2026-12-17",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Doors 6pm.",
+    "description": "Indie holiday show with The Night Painters, Sam Farber, Andreas and Eunoia. Doors 6pm.",
     "category": "music"
    },
    {
@@ -137,7 +128,7 @@
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "Doors 5:30pm.",
+    "description": "Show with The Periodicals and Fools Gold Decade. Doors 5:30pm.",
     "category": "music"
    },
    {
@@ -146,7 +137,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Doors 7pm.",
+    "description": "Show with The Local Honeys and Hemma. Doors 7pm.",
     "category": "music"
    },
    {
@@ -155,7 +146,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Doors 6pm.",
+    "description": "Holiday show featuring Wild Violets & Friends. Doors 6pm.",
     "category": "music"
    }
   ]
@@ -247,26 +238,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "ba628e954973657a2dbb6044240876388238def6",
-  "asked": "2026-12-12T20:53:48-06:00",
-  "on": "2026-12-12",
+  "hash": "39b63a6d74bed43626fbd28b27bed6d1c5d1a411",
+  "asked": "2026-12-13T20:29:17-06:00",
+  "on": "2026-12-13",
   "events": [
-   {
-    "title": "Honoring the Memory of Chuck Bayuk",
-    "date": "2026-12-12",
-    "start": "14:00",
-    "end": "17:00",
-    "price": 15,
-    "description": "Memorial concert with an all-star band of musicians who played with Chuck Bayuk; proceeds benefit Goodman Community Center. $15 suggested donation.",
-    "category": "music"
-   },
    {
     "title": "O'Darby Irish Pub Band",
     "date": "2026-12-13",
     "start": "19:30",
     "end": null,
     "price": 10,
-    "description": "Traditional Irish pub songs, ballads, improvisation and humor, with original songs. $10 suggested donation.",
+    "description": "Traditional Irish pub songs, ballads, improvisation and humor, with original songs in the old style. $10 suggested donation.",
     "category": "music"
    },
    {
@@ -275,7 +257,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau; kid menu available. $5 cover.",
+    "description": "Kids music show with David Landau. Kid menu available. $5 cover.",
     "category": "music"
    },
    {
@@ -284,7 +266,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Monthly Tuesday bluegrass series hosted by Soggy Prairie, with a guest artist set (TBA). No cover.",
+    "description": "Monthly bluegrass series with a set from Soggy Prairie and a guest artist set (TBA). No cover.",
     "category": "music"
    },
    {
@@ -293,7 +275,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Trivia hosted by Paul. Free. Held the 1st and 3rd Wednesday of the month.",
+    "description": "Trivia hosted by Paul, held the 1st and 3rd Wednesday of the month. Free.",
     "category": "trivia"
    },
    {
@@ -302,7 +284,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Songwriter round-robin showcase emceed by JT Spartz, featuring Kelly Hepper, Paige Kleber and JT Spartz. No cover.",
+    "description": "Songwriters' round-robin showcase emceed by JT Spartz, featuring Kelly Hepper, Paige Kleber and JT Spartz. No cover.",
     "category": "music"
    },
    {
@@ -320,7 +302,7 @@
     "start": "16:00",
     "end": null,
     "price": 10,
-    "description": "Cajun Strangers play traditional Cajun dance music at 4pm; Josh Baca & the Hot Tamales play at 6pm. $10 suggested donation.",
+    "description": "Madison Cajun dance band The Cajun Strangers, with accordion virtuoso Josh Baca (6pm) and the Hot Tamales. $10 suggested donation.",
     "category": "music"
    },
    {
@@ -329,7 +311,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Bluegrass-inspired band mixing standards and original songs, joined by a guest (TBD). No cover.",
+    "description": "Bluegrass-inspired band (Starr Moss, Trent Cuthbert, Michael Falk, Claire Kannapell, Paul Kienitz) with a guest TBD. No cover.",
     "category": "music"
    },
    {
@@ -338,7 +320,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Madison bluegrass string band playing for holiday visitors. No cover.",
+    "description": "Madison bluegrass string band. No cover.",
     "category": "music"
    }
   ]
@@ -457,35 +439,26 @@
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "2abee82fac7dff5b40d019a6fb609c704ce5f363",
-  "asked": "2026-12-12T20:53:46-06:00",
-  "on": "2026-12-12",
+  "hash": "16f86b86700443f97044779d3f644e20c5299fc1",
+  "asked": "2026-12-13T20:29:15-06:00",
+  "on": "2026-12-13",
   "events": [
-   {
-    "title": "HONEYCOMB and LAERZ",
-    "date": "2026-12-12",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "With Harrrison, Manthom Phenace, and Ziimba. Presented by FPC Live and Creating.A.Movement.",
-    "category": "music"
-   },
    {
     "title": "Madison Music Foundry Student Showcase",
     "date": "2026-12-13",
     "start": "11:00",
     "end": null,
     "price": 0,
-    "description": "Free student showcase presented by FPC Live.",
+    "description": "FPC Live presents a free student showcase; doors 10:30 am.",
     "category": "music"
    },
    {
-    "title": "Madison StorySLAM",
+    "title": "Madison StorySLAM: Anything Goes",
     "date": "2026-12-14",
     "start": "19:30",
     "end": null,
     "price": null,
-    "description": "The Moth presents an Anything Goes storytelling night.",
+    "description": "The Moth presents a storytelling night; doors 6:30 pm.",
     "category": "other"
    },
    {
@@ -494,7 +467,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Solo evening with Patterson Hood, presented by FPC Live.",
+    "description": "FPC Live presents Patterson Hood; doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -503,16 +476,16 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Presented by FPC Live.",
+    "description": "FPC Live presents a show; doors 6:00 pm.",
     "category": "music"
    },
    {
-    "title": "Social Cig & Paperback",
+    "title": "Social Cig & Paperback with James Norcross",
     "date": "2026-12-17",
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "With James Norcross. Presented by FPC Live.",
+    "description": "FPC Live presents a show; doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -521,7 +494,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Presented by FPC Live.",
+    "description": "FPC Live presents a show; doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -530,7 +503,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Presented by FPC Live.",
+    "description": "FPC Live presents a show; doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -539,16 +512,10 @@
     "start": "16:00",
     "end": null,
     "price": null,
-    "description": "12th annual Ugly Sweater Party, presented by FPC Live.",
+    "description": "FPC Live presents the annual Ugly Sweater Party; doors 3:00 pm.",
     "category": "music"
    }
   ]
- },
- "https://www.thedoubleubar.com/": {
-  "hash": "9ea472ce039b72fb12fc092fdf121db1bf9fa6eb",
-  "asked": "2026-11-12T21:26:09-06:00",
-  "on": "2026-11-12",
-  "events": []
  },
  "https://www.roxxybar.com/madison-events/": {
   "hash": "b7539d094776b830c78ef525b781b8a13d7730cf",
@@ -941,44 +908,17 @@
   "events": []
  },
  "https://www.statelinedistillery.com/cocktail-lounge/events": {
-  "hash": "b8bfb4035413958ac1a608e030563394d8d3f209",
-  "asked": "2026-12-11T22:11:42-06:00",
-  "on": "2026-12-11",
+  "hash": "c6a99e3d6612d6ac743c9d4785ba77f2c2750c39",
+  "asked": "2026-12-13T20:29:22-06:00",
+  "on": "2026-12-13",
   "events": [
-   {
-    "title": "Lochanside Show",
-    "date": "2026-12-11",
-    "start": "19:00",
-    "end": "21:00",
-    "price": null,
-    "description": "Lochanside show at State Line Distillery.",
-    "category": "music"
-   },
-   {
-    "title": "Ugly Sweater Party",
-    "date": "2026-12-11",
-    "start": "17:00",
-    "end": "21:00",
-    "price": null,
-    "description": "Ugly Sweater Party at State Line Distillery.",
-    "category": "other"
-   },
-   {
-    "title": "We Just Work Here: State Line Staff Art Market",
-    "date": "2026-12-12",
-    "start": "15:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Art market featuring State Line staff.",
-    "category": "other"
-   },
    {
     "title": "Psychic Readings by Brandi Pop Up",
     "date": "2026-12-15",
     "start": "17:00",
     "end": "19:30",
     "price": null,
-    "description": "Psychic readings pop-up by Brandi.",
+    "description": "Pop-up psychic readings by Brandi at State Line Distillery.",
     "category": "other"
    },
    {
@@ -987,7 +927,7 @@
     "start": "18:00",
     "end": "21:00",
     "price": null,
-    "description": "Pop-up bar event.",
+    "description": "Pop-up bar event at State Line Distillery.",
     "category": "other"
    },
    {
@@ -996,8 +936,17 @@
     "start": "18:00",
     "end": "21:00",
     "price": null,
-    "description": "Chocolate pop-up by Inspired Alchemy.",
+    "description": "Chocolate pop-up by Inspired Alchemy at State Line Distillery.",
     "category": "food"
+   },
+   {
+    "title": "Out of Town Party",
+    "date": "2026-12-26",
+    "start": "15:00",
+    "end": "22:00",
+    "price": null,
+    "description": "Out of Town Party at State Line Distillery.",
+    "category": "other"
    }
   ]
  },
@@ -1014,26 +963,17 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "015fb4f9673a29f859973952614b8dd8b4f35ca3",
-  "asked": "2026-12-12T20:53:54-06:00",
-  "on": "2026-12-12",
+  "hash": "65b8522c3776f943795b61b1563efde91c5b4159",
+  "asked": "2026-12-13T20:29:20-06:00",
+  "on": "2026-12-13",
   "events": [
-   {
-    "title": "Yuengling Presents: Kickback9 Pin-Golf Tour 4 Session 3",
-    "date": "2026-12-13",
-    "start": "12:00",
-    "end": null,
-    "price": null,
-    "description": "Kickback9 Pin-Golf tour session with Yuengling, part of the Wisconsin Pin-Golf league.",
-    "category": "other"
-   },
    {
     "title": "Premier Trivia Tuesday!",
     "date": "2026-12-15",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Tuesday trivia night.",
+    "description": "Tuesday Trivia at The Kickback",
     "category": "trivia"
    },
    {
@@ -1042,7 +982,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Holiday craft beer pinball league night with Bell's Brewery.",
+    "description": "Craft beer pinball league night with Bell's Brewery",
     "category": "other"
    },
    {
@@ -1051,7 +991,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday night pinball league.",
+    "description": "Craft beer and pinball night",
     "category": "other"
    },
    {
@@ -1060,7 +1000,7 @@
     "start": "12:00",
     "end": null,
     "price": null,
-    "description": "Ladies' pinball league afternoon session.",
+    "description": "Ladies' pinball league night with craft beer",
     "category": "other"
    },
    {
@@ -1069,7 +1009,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Meat raffle with Santa, with prizes from Jenny St Market and New Belgium Brewing.",
+    "description": "Meat raffle with Santa, prizes, Jenny St Market and New Belgium Brewing",
     "category": "other"
    },
    {
@@ -1078,7 +1018,7 @@
     "start": null,
     "end": "21:00",
     "price": null,
-    "description": "Christmas Eve hours at The Kickback, open until 9:00 PM.",
+    "description": "Christmas Eve hours at The Kickback, open until 9:00 PM",
     "category": "other"
    }
   ]
@@ -1229,9 +1169,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "7ebe17d4590c899945567207feb8959a95d3e343",
-  "asked": "2026-12-11T22:12:00-06:00",
-  "on": "2026-12-11",
+  "hash": "3c8745641fe6f160a75f13cb80409c373ddb18f7",
+  "asked": "2026-12-13T20:29:40-06:00",
+  "on": "2026-12-13",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -1317,19 +1257,10 @@
   "events": []
  },
  "https://www.cityofmadison.com/parks/events": {
-  "hash": "5ae1f8af19cda7b5a0aaa4deed71b2e7db8f056f",
-  "asked": "2026-12-12T20:54:37-06:00",
-  "on": "2026-12-12",
+  "hash": "55a87cb63b608ca827764c42bb6bb2b5d303d561",
+  "asked": "2026-12-13T20:30:03-06:00",
+  "on": "2026-12-13",
   "events": [
-   {
-    "title": "Bird & Nature Adventures | Owen",
-    "date": "2026-12-12",
-    "start": "13:30",
-    "end": "15:00",
-    "price": null,
-    "description": "Bird and nature walk at Owen Conservation Park, 6021 Old Sauk Road.",
-    "category": "other"
-   },
    {
     "title": "Bird & Nature Adventures | Turville Point",
     "date": "2026-12-13",
@@ -1384,15 +1315,15 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "3d3cd594a198d5ab78b9194918607f10ecdf792e",
-  "asked": "2026-12-12T20:54:46-06:00",
-  "on": "2026-12-12",
+  "hash": "a2b3f0bb0fc57902d03d88282978f9b4da3fcb1f",
+  "asked": "2026-12-13T20:30:12-06:00",
+  "on": "2026-12-13",
   "events": []
  },
  "https://www.library.wisc.edu/music/": {
-  "hash": "0db5e6634415b9f27ca582ac72a1a6f6d713ce18",
-  "asked": "2026-12-12T20:54:42-06:00",
-  "on": "2026-12-12",
+  "hash": "5f5571ba90da728def20430f5e7ef6ba86c839cb",
+  "asked": "2026-12-13T20:30:09-06:00",
+  "on": "2026-12-13",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
@@ -1537,51 +1468,33 @@
   ]
  },
  "https://artlitlab.org/calendar": {
-  "hash": "659cbc15c47edd3dff0bd9920fa10932da6efd96",
-  "asked": "2026-12-11T22:12:41-06:00",
-  "on": "2026-12-11",
+  "hash": "4077c90f5c640bf96ee97848230a3e656d00ff19",
+  "asked": "2026-12-13T20:30:12-06:00",
+  "on": "2026-12-13",
   "events": [
-   {
-    "title": "Quiet Eccentricities Book Launch: An Afternoon with Lewis Koch and Jill Sterrett",
-    "date": "2026-12-12",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Book launch with Lewis Koch and Jill Sterrett at Arts + Literature Laboratory.",
-    "category": "other"
-   },
-   {
-    "title": "EMOJI: The Hieroglyphs Of Our Time",
-    "date": "2026-12-12",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "EMOJI: The Hieroglyphs Of Our Time, listed on the calendar for this date.",
-    "category": "other"
-   },
    {
     "title": "ALL Open Gallery Night and Emerging Collectors Art Market",
     "date": "2026-12-15",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Open gallery night and art market featuring emerging collectors.",
+    "description": "Open gallery night and emerging collectors art market at Arts + Literature Laboratory.",
     "category": "other"
    }
   ]
  },
  "https://bartelltheatre.org/": {
-  "hash": "6d782412f51a99afe343e7b7fc34016ccbabc3ff",
-  "asked": "2026-12-12T20:54:51-06:00",
-  "on": "2026-12-12",
+  "hash": "b2fccabe981fc9d07f87e8a8be17aeb13d951f06",
+  "asked": "2026-12-13T20:30:24-06:00",
+  "on": "2026-12-13",
   "events": [
    {
-    "title": "Ball Drop Blitz 2026",
-    "date": "2026-12-13",
-    "start": "14:00",
+    "title": "Operation: Edelweiss (a panto)",
+    "date": "2026-12-17",
+    "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mercury and Knowbetter Productions present short plays written, directed and performed in 24 hours; proceeds benefit the Bartell.",
+    "description": "A panto spoof of The Sound of Music: an undercover agent poses as a singing nanny to infiltrate a retired Captain's home.",
     "category": "theater"
    }
   ]
@@ -1599,20 +1512,10 @@
   "events": []
  },
  "https://madisonorpheum.com/calendar/": {
-  "hash": "c1036ecc8f6ea7a4b71353626b5401e4657a1397",
-  "asked": "2026-12-12T20:54:54-06:00",
-  "on": "2026-12-12",
-  "events": [
-   {
-    "title": "Kip Moore with Alyssa Flaherty",
-    "date": "2026-12-12",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents Kip Moore with Alyssa Flaherty. Doors 7:00 pm, show 8:00 pm. Sold out.",
-    "category": "music"
-   }
-  ]
+  "hash": "13d2bd3360ed8551f9f7ac38510575ebcaeeee91",
+  "asked": "2026-12-13T20:30:21-06:00",
+  "on": "2026-12-13",
+  "events": []
  },
  "https://www.overture.org/tickets-events/": {
   "hash": "9dc87ec2499957322a7fc8f274e1aac0194c7014",
@@ -1978,9 +1881,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "01a9dbadfd1d8b143b03819382d9aac43d05e178",
-  "asked": "2026-12-12T20:53:52-06:00",
-  "on": "2026-12-12",
+  "hash": "39df5bb37174fa5e97d64f58e82f33e91fba7365",
+  "asked": "2026-12-13T20:29:20-06:00",
+  "on": "2026-12-13",
   "events": []
  },
  "https://thekickback.bar/premier-trivia-tuesday-nov-17/": {
@@ -2611,9 +2514,9 @@
   "events": []
  },
  "https://www.motherfools.com/event/20261213/art-reception-heather-logic": {
-  "hash": "a78566141fd87cf2b72051debc4babc2e1297456",
-  "asked": "2026-12-12T20:54:12-06:00",
-  "on": "2026-12-12",
+  "hash": "0416fd6a86754a23a57c67fbb7de5c256e10d367",
+  "asked": "2026-12-13T20:29:38-06:00",
+  "on": "2026-12-13",
   "events": [
    {
     "title": "Art Reception for Heather Logic",
@@ -2621,15 +2524,15 @@
     "start": "15:00",
     "end": "17:00",
     "price": null,
-    "description": "Art reception for the show 'for the love of Life'; come check out the show and meet the artist.",
+    "description": "Art reception for the show 'for the love of Life'. Come check out the show and meet the artist.",
     "category": "other"
    }
   ]
  },
  "https://motherfools.com/event/20261213/zameen-pakistani-roots-wisconsin-soil": {
-  "hash": "e3c0eec38b5ffd6a2b307c504aa4e73afa4fbd87",
-  "asked": "2026-12-12T20:54:14-06:00",
-  "on": "2026-12-12",
+  "hash": "602e5c86538f77c5a014ae007579f9d32e3e021e",
+  "asked": "2026-12-13T20:29:40-06:00",
+  "on": "2026-12-13",
   "events": [
    {
     "title": "Zameen: Pakistani Roots, Wisconsin Soil",
@@ -2637,7 +2540,7 @@
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "Author and Chef Sultan Ahmed (Sultan Restaurant) reads from his debut cookbook, Zameen. Samples provided.",
+    "description": "Author and chef Sultan Ahmed reads from his debut cookbook Zameen, with samples offered.",
     "category": "other"
    }
   ]
@@ -2704,17 +2607,17 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "a6166304a6f74e15f7ef88063d630bab135be886",
-  "asked": "2026-12-12T20:53:50-06:00",
-  "on": "2026-12-12",
+  "hash": "3702df285447e307d82782ca872102c9fcd60dfc",
+  "asked": "2026-12-13T20:29:19-06:00",
+  "on": "2026-12-13",
   "events": [
    {
-    "title": "Solshade, JF Zastrow & Bitter Tiger",
-    "date": "2026-12-16",
-    "start": "18:30",
+    "title": "An Evening With Patterson Hood (of Drive-By Truckers)",
+    "date": "2026-12-15",
+    "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live show at High Noon Saloon. Doors 6:00 pm, show 6:30 pm.",
+    "description": "FPC Live presents Patterson Hood of Drive-By Truckers at High Noon Saloon. Doors 7:00 pm.",
     "category": "music"
    }
   ]

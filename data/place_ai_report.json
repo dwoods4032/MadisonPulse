@@ -7,17 +7,24 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-12T20:53:13.287311-06:00"
+  "at": "2026-12-13T20:28:52.428050-06:00"
  },
  "restaurant": {
   "what": "restaurant",
   "to_check": 27,
-  "answered": 0,
-  "no_page": 27,
+  "answered": 1,
+  "no_page": 26,
   "skipped_site": 0,
   "api_errors": {},
+  "samples": [
+   {
+    "place": "Jade True Food",
+    "reply": "{\"group\": \"american\", \"alcohol\": \"unknown\"}",
+    "stop": "end_turn"
+   }
+  ],
   "key_present": true,
-  "at": "2026-12-12T20:53:22.364456-06:00"
+  "at": "2026-12-13T20:28:58.531351-06:00"
  },
  "activity": {
   "what": "activity",
@@ -27,6 +34,6 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-12T20:53:28.536213-06:00"
+  "at": "2026-12-13T20:29:04.706086-06:00"
  }
 }
