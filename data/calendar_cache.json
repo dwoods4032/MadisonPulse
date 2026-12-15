@@ -1,543 +1,7 @@
 {
  "Isthmus calendar": {
-  "on": "2026-12-13",
+  "on": "2026-12-15",
   "events": [
-   {
-    "title": "Open Mic",
-    "start": "2026-12-13T22:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Mickey's Tavern",
-    "desc": "10 pm Sundays. Free."
-   },
-   {
-    "title": "Open Mic",
-    "start": "2026-12-20T22:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Mickey's Tavern",
-    "desc": "10 pm Sundays. Free."
-   },
-   {
-    "title": "RSVP for Mystery at Frost Peak Research Station",
-    "start": "2026-12-14T00:00:00-06:00",
-    "end": "2026-12-15T00:00:00-06:00",
-    "allday": true,
-    "location": "BadgerBOTS Robotics Education Center",
-    "desc": "Coding-themed vacation day workshop for grades K-6, 8:30 am or 12:30 pm, 12/21. $80/session. RSVP by 12/14."
-   },
-   {
-    "title": "Transformational Justice Community Forum",
-    "start": "2026-12-14T10:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Capitol",
-    "desc": "WISDOM Transformational Justice Task Force and MOSES event, North Hearing Room. RSVP."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-13T10:00:00-06:00",
-    "end": "2026-12-13T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-14T10:00:00-06:00",
-    "end": "2026-12-14T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-15T10:00:00-06:00",
-    "end": "2026-12-15T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-16T10:00:00-06:00",
-    "end": "2026-12-16T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-17T10:00:00-06:00",
-    "end": "2026-12-17T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-18T10:00:00-06:00",
-    "end": "2026-12-18T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-19T10:00:00-06:00",
-    "end": "2026-12-19T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-20T10:00:00-06:00",
-    "end": "2026-12-20T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-21T10:00:00-06:00",
-    "end": "2026-12-21T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-22T10:00:00-06:00",
-    "end": "2026-12-22T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-23T10:00:00-06:00",
-    "end": "2026-12-23T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-24T10:00:00-06:00",
-    "end": "2026-12-24T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-26T10:00:00-06:00",
-    "end": "2026-12-26T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Holiday Express",
-    "start": "2026-12-27T10:00:00-06:00",
-    "end": "2026-12-27T16:00:00-06:00",
-    "allday": false,
-    "location": "Olbrich Gardens",
-    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
-   },
-   {
-    "title": "Yoga Core",
-    "start": "2026-12-14T12:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Monona Terrace",
-    "desc": "Noon Mondays & Fridays, 9/11-12/18, Monona Terrace. No class 10/23 & 30, 11/27. Free. RSVP for Zoom option."
-   },
-   {
-    "title": "Yoga Core",
-    "start": "2026-12-18T12:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Monona Terrace",
-    "desc": "Noon Mondays & Fridays, 9/11-12/18, Monona Terrace. No class 10/23 & 30, 11/27. Free. RSVP for Zoom option."
-   },
-   {
-    "title": "Children's African Story Hour",
-    "start": "2026-12-14T16:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Pinney Library",
-    "desc": "UW African Studies Program storybook reading, activities and food, 4 pm second Mondays. Free."
-   },
-   {
-    "title": "Dairyland Dancers",
-    "start": "2026-12-14T17:00:00-06:00",
-    "end": "2026-12-14T21:00:00-06:00",
-    "allday": false,
-    "location": "Five Nightclub",
-    "desc": "Open dance, 6-9 pm Mondays. Donations (beginner lesson 5 pm)."
-   },
-   {
-    "title": "Dairyland Dancers",
-    "start": "2026-12-21T17:00:00-06:00",
-    "end": "2026-12-21T21:00:00-06:00",
-    "allday": false,
-    "location": "Five Nightclub",
-    "desc": "Open dance, 6-9 pm Mondays. Donations (beginner lesson 5 pm)."
-   },
-   {
-    "title": "Ced Ba'etch'",
-    "start": "2026-12-14T17:00:00-06:00",
-    "end": "2026-12-14T19:00:00-06:00",
-    "allday": false,
-    "location": "The Perch",
-    "desc": "5 pm Mondays. Free."
-   },
-   {
-    "title": "Ced Ba'etch'",
-    "start": "2026-12-21T17:00:00-06:00",
-    "end": "2026-12-21T19:00:00-06:00",
-    "allday": false,
-    "location": "The Perch",
-    "desc": "5 pm Mondays. Free."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-13T17:00:00-06:00",
-    "end": "2026-12-13T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-14T17:00:00-06:00",
-    "end": "2026-12-14T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-15T17:00:00-06:00",
-    "end": "2026-12-15T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-16T17:00:00-06:00",
-    "end": "2026-12-16T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-17T17:00:00-06:00",
-    "end": "2026-12-17T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-18T17:00:00-06:00",
-    "end": "2026-12-18T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-19T17:00:00-06:00",
-    "end": "2026-12-19T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-20T17:00:00-06:00",
-    "end": "2026-12-20T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-21T17:00:00-06:00",
-    "end": "2026-12-21T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-22T17:00:00-06:00",
-    "end": "2026-12-22T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-23T17:00:00-06:00",
-    "end": "2026-12-23T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-24T17:00:00-06:00",
-    "end": "2026-12-24T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-25T17:00:00-06:00",
-    "end": "2026-12-25T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-26T17:00:00-06:00",
-    "end": "2026-12-26T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Rotary Lights",
-    "start": "2026-12-27T17:00:00-06:00",
-    "end": "2026-12-27T21:00:00-06:00",
-    "allday": false,
-    "location": "Village Park, Waunakee",
-    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
-   },
-   {
-    "title": "Andy Braun",
-    "start": "2026-12-14T17:00:00-06:00",
-    "end": "2026-12-14T19:00:00-06:00",
-    "allday": false,
-    "location": "Piggly Wiggly, Waunakee",
-    "desc": "\"Grocery Get Away\" concert series."
-   },
-   {
-    "title": "David Landau",
-    "start": "2026-12-14T17:30:00-06:00",
-    "end": "2026-12-14T18:15:00-06:00",
-    "allday": false,
-    "location": "Harmony Bar and Grill",
-    "desc": "Family concert, 5:30 pm Mondays. $5."
-   },
-   {
-    "title": "David Landau",
-    "start": "2026-12-21T17:30:00-06:00",
-    "end": "2026-12-21T18:15:00-06:00",
-    "allday": false,
-    "location": "Harmony Bar and Grill",
-    "desc": "Family concert, 5:30 pm Mondays. $5."
-   },
-   {
-    "title": "Nick Foytik",
-    "start": "2026-12-14T18:00:00-06:00",
-    "end": "2026-12-14T20:00:00-06:00",
-    "allday": false,
-    "location": "The Green Room Public House",
-    "desc": "Free/donations."
-   },
-   {
-    "title": "DJ Fuzzy Logic",
-    "start": "2026-12-14T18:00:00-06:00",
-    "end": "2026-12-14T21:00:00-06:00",
-    "allday": false,
-    "location": "Lola's Hi/Lo Lounge",
-    "desc": "Motown Mondays. Free."
-   },
-   {
-    "title": "MMSD Board of Education",
-    "start": "2026-12-14T18:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Madison Metropolitan School District Doyle Administration Building",
-    "desc": ""
-   },
-   {
-    "title": "Inga Orth",
-    "start": "2026-12-14T18:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Edgerton Library",
-    "desc": "Discussing \"Unpasteurized Inga: Recipes and Reflections on Food, Farming, and Finding Your Way Back,\" new book."
-   },
-   {
-    "title": "Trans Social Night",
-    "start": "2026-12-14T18:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Crucible",
-    "desc": "Free."
-   },
-   {
-    "title": "Open Studio Night",
-    "start": "2026-12-14T18:30:00-06:00",
-    "end": "2026-12-14T20:30:00-06:00",
-    "allday": false,
-    "location": "Neighborhood House",
-    "desc": "6:30-8:30 pm Mondays. Free."
-   },
-   {
-    "title": "Open Studio Night",
-    "start": "2026-12-21T18:30:00-06:00",
-    "end": "2026-12-21T20:30:00-06:00",
-    "allday": false,
-    "location": "Neighborhood House",
-    "desc": "6:30-8:30 pm Mondays. Free."
-   },
-   {
-    "title": "Odana Hills Golf Course and Park Improvements",
-    "start": "2026-12-14T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "",
-    "desc": "City of Madison Parks public meeting discussing right of way and site plan, on Zoom. RSVP for link."
-   },
-   {
-    "title": "Lego Night",
-    "start": "2026-12-14T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Working Draft Beer Company",
-    "desc": "Free building session, 6:30 pm Mondays."
-   },
-   {
-    "title": "Lego Night",
-    "start": "2026-12-21T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Working Draft Beer Company",
-    "desc": "Free building session, 6:30 pm Mondays."
-   },
-   {
-    "title": "Accordion Jam",
-    "start": "2026-12-14T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Muso",
-    "desc": "6:30 pm second Mondays."
-   },
-   {
-    "title": "Bingo",
-    "start": "2026-12-14T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Mickey's Tavern",
-    "desc": "7 pm Mondays. Free."
-   },
-   {
-    "title": "Bingo",
-    "start": "2026-12-21T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Mickey's Tavern",
-    "desc": "7 pm Mondays. Free."
-   },
-   {
-    "title": "Turbo Trivia",
-    "start": "2026-12-14T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Headquarters, Oregon",
-    "desc": "Hosted by America's Pub Quiz, 7 pm Mondays. Free. RSVP: 608-291-0750."
-   },
-   {
-    "title": "Turbo Trivia",
-    "start": "2026-12-21T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Headquarters, Oregon",
-    "desc": "Hosted by America's Pub Quiz, 7 pm Mondays. Free. RSVP: 608-291-0750."
-   },
-   {
-    "title": "Bluegrass Jam",
-    "start": "2026-12-14T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Muskellounge and Sporting Club",
-    "desc": "Hosted by Southern Wisconsin Bluegrass Music Association, 7 pm Mondays, Muskellounge."
-   },
-   {
-    "title": "Bluegrass Jam",
-    "start": "2026-12-21T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Muskellounge and Sporting Club",
-    "desc": "Hosted by Southern Wisconsin Bluegrass Music Association, 7 pm Mondays, Muskellounge."
-   },
-   {
-    "title": "Dane County Regional Airport Master Plan",
-    "start": "2026-12-14T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "",
-    "desc": "Discussing expansion/modernization project, on Zoom. RSVP for link."
-   },
-   {
-    "title": "Music Industry Night",
-    "start": "2026-12-14T19:00:00-06:00",
-    "end": "2026-12-14T22:00:00-06:00",
-    "allday": false,
-    "location": "COPA, Fitchburg",
-    "desc": "With house band followed by open jam. Donations."
-   },
-   {
-    "title": "Trivia",
-    "start": "2026-12-14T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Vintage Brewing Company Capitol East",
-    "desc": "Hosted by Premier Trivia, 7 pm Mondays. Free."
-   },
-   {
-    "title": "Trivia",
-    "start": "2026-12-21T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Vintage Brewing Company Capitol East",
-    "desc": "Hosted by Premier Trivia, 7 pm Mondays. Free."
-   },
-   {
-    "title": "The Moth Madison StorySLAM",
-    "start": "2026-12-14T19:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "High Noon Saloon",
-    "desc": "Storytelling, with \"anything goes\" theme, host Kevin Willmott II. $15 ($13 students)."
-   },
-   {
-    "title": "Middleton Community Orchestra",
-    "start": "2026-12-14T19:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "UW Hamel Music Center",
-    "desc": "Works by Wagner, Turina and Brahms, with Thomas Kasdorf, piano. $20."
-   },
-   {
-    "title": "RSVP for GIRL-BOTS",
-    "start": "2026-12-15T00:00:00-06:00",
-    "end": "2026-12-16T00:00:00-06:00",
-    "allday": true,
-    "location": "BadgerBOTS Robotics Education Center",
-    "desc": "Coding-themed vacation day workshop designed for girls grades K-8, 8:30 am-3:30 pm, 12/22. $160. RSVP by 12/15."
-   },
    {
     "title": "Holiday Market",
     "start": "2026-12-15T09:00:00-06:00",
@@ -659,6 +123,110 @@
     "desc": "Free self-guided tours, timed entry 10 am-noon, 12/5, 8, 15, 17 & 19, 99 Cambridge Road. RSVP required."
    },
    {
+    "title": "Holiday Express",
+    "start": "2026-12-15T10:00:00-06:00",
+    "end": "2026-12-15T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-16T10:00:00-06:00",
+    "end": "2026-12-16T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-17T10:00:00-06:00",
+    "end": "2026-12-17T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-18T10:00:00-06:00",
+    "end": "2026-12-18T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-19T10:00:00-06:00",
+    "end": "2026-12-19T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-20T10:00:00-06:00",
+    "end": "2026-12-20T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-21T10:00:00-06:00",
+    "end": "2026-12-21T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-22T10:00:00-06:00",
+    "end": "2026-12-22T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-23T10:00:00-06:00",
+    "end": "2026-12-23T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-24T10:00:00-06:00",
+    "end": "2026-12-24T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-26T10:00:00-06:00",
+    "end": "2026-12-26T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-27T10:00:00-06:00",
+    "end": "2026-12-27T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
+    "title": "Holiday Express",
+    "start": "2026-12-28T10:00:00-06:00",
+    "end": "2026-12-28T16:00:00-06:00",
+    "allday": false,
+    "location": "Olbrich Gardens",
+    "desc": "Annual flower & model train show, 10 am-4 pm, through 1/3, Olbrich Gardens. Closed at 2 pm, 12/24 & all day 12/25; open until 8 pm 12/10 & 17. $10 ($6 ages 6-12)."
+   },
+   {
     "title": "Rent Smart",
     "start": "2026-12-15T14:30:00-06:00",
     "end": null,
@@ -667,20 +235,20 @@
     "desc": "Workshop, 2:30 pm 12/15-16, Access to Independence (virtual option available). Free. RSVP: info@accesstoind.org or 608-242-8484."
    },
    {
-    "title": "Dane County Regional Airport Master Plan Open House",
-    "start": "2026-12-15T16:00:00-06:00",
-    "end": "2026-12-15T18:00:00-06:00",
-    "allday": false,
-    "location": "Madison College-Truax Campus",
-    "desc": "Discussing expansion/modernization project."
-   },
-   {
     "title": "Maureen Shay Tajsar",
     "start": "2026-12-15T16:00:00-06:00",
     "end": null,
     "allday": false,
     "location": "",
     "desc": "South Asia Book Award webinar discussion of \"Midnight Motorbike.\" Free. RSVP for link."
+   },
+   {
+    "title": "Dane County Regional Airport Master Plan Open House",
+    "start": "2026-12-15T16:00:00-06:00",
+    "end": "2026-12-15T18:00:00-06:00",
+    "allday": false,
+    "location": "Madison College-Truax Campus",
+    "desc": "Discussing expansion/modernization project."
    },
    {
     "title": "Nail Trim Clinic",
@@ -705,6 +273,126 @@
     "allday": false,
     "location": "Starkweather Brewing Company",
     "desc": "Board games/card playing session, 5 pm third and fourth Tuesdays. Free."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-14T17:00:00-06:00",
+    "end": "2026-12-14T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-15T17:00:00-06:00",
+    "end": "2026-12-15T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-16T17:00:00-06:00",
+    "end": "2026-12-16T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-17T17:00:00-06:00",
+    "end": "2026-12-17T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-18T17:00:00-06:00",
+    "end": "2026-12-18T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-19T17:00:00-06:00",
+    "end": "2026-12-19T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-20T17:00:00-06:00",
+    "end": "2026-12-20T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-21T17:00:00-06:00",
+    "end": "2026-12-21T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-22T17:00:00-06:00",
+    "end": "2026-12-22T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-23T17:00:00-06:00",
+    "end": "2026-12-23T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-24T17:00:00-06:00",
+    "end": "2026-12-24T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-25T17:00:00-06:00",
+    "end": "2026-12-25T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-26T17:00:00-06:00",
+    "end": "2026-12-26T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-27T17:00:00-06:00",
+    "end": "2026-12-27T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
+   },
+   {
+    "title": "Rotary Lights",
+    "start": "2026-12-28T17:00:00-06:00",
+    "end": "2026-12-28T21:00:00-06:00",
+    "allday": false,
+    "location": "Village Park, Waunakee",
+    "desc": "Holiday light display, 5-9 pm, 11/22-12/31, Village Park, Waunakee. Free/donations."
    },
    {
     "title": "National Youth Poetry Laureate Poetry Marathon",
@@ -739,12 +427,12 @@
     "desc": "5:30 pm Tuesdays. Free."
    },
    {
-    "title": "The Emerging Collectors Art Market",
+    "title": "Catfish Stephenson",
     "start": "2026-12-15T18:00:00-06:00",
-    "end": "2026-12-15T20:00:00-06:00",
+    "end": "2026-12-15T21:00:00-06:00",
     "allday": false,
-    "location": "Arts + Literature Laboratory",
-    "desc": "Works by regional artists, plus resale items, open galleries for current exhibits."
+    "location": "Up North Pub",
+    "desc": "Blues. Free."
    },
    {
     "title": "Darren Sterud Orchestra",
@@ -755,6 +443,14 @@
     "desc": "Celebrating Ricardo Gonzalez's 80th birthday. $20 donation (benefits Madison-Camaguey Sister City Association)."
    },
    {
+    "title": "Wisconsin's Changing Political Landscape",
+    "start": "2026-12-15T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "",
+    "desc": "ACLU of Wisconsin Policy Team talk, on Zoom. RSVP for link."
+   },
+   {
     "title": "Capitol Neighborhoods Holiday Party",
     "start": "2026-12-15T18:00:00-06:00",
     "end": null,
@@ -763,20 +459,12 @@
     "desc": "Social, with food & drink."
    },
    {
-    "title": "Catfish Stephenson",
+    "title": "The Emerging Collectors Art Market",
     "start": "2026-12-15T18:00:00-06:00",
-    "end": "2026-12-15T21:00:00-06:00",
+    "end": "2026-12-15T20:00:00-06:00",
     "allday": false,
-    "location": "Up North Pub",
-    "desc": "Blues. Free."
-   },
-   {
-    "title": "Wisconsin's Changing Political Landscape",
-    "start": "2026-12-15T18:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "",
-    "desc": "ACLU of Wisconsin Policy Team talk, on Zoom. RSVP for link."
+    "location": "Arts + Literature Laboratory",
+    "desc": "Works by regional artists, plus resale items, open galleries for current exhibits."
    },
    {
     "title": "Madison West Coast Swing Club",
@@ -811,44 +499,60 @@
     "desc": "6:30 pm Tuesdays, Locker Room. Free."
    },
    {
+    "title": "Romance Tropes Book Club",
+    "start": "2026-12-15T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Meadowridge Library",
+    "desc": "Discussion of books on features monthly topic (click through for info). Free."
+   },
+   {
+    "title": "Saber Combat Club",
+    "start": "2026-12-15T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "First Congregational United Church of Christ",
+    "desc": "The Saber Legion Madison chapter sparring session, 6:30 pm Tuesdays. Free/donations."
+   },
+   {
+    "title": "Saber Combat Club",
+    "start": "2026-12-22T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "First Congregational United Church of Christ",
+    "desc": "The Saber Legion Madison chapter sparring session, 6:30 pm Tuesdays. Free/donations."
+   },
+   {
+    "title": "Quizmaster Trivia",
+    "start": "2026-12-15T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Lake Louie Brewing/Wisconsin Brewing Co., Verona",
+    "desc": "6:30 pm Tuesdays. Free/donations."
+   },
+   {
+    "title": "Quizmaster Trivia",
+    "start": "2026-12-22T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Lake Louie Brewing/Wisconsin Brewing Co., Verona",
+    "desc": "6:30 pm Tuesdays. Free/donations."
+   },
+   {
+    "title": "DJ Slimzy",
+    "start": "2026-12-15T18:30:00-06:00",
+    "end": "2026-12-15T20:30:00-06:00",
+    "allday": false,
+    "location": "GlouGlou",
+    "desc": ""
+   },
+   {
     "title": "Soggy Prairie, Miles Over Mountains",
     "start": "2026-12-15T18:30:00-06:00",
     "end": "2026-12-15T20:30:00-06:00",
     "allday": false,
     "location": "Harmony Bar and Grill",
     "desc": "Madison Bluegrass Roundabout."
-   },
-   {
-    "title": "Quizmaster Trivia",
-    "start": "2026-12-15T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Lake Louie Brewing/Wisconsin Brewing Co., Verona",
-    "desc": "6:30 pm Tuesdays. Free/donations."
-   },
-   {
-    "title": "Quizmaster Trivia",
-    "start": "2026-12-22T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Lake Louie Brewing/Wisconsin Brewing Co., Verona",
-    "desc": "6:30 pm Tuesdays. Free/donations."
-   },
-   {
-    "title": "Taproom Trivia",
-    "start": "2026-12-15T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Octopi Brewing, Waunakee",
-    "desc": "Hosted by Brews and Q's, 6:30 pm Tuesdays. Free."
-   },
-   {
-    "title": "Taproom Trivia",
-    "start": "2026-12-22T18:30:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Octopi Brewing, Waunakee",
-    "desc": "Hosted by Brews and Q's, 6:30 pm Tuesdays. Free."
    },
    {
     "title": "Bingo",
@@ -875,52 +579,20 @@
     "desc": "Hosted by Premier Trivia, 6:30 pm Tuesdays. Free."
    },
    {
-    "title": "DJ Slimzy",
-    "start": "2026-12-15T18:30:00-06:00",
-    "end": "2026-12-15T20:30:00-06:00",
-    "allday": false,
-    "location": "GlouGlou",
-    "desc": ""
-   },
-   {
-    "title": "Saber Combat Club",
+    "title": "Taproom Trivia",
     "start": "2026-12-15T18:30:00-06:00",
     "end": null,
     "allday": false,
-    "location": "First Congregational United Church of Christ",
-    "desc": "The Saber Legion Madison chapter sparring session, 6:30 pm Tuesdays. Free/donations."
+    "location": "Octopi Brewing, Waunakee",
+    "desc": "Hosted by Brews and Q's, 6:30 pm Tuesdays. Free."
    },
    {
-    "title": "Saber Combat Club",
+    "title": "Taproom Trivia",
     "start": "2026-12-22T18:30:00-06:00",
     "end": null,
     "allday": false,
-    "location": "First Congregational United Church of Christ",
-    "desc": "The Saber Legion Madison chapter sparring session, 6:30 pm Tuesdays. Free/donations."
-   },
-   {
-    "title": "Tango Tuesday",
-    "start": "2026-12-15T19:00:00-06:00",
-    "end": "2026-12-15T22:30:00-06:00",
-    "allday": false,
-    "location": "Cafe Coda",
-    "desc": "Lessons/practice 7 pm, open dance 8:30-10:30 pm Tuesdays, Cafe Coda. $10."
-   },
-   {
-    "title": "Tango Tuesday",
-    "start": "2026-12-22T19:00:00-06:00",
-    "end": "2026-12-22T22:30:00-06:00",
-    "allday": false,
-    "location": "Cafe Coda",
-    "desc": "Lessons/practice 7 pm, open dance 8:30-10:30 pm Tuesdays, Cafe Coda. $10."
-   },
-   {
-    "title": "Sea Shanty Sing with Andreas Transø",
-    "start": "2026-12-15T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Muso",
-    "desc": "7 pm third Tuesdays. Free/donations."
+    "location": "Octopi Brewing, Waunakee",
+    "desc": "Hosted by Brews and Q's, 6:30 pm Tuesdays. Free."
    },
    {
     "title": "Django Jazz Jam",
@@ -939,86 +611,6 @@
     "desc": "7 pm Tuesdays. Free."
    },
    {
-    "title": "Bluegrass Jam",
-    "start": "2026-12-15T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Goodman Community Center-Brassworks",
-    "desc": "Southern Wisconsin Bluegrass Music Association, 7 pm Tuesdays (skips fifth weeks); click through for hosts. Donations."
-   },
-   {
-    "title": "Bluegrass Jam",
-    "start": "2026-12-22T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Goodman Community Center-Brassworks",
-    "desc": "Southern Wisconsin Bluegrass Music Association, 7 pm Tuesdays (skips fifth weeks); click through for hosts. Donations."
-   },
-   {
-    "title": "TrainCar Trivia",
-    "start": "2026-12-15T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Local Motive",
-    "desc": "Hosted by Chris Calogero, 7 pm Tuesdays. Free."
-   },
-   {
-    "title": "TrainCar Trivia",
-    "start": "2026-12-22T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Local Motive",
-    "desc": "Hosted by Chris Calogero, 7 pm Tuesdays. Free."
-   },
-   {
-    "title": "Trivia",
-    "start": "2026-12-15T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "The Green Room Public House",
-    "desc": "7 pm Tuesdays. Free."
-   },
-   {
-    "title": "Trivia",
-    "start": "2026-12-22T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "The Green Room Public House",
-    "desc": "7 pm Tuesdays. Free."
-   },
-   {
-    "title": "Zen Meditation & Chanting",
-    "start": "2026-12-15T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Shambhala Meditation Center",
-    "desc": "Madison Rinzai Zen Community, 7 pm Tuesdays. Donations."
-   },
-   {
-    "title": "Zen Meditation & Chanting",
-    "start": "2026-12-22T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Shambhala Meditation Center",
-    "desc": "Madison Rinzai Zen Community, 7 pm Tuesdays. Donations."
-   },
-   {
-    "title": "Trivia",
-    "start": "2026-12-15T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Liberty Station American Tavern",
-    "desc": "7 pm Tuesdays. Free."
-   },
-   {
-    "title": "Trivia",
-    "start": "2026-12-22T19:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Liberty Station American Tavern",
-    "desc": "7 pm Tuesdays. Free."
-   },
-   {
     "title": "Onadare",
     "start": "2026-12-15T19:00:00-06:00",
     "end": "2026-12-15T21:00:00-06:00",
@@ -1027,6 +619,54 @@
     "desc": "Irish. Third Tuesdays. Free."
    },
    {
+    "title": "Tango Tuesday",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": "2026-12-15T22:30:00-06:00",
+    "allday": false,
+    "location": "Cafe Coda",
+    "desc": "Lessons/practice 7 pm, open dance 8:30-10:30 pm Tuesdays, Cafe Coda. $10."
+   },
+   {
+    "title": "Tango Tuesday",
+    "start": "2026-12-22T19:00:00-06:00",
+    "end": "2026-12-22T22:30:00-06:00",
+    "allday": false,
+    "location": "Cafe Coda",
+    "desc": "Lessons/practice 7 pm, open dance 8:30-10:30 pm Tuesdays, Cafe Coda. $10."
+   },
+   {
+    "title": "TrainCar Trivia",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Local Motive",
+    "desc": "Hosted by Chris Calogero, 7 pm Tuesdays. Free."
+   },
+   {
+    "title": "TrainCar Trivia",
+    "start": "2026-12-22T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Local Motive",
+    "desc": "Hosted by Chris Calogero, 7 pm Tuesdays. Free."
+   },
+   {
+    "title": "Bluegrass Jam",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Goodman Community Center-Brassworks",
+    "desc": "Southern Wisconsin Bluegrass Music Association, 7 pm Tuesdays (skips fifth weeks); click through for hosts. Donations."
+   },
+   {
+    "title": "Bluegrass Jam",
+    "start": "2026-12-22T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Goodman Community Center-Brassworks",
+    "desc": "Southern Wisconsin Bluegrass Music Association, 7 pm Tuesdays (skips fifth weeks); click through for hosts. Donations."
+   },
+   {
     "title": "Trivia",
     "start": "2026-12-15T19:00:00-06:00",
     "end": null,
@@ -1043,6 +683,22 @@
     "desc": "7 pm Tuesdays. Free."
    },
    {
+    "title": "Zen Meditation & Chanting",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Shambhala Meditation Center",
+    "desc": "Madison Rinzai Zen Community, 7 pm Tuesdays. Donations."
+   },
+   {
+    "title": "Zen Meditation & Chanting",
+    "start": "2026-12-22T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Shambhala Meditation Center",
+    "desc": "Madison Rinzai Zen Community, 7 pm Tuesdays. Donations."
+   },
+   {
     "title": "Bingo",
     "start": "2026-12-15T19:00:00-06:00",
     "end": null,
@@ -1057,6 +713,54 @@
     "allday": false,
     "location": "Vintage Brewing Company Capitol East",
     "desc": "7 pm Tuesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Liberty Station American Tavern",
+    "desc": "7 pm Tuesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-22T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Liberty Station American Tavern",
+    "desc": "7 pm Tuesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "The Green Room Public House",
+    "desc": "7 pm Tuesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-22T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "The Green Room Public House",
+    "desc": "7 pm Tuesdays. Free."
+   },
+   {
+    "title": "Sea Shanty Sing with Andreas Transø",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Muso",
+    "desc": "7 pm third Tuesdays. Free/donations."
+   },
+   {
+    "title": "Greg Gard Radio Show",
+    "start": "2026-12-15T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Buck and Honey's, Mount Horeb",
+    "desc": "Live broadcast with Wisconsin basketball coach. Free."
    },
    {
     "title": "Madison Contra Dance",
@@ -1091,38 +795,6 @@
     "desc": "Lesson 7:30 pm, open dance 8:30 pm. $10."
    },
    {
-    "title": "David Hecht & the Who Dat",
-    "start": "2026-12-15T20:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Crystal Corner Bar",
-    "desc": "R&B/reggae. Third Tuesdays (usually)."
-   },
-   {
-    "title": "Leroy From the North",
-    "start": "2026-12-15T20:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "The Bur Oak",
-    "desc": "$20 ($15 adv.)."
-   },
-   {
-    "title": "Open Mic",
-    "start": "2026-12-15T20:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Madison's",
-    "desc": "8 pm Tuesdays. Free."
-   },
-   {
-    "title": "Open Mic",
-    "start": "2026-12-22T20:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Madison's",
-    "desc": "8 pm Tuesdays. Free."
-   },
-   {
     "title": "Patterson Hood",
     "start": "2026-12-15T20:00:00-06:00",
     "end": null,
@@ -1131,6 +803,30 @@
     "desc": ""
    },
    {
+    "title": "David Hecht & the Who Dat",
+    "start": "2026-12-15T20:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Crystal Corner Bar",
+    "desc": "R&B/reggae. Third Tuesdays (usually)."
+   },
+   {
+    "title": "Open Mic",
+    "start": "2026-12-15T20:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Madison's",
+    "desc": "8 pm Tuesdays. Free."
+   },
+   {
+    "title": "Open Mic",
+    "start": "2026-12-22T20:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Madison's",
+    "desc": "8 pm Tuesdays. Free."
+   },
+   {
     "title": "Argus Underground Open Mic",
     "start": "2026-12-15T20:00:00-06:00",
     "end": null,
@@ -1145,6 +841,14 @@
     "allday": false,
     "location": "Argus BarGrille",
     "desc": "8 pm Tuesdays. Free."
+   },
+   {
+    "title": "Leroy From the North",
+    "start": "2026-12-15T20:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "The Bur Oak",
+    "desc": "$20 ($15 adv.)."
    },
    {
     "title": "New Beginnings",
@@ -1187,12 +891,12 @@
     "desc": "Lunch talk by former Wisconsin Democratic Party chair Ben Wikler. $30. RSVP."
    },
    {
-    "title": "Meditation",
-    "start": "2026-12-16T12:00:00-06:00",
+    "title": "Baby Play Date",
+    "start": "2026-12-23T11:30:00-06:00",
     "end": null,
     "allday": false,
-    "location": "Kadampa Meditation Center Madison",
-    "desc": "Noon Wednesdays. $5."
+    "location": "Goodman South Madison Library",
+    "desc": "We Read session for ages 18 months and under. Free."
    },
    {
     "title": "Walk-in Meals",
@@ -1209,6 +913,22 @@
     "allday": false,
     "location": "Neighborhood House",
     "desc": "Free meal, noon, Wednesday-Thursday, Neighborhood House."
+   },
+   {
+    "title": "Meditation",
+    "start": "2026-12-16T12:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Kadampa Meditation Center Madison",
+    "desc": "Noon Wednesdays. $5."
+   },
+   {
+    "title": "Vintage Holiday Decorations: A Glimpse of Christmas Past",
+    "start": "2026-12-16T13:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Driftless Historium, Mount Horeb",
+    "desc": "Half-Hour History lecture by Darren Walker. Free."
    },
    {
     "title": "Bluegrass Jam",
@@ -1233,14 +953,6 @@
     "allday": false,
     "location": "Muso",
     "desc": "1 pm third Wednesdays. $15 donation."
-   },
-   {
-    "title": "Vintage Holiday Decorations: A Glimpse of Christmas Past",
-    "start": "2026-12-16T13:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "Driftless Historium, Mount Horeb",
-    "desc": "Half-Hour History lecture by Darren Walker. Free."
    },
    {
     "title": "Madison Public Farmers' Market",
@@ -1283,14 +995,6 @@
     "desc": "Learn about volunteer tutoring program for Madison elementary schools. RSVP."
    },
    {
-    "title": "Madison Downtowners",
-    "start": "2026-12-16T17:00:00-06:00",
-    "end": null,
-    "allday": false,
-    "location": "The Tinsmith",
-    "desc": "Social gathering group holiday party. Free, but RSVP."
-   },
-   {
     "title": "Open Gallery & Studio",
     "start": "2026-12-16T17:00:00-06:00",
     "end": "2026-12-16T20:00:00-06:00",
@@ -1305,6 +1009,14 @@
     "allday": false,
     "location": "Rogues Gallery",
     "desc": "Live art making and snacks, 5-8 pm Wednesdays."
+   },
+   {
+    "title": "Madison Downtowners",
+    "start": "2026-12-16T17:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "The Tinsmith",
+    "desc": "Social gathering group holiday party. Free, but RSVP."
    },
    {
     "title": "Madison Song Circle",
@@ -1323,6 +1035,14 @@
     "desc": "5 pm Wednesdays. Free."
    },
    {
+    "title": "Bridges",
+    "start": "2026-12-16T17:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Agrace Grief Support Center, Fitchburg",
+    "desc": "Agrace Grief Support Center group, 5:30 pm first & third Wednesdays. $20/session. RSVP: 608-327-7110."
+   },
+   {
     "title": "Leah Brooke",
     "start": "2026-12-16T17:30:00-06:00",
     "end": "2026-12-16T19:30:00-06:00",
@@ -1331,12 +1051,316 @@
     "desc": "Holiday concert."
    },
    {
-    "title": "Bridges",
-    "start": "2026-12-16T17:30:00-06:00",
+    "title": "Trivia",
+    "start": "2026-12-16T18:00:00-06:00",
     "end": null,
     "allday": false,
-    "location": "Agrace Grief Support Center, Fitchburg",
-    "desc": "Agrace Grief Support Center group, 5:30 pm first & third Wednesdays. $20/session. RSVP: 608-327-7110."
+    "location": "Zafferano Ristorante, Fitchburg",
+    "desc": "Hosted by America's Pub Quiz, 6 pm Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-23T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Zafferano Ristorante, Fitchburg",
+    "desc": "Hosted by America's Pub Quiz, 6 pm Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-16T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Java Cat",
+    "desc": "Hosted by Premier Trivia, 6 pm Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-23T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Java Cat",
+    "desc": "Hosted by Premier Trivia, 6 pm Wednesdays. Free."
+   },
+   {
+    "title": "Borris",
+    "start": "2026-12-16T18:00:00-06:00",
+    "end": "2026-12-16T20:00:00-06:00",
+    "allday": false,
+    "location": "Zafferano Ristorante, Fitchburg",
+    "desc": "Piano, 6 pm Wednesdays."
+   },
+   {
+    "title": "Borris",
+    "start": "2026-12-23T18:00:00-06:00",
+    "end": "2026-12-23T20:00:00-06:00",
+    "allday": false,
+    "location": "Zafferano Ristorante, Fitchburg",
+    "desc": "Piano, 6 pm Wednesdays."
+   },
+   {
+    "title": "Bingo",
+    "start": "2026-12-16T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Settle Down Tavern",
+    "desc": "6 pm Wednesdays. Free to play (two-drink minimum)."
+   },
+   {
+    "title": "Bingo",
+    "start": "2026-12-23T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Settle Down Tavern",
+    "desc": "6 pm Wednesdays. Free to play (two-drink minimum)."
+   },
+   {
+    "title": "MoonHouse",
+    "start": "2026-12-16T18:00:00-06:00",
+    "end": "2026-12-16T21:00:00-06:00",
+    "allday": false,
+    "location": "Up North Pub",
+    "desc": "Free."
+   },
+   {
+    "title": "Star Trek Trivia",
+    "start": "2026-12-16T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Garth's Brew Bar",
+    "desc": "Hosted by Alli and Andrei, 6 pm third Wednesdays. Free."
+   },
+   {
+    "title": "Metal Firecracker",
+    "start": "2026-12-16T18:00:00-06:00",
+    "end": "2026-12-16T20:00:00-06:00",
+    "allday": false,
+    "location": "The Green Room Public House",
+    "desc": ""
+   },
+   {
+    "title": "Ria Mae Larson",
+    "start": "2026-12-16T18:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "The Rigby",
+    "desc": "Free."
+   },
+   {
+    "title": "Solshade, Geoff Palmer, JF Zastrow & Bitter Tiger",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "High Noon Saloon",
+    "desc": ""
+   },
+   {
+    "title": "New Beginnings",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": "2026-12-16T20:00:00-06:00",
+    "allday": false,
+    "location": "Neighborhood House",
+    "desc": "Social for people with cognitive disabilities, 6:30 pm third Wednesdays. Free."
+   },
+   {
+    "title": "Winter WWIG Happy Hour",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Plain Spoke Cocktail Company",
+    "desc": "Wisconsin Women in Government social. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Working Draft Beer Company",
+    "desc": "6:30 pm Wednesdays, Working Draft. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-23T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Working Draft Beer Company",
+    "desc": "6:30 pm Wednesdays, Working Draft. Free."
+   },
+   {
+    "title": "Smarter Than You Trivia",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Harmony Bar and Grill",
+    "desc": "With host Paul Guse, first and third Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Lone Girl Brewing Company, Waunakee",
+    "desc": "Hosted by King Trivia, 6:30 pm Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-23T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Lone Girl Brewing Company, Waunakee",
+    "desc": "Hosted by King Trivia, 6:30 pm Wednesdays. Free."
+   },
+   {
+    "title": "Open Mic",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Main Street Music, Brooklyn",
+    "desc": "6:30 pm Wednesdays. Free."
+   },
+   {
+    "title": "Open Mic",
+    "start": "2026-12-23T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Main Street Music, Brooklyn",
+    "desc": "6:30 pm Wednesdays. Free."
+   },
+   {
+    "title": "Harold and Maude",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Central Library",
+    "desc": "Cinesthesia series screening: A young man obsessed with death (Bud Cort) learns lessons in living from an older free spirit (Ruth Gordon); a dark humored and empathetic gem from director Hal Ashby. R,"
+   },
+   {
+    "title": "Taproom Trivia",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Young Blood Beer Company, DeForest",
+    "desc": "Hosted by Brews and Q's, 6:30 pm Wednesdays, Young Blood Beer Company, DeForest. Free."
+   },
+   {
+    "title": "Taproom Trivia",
+    "start": "2026-12-23T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Young Blood Beer Company, DeForest",
+    "desc": "Hosted by Brews and Q's, 6:30 pm Wednesdays, Young Blood Beer Company, DeForest. Free."
+   },
+   {
+    "title": "Cheese Raffle",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Northside Lounge",
+    "desc": "River Alliance of Wisconsin fundraiser."
+   },
+   {
+    "title": "Loving Kindness",
+    "start": "2026-12-16T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Joyful Path Meditation & Healing Center",
+    "desc": "Meditation group, 6:30 pm Wednesdays, Joyful Path. Donations."
+   },
+   {
+    "title": "Loving Kindness",
+    "start": "2026-12-23T18:30:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Joyful Path Meditation & Healing Center",
+    "desc": "Meditation group, 6:30 pm Wednesdays, Joyful Path. Donations."
+   },
+   {
+    "title": "Zen Meditation Practice",
+    "start": "2026-12-16T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Quarry Arts Building",
+    "desc": "Tōmyōji Temple session, 7 pm Wednesdays or 10:30 am Sundays, Quarry Arts Building. Donations."
+   },
+   {
+    "title": "Zen Meditation Practice",
+    "start": "2026-12-23T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Quarry Arts Building",
+    "desc": "Tōmyōji Temple session, 7 pm Wednesdays or 10:30 am Sundays, Quarry Arts Building. Donations."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-16T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Starkweather Brewing Company",
+    "desc": "Hosted by Dream Day Entertainment,7 pm Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-23T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Starkweather Brewing Company",
+    "desc": "Hosted by Dream Day Entertainment,7 pm Wednesdays. Free."
+   },
+   {
+    "title": "Madison Achievers Toastmasters",
+    "start": "2026-12-16T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Good Shepherd Lutheran Church-Raymond Road",
+    "desc": "Practice public speaking, first & third Wednesdays, Room 1."
+   },
+   {
+    "title": "Jackie Marie",
+    "start": "2026-12-16T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "VFW Post 7591-Cottage Grove Road",
+    "desc": "Country/vintage pop."
+   },
+   {
+    "title": "Charlie Rae",
+    "start": "2026-12-16T19:00:00-06:00",
+    "end": "2026-12-16T22:00:00-06:00",
+    "allday": false,
+    "location": "Paddy Mac's Pub, Verona",
+    "desc": ""
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-16T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Edgewater Hotel-Boathouse",
+    "desc": "7 pm Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-23T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Edgewater Hotel-Boathouse",
+    "desc": "7 pm Wednesdays. Free."
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-16T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Cardinal Bar",
+    "desc": "Hosted by Premier Trivia, 7 pm Wednesdays. Free"
+   },
+   {
+    "title": "Trivia",
+    "start": "2026-12-23T19:00:00-06:00",
+    "end": null,
+    "allday": false,
+    "location": "Cardinal Bar",
+    "desc": "Hosted by Premier Trivia, 7 pm Wednesdays. Free"
    }
   ]
  }

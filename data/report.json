@@ -1,25 +1,11 @@
 {
- "generated_at": "2026-12-13T20:31:50-06:00",
+ "generated_at": "2026-12-15T02:41:29-06:00",
  "venues_checked": 236,
- "venues_with_events": 60,
- "venues_with_feeds": 84,
- "events": 323,
- "filtered_out": 196,
+ "venues_with_events": 49,
+ "venues_with_feeds": 73,
+ "events": 324,
+ "filtered_out": 119,
  "venues": [
-  {
-   "name": "AI page reading",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 173,
-   "error": "",
-   "calls": 18,
-   "tokens_in": 39800,
-   "tokens_out": 14057,
-   "est_cost_usd": 0.011
-  },
   {
    "name": "Isthmus calendar",
    "kind": "source",
@@ -27,7 +13,32 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 167,
+   "raw_events": 170,
+   "error": "HTTP 503 from cloudflare"
+  },
+  {
+   "name": "AI page reading",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 124,
+   "error": "",
+   "calls": 81,
+   "tokens_in": 128370,
+   "tokens_out": 33937,
+   "est_cost_usd": 0.0298
+  },
+  {
+   "name": "Bayview Community Center",
+   "kind": "community",
+   "website": "https://bayviewfoundation.org",
+   "feeds": [
+    "tribe",
+    "jsonld"
+   ],
+   "raw_events": 90,
    "error": ""
   },
   {
@@ -45,17 +56,6 @@
    "error": ""
   },
   {
-   "name": "Bayview Community Center",
-   "kind": "community",
-   "website": "https://bayviewfoundation.org",
-   "feeds": [
-    "tribe",
-    "jsonld"
-   ],
-   "raw_events": 75,
-   "error": ""
-  },
-  {
    "name": "Atwood Music Hall",
    "kind": "venue",
    "website": "https://www.theatwoodmusichall.com/",
@@ -66,19 +66,8 @@
     "squarespace",
     "jsonld"
    ],
-   "raw_events": 36,
+   "raw_events": 35,
    "error": ""
-  },
-  {
-   "name": "E.D. Locke Public Library",
-   "kind": "library",
-   "website": "https://www.mcfarlandlibrary.org/home",
-   "feeds": [
-    "ical",
-    "ical"
-   ],
-   "raw_events": 32,
-   "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
    "name": "Ticketmaster",
@@ -105,18 +94,6 @@
    "error": ""
   },
   {
-   "name": "Bridge Lakepoint Waunona Neighborhood Center",
-   "kind": "community",
-   "website": "https://www.blwcenter.org/",
-   "feeds": [
-    "squarespace",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 13,
-   "error": ""
-  },
-  {
    "name": "Cafe CODA",
    "kind": "bar",
    "website": "https://www.cafecoda.club",
@@ -127,17 +104,17 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 13,
+   "raw_events": 14,
    "error": ""
   },
   {
-   "name": "Children's Theater of Madison",
-   "kind": "venue",
-   "website": "https://ctmtheater.org/",
+   "name": "Harmony Bar & Grill",
+   "kind": "bar",
+   "website": "https://www.harmonybarandgrill.com/",
    "feeds": [
     "ai"
    ],
-   "raw_events": 13,
+   "raw_events": 14,
    "error": ""
   },
   {
@@ -155,13 +132,35 @@
    "error": ""
   },
   {
-   "name": "Harmony Bar & Grill",
+   "name": "Bridge Lakepoint Waunona Neighborhood Center",
+   "kind": "community",
+   "website": "https://www.blwcenter.org/",
+   "feeds": [
+    "squarespace",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 11,
+   "error": ""
+  },
+  {
+   "name": "Lazy Oaf Lounge",
    "kind": "bar",
-   "website": "https://www.harmonybarandgrill.com/",
+   "website": "https://www.lazyoaflounge.com/",
    "feeds": [
     "ai"
    ],
-   "raw_events": 12,
+   "raw_events": 11,
+   "error": ""
+  },
+  {
+   "name": "Children's Theater of Madison",
+   "kind": "venue",
+   "website": "https://ctmtheater.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 10,
    "error": ""
   },
   {
@@ -175,23 +174,25 @@
    "error": ""
   },
   {
-   "name": "Sun Prairie Public Library",
+   "name": "E.D. Locke Public Library",
    "kind": "library",
-   "website": "https://www.sunprairiepubliclibrary.org/",
+   "website": "https://www.mcfarlandlibrary.org/home",
    "feeds": [
-    "ai"
-   ],
-   "raw_events": 10,
-   "error": ""
-  },
-  {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
-   "feeds": [
+    "ical",
+    "ical",
     "ai"
    ],
    "raw_events": 9,
+   "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
+  },
+  {
+   "name": "Full Mile Beer Company & Kitchen",
+   "kind": "brewery",
+   "website": "https://www.fullmilebeercompany.com/",
+   "feeds": [
+    "squarespace"
+   ],
+   "raw_events": 7,
    "error": ""
   },
   {
@@ -201,47 +202,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Imagination Center",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Lazy Oaf Lounge",
-   "kind": "bar",
-   "website": "https://www.lazyoaflounge.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Monroe Street Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
+   "raw_events": 7,
    "error": ""
   },
   {
@@ -255,17 +216,17 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 8,
+   "raw_events": 7,
    "error": ""
   },
   {
-   "name": "Full Mile Beer Company & Kitchen",
-   "kind": "brewery",
-   "website": "https://www.fullmilebeercompany.com/",
+   "name": "Arts + Literature Laboratory",
+   "kind": "venue",
+   "website": "https://artlitlab.org/",
    "feeds": [
-    "squarespace"
+    "ai"
    ],
-   "raw_events": 7,
+   "raw_events": 6,
    "error": ""
   },
   {
@@ -274,6 +235,20 @@
    "website": "https://rootedwi.org/badger-rock-neighborhood-center/",
    "feeds": [
     "tribe",
+    "jsonld"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Barrymore Theatre",
+   "kind": "venue",
+   "website": "https://barrymorelive.com/",
+   "feeds": [
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
     "jsonld"
    ],
    "raw_events": 6,
@@ -290,46 +265,12 @@
    "error": ""
   },
   {
-   "name": "Arts + Literature Laboratory",
-   "kind": "venue",
-   "website": "https://artlitlab.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 5,
-   "error": ""
-  },
-  {
-   "name": "Barrymore Theatre",
-   "kind": "venue",
-   "website": "https://barrymorelive.com/",
-   "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 5,
-   "error": ""
-  },
-  {
    "name": "One Social Bar",
    "kind": "bar",
    "website": "https://onesocialmadison.com/vendor/one-social-bar/",
    "feeds": [
     "tribe",
     "jsonld"
-   ],
-   "raw_events": 5,
-   "error": ""
-  },
-  {
-   "name": "Reindahl Park Pavillion",
-   "kind": "community",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
-   "feeds": [
-    "ai"
    ],
    "raw_events": 5,
    "error": ""
@@ -345,26 +286,6 @@
    "error": ""
   },
   {
-   "name": "Veterans Memorial Park",
-   "kind": "veterans",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 5,
-   "error": ""
-  },
-  {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
    "name": "Gamma Ray Bar",
    "kind": "bar",
    "website": "https://gammaray.bar",
@@ -375,9 +296,19 @@
    "error": ""
   },
   {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "name": "Laurel Tavern",
+   "kind": "bar",
+   "website": "http://www.thelaureltavern.com",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Monkeyshines Bar & Grill",
+   "kind": "bar",
+   "website": "http://www.monkeyshinesbarandgrill.com/",
    "feeds": [
     "ai"
    ],
@@ -392,6 +323,16 @@
     "ai"
    ],
    "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Karben4 Brewing",
+   "kind": "brewery",
+   "website": "https://www.karben4.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
    "error": ""
   },
   {
@@ -415,6 +356,16 @@
    "error": ""
   },
   {
+   "name": "Reindahl Park Pavillion",
+   "kind": "community",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
    "name": "State Street Brats",
    "kind": "bar",
    "website": "https://statestreetbrats.com/",
@@ -422,6 +373,16 @@
     "jsonld",
     "jsonld",
     "jsonld"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Veterans Memorial Park",
+   "kind": "veterans",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
+   "feeds": [
+    "ai"
    ],
    "raw_events": 3,
    "error": ""
@@ -467,26 +428,6 @@
    "error": ""
   },
   {
-   "name": "Karben4 Brewing",
-   "kind": "brewery",
-   "website": "https://www.karben4.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Laurel Tavern",
-   "kind": "bar",
-   "website": "http://www.thelaureltavern.com",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
    "name": "Madison Youth Arts (MYArts)",
    "kind": "venue",
    "website": "https://madisonyoutharts.org/",
@@ -497,19 +438,9 @@
    "error": ""
   },
   {
-   "name": "Monkeyshines Bar & Grill",
-   "kind": "bar",
-   "website": "http://www.monkeyshinesbarandgrill.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Mother Fool's",
-   "kind": "cafe",
-   "website": "https://www.motherfools.com/",
+   "name": "Old Sugar Distillery",
+   "kind": "brewery",
+   "website": "https://oldsugardistillery.com/",
    "feeds": [
     "ai"
    ],
@@ -528,16 +459,6 @@
    "error": ""
   },
   {
-   "name": "Verona Public Library",
-   "kind": "library",
-   "website": "https://www.veronapubliclibrary.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
    "name": "Art House 360",
    "kind": "venue",
    "website": "https://www.arthouse360.com/",
@@ -551,16 +472,6 @@
    "name": "Bartell Theatre",
    "kind": "venue",
    "website": "https://bartelltheatre.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 1,
-   "error": ""
-  },
-  {
-   "name": "Double Tap",
-   "kind": "bar",
-   "website": "https://www.doubletapbeercade.com/location/madison/",
    "feeds": [
     "ai"
    ],
@@ -591,26 +502,6 @@
    "name": "Italian Workmen's Club",
    "kind": "community",
    "website": "https://iwcmadison.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 1,
-   "error": ""
-  },
-  {
-   "name": "Old Sugar Distillery",
-   "kind": "brewery",
-   "website": "https://oldsugardistillery.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 1,
-   "error": ""
-  },
-  {
-   "name": "Overture Center for the Arts",
-   "kind": "venue",
-   "website": "http://overturecenter.com",
    "feeds": [
     "ai"
    ],
@@ -653,6 +544,14 @@
    "name": "Alice Good",
    "kind": "cafe",
    "website": "https://alicegood.co/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -834,6 +733,14 @@
    "error": "PermissionError: robots.txt disallows https://www.facebook.com/cargocoffeeeast/"
   },
   {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Centro",
    "kind": "community",
    "website": "https://www.micentro.org/",
@@ -953,6 +860,14 @@
    "feeds": [
     "squarespace"
    ],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Double Tap",
+   "kind": "bar",
+   "website": "https://www.doubletapbeercade.com/location/madison/",
+   "feeds": [],
    "raw_events": 0,
    "error": ""
   },
@@ -1214,6 +1129,14 @@
    "error": "PermissionError: robots.txt disallows https://imaginary-factory.com/"
   },
   {
+   "name": "Imagination Center",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Indie Coffee",
    "kind": "cafe",
    "website": "https://indiecoffee.net/index.html",
@@ -1324,7 +1247,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://madisonchocolate.com",
+   "website": "https://www.madisonchocolatecompany.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1332,7 +1255,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://www.madisonchocolatecompany.com",
+   "website": "https://madisonchocolate.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1399,7 +1322,7 @@
    "website": "https://www.midlibrary.org/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.midlibrary.org', port=443): Max retries exceeded with url: /Events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.midlibrary.org', port=443; ai: ConnectTimeout: HTTPSConnectionPool(host='www.midlibrary.org', port=443): Max retries exceeded with url: /Events-for-Kids (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.midlibrary.org',"
+   "error": ""
   },
   {
    "name": "Moka",
@@ -1445,6 +1368,22 @@
    "name": "Monroe Street Arts Center",
    "kind": "venue",
    "website": "https://www.monroestreetarts.org/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Mother Fool's",
+   "kind": "cafe",
+   "website": "https://www.motherfools.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1524,6 +1463,14 @@
    "error": ""
   },
   {
+   "name": "Overture Center for the Arts",
+   "kind": "venue",
+   "website": "http://overturecenter.com",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Oz by Oz",
    "kind": "bar",
    "website": "https://www.ozbyozmadison.com/",
@@ -1554,6 +1501,14 @@
    "feeds": [],
    "raw_events": 0,
    "error": "PermissionError: robots.txt disallows https://linktr.ee/pksuw"
+  },
+  {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
   },
   {
    "name": "Plaza Bar",
@@ -1641,6 +1596,14 @@
    "name": "Roxxy",
    "kind": "bar",
    "website": "https://www.roxxybar.com/location/madison/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1803,6 +1766,14 @@
    "name": "Stuffed Olive",
    "kind": "bar",
    "website": "https://www.thestuffedolive.com/location/madison/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Sun Prairie Public Library",
+   "kind": "library",
+   "website": "https://www.sunprairiepubliclibrary.org/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1990,6 +1961,14 @@
    "name": "Verona Community Center",
    "kind": "community",
    "website": "https://www.veronawi.gov/941/Community-Center",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Verona Public Library",
+   "kind": "library",
+   "website": "https://www.veronapubliclibrary.org/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
