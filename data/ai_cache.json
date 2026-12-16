@@ -238,26 +238,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "541405525a8040d7ad1e2b4b423eba6c2e8aa123",
-  "asked": "2026-12-15T02:39:45-06:00",
+  "hash": "9d0bcf1d3c5bd62a0fe623adce856e0d62bf6287",
+  "asked": "2026-12-15T23:02:17-06:00",
   "on": "2026-12-15",
   "events": [
-   {
-    "title": "David Landau Kid Show",
-    "date": "2026-12-14",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5,
-    "description": "Kids music show with David Landau, with the kid menu in full swing. $5 cover.",
-    "category": "music"
-   },
    {
     "title": "Madison Bluegrass Roundabout",
     "date": "2026-12-15",
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Monthly Tuesday bluegrass series hosted by Soggy Prairie, with a guest artist set (TBA). No cover.",
+    "description": "Monthly Tuesday bluegrass series featuring Soggy Prairie and guests Miles Over Mountains Duo. No cover.",
     "category": "music"
    },
    {
@@ -266,7 +257,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Trivia hosted by Paul, held the 1st and 3rd Wednesday of the month. Free.",
+    "description": "Trivia hosted by Paul. Free. Held the 1st and 3rd Wednesday of the month.",
     "category": "trivia"
    },
    {
@@ -275,7 +266,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Season 2, Episode 3 of the Harmonious songwriters' round-robin showcase, emceed by JT Spartz, featuring Kelly Hepper and Paige Kleber. No cover.",
+    "description": "Season 2, Episode 3 of the round-robin songwriters' showcase hosted by JT Spartz, featuring Kelly Hepper, Paige Kleber and JT Spartz. No cover.",
     "category": "music"
    },
    {
@@ -290,10 +281,10 @@
    {
     "title": "Cajun Strangers w/ special guests Josh Baca & the Hot Tamales",
     "date": "2026-12-20",
-    "start": "17:00",
-    "end": "18:30",
+    "start": "16:00",
+    "end": null,
     "price": 10,
-    "description": "Cajun Strangers play traditional Cajun dance music at 4pm; Josh Baca & the Hot Tamales start at 6pm. $10 suggested donation.",
+    "description": "Cajun Strangers start at 4pm; Josh Baca starts at 6pm. $10 suggested donation.",
     "category": "music"
    },
    {
@@ -302,7 +293,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau, with the kid menu in full swing. $5 cover.",
+    "description": "Kids music show with David Landau, with the kid menu available. $5 cover.",
     "category": "music"
    },
    {
@@ -311,7 +302,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Bluegrass-inspired band mixing bluegrass standards and original songs; this month joined by TBD. No cover.",
+    "description": "Bluegrass-inspired band of Starr Moss, Trent Cuthbert, Michael Falk, Claire Kannapell and Paul Kienitz, joined this month by TBD. No cover.",
     "category": "music"
    },
    {
@@ -320,7 +311,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Madison bluegrass string band, good for holiday visitors. No cover.",
+    "description": "Madison bluegrass string band. No cover.",
     "category": "music"
    },
    {
@@ -329,7 +320,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Solo show by award-winning Madison singer/songwriter Robert J, with original songs and classics using guitar, looper, and harmonica. No cover.",
+    "description": "Solo show by award-winning Madison singer/songwriter Robert J with acoustic guitar, looper, harmonica and kick board. No cover.",
     "category": "music"
    }
   ]
@@ -397,17 +388,17 @@
  },
  "https://www.lazyoaflounge.com/events": {
   "hash": "f1633ae9ec881a81a0957829b59bff725fb9f324",
-  "asked": "2026-12-12T20:53:45-06:00",
-  "on": "2026-12-12",
+  "asked": "2026-12-15T23:02:15-06:00",
+  "on": "2026-12-15",
   "events": [
    {
-    "title": "Trivia Night",
-    "date": "2026-12-14",
-    "start": "19:00",
-    "end": "21:00",
-    "price": 0,
-    "description": "Test your knowledge with friends. Free to play, great prizes.",
-    "category": "trivia"
+    "title": "Music Bingo",
+    "date": "2026-12-16",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Weekly music bingo, starts 6:30PM.",
+    "category": "bingo"
    },
    {
     "title": "Trivia Night",
@@ -424,26 +415,8 @@
     "start": "20:00",
     "end": "00:00",
     "price": null,
-    "description": "Sing your heart out or dress up for a themed celebration.",
+    "description": "Sing your heart out or dress up for lively themed celebrations.",
     "category": "karaoke"
-   },
-   {
-    "title": "Karaoke Night",
-    "date": "2026-12-24",
-    "start": "20:00",
-    "end": "00:00",
-    "price": null,
-    "description": "Sing your heart out or dress up for a themed celebration.",
-    "category": "karaoke"
-   },
-   {
-    "title": "Music Bingo",
-    "date": "2026-12-16",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Weekly music bingo at Lazy Oaf Lounge.",
-    "category": "bingo"
    },
    {
     "title": "Music Bingo",
@@ -451,32 +424,41 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Weekly music bingo at Lazy Oaf Lounge.",
+    "description": "Weekly music bingo, starts 6:30PM.",
     "category": "bingo"
+   },
+   {
+    "title": "Trivia Night",
+    "date": "2026-12-28",
+    "start": "19:00",
+    "end": "21:00",
+    "price": 0,
+    "description": "Test your knowledge with friends. Free to play, great prizes.",
+    "category": "trivia"
+   },
+   {
+    "title": "Karaoke Night",
+    "date": "2026-12-24",
+    "start": "20:00",
+    "end": "00:00",
+    "price": null,
+    "description": "Sing your heart out or dress up for lively themed celebrations.",
+    "category": "karaoke"
    }
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "2f16f58348ab7866725e5ab42332644c00a034d3",
-  "asked": "2026-12-15T02:39:44-06:00",
+  "hash": "98b62230bbc555852a3b547353a15a78293b5504",
+  "asked": "2026-12-15T23:02:16-06:00",
   "on": "2026-12-15",
   "events": [
-   {
-    "title": "THE MOTH Presents Madison StorySLAM: ANYTHING GOES",
-    "date": "2026-12-14",
-    "start": "19:30",
-    "end": null,
-    "price": null,
-    "description": "Storytelling showcase. Doors 6:30 pm, show 7:30 pm.",
-    "category": "other"
-   },
    {
     "title": "An Evening With Patterson Hood (of Drive-By Truckers)",
     "date": "2026-12-15",
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm, show 8:00 pm.",
+    "description": "FPC Live show at High Noon Saloon. Doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -485,7 +467,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 6:00 pm, show 6:30 pm.",
+    "description": "FPC Live show at High Noon Saloon. Doors 6:00 pm.",
     "category": "music"
    },
    {
@@ -494,7 +476,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm, show 8:00 pm.",
+    "description": "FPC Live show at High Noon Saloon. Doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -503,7 +485,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm, show 8:00 pm.",
+    "description": "FPC Live show at High Noon Saloon. Doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -512,7 +494,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 7:00 pm, show 8:00 pm.",
+    "description": "FPC Live show at High Noon Saloon. Doors 7:00 pm.",
     "category": "music"
    },
    {
@@ -521,7 +503,7 @@
     "start": "16:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 3:00 pm, show 4:00 pm.",
+    "description": "Annual Ugly Sweater Party at High Noon Saloon. Doors 3:00 pm.",
     "category": "music"
    }
   ]
@@ -672,8 +654,8 @@
  },
  "https://www.capitalbrewery.com/events-2/": {
   "hash": "3671ded7b4520d928f3a0e41c8c3ea7b3c0eb1b2",
-  "asked": "2026-12-12T20:53:51-06:00",
-  "on": "2026-12-12",
+  "asked": "2026-12-15T23:02:23-06:00",
+  "on": "2026-12-15",
   "events": []
  },
  "https://tinystaphouse.com/": {
@@ -744,8 +726,8 @@
   ]
  },
  "https://doundrins.com/pages/events": {
-  "hash": "93efea5ae8addf1efd76fc7a8896aff8f22837e2",
-  "asked": "2026-12-15T02:39:53-06:00",
+  "hash": "089338f21771d3f91ad9baf911f9325b750aed08",
+  "asked": "2026-12-15T23:02:24-06:00",
   "on": "2026-12-15",
   "events": [
    {
@@ -753,8 +735,8 @@
     "date": "2026-12-15",
     "start": null,
     "end": null,
-    "price": 15,
-    "description": "Drag Queen Bingo at the tasting room; tickets listed at $15.",
+    "price": 15.0,
+    "description": "Drag queen bingo at the Doundrins tasting room; listed as a ticketed event.",
     "category": "bingo"
    },
    {
@@ -762,8 +744,8 @@
     "date": "2026-12-16",
     "start": null,
     "end": null,
-    "price": 35,
-    "description": "Paint & Sip event, \"Baby Rudolph\"; listed as sold out.",
+    "price": 35.0,
+    "description": "Paint and sip event at the tasting room; listed as sold out.",
     "category": "other"
    }
   ]
@@ -928,8 +910,8 @@
   "events": []
  },
  "https://www.statelinedistillery.com/cocktail-lounge/events": {
-  "hash": "3fd795d039a629cdaa3053e0021e853e33d2592c",
-  "asked": "2026-12-15T02:39:57-06:00",
+  "hash": "872de95f12a800f2910d832bae9f5d0620c6e661",
+  "asked": "2026-12-15T23:02:27-06:00",
   "on": "2026-12-15",
   "events": [
    {
@@ -938,7 +920,7 @@
     "start": "17:00",
     "end": "19:30",
     "price": null,
-    "description": "Psychic readings by Brandi, pop-up at the cocktail lounge.",
+    "description": "Pop-up psychic readings by Brandi at State Line Distillery cocktail lounge.",
     "category": "other"
    },
    {
@@ -956,7 +938,7 @@
     "start": "18:00",
     "end": "21:00",
     "price": null,
-    "description": "Inspired Alchemy chocolate pop-up.",
+    "description": "Chocolate pop-up by Inspired Alchemy.",
     "category": "food"
    },
    {
@@ -983,26 +965,17 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "65b8522c3776f943795b61b1563efde91c5b4159",
-  "asked": "2026-12-13T20:29:20-06:00",
-  "on": "2026-12-13",
+  "hash": "e6e70aee20caa4d779b39c094b1dcce8074918dd",
+  "asked": "2026-12-15T23:02:24-06:00",
+  "on": "2026-12-15",
   "events": [
-   {
-    "title": "Premier Trivia Tuesday!",
-    "date": "2026-12-15",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Tuesday Trivia at The Kickback",
-    "category": "trivia"
-   },
    {
     "title": "Bell's Xmas Special – Craft Beer Pinball League",
     "date": "2026-12-16",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Craft beer pinball league night with Bell's Brewery",
+    "description": "Craft Beer Pinball League night with Bell's Brewery.",
     "category": "other"
    },
    {
@@ -1011,7 +984,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Craft beer and pinball night",
+    "description": "Friday pinball night with craft beer.",
     "category": "other"
    },
    {
@@ -1020,7 +993,7 @@
     "start": "12:00",
     "end": null,
     "price": null,
-    "description": "Ladies' pinball league night with craft beer",
+    "description": "Ladies' pinball league event with craft beer.",
     "category": "other"
    },
    {
@@ -1029,7 +1002,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Meat raffle with Santa, prizes, Jenny St Market and New Belgium Brewing",
+    "description": "Meat raffle with Santa, sponsored by Jenny St Market and New Belgium Brewing; prizes.",
     "category": "other"
    },
    {
@@ -1038,8 +1011,17 @@
     "start": null,
     "end": "21:00",
     "price": null,
-    "description": "Christmas Eve hours at The Kickback, open until 9:00 PM",
+    "description": "Christmas Eve event at The Kickback, running until 9:00 PM.",
     "category": "other"
+   },
+   {
+    "title": "Premier Trivia Tuesday!",
+    "date": "2026-12-29",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Tuesday trivia night.",
+    "category": "trivia"
    }
   ]
  },
@@ -1063,8 +1045,8 @@
  },
  "https://www.statelinedistillery.com/cocktail-lounge/private-events": {
   "hash": "4f8a7cd7baaaa38e990197e4ec80d5f2cf9be37d",
-  "asked": "2026-12-12T20:53:55-06:00",
-  "on": "2026-12-12",
+  "asked": "2026-12-15T23:02:28-06:00",
+  "on": "2026-12-15",
   "events": []
  },
  "https://vintagemadison.com/specials/": {
@@ -1235,8 +1217,8 @@
  },
  "https://www.micentro.org/events": {
   "hash": "ac27a7f751ae100a302887fde099db4345395c7b",
-  "asked": "2026-12-12T20:54:32-06:00",
-  "on": "2026-12-12",
+  "asked": "2026-12-15T23:03:10-06:00",
+  "on": "2026-12-15",
   "events": []
  },
  "https://www.madisonmuslims.org/events": {
@@ -1308,9 +1290,9 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "a2b3f0bb0fc57902d03d88282978f9b4da3fcb1f",
-  "asked": "2026-12-13T20:30:12-06:00",
-  "on": "2026-12-13",
+  "hash": "36d783e0a0592e7df79a40818ba9a04135738e71",
+  "asked": "2026-12-15T23:03:25-06:00",
+  "on": "2026-12-15",
   "events": []
  },
  "https://www.library.wisc.edu/music/": {
@@ -1320,44 +1302,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "62cfa5e38cc63a5d8ccfb799e3e90ecd57bb3de5",
-  "asked": "2026-12-12T20:54:44-06:00",
-  "on": "2026-12-12",
+  "hash": "370ced8f3d76a77db6e396c252fcc4293315a520",
+  "asked": "2026-12-15T23:03:23-06:00",
+  "on": "2026-12-15",
   "events": [
-   {
-    "title": "Mosaic Ornaments with Savannah Roy",
-    "date": "2026-12-14",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Mosaic ornament-making workshop for adults at Sun Prairie Public Library.",
-    "category": "other"
-   },
-   {
-    "title": "Teen Creativity Club",
-    "date": "2026-12-15",
-    "start": "16:00",
-    "end": "18:00",
-    "price": null,
-    "description": "Creativity club for teens at Sun Prairie Public Library.",
-    "category": "other"
-   },
-   {
-    "title": "Evening Book Club",
-    "date": "2026-12-15",
-    "start": "19:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Evening book club for adults at Sun Prairie Public Library.",
-    "category": "other"
-   },
    {
     "title": "Blackout Poetry Workshop with guest artist Deshawn McKinney",
     "date": "2026-12-16",
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Blackout poetry workshop for teens and adults with guest artist Deshawn McKinney.",
+    "description": "Blackout poetry workshop for teens and adults, led by guest artist Deshawn McKinney.",
     "category": "other"
    },
    {
@@ -1366,7 +1321,34 @@
     "start": "10:00",
     "end": "10:30",
     "price": null,
-    "description": "Read, move, and groove program for children ages 0-5 at Sun Prairie Public Library.",
+    "description": "Read, move and groove session for children ages 0-5.",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
+    "date": "2026-12-17",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Mobile library visit at Creekside and Westside Elementary for families, children, teens and adults.",
+    "category": "other"
+   },
+   {
+    "title": "LEGO® Club",
+    "date": "2026-12-17",
+    "start": "14:00",
+    "end": "15:30",
+    "price": null,
+    "description": "LEGO club for children ages 5-12.",
+    "category": "other"
+   },
+   {
+    "title": "Eclectic Book Club",
+    "date": "2026-12-17",
+    "start": "19:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Book club for adults.",
     "category": "other"
    }
   ]
@@ -1418,47 +1400,10 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "748ab0f60a64f57fe854c0351479a3a0794e0d38",
-  "asked": "2026-12-12T20:54:46-06:00",
-  "on": "2026-12-12",
-  "events": [
-   {
-    "title": "Toddler Time",
-    "date": "2026-12-14",
-    "start": "10:30",
-    "end": "11:15",
-    "price": null,
-    "description": "Short storytime with rhymes, songs and movement for little ones, followed by play time.",
-    "category": "other"
-   },
-   {
-    "title": "Baby Time",
-    "date": "2026-12-14",
-    "start": "11:30",
-    "end": "12:15",
-    "price": null,
-    "description": "Short storytime with rhymes, songs and bounces for babies, followed by play time.",
-    "category": "other"
-   },
-   {
-    "title": "Chair Yoga at Alicia Ashman",
-    "date": "2026-12-14",
-    "start": "13:15",
-    "end": "14:00",
-    "price": null,
-    "description": "Accessible chair yoga led by Sarah Dimick of Zen Ed, for all ages.",
-    "category": "other"
-   },
-   {
-    "title": "Chair Yoga at Alicia Ashman",
-    "date": "2026-12-21",
-    "start": "13:15",
-    "end": "14:00",
-    "price": null,
-    "description": "Accessible chair yoga led by Sarah Dimick of Zen Ed, for all ages. Held Mondays.",
-    "category": "other"
-   }
-  ]
+  "hash": "299704cb9e18d0175504390a1ed4aeb87668d4b7",
+  "asked": "2026-12-15T23:03:34-06:00",
+  "on": "2026-12-15",
+  "events": []
  },
  "https://artlitlab.org/calendar": {
   "hash": "4077c90f5c640bf96ee97848230a3e656d00ff19",
@@ -1512,8 +1457,8 @@
  },
  "https://www.overture.org/tickets-events/": {
   "hash": "9dc87ec2499957322a7fc8f274e1aac0194c7014",
-  "asked": "2026-12-12T20:54:56-06:00",
-  "on": "2026-12-12",
+  "asked": "2026-12-15T23:03:40-06:00",
+  "on": "2026-12-15",
   "events": [
    {
     "title": "Ken Lonnquist",
@@ -1521,7 +1466,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Multiple showtimes listed at Overture Center.",
+    "description": "Multiple showtimes listed at Overture Center; the page gives no specific start time.",
     "category": "music"
    }
   ]
@@ -1622,9 +1567,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "c9e45c9b03d161328b8abd9826782f356f59e20a",
-  "asked": "2026-12-12T20:54:43-06:00",
-  "on": "2026-12-12",
+  "hash": "29d347c2f91d12073977ed83df85e8ad84d65e18",
+  "asked": "2026-12-15T23:03:23-06:00",
+  "on": "2026-12-15",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -1632,7 +1577,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app at the library.",
+    "description": "Drop-in help with your device or app on Tuesdays.",
     "category": "other"
    },
    {
@@ -1641,7 +1586,16 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app at the library.",
+    "description": "Drop-in help with your device or app on Tuesdays.",
+    "category": "other"
+   },
+   {
+    "title": "Technology Tuesdays",
+    "date": "2026-12-29",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Drop-in help with your device or app on Tuesdays.",
     "category": "other"
    }
   ]
@@ -1665,18 +1619,18 @@
   "events": []
  },
  "https://www.cruciblemadison.com/calendar": {
-  "hash": "8d4f5f531dfd604c80ab5500120591425c8d626f",
-  "asked": "2026-12-15T02:39:41-06:00",
+  "hash": "28f7efa80ba5bd4fea031b651d68c011cbe22a19",
+  "asked": "2026-12-15T23:02:15-06:00",
   "on": "2026-12-15",
   "events": [
    {
-    "title": "Trans Social Night",
-    "date": "2026-12-14",
-    "start": "18:00",
+    "title": "Lucid Tuesday",
+    "date": "2026-12-15",
+    "start": "19:00",
     "end": null,
-    "price": 0,
-    "description": "Low-pressure free social event for making friends. 21+, no cover.",
-    "category": "other"
+    "price": 5,
+    "description": "Lucid Tuesday 21+ show with Heyoo and KJXP, doors at 7pm.",
+    "category": "music"
    },
    {
     "title": "Crucible Karaoke",
@@ -1684,7 +1638,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Karaoke powered by Songbooks Online (Show ID: SPIKE). Doors at 6:00 PM, 21+.",
+    "description": "21+ karaoke powered by Songbooks Online (Show ID: SPIKE); doors at 6pm, singing starts 6:30pm.",
     "category": "karaoke"
    },
    {
@@ -1693,7 +1647,7 @@
     "start": "19:00",
     "end": null,
     "price": 15,
-    "description": "Infotainment show mixing PowerPoint-style talks with stand-up comedy. $15 advance, $20 day of, $10 cash with student ID. Doors 6:30 PM.",
+    "description": "Infotainment event mixing TED-style talks with stand-up comedy. $15 advance, $20 day of, $10 with student ID.",
     "category": "comedy"
    },
    {
@@ -1702,16 +1656,16 @@
     "start": "21:00",
     "end": null,
     "price": 5,
-    "description": "Goth AF night at the Crucible. 18+, doors 9:00 PM.",
+    "description": "18+ Goth AF night, doors at 9pm.",
     "category": "other"
    },
    {
-    "title": "Cirquelesque all-stars: Jesus vs Santa",
+    "title": "Cirquelesque All-Stars: Jesus vs Santa",
     "date": "2026-12-18",
     "start": "20:00",
     "end": null,
     "price": 20,
-    "description": "All-Star Edition of Cirquelesque, the holiday show \"Jesus versus Santa.\" 18+, doors 7:00 PM.",
+    "description": "21+ holiday all-star edition of Cirquelesque, doors at 7pm.",
     "category": "other"
    },
    {
@@ -1720,7 +1674,7 @@
     "start": "23:59",
     "end": null,
     "price": 8,
-    "description": "Midnight screening of Rocky Horror with Madison's Velvet Darkness live shadow cast. $8, $13 under 21. 18+, doors 11:00 PM.",
+    "description": "18+ midnight screening of Rocky Horror with live Velvet Darkness shadow cast; $13 under 21, doors at 11pm.",
     "category": "film"
    },
    {
@@ -1729,7 +1683,7 @@
     "start": "19:00",
     "end": null,
     "price": 14,
-    "description": "Showcase of pole dancing hosted by Ruby Devour with local and regional performers. $14 cash at the door. Doors 6:00 PM, 21+.",
+    "description": "21+ pole dance showcase hosted by Ruby Devour with local and regional performers; $14 cash at the door, doors at 6pm.",
     "category": "dance"
    },
    {
@@ -1738,7 +1692,7 @@
     "start": "21:00",
     "end": null,
     "price": 10,
-    "description": "REVERB dance music night celebrating the 30-year anniversary of Inferno, with CHRONOTRIGGER. 21+, doors 9:00 PM.",
+    "description": "21+ dark dance music night celebrating 30 years of Inferno, presented by Masquerade and REVERB; doors at 9pm.",
     "category": "music"
    },
    {
@@ -1747,7 +1701,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Karaoke powered by Songbooks Online (Show ID: SPIKE). Doors at 6:00 PM, 21+.",
+    "description": "21+ karaoke powered by Songbooks Online (Show ID: SPIKE); doors at 6pm, singing starts 6:30pm.",
     "category": "karaoke"
    },
    {
@@ -1756,7 +1710,7 @@
     "start": "18:00",
     "end": null,
     "price": 0,
-    "description": "Low-pressure free social event for making friends. 21+, no cover.",
+    "description": "Free, low-pressure 21+ social event to make friends and socialize; held 2nd and 4th Mondays.",
     "category": "other"
    }
   ]
@@ -1786,44 +1740,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "7c519ed8a171f46e60013dd2a74e323d015bd5fb",
-  "asked": "2026-12-12T20:54:47-06:00",
-  "on": "2026-12-12",
+  "hash": "24094fb2bb8fe92d3c13b41acc5d23adf7be8eec",
+  "asked": "2026-12-15T23:03:27-06:00",
+  "on": "2026-12-15",
   "events": [
-   {
-    "title": "Mosaic Ornaments with Savannah Roy",
-    "date": "2026-12-14",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Mosaic ornament-making workshop for adults.",
-    "category": "other"
-   },
-   {
-    "title": "Teen Creativity Club",
-    "date": "2026-12-15",
-    "start": "16:00",
-    "end": "18:00",
-    "price": null,
-    "description": "Creativity club for teens.",
-    "category": "other"
-   },
-   {
-    "title": "Evening Book Club",
-    "date": "2026-12-15",
-    "start": "19:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Evening book club for adults.",
-    "category": "other"
-   },
    {
     "title": "Blackout Poetry Workshop with guest artist Deshawn McKinney",
     "date": "2026-12-16",
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Blackout poetry workshop led by guest artist Deshawn McKinney, for teens and adults.",
+    "description": "Blackout poetry workshop with guest artist Deshawn McKinney. Ages: Teens, Adults.",
     "category": "other"
    },
    {
@@ -1832,7 +1759,34 @@
     "start": "10:00",
     "end": "10:30",
     "price": null,
-    "description": "Reading and movement program for children ages 0-5.",
+    "description": "Read, move, and groove program. Ages: Children (0-5).",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
+    "date": "2026-12-17",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Mobile library visit at Creekside and Westside Elementary. Ages: Family, children, teens, adults.",
+    "category": "other"
+   },
+   {
+    "title": "LEGO® Club",
+    "date": "2026-12-17",
+    "start": "14:00",
+    "end": "15:30",
+    "price": null,
+    "description": "LEGO building club. Ages: Children (5-12).",
+    "category": "other"
+   },
+   {
+    "title": "Eclectic Book Club",
+    "date": "2026-12-17",
+    "start": "19:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Adult book club.",
     "category": "other"
    }
   ]
@@ -1845,8 +1799,8 @@
  },
  "https://www.capitalbrewery.com/on-site-events/": {
   "hash": "00ffb5249128fdd6fa9195187286019b5c1b79d6",
-  "asked": "2026-12-12T20:53:53-06:00",
-  "on": "2026-12-12",
+  "asked": "2026-12-15T23:02:25-06:00",
+  "on": "2026-12-15",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-11/words-nerds": {
@@ -2515,44 +2469,35 @@
   "events": []
  },
  "https://www.wisconsinhistory.org/research/our-publications/book-author-events/": {
-  "hash": "068bc238eeff6b5f9c2d6ac38ad4bbc5db64907a",
-  "asked": "2026-12-09T19:33:11-06:00",
-  "on": "2026-12-09",
+  "hash": "502677ffbf4db56a9b8cbddd9ad2c72204161772",
+  "asked": "2026-12-15T23:03:33-06:00",
+  "on": "2026-12-15",
   "events": [
-   {
-    "title": "Dean Robbins discusses Wisconsin Idols: 100 Heroes Who Changed the State, the World, and Me",
-    "date": "2026-12-09",
-    "start": "18:00",
-    "end": "19:00",
-    "price": null,
-    "description": "Author talk at Rosemary Garfoot Public Library in Cross Plains celebrating Wisconsin icons.",
-    "category": "other"
-   },
-   {
-    "title": "Susan Apps-Bodilly discusses Old Farm Country Christmas",
-    "date": "2026-12-10",
-    "start": "13:30",
-    "end": "15:00",
-    "price": null,
-    "description": "PLATO lecture series talk in Madison sharing memories of Christmases past.",
-    "category": "other"
-   },
-   {
-    "title": "Meet Susan Apps-Bodilly and Renée Graef, signing copies of The ABCs of Wisconsin Cheese and Old Farm Country Christmas",
-    "date": "2026-12-12",
-    "start": "13:00",
-    "end": "15:00",
-    "price": null,
-    "description": "Book signing with author Susan Apps-Bodilly and illustrator Renée Graef at Orange Tree Imports, Madison.",
-    "category": "other"
-   },
    {
     "title": "Meet the authors! Jesse Brookstein & Robin Shepard",
     "date": "2026-12-17",
     "start": "17:00",
     "end": "19:00",
     "price": null,
-    "description": "Authors share and sign \"A Keg of their Best\" and \"Best of the Wurst\" at Full Mile Beer Co. & Kitchen, Sun Prairie.",
+    "description": "Full Mile Beer Co. & Kitchen event where authors share and sign 'A Keg of their Best' and 'Best of the Wurst'.",
+    "category": "other"
+   },
+   {
+    "title": "Holiday book signing: The ABCs of Wisconsin Cheese with Susan Apps-Bodilly and Renée Graef",
+    "date": "2026-12-19",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Author Susan Apps-Bodilly and illustrator Renée Graef sign their picture book on Wisconsin cheese.",
+    "category": "other"
+   },
+   {
+    "title": "Laura Kostelnik Biskupic and Katherine Biskupic discuss Lambeau Ladies",
+    "date": "2026-12-29",
+    "start": "18:00",
+    "end": "19:00",
+    "price": null,
+    "description": "Little Chute Public Library talk on the women who helped build a Packers dynasty.",
     "category": "other"
    }
   ]
@@ -2564,14 +2509,14 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "7258b4fca9eaa64176633817aee1844a5d3d22f3",
-  "asked": "2026-12-15T02:39:45-06:00",
+  "hash": "9adf78c5572f5a1bf01b4c72049522c8cf23ee79",
+  "asked": "2026-12-15T23:02:17-06:00",
   "on": "2026-12-15",
   "events": []
  },
  "https://crescendomadison.com/": {
-  "hash": "e910e54358ab3397de3a02327d8f7db90b1613a5",
-  "asked": "2026-12-15T02:40:05-06:00",
+  "hash": "d636e5bc4c6ec01e30682a6922f26a48c514a661",
+  "asked": "2026-12-15T23:02:41-06:00",
   "on": "2026-12-15",
   "events": []
  },

@@ -1,26 +1,24 @@
 {
- "generated_at": "2026-12-15T02:41:29-06:00",
- "total_events": 324,
- "in_more_than_one_source": 7,
+ "generated_at": "2026-12-15T23:04:26-06:00",
+ "total_events": 298,
+ "in_more_than_one_source": 6,
  "sources": {
   "AI page reading": {
-   "events": 110,
-   "unique_events": 103,
+   "events": 98,
+   "unique_events": 92,
    "overlap": {
-    "Isthmus": 2,
+    "Isthmus": 1,
     "Ticketmaster": 5,
     "Venue websites": 0
    },
-   "venues": 27,
+   "venues": 26,
    "unique_venues": [
-    "Aftershock Classic Arcade",
-    "Bartell Theatre",
-    "Children's Theater of Madison",
+    "Alicia Ashman Library",
     "Crucible",
-    "Doundrins Distilling",
     "E.D. Locke Public Library",
     "Flight Wine & Bourbon Bar",
     "Gamma Ray Bar",
+    "Imagination Center",
     "Italian Workmen's Club",
     "Karben4 Brewing",
     "Lakeside St. Coffee House",
@@ -28,29 +26,32 @@
     "Laurel Tavern",
     "Lazy Oaf Lounge",
     "Madison Youth Arts (MYArts)",
-    "Monkeyshines Bar & Grill",
-    "Old Sugar Distillery",
+    "Overture Center for the Arts",
     "Reindahl Park Pavillion",
+    "Sequoya Library",
     "State Line Distillery",
+    "Sun Prairie Public Library",
+    "Verona Public Library",
     "Veterans Memorial Park",
-    "Wando's Bar & Grill"
+    "Wando's Bar & Grill",
+    "Wisconsin Historical Society"
    ]
   },
   "Isthmus": {
-   "events": 160,
-   "unique_events": 158,
+   "events": 153,
+   "unique_events": 152,
    "overlap": {
-    "AI page reading": 2,
+    "AI page reading": 1,
     "Ticketmaster": 0,
     "Venue websites": 0
    },
-   "venues": 67,
+   "venues": 66,
    "unique_venues": [
-    "Access to Independence",
     "Agrace Grief Support Center",
     "Argus BarGrille",
     "Buck and Honey's",
     "Central Library",
+    "Crystal Corner Bar",
     "Dancesport",
     "Dane County Regional Airport",
     "Driftless Historium",
@@ -94,6 +95,7 @@
     "Starkweather Brewing Company",
     "The Bur Oak",
     "The Cardinal Bar",
+    "The Malt House",
     "The Neighborhood House",
     "The Rigby",
     "The Tinsmith",
@@ -108,8 +110,8 @@
    ]
   },
   "Ticketmaster": {
-   "events": 16,
-   "unique_events": 11,
+   "events": 17,
+   "unique_events": 12,
    "overlap": {
     "AI page reading": 5,
     "Isthmus": 0,
@@ -123,21 +125,18 @@
    ]
   },
   "Venue websites": {
-   "events": 45,
-   "unique_events": 45,
+   "events": 36,
+   "unique_events": 36,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 0,
     "Ticketmaster": 0
    },
-   "venues": 10,
+   "venues": 7,
    "unique_venues": [
     "Atwood Music Hall",
-    "Bayview Community Center",
     "Comedy Club on State",
     "Full Mile Beer Company & Kitchen",
-    "Lone Girl Tap Room And Pizza Company",
-    "One Social Bar",
     "State Street Brats"
    ]
   }
