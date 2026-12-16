@@ -820,5 +820,10 @@
  "osm:way/431800735": {
   "group": "american",
   "alcohol_checked": "2026-12-13T20:28:55.154496-06:00"
+ },
+ "osm:node/3380577540": {
+  "group": "indian",
+  "alcohol": true,
+  "alcohol_how": "AI"
  }
 }

@@ -7,17 +7,24 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-15T23:01:51.995550-06:00"
+  "at": "2026-12-16T14:17:02.135431-06:00"
  },
  "restaurant": {
   "what": "restaurant",
   "to_check": 26,
-  "answered": 0,
-  "no_page": 26,
+  "answered": 1,
+  "no_page": 25,
   "skipped_site": 0,
   "api_errors": {},
+  "samples": [
+   {
+    "place": "Highway Dhaba Bar & Grill",
+    "reply": "{\"group\": \"indian\", \"alcohol\": \"yes\"}",
+    "stop": "end_turn"
+   }
+  ],
   "key_present": true,
-  "at": "2026-12-15T23:01:59.660361-06:00"
+  "at": "2026-12-16T14:17:07.438364-06:00"
  },
  "activity": {
   "what": "activity",
@@ -27,6 +34,6 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-15T23:02:05.881987-06:00"
+  "at": "2026-12-16T14:17:13.722560-06:00"
  }
 }

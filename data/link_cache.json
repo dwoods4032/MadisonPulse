@@ -14,11 +14,6 @@
   "why": "",
   "checked": "2026-12-10T22:28:10.081770-06:00"
  },
- "https://thekickback.bar/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-10T22:28:13.523127-06:00"
- },
  "https://artlitlab.org/": {
   "ok": true,
   "why": "",
@@ -2644,21 +2639,6 @@
   "why": "",
   "checked": "2026-12-15T02:41:30.453749-06:00"
  },
- "https://thecrystalcornerbar.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-15T02:41:30.497341-06:00"
- },
- "https://www.cafecoda.club/events-1/tango-classsocial-by-madison-tango-society-tybcn-cpa6k-d3s5m-tzwnl-x3hj8-cp48m-z5lgd-c6kyy-dxfs6-f8rrm-ynaa6-pdnf2-5c27n-aafxh-t5ajm-tshpj-hdb66-b4z7r-4ekt8-kxt45-x8kpd-dgj4b-x77dx-9y96l": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-09T19:34:04.677193-06:00"
- },
- "https://www.ticketmaster.com/an-evening-with-patterson-hood-of-madison-wisconsin-12-15-2026/event/07006535A2742752": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-09T19:34:04.677200-06:00"
- },
  "https://cafehollander.com/menus": {
   "ok": true,
   "why": "",
@@ -2867,17 +2847,17 @@
  "https://iwcmadison.com/": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-09T01:42:50.330857-06:00"
+  "checked": "2026-12-16T14:19:07.222501-06:00"
  },
  "https://www.cafecoda.club/events-1/tango-classsocial-by-madison-tango-society-tybcn-cpa6k-d3s5m-tzwnl-x3hj8-cp48m-z5lgd-c6kyy-dxfs6-f8rrm-ynaa6-pdnf2-5c27n-aafxh-t5ajm-tshpj-hdb66-b4z7r-4ekt8-kxt45-x8kpd-dgj4b-x77dx-9y96l-r78hm": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-09T01:42:50.330862-06:00"
+  "checked": "2026-12-16T14:19:07.222507-06:00"
  },
  "https://www.ticketmaster.com/event/Z7r9jZ1A7O3vy": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-09T01:42:50.330868-06:00"
+  "checked": "2026-12-16T14:19:07.222512-06:00"
  },
  "https://www.madisoncomedy.com/event/mic-on-state/2026-12-16/": {
   "ok": true,
@@ -3369,11 +3349,6 @@
   "why": "",
   "checked": "2026-12-11T22:13:52.900725-06:00"
  },
- "https://www.cafecoda.club": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-12T20:55:18.801489-06:00"
- },
  "https://www.neighborhoodhousemadison.org": {
   "ok": true,
   "why": "",
@@ -3398,11 +3373,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-13T20:31:50.874918-06:00"
- },
- "https://madisonlocalmotive.com": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-13T20:31:50.874923-06:00"
  },
  "https://barrymorelive.com/event/guys-on-ice-dec-27/": {
   "ok": true,
@@ -3469,11 +3439,6 @@
   "why": "",
   "checked": "2026-12-15T02:41:33.736020-06:00"
  },
- "https://www.madisonpubliclibrary.org/about/ashman.html": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-15T23:04:27.308918-06:00"
- },
  "https://www.madisonpubliclibrary.org/locations/imagination-center": {
   "ok": true,
   "why": "",
@@ -3523,5 +3488,105 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-15T23:04:29.811688-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/locations/pinney-library": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022487-06:00"
+ },
+ "https://www.cieloonstate.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022512-06:00"
+ },
+ "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022517-06:00"
+ },
+ "https://thebrassringmadison.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022521-06:00"
+ },
+ "https://www.northstreetcabaret.com/": {
+  "ok": null,
+  "why": "robots.txt asks bots not to visit",
+  "checked": "2026-12-16T14:18:59.022525-06:00"
+ },
+ "https://www.madisoncomedy.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022530-06:00"
+ },
+ "http://www.monkeyshinesbarandgrill.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022534-06:00"
+ },
+ "https://www.arthouse360.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022539-06:00"
+ },
+ "https://www.mickeysmadison.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022543-06:00"
+ },
+ "https://www.theohiotavern.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:18:59.022546-06:00"
+ },
+ "https://onesocialmadison.com/event/trivia-with-king-trivia-6/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:03.157230-06:00"
+ },
+ "https://bartelltheatre.org/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:03.157284-06:00"
+ },
+ "https://thelonegirl.com/event/magic-rob-every-friday-tableside-2-2-2-3-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:03.157291-06:00"
+ },
+ "https://onesocialmadison.com/event/live-music-pollywog/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:05.213760-06:00"
+ },
+ "https://oldsugardistillery.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:05.213798-06:00"
+ },
+ "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:05.213806-06:00"
+ },
+ "https://onesocialmadison.com/event/packers-watch-party-6/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:07.222466-06:00"
+ },
+ "https://thelonegirl.com/event/meat-raffle-126-3/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:07.222496-06:00"
+ },
+ "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:07.222517-06:00"
+ },
+ "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2-2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-16T14:19:07.222521-06:00"
  }
 }
