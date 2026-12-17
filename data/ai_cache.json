@@ -108,9 +108,9 @@
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "c5c538e4d080f1aad1a3ff34478f725f35f98384",
-  "asked": "2026-12-13T20:29:10-06:00",
-  "on": "2026-12-13",
+  "hash": "c281799a75fc954311e90cf3dc956905ed5e4c3b",
+  "asked": "2026-12-16T21:15:53-06:00",
+  "on": "2026-12-16",
   "events": [
    {
     "title": "Indie Holiday Bash w/ The Night Painters, Sam Farber, Andreas and Eunoia",
@@ -118,7 +118,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Indie holiday show with The Night Painters, Sam Farber, Andreas and Eunoia. Doors 6pm.",
+    "description": "Doors 6pm. Bands: The Night Painters, Sam Farber, Andreas, Eunoia.",
     "category": "music"
    },
    {
@@ -127,7 +127,7 @@
     "start": "18:00",
     "end": null,
     "price": null,
-    "description": "Show with The Periodicals and Fools Gold Decade. Doors 5:30pm.",
+    "description": "Doors 5:30pm. Bands: The Periodicals, Fools Gold Decade.",
     "category": "music"
    },
    {
@@ -136,7 +136,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Show with The Local Honeys and Hemma. Doors 7pm.",
+    "description": "Doors 7pm. Bands: The Local Honeys, Hemma.",
     "category": "music"
    },
    {
@@ -145,7 +145,16 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Holiday show featuring Wild Violets & Friends. Doors 6pm.",
+    "description": "Doors 6pm. Featuring Wild Violets & Friends.",
+    "category": "music"
+   },
+   {
+    "title": "Kickstart My Heart II – Rökkers Annual Re-Birth Party ft. Mars Hall, Iron Plow, Barby Lane",
+    "date": "2026-12-26",
+    "start": "17:30",
+    "end": null,
+    "price": null,
+    "description": "Doors 5pm. Featuring Mars Hall, Iron Plow, Barby Lane.",
     "category": "music"
    }
   ]
@@ -918,26 +927,17 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "e6e70aee20caa4d779b39c094b1dcce8074918dd",
-  "asked": "2026-12-15T23:02:24-06:00",
-  "on": "2026-12-15",
+  "hash": "ab22d27de45ff384da06b4419e720fa24fa27d40",
+  "asked": "2026-12-16T21:16:13-06:00",
+  "on": "2026-12-16",
   "events": [
-   {
-    "title": "Bell's Xmas Special – Craft Beer Pinball League",
-    "date": "2026-12-16",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Craft Beer Pinball League night with Bell's Brewery.",
-    "category": "other"
-   },
    {
     "title": "Friday Night Strikes",
     "date": "2026-12-18",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday pinball night with craft beer.",
+    "description": "Friday Night Strikes pinball event with craft beer.",
     "category": "other"
    },
    {
@@ -946,7 +946,7 @@
     "start": "12:00",
     "end": null,
     "price": null,
-    "description": "Ladies' pinball league event with craft beer.",
+    "description": "Belles & Chimes ladies' pinball league, with craft beer and ladies night.",
     "category": "other"
    },
    {
@@ -955,7 +955,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Meat raffle with Santa, sponsored by Jenny St Market and New Belgium Brewing; prizes.",
+    "description": "Meat raffle with Santa, with prizes.",
     "category": "other"
    },
    {
@@ -964,7 +964,7 @@
     "start": null,
     "end": "21:00",
     "price": null,
-    "description": "Christmas Eve event at The Kickback, running until 9:00 PM.",
+    "description": "Christmas Eve at The Kickback, open until 9:00 PM.",
     "category": "other"
    },
    {
@@ -973,7 +973,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Tuesday trivia night.",
+    "description": "Premier Trivia Tuesday at The Kickback.",
     "category": "trivia"
    }
   ]
@@ -1203,8 +1203,8 @@
   "events": []
  },
  "https://www.cityofmadison.com/parks/events": {
-  "hash": "a45dad6186cff723d929a903bc039b2549c51b23",
-  "asked": "2026-12-16T14:18:19-06:00",
+  "hash": "55c28fe027bf429408a7a69b89117b69c0047adc",
+  "asked": "2026-12-16T21:17:51-06:00",
   "on": "2026-12-16",
   "events": [
    {
@@ -1213,7 +1213,7 @@
     "start": "10:00",
     "end": "11:30",
     "price": null,
-    "description": "Bird and nature walk at Goodman Community Center (outside by bike path), 214 Waubesa St.",
+    "description": "Bird and nature walk at Starkweather Creek Area, meeting outside Goodman Community Center, 214 Waubesa St.",
     "category": "other"
    },
    {
@@ -1243,10 +1243,56 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "3fe4f426b0fafd0c8df2980cc53361399c69630e",
-  "asked": "2026-12-16T14:18:34-06:00",
+  "hash": "5dd0dcc0e66e688c278d5200d1fd2cdb42976587",
+  "asked": "2026-12-16T21:18:07-06:00",
   "on": "2026-12-16",
-  "events": []
+  "events": [
+   {
+    "title": "Mini Archiving Lab: Drop-In Tutorial",
+    "date": "2026-12-17",
+    "start": "14:00",
+    "end": "16:00",
+    "price": null,
+    "description": "Drop-in archiving tutorial in the Classroom at Imagination Center Library.",
+    "category": "other"
+   },
+   {
+    "title": "Honeybee Arts Club",
+    "date": "2026-12-17",
+    "start": "16:00",
+    "end": "17:30",
+    "price": null,
+    "description": "Arts club meeting in the Community Room at Imagination Center Library.",
+    "category": "other"
+   },
+   {
+    "title": "Naturalist-in-Residence: Piecing Together Winter, A Community Nature Quilt",
+    "date": "2026-12-17",
+    "start": "18:00",
+    "end": "19:30",
+    "price": null,
+    "description": "Community nature quilt project in Pavilion 1 at Imagination Center Library.",
+    "category": "other"
+   },
+   {
+    "title": "Baby Play Date",
+    "date": "2026-12-18",
+    "start": "10:30",
+    "end": "11:30",
+    "price": null,
+    "description": "Play date for babies in the Community Room at Imagination Center Library.",
+    "category": "other"
+   },
+   {
+    "title": "MMSD Play & Learn",
+    "date": "2026-12-18",
+    "start": "13:00",
+    "end": "15:00",
+    "price": null,
+    "description": "MMSD Play & Learn session in the Community Room at Imagination Center Library.",
+    "category": "other"
+   }
+  ]
  },
  "https://www.library.wisc.edu/music/": {
   "hash": "c91c08465b99814a2e04f6ee829c358318f6e506",
@@ -1255,26 +1301,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "370ced8f3d76a77db6e396c252fcc4293315a520",
-  "asked": "2026-12-15T23:03:23-06:00",
-  "on": "2026-12-15",
+  "hash": "9846bf4bd74d464facec96ce6166b4506d15e3bc",
+  "asked": "2026-12-16T21:18:14-06:00",
+  "on": "2026-12-16",
   "events": [
-   {
-    "title": "Blackout Poetry Workshop with guest artist Deshawn McKinney",
-    "date": "2026-12-16",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Blackout poetry workshop for teens and adults, led by guest artist Deshawn McKinney.",
-    "category": "other"
-   },
    {
     "title": "Little Gym: Read, Move, and Groove",
     "date": "2026-12-17",
     "start": "10:00",
     "end": "10:30",
     "price": null,
-    "description": "Read, move and groove session for children ages 0-5.",
+    "description": "Read, move and groove session for children ages 0-5 at Sun Prairie Public Library.",
     "category": "other"
    },
    {
@@ -1283,7 +1320,7 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Mobile library visit at Creekside and Westside Elementary for families, children, teens and adults.",
+    "description": "Dream Bus mobile library stop at Creekside and Westside Elementary, open to families, children, teens and adults.",
     "category": "other"
    },
    {
@@ -1292,7 +1329,7 @@
     "start": "14:00",
     "end": "15:30",
     "price": null,
-    "description": "LEGO club for children ages 5-12.",
+    "description": "LEGO® Club for children ages 5-12 at Sun Prairie Public Library.",
     "category": "other"
    },
    {
@@ -1301,7 +1338,16 @@
     "start": "19:00",
     "end": "20:00",
     "price": null,
-    "description": "Book club for adults.",
+    "description": "Adult book club at Sun Prairie Public Library.",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Fun Friday Stops",
+    "date": "2026-12-18",
+    "start": "14:45",
+    "end": "17:00",
+    "price": null,
+    "description": "Dream Bus mobile library at Fun Friday stops, open to families, children, teens and adults.",
     "category": "other"
    }
   ]
@@ -1353,16 +1399,63 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "76023f403d341bef12dbbe21ec11f47ea89163d4",
-  "asked": "2026-12-16T14:18:42-06:00",
+  "hash": "01368c7bcd1a82a0a2e6d45a53ad5819182e2e10",
+  "asked": "2026-12-16T21:18:22-06:00",
   "on": "2026-12-16",
-  "events": []
+  "events": [
+   {
+    "title": "Mini Archiving Lab: Drop-In Tutorial",
+    "date": "2026-12-17",
+    "start": "14:00",
+    "end": "16:00",
+    "price": null,
+    "description": "Drop-in tutorial on the Mini Archiving Lab, portable equipment for digitizing VHS, cassettes, photos and negatives.",
+    "category": "other"
+   },
+   {
+    "title": "Honeybee Arts Club",
+    "date": "2026-12-17",
+    "start": "16:00",
+    "end": "17:30",
+    "price": null,
+    "description": "Artist Misty Moonshine leads a hands-on arts session in the Community Room.",
+    "category": "other"
+   },
+   {
+    "title": "Naturalist-in-Residence: Piecing Together Winter, A Community Nature Quilt",
+    "date": "2026-12-17",
+    "start": "18:00",
+    "end": "19:30",
+    "price": null,
+    "description": "Creative workshop making paper collage quilt blocks inspired by winter.",
+    "category": "other"
+   },
+   {
+    "title": "Baby Play Date",
+    "date": "2026-12-18",
+    "start": "10:30",
+    "end": "11:30",
+    "price": null,
+    "description": "Casual playdate for babies ages birth to 24 months and caregivers, with play materials and books.",
+    "category": "other"
+   }
+  ]
  },
  "https://artlitlab.org/calendar": {
-  "hash": "6c56ea73a61bc6c4b42698c81d97dc6300931189",
-  "asked": "2026-12-16T14:18:27-06:00",
+  "hash": "792e0fa963e14fc3322163484b96eb208e96067e",
+  "asked": "2026-12-16T21:18:39-06:00",
   "on": "2026-12-16",
-  "events": []
+  "events": [
+   {
+    "title": "Bridge Work Madison: Gallery Walkthroughs",
+    "date": "2026-12-19",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Gallery walkthroughs for the Bridge Work exhibition at Arts + Literature Laboratory.",
+    "category": "other"
+   }
+  ]
  },
  "https://bartelltheatre.org/": {
   "hash": "d17cece58098ca02cf81da6c4b43b27cc142b4d7",
@@ -1393,8 +1486,8 @@
   "events": []
  },
  "https://madisonorpheum.com/calendar/": {
-  "hash": "2d88c7dd4a889ac72e77ce44bab5d1f82a90fbb3",
-  "asked": "2026-12-16T14:18:38-06:00",
+  "hash": "64f09fc0e17ba3d38ab03eb02f2b38cfda7ee10f",
+  "asked": "2026-12-16T21:19:12-06:00",
   "on": "2026-12-16",
   "events": []
  },
@@ -1510,8 +1603,8 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "1123cc5374b519f913ad12623944990346480190",
-  "asked": "2026-12-16T14:18:24-06:00",
+  "hash": "35eb46818c069e2554a8986bbbb433d7c695d92f",
+  "asked": "2026-12-16T21:18:15-06:00",
   "on": "2026-12-16",
   "events": [
    {
@@ -1520,7 +1613,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in with your device for help with a device or app.",
+    "description": "Drop-in help with your device or app on Tuesdays.",
     "category": "other"
    },
    {
@@ -1529,7 +1622,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in with your device for help with a device or app.",
+    "description": "Drop-in help with your device or app on Tuesdays.",
     "category": "other"
    }
   ]
@@ -1661,39 +1754,18 @@
   "on": "2026-12-15",
   "events": []
  },
- "https://motherfools.com/event/20261114/singles-swap-musical-speed-dating-30s-edition": {
-  "hash": "0c3011d3443756b25a2ec6471850d1a16ab9d6d6",
-  "asked": "2026-11-16T15:02:39-06:00",
-  "on": "2026-11-16",
-  "events": []
- },
- "https://www.motherfools.com/event/20261114/singles-swap-musical-speed-dating-30s-edition": {
-  "hash": "0c3011d3443756b25a2ec6471850d1a16ab9d6d6",
-  "asked": "2026-11-16T15:02:40-06:00",
-  "on": "2026-11-16",
-  "events": []
- },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "24094fb2bb8fe92d3c13b41acc5d23adf7be8eec",
-  "asked": "2026-12-15T23:03:27-06:00",
-  "on": "2026-12-15",
+  "hash": "480a3531c27ce0fd92150c4fdf9cc44dc6e70650",
+  "asked": "2026-12-16T21:18:17-06:00",
+  "on": "2026-12-16",
   "events": [
-   {
-    "title": "Blackout Poetry Workshop with guest artist Deshawn McKinney",
-    "date": "2026-12-16",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Blackout poetry workshop with guest artist Deshawn McKinney. Ages: Teens, Adults.",
-    "category": "other"
-   },
    {
     "title": "Little Gym: Read, Move, and Groove",
     "date": "2026-12-17",
     "start": "10:00",
     "end": "10:30",
     "price": null,
-    "description": "Read, move, and groove program. Ages: Children (0-5).",
+    "description": "Library program for children ages 0-5.",
     "category": "other"
    },
    {
@@ -1702,7 +1774,7 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Mobile library visit at Creekside and Westside Elementary. Ages: Family, children, teens, adults.",
+    "description": "Mobile library stop for family, children, teens and adults.",
     "category": "other"
    },
    {
@@ -1711,7 +1783,7 @@
     "start": "14:00",
     "end": "15:30",
     "price": null,
-    "description": "LEGO building club. Ages: Children (5-12).",
+    "description": "Library LEGO club for children ages 5-12.",
     "category": "other"
    },
    {
@@ -1720,16 +1792,19 @@
     "start": "19:00",
     "end": "20:00",
     "price": null,
-    "description": "Adult book club.",
+    "description": "Adult book club at the library.",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Fun Friday Stops",
+    "date": "2026-12-18",
+    "start": "14:45",
+    "end": "17:00",
+    "price": null,
+    "description": "Mobile library stops for family, children, teens and adults.",
     "category": "other"
    }
   ]
- },
- "https://www.cruciblemadison.com/events/2026-11/leather-lace": {
-  "hash": "9105f6c7595865497ae0ab0678fd584c0e6c008e",
-  "asked": "2026-11-16T15:01:58-06:00",
-  "on": "2026-11-16",
-  "events": []
  },
  "https://www.capitalbrewery.com/on-site-events/": {
   "hash": "00ffb5249128fdd6fa9195187286019b5c1b79d6",
@@ -2443,20 +2518,10 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "406b4904257fddc18535a053032aa6bb85f19819",
-  "asked": "2026-12-16T14:17:26-06:00",
+  "hash": "92b266828f5b77708408244822d0ecfa9c43214b",
+  "asked": "2026-12-16T21:15:48-06:00",
   "on": "2026-12-16",
-  "events": [
-   {
-    "title": "Solshade, JF Zastrow & Bitter Tiger",
-    "date": "2026-12-16",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "FPC Live show at High Noon Saloon. Doors 6:00 pm, show 6:30 pm.",
-    "category": "music"
-   }
-  ]
+  "events": []
  },
  "https://crescendomadison.com/": {
   "hash": "96b9c2cc20f4a0c050be2522caf8232edc0c7fa0",
@@ -2558,6 +2623,44 @@
     "price": null,
     "description": "Holiday show at The Starlight Theater at MYArts",
     "category": "theater"
+   }
+  ]
+ },
+ "https://thekickback.bar/meat-raffle-at-the-kickback-dec/": {
+  "hash": "cafce5996652f043e2154e5dcfc8a3dcfe426c41",
+  "asked": "2026-12-16T21:16:16-06:00",
+  "on": "2026-12-16",
+  "events": [
+   {
+    "title": "Meat Raffle at The Kickback with SANTA!!",
+    "date": "2026-12-20",
+    "start": "13:00",
+    "end": null,
+    "price": 3,
+    "description": "Monthly meat raffle with premium cuts from Jenny St Market; 5 rounds, $3 per paddle, 30 prizes total.",
+    "category": "other"
+   }
+  ]
+ },
+ "https://www.motherfools.com/event/20270103/january-art-reception-alyssa-reynolds": {
+  "hash": "8ae3ec2a9f4c79739807d2f39653c896957b0b0b",
+  "asked": "2026-12-16T21:16:58-06:00",
+  "on": "2026-12-16",
+  "events": []
+ },
+ "https://www.veracourt.org/events": {
+  "hash": "95a9bda27545fa38d5e5d8610ff2bc4bcb0c30b6",
+  "asked": "2026-12-16T21:18:01-06:00",
+  "on": "2026-12-16",
+  "events": [
+   {
+    "title": "Fresh Food Pantry",
+    "date": "2026-12-16",
+    "start": "16:30",
+    "end": "18:30",
+    "price": 0,
+    "description": "Free produce, dairy, canned goods, frozen meat, and more, first-come, first-served. Everyone welcome to pick up.",
+    "category": "food"
    }
   ]
  }
