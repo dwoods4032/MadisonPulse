@@ -7,17 +7,24 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-16T21:15:24.673980-06:00"
+  "at": "2026-12-17T11:13:22.647262-06:00"
  },
  "restaurant": {
   "what": "restaurant",
   "to_check": 25,
-  "answered": 0,
-  "no_page": 25,
+  "answered": 1,
+  "no_page": 24,
   "skipped_site": 0,
   "api_errors": {},
+  "samples": [
+   {
+    "place": "The Walking Jerk",
+    "reply": "{\"group\": \"latin\", \"alcohol\": \"unknown\"}",
+    "stop": "end_turn"
+   }
+  ],
   "key_present": true,
-  "at": "2026-12-16T21:15:31.261000-06:00"
+  "at": "2026-12-17T11:13:36.415170-06:00"
  },
  "activity": {
   "what": "activity",
@@ -27,6 +34,6 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-16T21:15:34.337355-06:00"
+  "at": "2026-12-17T11:13:45.999049-06:00"
  }
 }

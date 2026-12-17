@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T21:19:33-06:00",
+ "generated_at": "2026-12-17T11:16:09-06:00",
  "venues_checked": 236,
- "venues_with_events": 48,
- "venues_with_feeds": 72,
- "events": 292,
- "filtered_out": 106,
+ "venues_with_events": 45,
+ "venues_with_feeds": 70,
+ "events": 271,
+ "filtered_out": 71,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -13,8 +13,8 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 158,
-   "error": "used today's copy (read once a day)"
+   "raw_events": 145,
+   "error": ""
   },
   {
    "name": "AI page reading",
@@ -23,12 +23,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 154,
+   "raw_events": 112,
    "error": "",
    "calls": 14,
-   "tokens_in": 25302,
-   "tokens_out": 6897,
-   "est_cost_usd": 0.006
+   "tokens_in": 33948,
+   "tokens_out": 14710,
+   "est_cost_usd": 0.0107
   },
   {
    "name": "Comedy Club on State",
@@ -41,7 +41,7 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 81,
+   "raw_events": 80,
    "error": ""
   },
   {
@@ -76,7 +76,7 @@
    "feeds": [
     "ticketmaster"
    ],
-   "raw_events": 24,
+   "raw_events": 21,
    "error": ""
   },
   {
@@ -94,20 +94,6 @@
    "error": ""
   },
   {
-   "name": "Cafe CODA",
-   "kind": "bar",
-   "website": "https://www.cafecoda.club",
-   "feeds": [
-    "squarespace",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 13,
-   "error": ""
-  },
-  {
    "name": "Broom Street Theater",
    "kind": "venue",
    "website": "https://bstonline.org/",
@@ -122,23 +108,17 @@
    "error": ""
   },
   {
-   "name": "Harmony Bar & Grill",
+   "name": "Cafe CODA",
    "kind": "bar",
-   "website": "https://www.harmonybarandgrill.com/",
+   "website": "https://www.cafecoda.club",
    "feeds": [
-    "ai"
+    "squarespace",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
    ],
-   "raw_events": 11,
-   "error": ""
-  },
-  {
-   "name": "Lazy Oaf Lounge",
-   "kind": "bar",
-   "website": "https://www.lazyoaflounge.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 10,
+   "raw_events": 12,
    "error": ""
   },
   {
@@ -152,19 +132,9 @@
    "error": ""
   },
   {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
+   "name": "Lazy Oaf Lounge",
+   "kind": "bar",
+   "website": "https://www.lazyoaflounge.com/",
    "feeds": [
     "ai"
    ],
@@ -178,58 +148,6 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Imagination Center",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Monroe Street Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 9,
-   "error": ""
-  },
-  {
-   "name": "Bridge Lakepoint Waunona Neighborhood Center",
-   "kind": "community",
-   "website": "https://www.blwcenter.org/",
-   "feeds": [
-    "squarespace",
-    "jsonld",
-    "jsonld"
-   ],
    "raw_events": 8,
    "error": ""
   },
@@ -241,6 +159,18 @@
     "tribe",
     "jsonld",
     "jsonld",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 7,
+   "error": ""
+  },
+  {
+   "name": "Bridge Lakepoint Waunona Neighborhood Center",
+   "kind": "community",
+   "website": "https://www.blwcenter.org/",
+   "feeds": [
+    "squarespace",
     "jsonld",
     "jsonld"
    ],
@@ -279,6 +209,46 @@
    "error": ""
   },
   {
+   "name": "Gamma Ray Bar",
+   "kind": "bar",
+   "website": "https://gammaray.bar",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Imagination Center",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
    "name": "The Kickback",
    "kind": "bar",
    "website": "https://thekickback.bar/",
@@ -289,16 +259,6 @@
    "error": ""
   },
   {
-   "name": "Gamma Ray Bar",
-   "kind": "bar",
-   "website": "https://gammaray.bar",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 5,
-   "error": ""
-  },
-  {
    "name": "High Noon Saloon",
    "kind": "bar",
    "website": "https://high-noon.com/",
@@ -306,6 +266,16 @@
     "ai"
    ],
    "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "Harmony Bar & Grill",
+   "kind": "bar",
+   "website": "https://www.harmonybarandgrill.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
    "error": ""
   },
   {
@@ -329,6 +299,16 @@
     "jsonld"
    ],
    "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
    "error": ""
   },
   {
@@ -455,20 +435,19 @@
    "error": ""
   },
   {
-   "name": "Vera Court Neighborhood Center",
-   "kind": "community",
-   "website": "https://www.veracourt.org/",
+   "name": "Verona Public Library",
+   "kind": "library",
+   "website": "https://www.veronapubliclibrary.org/",
    "feeds": [
-    "squarespace",
     "ai"
    ],
    "raw_events": 2,
    "error": ""
   },
   {
-   "name": "Verona Public Library",
-   "kind": "library",
-   "website": "https://www.veronapubliclibrary.org/",
+   "name": "Wando's Bar & Grill",
+   "kind": "bar",
+   "website": "https://wandosbar.com/",
    "feeds": [
     "ai"
    ],
@@ -511,16 +490,6 @@
    "website": "https://www.quiveysgrove.com/stable-grill",
    "feeds": [
     "jsonld"
-   ],
-   "raw_events": 1,
-   "error": ""
-  },
-  {
-   "name": "Wando's Bar & Grill",
-   "kind": "bar",
-   "website": "https://wandosbar.com/",
-   "feeds": [
-    "ai"
    ],
    "raw_events": 1,
    "error": ""
@@ -729,6 +698,14 @@
    "error": "PermissionError: robots.txt disallows https://www.facebook.com/cargocoffeeeast/"
   },
   {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Centro",
    "kind": "community",
    "website": "https://www.micentro.org/",
@@ -744,7 +721,7 @@
    "website": "https://cervatowine.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='cervatowine.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cervatowine.com', port=443) at 0x7f43a"
+   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='cervatowine.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cervatowine.com', port=443) at 0x7f1f5"
   },
   {
    "name": "Chazen Cafe",
@@ -844,7 +821,7 @@
    "website": "https://thecrystalcornerbar.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='thecrystalcornerbar.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='thecrystalcornerbar.com', port"
   },
   {
    "name": "D'Vino",
@@ -1004,7 +981,7 @@
    "website": "https://giantjones.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='giantjones.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='giantjones.com', port=443) at 0x7f1f5c2"
   },
   {
    "name": "Gib's Bar",
@@ -1280,7 +1257,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://www.madisonchocolatecompany.com",
+   "website": "https://madisonchocolate.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1288,7 +1265,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://madisonchocolate.com",
+   "website": "https://www.madisonchocolatecompany.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1360,7 +1337,7 @@
   {
    "name": "Moka",
    "kind": "cafe",
-   "website": "https://mymokacoffee.com/",
+   "website": "https://www.mymokacoffee.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1368,7 +1345,7 @@
   {
    "name": "Moka",
    "kind": "cafe",
-   "website": "https://www.mymokacoffee.com/",
+   "website": "https://mymokacoffee.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1634,6 +1611,14 @@
    "error": ""
   },
   {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Settle Down Tavern",
    "kind": "bar",
    "website": "https://www.settledownmadison.com/",
@@ -1758,6 +1743,14 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
+   "website": "https://www.starbucks.com",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Starbucks",
+   "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/1030659/rimrock-beltline-2157-rimrock-rd-madison-wi-537131443-us",
    "feeds": [],
    "raw_events": 0,
@@ -1775,14 +1768,6 @@
    "name": "Starbucks",
    "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/17653/state-lake-661-state-street-madison-wi-537031049-us",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Starbucks",
-   "kind": "cafe",
-   "website": "https://www.starbucks.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1971,6 +1956,16 @@
    "error": ""
   },
   {
+   "name": "Vera Court Neighborhood Center",
+   "kind": "community",
+   "website": "https://www.veracourt.org/",
+   "feeds": [
+    "squarespace"
+   ],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Verona Area Community Theater",
    "kind": "venue",
    "website": "https://www.vact.org/",
@@ -2086,7 +2081,7 @@
    "website": "http://ysp.org",
    "feeds": [],
    "raw_events": 0,
-   "error": "ConnectTimeout: HTTPConnectionPool(host='ysp.org', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='ysp.org', port=80) at 0x7f43a0787620>, 'Connection to"
+   "error": "ConnectTimeout: HTTPConnectionPool(host='ysp.org', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='ysp.org', port=80) at 0x7f1f5c27f440>, 'Connection to"
   }
  ]
 }
