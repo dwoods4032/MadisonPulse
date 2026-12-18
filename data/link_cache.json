@@ -3379,11 +3379,6 @@
   "why": "",
   "checked": "2026-12-15T23:04:29.811660-06:00"
  },
- "https://www.wisconsinhistory.org": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-15T23:04:29.811663-06:00"
- },
  "https://statestreetbrats.com/event/wisconsin-pitt-20261217/": {
   "ok": true,
   "why": "",
@@ -3503,5 +3498,70 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-17T11:16:10.336120-06:00"
+ },
+ "https://ctmtheater.org/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:22.908451-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/central": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549096-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/sequoya": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549143-06:00"
+ },
+ "https://bayviewfoundation.org/event/zumba/2026-12-22/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549154-06:00"
+ },
+ "https://bayviewfoundation.org/event/zumba/2026-12-29/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549160-06:00"
+ },
+ "https://www.workingdraftbeer.com/events/2026/12/31/celebrate-new-years-eve-with-wdbc": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549165-06:00"
+ },
+ "https://barrymorelive.com/event/guys-on-ice-dec-31/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549170-06:00"
+ },
+ "https://www.cafecoda.club/events-1/coda-new-years-eve-all-star-bash-feat-gerri-demaggio-jamile-shaw-friends-bonnie-clyde": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549175-06:00"
+ },
+ "https://www.madisoncomedy.com/event/new-years-eve-with-kurt-braunholer26/2026-12-31/1/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549180-06:00"
+ },
+ "https://www.ticketmaster.com/the-kissers-irish-new-years-eve-madison-wisconsin-12-31-2026/event/07006587C2B4473B": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-17T20:20:24.549184-06:00"
+ },
+ "https://www.ticketmaster.com/black-white-new-years-eve-at-madison-wisconsin-12-31-2026/event/07006579ADA72F19": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-17T20:20:24.549189-06:00"
+ },
+ "https://www.theatwoodmusichall.com/shows/2026-12-31": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.549195-06:00"
+ },
+ "https://www.madisoncomedy.com/event/new-years-eve-with-kurt-braunholer26/2026-12-31/2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-17T20:20:24.628978-06:00"
  }
 }

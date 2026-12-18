@@ -1,21 +1,23 @@
 {
- "generated_at": "2026-12-17T11:16:09-06:00",
- "total_events": 271,
- "in_more_than_one_source": 8,
+ "generated_at": "2026-12-17T20:20:22-06:00",
+ "total_events": 288,
+ "in_more_than_one_source": 9,
  "sources": {
   "AI page reading": {
-   "events": 87,
-   "unique_events": 81,
+   "events": 98,
+   "unique_events": 91,
    "overlap": {
     "Isthmus": 3,
-    "Ticketmaster": 4,
+    "Ticketmaster": 5,
     "Venue websites": 0
    },
-   "venues": 27,
+   "venues": 29,
    "unique_venues": [
     "Aftershock Classic Arcade",
     "Alicia Ashman Library",
     "Arts + Literature Laboratory",
+    "Central Library",
+    "Children's Theater of Madison",
     "Flight Wine & Bourbon Bar",
     "Imagination Center",
     "Italian Workmen's Club",
@@ -27,18 +29,18 @@
     "Overture Center for the Arts",
     "Pinney Library",
     "Reindahl Park Pavillion",
+    "Sequoya Library",
     "State Line Distillery",
     "Sun Prairie Public Library",
     "The Kickback",
     "Verona Public Library",
     "Veterans Memorial Park",
-    "Wando's Bar & Grill",
-    "Wisconsin Historical Society"
+    "Wando's Bar & Grill"
    ]
   },
   "Isthmus": {
-   "events": 140,
-   "unique_events": 135,
+   "events": 137,
+   "unique_events": 132,
    "overlap": {
     "AI page reading": 3,
     "Ticketmaster": 1,
@@ -110,32 +112,34 @@
    ]
   },
   "Ticketmaster": {
-   "events": 15,
-   "unique_events": 11,
+   "events": 17,
+   "unique_events": 12,
    "overlap": {
-    "AI page reading": 4,
+    "AI page reading": 5,
     "Isthmus": 1,
     "Venue websites": 0
    },
-   "venues": 4,
+   "venues": 5,
    "unique_venues": [
     "Kohl Center",
     "Majestic",
+    "The Sylvee",
     "Veterans Memorial Coliseum at Alliant Energy Center"
    ]
   },
   "Venue websites": {
-   "events": 38,
-   "unique_events": 36,
+   "events": 46,
+   "unique_events": 44,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 2,
     "Ticketmaster": 0
    },
-   "venues": 9,
+   "venues": 10,
    "unique_venues": [
     "Atwood Music Hall",
     "Barrymore Theatre",
+    "Bayview Community Center",
     "Comedy Club on State",
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",

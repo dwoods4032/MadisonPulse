@@ -373,8 +373,8 @@
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "f9fc273f042dce0f528a4580d2723f945c87b269",
-  "asked": "2026-12-17T11:13:55-06:00",
+  "hash": "c5eca51985524d808ee9041e369644d372658b15",
+  "asked": "2026-12-17T20:19:04-06:00",
   "on": "2026-12-17",
   "events": [
    {
@@ -682,9 +682,9 @@
   "events": []
  },
  "https://www.karben4.com/events": {
-  "hash": "a60755f7dcf9d0d9943d7513dfca6739bf8693a0",
-  "asked": "2026-12-15T02:39:55-06:00",
-  "on": "2026-12-15",
+  "hash": "bdafee1b4261ed46b5fd2a64b5e5d399d06b4c0e",
+  "asked": "2026-12-17T20:19:09-06:00",
+  "on": "2026-12-17",
   "events": [
    {
     "title": "Food Truck: Taqueria Los Dos Carnales",
@@ -692,7 +692,7 @@
     "start": "16:00",
     "end": "20:00",
     "price": null,
-    "description": "Taqueria Los Dos Carnales food truck serving tacos and Mexican food at the taproom.",
+    "description": "Tacos and Mexican food from Taqueria Los Dos Carnales food truck at Karben4 taproom.",
     "category": "food"
    },
    {
@@ -701,8 +701,17 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Community bingo night with prizes, benefitting Badger Honor Flight.",
+    "description": "Community bingo night benefiting Badger Honor Flight, with prizes. Honors Rocky \"Hawk\" Jones.",
     "category": "bingo"
+   },
+   {
+    "title": "Food Truck: Taqueria Los Dos Carnales",
+    "date": "2026-12-18",
+    "start": "17:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Second taco night of the week with Taqueria Los Dos Carnales food truck.",
+    "category": "food"
    },
    {
     "title": "Deep Winter Fest",
@@ -710,7 +719,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Party for the return of Deep Winter coffee stout, with a meat raffle, fire pits, Christmas cocktails, and a White Elephant gift exchange.",
+    "description": "Party for the return of Deep Winter coffee stout, with meat raffle, fire pits, Christmas cocktails, and a White Elephant gift exchange.",
     "category": "other"
    }
   ]
@@ -1044,9 +1053,9 @@
   "events": []
  },
  "https://lakesidestcoffeehouse.com/music-calendar": {
-  "hash": "d52c843388ecfea9db5b2fcbc6dc16dcb8953fcb",
-  "asked": "2026-12-15T02:40:17-06:00",
-  "on": "2026-12-15",
+  "hash": "b9f3193a6afe4bfe1d7461a87f68723352811812",
+  "asked": "2026-12-17T20:19:23-06:00",
+  "on": "2026-12-17",
   "events": [
    {
     "title": "Richard Wiegel",
@@ -1054,7 +1063,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Live music at Lakeside Street Coffee House. No cover, suggested donation.",
+    "description": "Live music at Lakeside St. Coffee House. No cover, suggested donation; doors open one hour before showtime.",
     "category": "music"
    },
    {
@@ -1063,7 +1072,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Irish jam session at Lakeside Street Coffee House. No cover, suggested donation.",
+    "description": "Irish jam session at Lakeside St. Coffee House. No cover, suggested donation.",
     "category": "music"
    },
    {
@@ -1072,15 +1081,15 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Live music at Lakeside Street Coffee House. No cover, suggested donation.",
+    "description": "Live music at Lakeside St. Coffee House. No cover, suggested donation.",
     "category": "music"
    }
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "9d895ade25e8de2859d7bd19b4a16c0ef04a2249",
-  "asked": "2026-12-15T02:40:18-06:00",
-  "on": "2026-12-15",
+  "hash": "fcd2002ba1c5a2caf2d3dc8a3733566a3b08040b",
+  "asked": "2026-12-17T20:19:27-06:00",
+  "on": "2026-12-17",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -1206,8 +1215,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "b158b7ed3c4f8ea7465faae3e6081e1582ce05ab",
-  "asked": "2026-12-17T11:15:03-06:00",
+  "hash": "b3578cd7bfb45787ed7918907ec77cdf31440349",
+  "asked": "2026-12-17T20:20:01-06:00",
   "on": "2026-12-17",
   "events": []
  },
@@ -1218,44 +1227,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "28cf229a7f46e8f1a69a8d59ca32171670857305",
-  "asked": "2026-12-17T11:15:02-06:00",
+  "hash": "c709149b20d9bfcbea04e5c1075b8953ded3272c",
+  "asked": "2026-12-17T20:19:57-06:00",
   "on": "2026-12-17",
   "events": [
-   {
-    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
-    "date": "2026-12-17",
-    "start": "13:45",
-    "end": "15:00",
-    "price": null,
-    "description": "Mobile library stop at Creekside and Westside Elementary. Ages: family, children, teens, adults.",
-    "category": "other"
-   },
-   {
-    "title": "LEGO® Club",
-    "date": "2026-12-17",
-    "start": "14:00",
-    "end": "15:30",
-    "price": null,
-    "description": "LEGO building club for children ages 5-12.",
-    "category": "other"
-   },
-   {
-    "title": "Eclectic Book Club",
-    "date": "2026-12-17",
-    "start": "19:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Adult book club.",
-    "category": "other"
-   },
    {
     "title": "Dream Bus Mobile Library @ Fun Friday Stops",
     "date": "2026-12-18",
     "start": "14:45",
     "end": "17:00",
     "price": null,
-    "description": "Mobile library stops at Fun Friday locations. Ages: family, children, teens, adults.",
+    "description": "Dream Bus Mobile Library at Fun Friday stops; for family, children, teens and adults.",
     "category": "other"
    },
    {
@@ -1264,8 +1246,35 @@
     "start": "10:00",
     "end": "14:00",
     "price": null,
-    "description": "Puzzle club for family, children, teens, and adults.",
+    "description": "Puzzle Club at Sun Prairie Public Library; for family, children, teens and adults.",
     "category": "other"
+   },
+   {
+    "title": "Cookie Exchange with Punky Egan",
+    "date": "2026-12-19",
+    "start": "14:00",
+    "end": "15:00",
+    "price": null,
+    "description": "Cookie exchange with Punky Egan; for adults.",
+    "category": "food"
+   },
+   {
+    "title": "Teen Anime Club",
+    "date": "2026-12-20",
+    "start": "14:00",
+    "end": "16:30",
+    "price": null,
+    "description": "Teen Anime Club at Sun Prairie Public Library; for teens.",
+    "category": "other"
+   },
+   {
+    "title": "Toy Story 1",
+    "date": "2026-12-21",
+    "start": "10:30",
+    "end": "12:30",
+    "price": null,
+    "description": "Screening of Toy Story at Sun Prairie Public Library; for family, children and teens.",
+    "category": "film"
    }
   ]
  },
@@ -1316,8 +1325,8 @@
   ]
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "a849c6ddcf50304737b8995b44be9a0d2004ae6f",
-  "asked": "2026-12-17T11:15:08-06:00",
+  "hash": "0d04344c7db50a9dfaf9105f3756178eb913c74e",
+  "asked": "2026-12-17T20:20:10-06:00",
   "on": "2026-12-17",
   "events": []
  },
@@ -1483,9 +1492,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "35eb46818c069e2554a8986bbbb433d7c695d92f",
-  "asked": "2026-12-16T21:18:15-06:00",
-  "on": "2026-12-16",
+  "hash": "4af4680b6c4a6f9af67da4f58d53326a3e7dd87a",
+  "asked": "2026-12-17T20:19:57-06:00",
+  "on": "2026-12-17",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -1635,44 +1644,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "e1295a6ed1341076f530a6da1c006d5e846a3cff",
-  "asked": "2026-12-17T11:15:05-06:00",
+  "hash": "cc6b438dc2e94f464a44492aa1d567d2b606a605",
+  "asked": "2026-12-17T20:20:00-06:00",
   "on": "2026-12-17",
   "events": [
-   {
-    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
-    "date": "2026-12-17",
-    "start": "13:45",
-    "end": "15:00",
-    "price": null,
-    "description": "Mobile library stop at Creekside and Westside Elementary. Age group: family, children, teens, adults.",
-    "category": "other"
-   },
-   {
-    "title": "LEGO® Club",
-    "date": "2026-12-17",
-    "start": "14:00",
-    "end": "15:30",
-    "price": null,
-    "description": "LEGO club for children ages 5-12.",
-    "category": "other"
-   },
-   {
-    "title": "Eclectic Book Club",
-    "date": "2026-12-17",
-    "start": "19:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Adult book club.",
-    "category": "other"
-   },
    {
     "title": "Dream Bus Mobile Library @ Fun Friday Stops",
     "date": "2026-12-18",
     "start": "14:45",
     "end": "17:00",
     "price": null,
-    "description": "Mobile library stop at Fun Friday stops. Age group: family, children, teens, adults.",
+    "description": "Mobile library stop at Fun Friday; ages family, children 0-8, teens, adults.",
     "category": "other"
    },
    {
@@ -1681,8 +1663,35 @@
     "start": "10:00",
     "end": "14:00",
     "price": null,
-    "description": "Puzzle club for family, children, teens and adults.",
+    "description": "Library puzzle club; open to family, children, teens and adults.",
     "category": "other"
+   },
+   {
+    "title": "Cookie Exchange with Punky Egan",
+    "date": "2026-12-19",
+    "start": "14:00",
+    "end": "15:00",
+    "price": null,
+    "description": "Cookie exchange led by Punky Egan; adults.",
+    "category": "other"
+   },
+   {
+    "title": "Teen Anime Club",
+    "date": "2026-12-20",
+    "start": "14:00",
+    "end": "16:30",
+    "price": null,
+    "description": "Anime club for teens at the library.",
+    "category": "other"
+   },
+   {
+    "title": "Toy Story 1",
+    "date": "2026-12-21",
+    "start": "10:30",
+    "end": "12:30",
+    "price": null,
+    "description": "Screening of Toy Story at the library; family, children, teens.",
+    "category": "film"
    }
   ]
  },
@@ -2327,9 +2336,9 @@
   "events": []
  },
  "https://www.waunakee.gov/328/Group-Fitness-Schedules": {
-  "hash": "213f061a20595d44290cb39c2c587ece9ab30b42",
-  "asked": "2026-12-15T02:40:43-06:00",
-  "on": "2026-12-15",
+  "hash": "ab77e5883394f8350b8b5462d2a5c5cce21e259b",
+  "asked": "2026-12-17T20:19:53-06:00",
+  "on": "2026-12-17",
   "events": []
  },
  "https://www.wisconsinhistory.org/research/our-publications/book-author-events/": {
@@ -2373,8 +2382,8 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "47e1542df701b7ce578823f8b69da3b33bfe9615",
-  "asked": "2026-12-17T11:13:58-06:00",
+  "hash": "baac30e4ad40ed42075e72809bc3dbfde9556c0b",
+  "asked": "2026-12-17T20:19:08-06:00",
   "on": "2026-12-17",
   "events": [
    {
@@ -2383,21 +2392,21 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "New Year's Eve show at High Noon Saloon, listed as Just Announced.",
+    "description": "Listed in the Just Announced section with a Buy Tickets link. The page gives no times or prices.",
     "category": "music"
    }
   ]
  },
  "https://crescendomadison.com/": {
-  "hash": "96b9c2cc20f4a0c050be2522caf8232edc0c7fa0",
-  "asked": "2026-12-16T14:17:46-06:00",
-  "on": "2026-12-16",
+  "hash": "83778419b47a100c17002b0ae5db4160dcfe32ee",
+  "asked": "2026-12-17T20:19:16-06:00",
+  "on": "2026-12-17",
   "events": []
  },
  "https://ctmtheater.org/": {
-  "hash": "eff7d44ebbeff5f4a39cd61fb9d512c4e116ea0a",
-  "asked": "2026-12-15T02:40:58-06:00",
-  "on": "2026-12-15",
+  "hash": "2830b566aed6313d10e39b5584b9e1c872736d47",
+  "asked": "2026-12-17T20:20:07-06:00",
+  "on": "2026-12-17",
   "events": [
    {
     "title": "A Christmas Carol",
@@ -2405,7 +2414,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Holiday stage production at the Capitol Theater, Overture Center",
+    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
     "category": "theater"
    },
    {
@@ -2414,7 +2423,7 @@
     "start": "14:00",
     "end": null,
     "price": null,
-    "description": "Holiday stage production at the Capitol Theater, Overture Center",
+    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
     "category": "theater"
    },
    {
@@ -2423,7 +2432,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Holiday stage production at the Capitol Theater, Overture Center",
+    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
     "category": "theater"
    },
    {
@@ -2432,7 +2441,7 @@
     "start": "14:00",
     "end": null,
     "price": null,
-    "description": "Holiday stage production at the Capitol Theater, Overture Center",
+    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
     "category": "theater"
    },
    {
@@ -2441,7 +2450,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Holiday stage production at the Capitol Theater, Overture Center",
+    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
     "category": "theater"
    },
    {
@@ -2450,7 +2459,7 @@
     "start": "14:00",
     "end": null,
     "price": null,
-    "description": "Holiday stage production at the Capitol Theater, Overture Center",
+    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
     "category": "theater"
    },
    {
@@ -2459,7 +2468,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Holiday show at The Starlight Theater at MYArts",
+    "description": "Children's Theater of Madison holiday show.",
     "category": "theater"
    },
    {
@@ -2468,7 +2477,7 @@
     "start": "16:00",
     "end": null,
     "price": null,
-    "description": "Holiday show at The Starlight Theater at MYArts",
+    "description": "Children's Theater of Madison holiday show.",
     "category": "theater"
    },
    {
@@ -2477,7 +2486,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Holiday show at The Starlight Theater at MYArts",
+    "description": "Children's Theater of Madison holiday show.",
     "category": "theater"
    },
    {
@@ -2486,7 +2495,7 @@
     "start": "16:00",
     "end": null,
     "price": null,
-    "description": "Holiday show at The Starlight Theater at MYArts",
+    "description": "Children's Theater of Madison holiday show.",
     "category": "theater"
    }
   ]
