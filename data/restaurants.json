@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T22:25:12-06:00",
- "count": 499,
- "with_hours": 260,
+ "generated_at": "2026-12-18T10:46:54-06:00",
+ "count": 498,
+ "with_hours": 261,
  "with_website": 248,
  "restaurants": [
   {
@@ -1157,9 +1157,9 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "http://static1.squarespace.com/static/6a21e4c03d712b3bcbddeddf/t/6a344fa71890a327487b2fb6/1781813159435/begonia+logo+Indigo+RGB+3000x1180.png?format=1500w",
-   "website_ok": true,
    "new_since": "2026-08-19",
-   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -1181,7 +1181,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -1344,7 +1344,7 @@
     ]
    ],
    "bar": true,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -3182,8 +3182,8 @@
    "price": 24,
    "vibes": [],
    "address": "2907 University Avenue",
-   "lat": 43.074645,
-   "lon": -89.439215,
+   "lat": 43.074663,
+   "lon": -89.439205,
    "website": "https://www.curryintheboxuniversity.com/",
    "menu": "",
    "hours": [
@@ -4515,7 +4515,21 @@
    "lon": -89.334166,
    "website": "",
    "menu": "",
-   "hours": null,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "07:00",
+     "12:00"
+    ]
+   ],
    "bar": false,
    "website_ok": null
   },
@@ -6463,7 +6477,7 @@
     ]
    ],
    "bar": true,
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "indian",
@@ -7068,7 +7082,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -8402,7 +8416,7 @@
    "dinner": true,
    "alcohol": true,
    "alcohol_src": "menu/homepage keywords",
-   "id": "osm:node/5642308354",
+   "id": "osm:way/1594213985",
    "name": "Lucille",
    "cuisine": "pizza",
    "fast": false,
@@ -8412,8 +8426,8 @@
     "chill"
    ],
    "address": "101 King Street",
-   "lat": 43.074535,
-   "lon": -89.381497,
+   "lat": 43.074461,
+   "lon": -89.381432,
    "website": "https://www.lucillemadison.com",
    "menu": "https://www.lucillemadison.com/catering-menu",
    "hours": [
@@ -8593,28 +8607,6 @@
    "menu_src": "restaurant homepage",
    "image": "http://macandcheeseshop.com/wp-content/uploads/2017/11/macs-macaroni-and-cheese-shop.jpg",
    "website_ok": true
-  },
-  {
-   "group": "american",
-   "dinner": true,
-   "alcohol": false,
-   "alcohol_src": "name/type rule",
-   "id": "osm:node/9968332335",
-   "name": "MACS Macaroni and Cheese Shop",
-   "cuisine": "american",
-   "fast": true,
-   "price": 12,
-   "vibes": [
-    "classic"
-   ],
-   "address": "349 Mineral Point Road",
-   "lat": 43.060967,
-   "lon": -89.507474,
-   "website": "",
-   "menu": "",
-   "hours": null,
-   "bar": false,
-   "website_ok": null
   },
   {
    "group": "american",
@@ -8944,7 +8936,7 @@
    "dinner": true,
    "alcohol": true,
    "alcohol_src": "menu/homepage keywords",
-   "id": "osm:node/2522523802",
+   "id": "osm:way/1594213984",
    "name": "Merchant",
    "cuisine": "regional",
    "fast": false,
@@ -8953,8 +8945,8 @@
     "classic"
    ],
    "address": "",
-   "lat": 43.074206,
-   "lon": -89.381061,
+   "lat": 43.074257,
+   "lon": -89.380999,
    "website": "https://www.merchantmadison.com/",
    "menu": "https://www.merchantmadison.com/kids",
    "hours": [
@@ -12905,8 +12897,8 @@
    "price": 16,
    "vibes": [],
    "address": "311 N Frances St;North Frances Street",
-   "lat": 43.072632,
-   "lon": -89.395689,
+   "lat": 43.072633,
+   "lon": -89.395669,
    "website": "https://www.stringsramen.com",
    "menu": "https://www.ramenstrings.com/menu",
    "hours": [
@@ -13397,9 +13389,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-07-15",
-   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -14391,9 +14383,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-09-16",
-   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "med",
@@ -14447,8 +14439,8 @@
     "chill"
    ],
    "address": "223 North Frances Street",
-   "lat": 43.071829,
-   "lon": -89.395609,
+   "lat": 43.071816,
+   "lon": -89.39561,
    "website": "https://www.thegritty.com/",
    "menu": "https://www.thegritty.com/menus/",
    "hours": [
@@ -15078,11 +15070,10 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
+   "menu_src": "OpenStreetMap tag",
    "image": "http://static1.squarespace.com/static/63323ae875e692009222a204/t/643371ccdf29aa1cf679e373/1681093073569/turnkey_tuesday_chicken.jpg?format=1500w",
-   "website_ok": true,
    "menu_broken": "https://www.turnkeymadison.com/eat",
-   "menu": "https://www.turnkeymadison.com/working-menu"
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -15282,6 +15273,7 @@
    "lat": 43.129099,
    "lon": -89.303849,
    "website": "https://www.viettownmadison.com/",
+   "menu": "https://www.viettownmadison.com/category/all-products",
    "hours": [
     [
      [
@@ -15297,11 +15289,9 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
+   "menu_src": "OpenStreetMap tag",
    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdcPSNt584jiaUa-6CEaKtbLJLEhhwKscO0MjOKbqDHoS49OCvC2A27DFujCztj8_MtHft_zxgGr2AUPfFzUqBxd4ACucLHx2Zt2tgjtEJQSRrlkfczeMAKx6nN5UnukWCCAl5oIKa8dTLBbLZcjtNYZMbJLnZjAnDZnVQH_JRlG3YjZaGYFheQUDqv2lc=w16383",
-   "website_ok": true,
-   "menu_broken": "https://www.viettownmadison.com/category/all-products",
-   "menu": "https://www.google.com/url?q=https%3A%2F%2Fskiplinow.com%2Fshop%2F286936z&sa=D&sntz=1&usg=AOvVaw2Wjyjpa_Wj_r-pE33DO4lY"
+   "website_ok": true
   },
   {
    "group": "italian",
