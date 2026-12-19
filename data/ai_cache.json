@@ -80,71 +80,53 @@
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "d616f951f515ff0a7fe4572dff1161ba3479c27a",
-  "asked": "2026-12-17T11:13:52-06:00",
-  "on": "2026-12-17",
+  "hash": "c5b3a42ac60f66875d4cd6d4697d215950b7c434",
+  "asked": "2026-12-19T09:54:44-06:00",
+  "on": "2026-12-19",
   "events": [
    {
-    "title": "Indie Holiday Bash",
-    "date": "2026-12-17",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "w/ The Night Painters, Sam Farber, Andreas and Eunoia. Doors 6pm.",
-    "category": "music"
-   },
-   {
-    "title": "The Periodicals",
-    "date": "2026-12-18",
-    "start": "18:00",
-    "end": null,
-    "price": null,
-    "description": "w/ Fools Gold Decade. Doors 5:30pm.",
-    "category": "music"
-   },
-   {
-    "title": "The Local Honeys",
+    "title": "The Local Honeys w/ Hemma",
     "date": "2026-12-19",
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "w/ Hemma. Doors 7pm.",
+    "description": "Doors 7pm.",
     "category": "music"
    },
    {
-    "title": "A Very Violet Christmas",
+    "title": "A Very Violet Christmas ft. Wild Violets & Friends",
     "date": "2026-12-20",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "ft. Wild Violets & Friends. Doors 6pm.",
+    "description": "Doors 6pm.",
     "category": "music"
    },
    {
-    "title": "Kickstart My Heart II – Rökkers Annual Re-Birth Party",
+    "title": "Kickstart My Heart II – Rökkers Annual Re-Birth Party ft. Mars Hall, Iron Plow, Barby Lane",
     "date": "2026-12-26",
     "start": "17:30",
     "end": null,
     "price": null,
-    "description": "ft. Mars Hall, Iron Plow, Barby Lane. Doors 5pm.",
+    "description": "Doors 5pm.",
     "category": "music"
    },
    {
-    "title": "Holiday Perreo from NowRitmo",
+    "title": "Holiday Perreo from NowRitmo ft. DJ Lalo & DJ Choko Loko",
     "date": "2026-12-26",
     "start": "22:00",
     "end": null,
     "price": null,
-    "description": "ft. DJ Lalo & DJ Choko Loko. Doors 9:45pm.",
+    "description": "Doors 9:45pm.",
     "category": "music"
    },
    {
-    "title": "New Years Eve Punk Party",
+    "title": "New Years Eve Punk Party w/ Brass Tacks, Diskonekt, Warhawks, Dogsblood, DJ Major Tom and DJ Emmeran",
     "date": "2026-12-31",
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "w/ Brass Tacks, Diskonekt, Warhawks, Dogsblood, DJ Major Tom and DJ Emmeran. Doors 7pm.",
+    "description": "Doors 7pm.",
     "category": "music"
    }
   ]
@@ -367,18 +349,9 @@
  },
  "https://www.lazyoaflounge.com/events": {
   "hash": "f1633ae9ec881a81a0957829b59bff725fb9f324",
-  "asked": "2026-12-15T23:02:15-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-19T09:54:46-06:00",
+  "on": "2026-12-19",
   "events": [
-   {
-    "title": "Music Bingo",
-    "date": "2026-12-16",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Weekly music bingo, starts 6:30PM.",
-    "category": "bingo"
-   },
    {
     "title": "Trivia Night",
     "date": "2026-12-21",
@@ -387,24 +360,6 @@
     "price": 0,
     "description": "Test your knowledge with friends. Free to play, great prizes.",
     "category": "trivia"
-   },
-   {
-    "title": "Karaoke Night",
-    "date": "2026-12-17",
-    "start": "20:00",
-    "end": "00:00",
-    "price": null,
-    "description": "Sing your heart out or dress up for lively themed celebrations.",
-    "category": "karaoke"
-   },
-   {
-    "title": "Music Bingo",
-    "date": "2026-12-23",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Weekly music bingo, starts 6:30PM.",
-    "category": "bingo"
    },
    {
     "title": "Trivia Night",
@@ -421,25 +376,43 @@
     "start": "20:00",
     "end": "00:00",
     "price": null,
-    "description": "Sing your heart out or dress up for lively themed celebrations.",
+    "description": "Sing your heart out or dress up for a themed celebration.",
     "category": "karaoke"
+   },
+   {
+    "title": "Karaoke Night",
+    "date": "2026-12-31",
+    "start": "20:00",
+    "end": "00:00",
+    "price": null,
+    "description": "Sing your heart out or dress up for a themed celebration.",
+    "category": "karaoke"
+   },
+   {
+    "title": "Music Bingo",
+    "date": "2026-12-23",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Weekly music bingo at Lazy Oaf Lounge.",
+    "category": "bingo"
+   },
+   {
+    "title": "Music Bingo",
+    "date": "2026-12-30",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Weekly music bingo at Lazy Oaf Lounge.",
+    "category": "bingo"
    }
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "c09968016485a626353c70ef9944c70833670ba0",
-  "asked": "2026-12-18T10:48:22-06:00",
-  "on": "2026-12-18",
+  "hash": "fb3eaf19c38eb7d581cfa94b647877b266fd0a51",
+  "asked": "2026-12-19T09:54:46-06:00",
+  "on": "2026-12-19",
   "events": [
-   {
-    "title": "A Very Merry Porch / Beer Vol. 2",
-    "date": "2026-12-18",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents at High Noon Saloon. Doors 7:00 pm.",
-    "category": "music"
-   },
    {
     "title": "Waylan St. Palan & The Magic Elves",
     "date": "2026-12-19",
@@ -450,7 +423,7 @@
     "category": "music"
    },
    {
-    "title": "Wheelhouse and Lucas Cates Band 12th Annual Ugly Sweater Party",
+    "title": "Wheelhouse and Lucas Cates Band: 12th Annual Ugly Sweater Party",
     "date": "2026-12-20",
     "start": "16:00",
     "end": null,
@@ -624,8 +597,8 @@
  },
  "https://www.capitalbrewery.com/events-2/": {
   "hash": "3671ded7b4520d928f3a0e41c8c3ea7b3c0eb1b2",
-  "asked": "2026-12-15T23:02:23-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-19T09:54:51-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://tinystaphouse.com/": {
@@ -669,9 +642,9 @@
   ]
  },
  "https://doundrins.com/pages/events": {
-  "hash": "8b29332f08c3ffe39ea3e9ad9809327fa009261c",
-  "asked": "2026-12-18T20:10:11-06:00",
-  "on": "2026-12-18",
+  "hash": "0302aa6ae58d2aedbbec664199859ddae71f7bf5",
+  "asked": "2026-12-19T09:54:51-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://whiskeyjacksmadtown.com/weekly-specials/": {
@@ -933,8 +906,8 @@
  },
  "https://www.statelinedistillery.com/cocktail-lounge/private-events": {
   "hash": "4f8a7cd7baaaa38e990197e4ec80d5f2cf9be37d",
-  "asked": "2026-12-15T23:02:28-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-19T09:54:54-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://vintagemadison.com/specials/": {
@@ -1050,9 +1023,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "83393e7c78a3d49027a268156caadb0f4e8c0bc5",
-  "asked": "2026-12-18T10:48:51-06:00",
-  "on": "2026-12-18",
+  "hash": "a27ad56fb891b94fc3db42b5bd4a8494c0e33c65",
+  "asked": "2026-12-19T09:55:08-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -1105,8 +1078,8 @@
  },
  "https://www.micentro.org/events": {
   "hash": "ac27a7f751ae100a302887fde099db4345395c7b",
-  "asked": "2026-12-15T23:03:10-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-19T09:55:28-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://www.madisonmuslims.org/events": {
@@ -1239,23 +1212,23 @@
   "events": []
  },
  "https://www.library.wisc.edu/music/": {
-  "hash": "413e24c91e8701e29daa55449e7bf28c8d1bd4fc",
-  "asked": "2026-12-18T10:49:38-06:00",
-  "on": "2026-12-18",
+  "hash": "03545c28a4b15d7a6c771342a49cecae08b101a0",
+  "asked": "2026-12-19T09:55:35-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "384a9ce55d3f5b9278eae3eac0a80e775af77f0b",
-  "asked": "2026-12-18T20:11:03-06:00",
-  "on": "2026-12-18",
+  "hash": "0ee6ca772ec1d7e23d2c0ed76a9b58e8d247fef3",
+  "asked": "2026-12-19T09:55:39-06:00",
+  "on": "2026-12-19",
   "events": [
    {
     "title": "Puzzle Club",
     "date": "2026-12-19",
     "start": "10:00",
-    "end": "14:00",
+    "end": "13:30",
     "price": null,
-    "description": "Puzzle club at Sun Prairie Public Library. Ages: family, children 0-8, teens, adults.",
+    "description": "Library puzzle club for family, children, teens and adults.",
     "category": "other"
    },
    {
@@ -1264,7 +1237,7 @@
     "start": "14:00",
     "end": "15:00",
     "price": null,
-    "description": "Cookie exchange led by Punky Egan at Sun Prairie Public Library. Adults.",
+    "description": "Adult cookie exchange with Punky Egan at Sun Prairie Public Library.",
     "category": "food"
    },
    {
@@ -1282,7 +1255,7 @@
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Screening of Toy Story at Sun Prairie Public Library. Ages: family, children 0-8, teens.",
+    "description": "Screening of Toy Story at Sun Prairie Public Library for family, children and teens.",
     "category": "film"
    },
    {
@@ -1291,7 +1264,7 @@
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Screening of Toy Story 2 at Sun Prairie Public Library. Ages: family, children 0-8, teens.",
+    "description": "Screening of Toy Story 2 at Sun Prairie Public Library for family, children and teens.",
     "category": "film"
    }
   ]
@@ -1331,9 +1304,9 @@
   ]
  },
  "https://bartelltheatre.org/": {
-  "hash": "d17cece58098ca02cf81da6c4b43b27cc142b4d7",
-  "asked": "2026-12-18T20:11:17-06:00",
-  "on": "2026-12-18",
+  "hash": "2abe5b073220586dfe44dd5bee5451de051adbd6",
+  "asked": "2026-12-19T09:55:51-06:00",
+  "on": "2026-12-19",
   "events": [
    {
     "title": "Ball Drop Blitz 2026",
@@ -1341,7 +1314,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mercury and Knowbetter Productions present short plays written, directed and performed in 24 hours. Proceeds benefit the Bartell.",
+    "description": "Mercury and Knowbetter Productions write, direct and present short plays in 24 hours. Proceeds benefit the Bartell.",
     "category": "theater"
    }
   ]
@@ -1366,8 +1339,8 @@
  },
  "https://www.overture.org/tickets-events/": {
   "hash": "9dc87ec2499957322a7fc8f274e1aac0194c7014",
-  "asked": "2026-12-15T23:03:40-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-19T09:55:55-06:00",
+  "on": "2026-12-19",
   "events": [
    {
     "title": "Ken Lonnquist",
@@ -1375,7 +1348,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Multiple showtimes listed at Overture Center; the page gives no specific start time.",
+    "description": "Multiple showtimes listed on Overture's events page.",
     "category": "music"
    }
   ]
@@ -1628,17 +1601,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "024f314512ed9b1494368feef233546cf92152ce",
-  "asked": "2026-12-18T20:11:06-06:00",
-  "on": "2026-12-18",
+  "hash": "f747ce479f3918589401e481db02755dde81bad5",
+  "asked": "2026-12-19T09:55:42-06:00",
+  "on": "2026-12-19",
   "events": [
    {
     "title": "Puzzle Club",
     "date": "2026-12-19",
     "start": "10:00",
-    "end": "14:00",
+    "end": "13:30",
     "price": null,
-    "description": "Puzzle Club at Sun Prairie Public Library. Ages: family, children, teens, adults.",
+    "description": "Library puzzle club for family, children, teens and adults.",
     "category": "other"
    },
    {
@@ -1647,8 +1620,8 @@
     "start": "14:00",
     "end": "15:00",
     "price": null,
-    "description": "Cookie Exchange with Punky Egan. Adults.",
-    "category": "other"
+    "description": "Cookie exchange at the library for adults.",
+    "category": "food"
    },
    {
     "title": "Teen Anime Club",
@@ -1656,7 +1629,7 @@
     "start": "14:00",
     "end": "16:30",
     "price": null,
-    "description": "Teen Anime Club. Teens.",
+    "description": "Anime club for teens at the library.",
     "category": "other"
    },
    {
@@ -1665,7 +1638,7 @@
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Toy Story 1 screening. Family, children, teens.",
+    "description": "Library screening of Toy Story for family, children and teens.",
     "category": "film"
    },
    {
@@ -1674,15 +1647,15 @@
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Toy Story 2 screening. Family, children, teens.",
+    "description": "Library screening of Toy Story 2 for family, children and teens.",
     "category": "film"
    }
   ]
  },
  "https://www.capitalbrewery.com/on-site-events/": {
   "hash": "00ffb5249128fdd6fa9195187286019b5c1b79d6",
-  "asked": "2026-12-15T23:02:25-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-19T09:54:53-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-11/words-nerds": {
@@ -1692,9 +1665,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "0d483ed9aef5276f8af1f91cf8729b093a8c0666",
-  "asked": "2026-12-18T10:48:18-06:00",
-  "on": "2026-12-18",
+  "hash": "4844fed729870982aec9ddad717cf88a0348a807",
+  "asked": "2026-12-19T09:54:51-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -2357,9 +2330,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "340e802d427e12a8a06c23bbe0aca9d627170a94",
-  "asked": "2026-12-18T20:10:10-06:00",
-  "on": "2026-12-18",
+  "hash": "836d37b0ae20d4f40629320fbdc4ca64ae3b5902",
+  "asked": "2026-12-19T09:54:49-06:00",
+  "on": "2026-12-19",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -2488,20 +2461,10 @@
   "events": []
  },
  "https://www.veracourt.org/events": {
-  "hash": "95a9bda27545fa38d5e5d8610ff2bc4bcb0c30b6",
-  "asked": "2026-12-16T21:18:01-06:00",
-  "on": "2026-12-16",
-  "events": [
-   {
-    "title": "Fresh Food Pantry",
-    "date": "2026-12-16",
-    "start": "16:30",
-    "end": "18:30",
-    "price": 0,
-    "description": "Free produce, dairy, canned goods, frozen meat, and more, first-come, first-served. Everyone welcome to pick up.",
-    "category": "food"
-   }
-  ]
+  "hash": "1e31c2246ae1ac54f0315966b4ffd360c641bc39",
+  "asked": "2026-12-19T09:55:32-06:00",
+  "on": "2026-12-19",
+  "events": []
  },
  "https://www.cruciblemadison.com/events/2026-12/words-nerds": {
   "hash": "f688850134d9e3d647166de42f08b13611f8ba82",
@@ -2598,5 +2561,11 @@
     "category": "other"
    }
   ]
+ },
+ "https://www.bayviewfoundation.org/": {
+  "hash": "ec8a6a3b1e9d90e4823ed1537f3f4e609a925b31",
+  "asked": "2026-12-19T09:55:24-06:00",
+  "on": "2026-12-19",
+  "events": []
  }
 }

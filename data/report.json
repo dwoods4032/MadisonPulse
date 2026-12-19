@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T20:11:43-06:00",
+ "generated_at": "2026-12-19T09:57:00-06:00",
  "venues_checked": 218,
- "venues_with_events": 47,
- "venues_with_feeds": 66,
- "events": 297,
- "filtered_out": 57,
+ "venues_with_events": 44,
+ "venues_with_feeds": 63,
+ "events": 278,
+ "filtered_out": 50,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -13,8 +13,8 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 151,
-   "error": "used today's copy (read once a day)"
+   "raw_events": 138,
+   "error": ""
   },
   {
    "name": "AI page reading",
@@ -23,12 +23,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 111,
+   "raw_events": 105,
    "error": "",
-   "calls": 21,
-   "tokens_in": 44252,
-   "tokens_out": 19287,
-   "est_cost_usd": 0.0141
+   "calls": 18,
+   "tokens_in": 30683,
+   "tokens_out": 6392,
+   "est_cost_usd": 0.0063
   },
   {
    "name": "Comedy Club on State",
@@ -55,7 +55,7 @@
     "squarespace",
     "jsonld"
    ],
-   "raw_events": 39,
+   "raw_events": 38,
    "error": ""
   },
   {
@@ -65,7 +65,7 @@
    "feeds": [
     "ticketmaster"
    ],
-   "raw_events": 26,
+   "raw_events": 25,
    "error": ""
   },
   {
@@ -76,8 +76,22 @@
     "ical",
     "ical"
    ],
-   "raw_events": 23,
+   "raw_events": 22,
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
+  },
+  {
+   "name": "Cafe CODA",
+   "kind": "bar",
+   "website": "https://cafecoda.club",
+   "feeds": [
+    "squarespace",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 20,
+   "error": ""
   },
   {
    "name": "Working Draft Beer Company",
@@ -91,20 +105,6 @@
     "jsonld"
    ],
    "raw_events": 18,
-   "error": ""
-  },
-  {
-   "name": "Cafe CODA",
-   "kind": "bar",
-   "website": "https://cafecoda.club",
-   "feeds": [
-    "squarespace",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 15,
    "error": ""
   },
   {
@@ -132,6 +132,16 @@
    "error": ""
   },
   {
+   "name": "Lazy Oaf Lounge",
+   "kind": "bar",
+   "website": "https://www.lazyoaflounge.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 10,
+   "error": ""
+  },
+  {
    "name": "Sun Prairie Public Library",
    "kind": "library",
    "website": "https://www.sunprairiepubliclibrary.org/",
@@ -142,13 +152,13 @@
    "error": ""
   },
   {
-   "name": "Lazy Oaf Lounge",
-   "kind": "bar",
-   "website": "https://www.lazyoaflounge.com/",
+   "name": "Children's Theater of Madison",
+   "kind": "venue",
+   "website": "https://ctmtheater.org/",
    "feeds": [
     "ai"
    ],
-   "raw_events": 8,
+   "raw_events": 9,
    "error": ""
   },
   {
@@ -161,31 +171,6 @@
     "jsonld",
     "jsonld",
     "jsonld"
-   ],
-   "raw_events": 8,
-   "error": ""
-  },
-  {
-   "name": "Barrymore Theatre",
-   "kind": "venue",
-   "website": "https://barrymorelive.com/",
-   "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 7,
-   "error": ""
-  },
-  {
-   "name": "Delta Beer Lab",
-   "kind": "brewery",
-   "website": "https://www.delta.beer/",
-   "feeds": [
-    "squarespace",
-    "ai"
    ],
    "raw_events": 7,
    "error": ""
@@ -212,31 +197,36 @@
    "error": ""
   },
   {
+   "name": "Barrymore Theatre",
+   "kind": "venue",
+   "website": "https://barrymorelive.com/",
+   "feeds": [
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Delta Beer Lab",
+   "kind": "brewery",
+   "website": "https://www.delta.beer/",
+   "feeds": [
+    "squarespace",
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
    "name": "Full Mile Beer Company & Kitchen",
    "kind": "brewery",
    "website": "https://www.fullmilebeercompany.com/",
    "feeds": [
     "squarespace"
-   ],
-   "raw_events": 6,
-   "error": ""
-  },
-  {
-   "name": "Gamma Ray Bar",
-   "kind": "bar",
-   "website": "https://gammaray.bar",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 6,
-   "error": ""
-  },
-  {
-   "name": "Verona Community Center",
-   "kind": "community",
-   "website": "https://www.veronawi.gov/941/Community-Center",
-   "feeds": [
-    "ai"
    ],
    "raw_events": 6,
    "error": ""
@@ -254,9 +244,9 @@
    "error": ""
   },
   {
-   "name": "High Noon Saloon",
+   "name": "Gamma Ray Bar",
    "kind": "bar",
-   "website": "https://www.high-noon.com/",
+   "website": "https://gammaray.bar",
    "feeds": [
     "ai"
    ],
@@ -271,6 +261,16 @@
     "ai"
    ],
    "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "High Noon Saloon",
+   "kind": "bar",
+   "website": "https://www.high-noon.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
    "error": ""
   },
   {
@@ -327,16 +327,6 @@
    "error": ""
   },
   {
-   "name": "Karben4 Brewing",
-   "kind": "brewery",
-   "website": "https://www.karben4.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
    "name": "State Street Brats",
    "kind": "bar",
    "website": "https://statestreetbrats.com/",
@@ -369,9 +359,9 @@
    "error": ""
   },
   {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "name": "Aftershock Classic Arcade",
+   "kind": "bar",
+   "website": "https://www.aftershockclassicarcade.com/",
    "feeds": [
     "ai"
    ],
@@ -419,26 +409,6 @@
    "error": ""
   },
   {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
    "name": "Verona Public Library",
    "kind": "library",
    "website": "https://www.veronapubliclibrary.org/",
@@ -452,16 +422,6 @@
    "name": "Wando's Bar & Grill",
    "kind": "bar",
    "website": "https://wandosbar.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Wisconsin Historical Society",
-   "kind": "library",
-   "website": "https://www.wisconsinhistory.org",
    "feeds": [
     "ai"
    ],
@@ -499,6 +459,16 @@
    "error": ""
   },
   {
+   "name": "Karben4 Brewing",
+   "kind": "brewery",
+   "website": "https://www.karben4.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
    "name": "Overture Center for the Arts",
    "kind": "venue",
    "website": "http://overturecenter.com",
@@ -527,17 +497,17 @@
    "error": "site unreachable"
   },
   {
-   "name": "Aftershock Classic Arcade",
-   "kind": "bar",
-   "website": "https://www.aftershockclassicarcade.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /events/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassicar; ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /specials/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassic"
-  },
-  {
    "name": "Alice Good",
    "kind": "cafe",
    "website": "https://alicegood.co/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -745,14 +715,6 @@
    "error": ""
   },
   {
-   "name": "Children's Theater of Madison",
-   "kind": "venue",
-   "website": "https://ctmtheater.org/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Cielo",
    "kind": "bar",
    "website": "https://www.cieloonstate.com/",
@@ -816,7 +778,7 @@
    "website": "https://thecrystalcornerbar.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='thecrystalcornerbar.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='thecrystalcornerbar.com', port"
+   "error": ""
   },
   {
    "name": "D'Vino",
@@ -924,7 +886,7 @@
    "website": "http://www.fitchburgwi.gov/822/Library",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /calendar.aspx?CID=24 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgwi.g; ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /calendar.aspx?CID=22 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgwi.g"
   },
   {
    "name": "Fitchburg Senior Center",
@@ -932,7 +894,7 @@
    "website": "http://www.fitchburgwi.gov/621/Senior-Center",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /Calendar.aspx?EID=20075 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgw; ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /Calendar.aspx?EID=19921 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgw"
   },
   {
    "name": "Flynn Hall",
@@ -1245,7 +1207,7 @@
    "website": "https://www.library.wisc.edu/memorial/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.library.wisc.edu', port=443): Max retries exceeded with url: /memorial/workshops-events/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lib; ai: ConnectTimeout: HTTPSConnectionPool(host='www.library.wisc.edu', port=443): Max retries exceeded with url: /music/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.library.wisc.edu', port"
+   "error": ""
   },
   {
    "name": "Mercies",
@@ -1434,6 +1396,14 @@
    "error": "PermissionError: robots.txt disallows https://linktr.ee/pksuw"
   },
   {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Plaza Bar",
    "kind": "bar",
    "website": "https://theplazatavern.com/",
@@ -1481,7 +1451,7 @@
    "website": "https://redroostermadison.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectionError: HTTPSConnectionPool(host='redroostermadison.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='redroostermadison.com', port=443"
+   "error": ""
   },
   {
    "name": "Right Bauer Brewing",
@@ -1503,6 +1473,14 @@
    "name": "Roxxy",
    "kind": "bar",
    "website": "https://www.roxxybar.com/location/madison/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1837,6 +1815,14 @@
    "error": ""
   },
   {
+   "name": "Verona Community Center",
+   "kind": "community",
+   "website": "https://www.veronawi.gov/941/Community-Center",
+   "feeds": [],
+   "raw_events": 0,
+   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.veronawi.gov', port=443): Max retries exceeded with url: /513/Schedules (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.veronawi.gov', port="
+  },
+  {
    "name": "Vintage Spirits and Grill",
    "kind": "bar",
    "website": "https://vintagemadison.com/",
@@ -1858,7 +1844,7 @@
    "website": "https://www.vil.waunakee.wi.us/187/Village-Center",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.waunakee.gov', port=443): Max retries exceeded with url: /473/Gym-Schedule (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.waunakee.gov', po; ai: ConnectTimeout: HTTPSConnectionPool(host='www.waunakee.gov', port=443): Max retries exceeded with url: /328/Group-Fitness-Schedules (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.waunak"
   },
   {
    "name": "Whisky Jack's Saloon",
@@ -1885,6 +1871,14 @@
    "feeds": [],
    "raw_events": 0,
    "error": "ConnectionError: HTTPSConnectionPool(host='www.madison.va.gov', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.madison.va.gov', port=443): Failed"
+  },
+  {
+   "name": "Wisconsin Historical Society",
+   "kind": "library",
+   "website": "https://www.wisconsinhistory.org",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
   },
   {
    "name": "Wonderstate Coffee",
