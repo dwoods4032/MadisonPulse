@@ -538,31 +538,22 @@
  },
  "https://www.thegritty.com/charity-events/": {
   "hash": "a52366806b9094491f7ce3bb8945940cdfa7c8e7",
-  "asked": "2026-12-09T19:30:48-06:00",
-  "on": "2026-12-09",
+  "asked": "2026-12-18T20:10:07-06:00",
+  "on": "2026-12-18",
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
-  "hash": "df4032082aa1b7981408a9752fa5ddc168519f10",
-  "asked": "2026-12-16T14:17:30-06:00",
-  "on": "2026-12-16",
+  "hash": "2c3d1e382a4c0420bc5e7b2a26429cdb50fbeefc",
+  "asked": "2026-12-18T20:09:57-06:00",
+  "on": "2026-12-18",
   "events": [
-   {
-    "title": "Friday Fish Fry",
-    "date": "2026-12-18",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Friday fish fry special at Harmony Bar & Grill.",
-    "category": "food"
-   },
    {
     "title": "David Landau Kids Show",
     "date": "2026-12-21",
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Weekly kids show with David Landau, every Monday.",
+    "description": "Kids show with David Landau, listed as every Monday.",
     "category": "music"
    },
    {
@@ -571,7 +562,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Weekly kids show with David Landau, every Monday.",
+    "description": "Kids show with David Landau, listed as every Monday.",
     "category": "music"
    },
    {
@@ -580,8 +571,17 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mixed mic listed for Tuesday Dec 22; page says it runs the first Tuesday of the month.",
+    "description": "Mixed mic listed for Tuesday Dec 22; the page also describes it as every first Tuesday of the month.",
     "category": "open_mic"
+   },
+   {
+    "title": "Friday Fish Fry",
+    "date": "2026-12-25",
+    "start": "11:00",
+    "end": "22:00",
+    "price": null,
+    "description": "Friday fish fry special.",
+    "category": "food"
    }
   ]
  },
@@ -669,29 +669,10 @@
   ]
  },
  "https://doundrins.com/pages/events": {
-  "hash": "089338f21771d3f91ad9baf911f9325b750aed08",
-  "asked": "2026-12-15T23:02:24-06:00",
-  "on": "2026-12-15",
-  "events": [
-   {
-    "title": "Drag Queen Bingo",
-    "date": "2026-12-15",
-    "start": null,
-    "end": null,
-    "price": 15.0,
-    "description": "Drag queen bingo at the Doundrins tasting room; listed as a ticketed event.",
-    "category": "bingo"
-   },
-   {
-    "title": "Paint & Sip: \"Baby Rudolph\"",
-    "date": "2026-12-16",
-    "start": null,
-    "end": null,
-    "price": 35.0,
-    "description": "Paint and sip event at the tasting room; listed as sold out.",
-    "category": "other"
-   }
-  ]
+  "hash": "8b29332f08c3ffe39ea3e9ad9809327fa009261c",
+  "asked": "2026-12-18T20:10:11-06:00",
+  "on": "2026-12-18",
+  "events": []
  },
  "https://whiskeyjacksmadtown.com/weekly-specials/": {
   "hash": "92355b3a18cd4383d591b74f0b3c8c1e2817d99f",
@@ -700,26 +681,17 @@
   "events": []
  },
  "https://www.karben4.com/events": {
-  "hash": "bdafee1b4261ed46b5fd2a64b5e5d399d06b4c0e",
-  "asked": "2026-12-17T20:19:09-06:00",
-  "on": "2026-12-17",
+  "hash": "9d33fea3cc135a6c38f6ff853a82344c650f6750",
+  "asked": "2026-12-18T20:10:14-06:00",
+  "on": "2026-12-18",
   "events": [
-   {
-    "title": "Food Truck: Taqueria Los Dos Carnales",
-    "date": "2026-12-17",
-    "start": "16:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Tacos and Mexican food from Taqueria Los Dos Carnales food truck at Karben4 taproom.",
-    "category": "food"
-   },
    {
     "title": "Community Bingo Night w/ Badger Honor Flight",
     "date": "2026-12-18",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Community bingo night benefiting Badger Honor Flight, with prizes. Honors Rocky \"Hawk\" Jones.",
+    "description": "Community bingo night benefiting Badger Honor Flight, with prizes, in honor of Rocky \"Hawk\" Jones.",
     "category": "bingo"
    },
    {
@@ -728,7 +700,7 @@
     "start": "17:00",
     "end": "20:00",
     "price": null,
-    "description": "Second taco night of the week with Taqueria Los Dos Carnales food truck.",
+    "description": "Taco night food truck at the taproom.",
     "category": "food"
    },
    {
@@ -737,7 +709,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Party for the return of Deep Winter coffee stout, with meat raffle, fire pits, Christmas cocktails, and a White Elephant gift exchange.",
+    "description": "Party for the return of Deep Winter coffee stout, with a meat raffle, fire pits, Christmas cocktails, and a White Elephant gift exchange.",
     "category": "other"
    }
   ]
@@ -769,62 +741,26 @@
  },
  "https://www.delta.beer/events": {
   "hash": "4507e4c7bf4adcae8573fe4b56e0e44ab1098932",
-  "asked": "2026-12-09T19:31:02-06:00",
-  "on": "2026-12-09",
+  "asked": "2026-12-18T20:10:20-06:00",
+  "on": "2026-12-18",
   "events": [
    {
-    "title": "Premier Trivia Night",
-    "date": "2026-12-09",
-    "start": "19:00",
-    "end": "21:00",
-    "price": null,
-    "description": "Live hosted trivia with musical hints and media clips. Teams of all sizes welcome; come early to sign up. Hosted by Premier Trivia.",
-    "category": "trivia"
-   },
-   {
-    "title": "Rainbow Happy Hour",
-    "date": "2026-12-09",
-    "start": "17:30",
-    "end": "19:00",
-    "price": null,
-    "description": "Open to LGBTQIA+ community members, friends and allies. Come as you are.",
-    "category": "other"
-   },
-   {
-    "title": "Speed Meeting",
-    "date": "2026-12-10",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Second Thursday monthly speed-meeting format for making new connections, with conversation prompts and a timer provided by Delta staff. Friends welcome.",
-    "category": "other"
-   },
-   {
-    "title": "Premier Trivia Night",
-    "date": "2026-12-16",
-    "start": "19:00",
-    "end": "21:00",
-    "price": null,
-    "description": "Live hosted trivia with musical hints and media clips. Teams of all sizes welcome; come early to sign up. Hosted by Premier Trivia.",
-    "category": "trivia"
-   },
-   {
-    "title": "Premier Trivia Night",
+    "title": "Trivia Night (Premier Trivia)",
     "date": "2026-12-23",
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Live hosted trivia with musical hints and media clips. Teams of all sizes welcome; come early to sign up. Hosted by Premier Trivia.",
+    "description": "Live hosted trivia with Premier Trivia. Teams of all sizes welcome; come early to sign up. Gift certificates for 1st-3rd place.",
     "category": "trivia"
    },
    {
-    "title": "Euchre Night",
-    "date": "2026-12-11",
-    "start": "18:30",
-    "end": "21:30",
+    "title": "Trivia Night (Premier Trivia)",
+    "date": "2026-12-30",
+    "start": "19:00",
+    "end": "21:00",
     "price": null,
-    "description": "Good old fashioned euchre, first 32 folks to sign up. Email deltaeuchre@gmail.com to join. Some Fridays are excluded for other programming.",
-    "category": "other"
+    "description": "Live hosted trivia with Premier Trivia. Teams of all sizes welcome; come early to sign up. Gift certificates for 1st-3rd place.",
+    "category": "trivia"
    },
    {
     "title": "Euchre Night",
@@ -832,16 +768,25 @@
     "start": "18:30",
     "end": "21:30",
     "price": null,
-    "description": "Good old fashioned euchre, first 32 folks to sign up. Email deltaeuchre@gmail.com to join. Some Fridays are excluded for other programming.",
+    "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
     "category": "other"
    },
    {
-    "title": "Sundays are for the Dogs",
-    "date": "2026-12-13",
-    "start": "12:00",
-    "end": "18:00",
+    "title": "Euchre Night",
+    "date": "2026-12-25",
+    "start": "18:30",
+    "end": "21:30",
     "price": null,
-    "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays.",
+    "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
+    "category": "other"
+   },
+   {
+    "title": "Euchre Night",
+    "date": "2027-01-01",
+    "start": "18:30",
+    "end": "21:30",
+    "price": null,
+    "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
     "category": "other"
    },
    {
@@ -850,7 +795,16 @@
     "start": "12:00",
     "end": "18:00",
     "price": null,
-    "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays.",
+    "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays, noon to 6.",
+    "category": "other"
+   },
+   {
+    "title": "Sundays are for the Dogs",
+    "date": "2026-12-27",
+    "start": "12:00",
+    "end": "18:00",
+    "price": null,
+    "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays, noon to 6.",
     "category": "other"
    }
   ]
@@ -917,26 +871,17 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "ab22d27de45ff384da06b4419e720fa24fa27d40",
-  "asked": "2026-12-16T21:16:13-06:00",
-  "on": "2026-12-16",
+  "hash": "3c0bec51673ba79912b2bfb4a590b42711b5f45f",
+  "asked": "2026-12-18T20:10:07-06:00",
+  "on": "2026-12-18",
   "events": [
-   {
-    "title": "Friday Night Strikes",
-    "date": "2026-12-18",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Friday Night Strikes pinball event with craft beer.",
-    "category": "other"
-   },
    {
     "title": "Belles & Chimes: Ladies' Pinball",
     "date": "2026-12-20",
     "start": "12:00",
     "end": null,
     "price": null,
-    "description": "Belles & Chimes ladies' pinball league, with craft beer and ladies night.",
+    "description": "Ladies' pinball event with Belles & Chimes, craft beer and league night.",
     "category": "other"
    },
    {
@@ -945,16 +890,7 @@
     "start": "13:00",
     "end": null,
     "price": null,
-    "description": "Meat raffle with Santa, with prizes.",
-    "category": "other"
-   },
-   {
-    "title": "Christmas Eve at The Kickback!",
-    "date": "2026-12-24",
-    "start": null,
-    "end": "21:00",
-    "price": null,
-    "description": "Christmas Eve at The Kickback, open until 9:00 PM.",
+    "description": "Meat raffle with Santa, sponsored by Jenny St Market and New Belgium Brewing, with prizes.",
     "category": "other"
    },
    {
@@ -963,8 +899,17 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Premier Trivia Tuesday at The Kickback.",
+    "description": "Tuesday trivia night.",
     "category": "trivia"
+   },
+   {
+    "title": "Friday Night Strikes",
+    "date": "2027-01-01",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Friday Night Strikes pinball night with craft beer.",
+    "category": "other"
    }
   ]
  },
@@ -1288,8 +1233,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "7eda6ba82472cac5284b836f35227a99e132bf76",
-  "asked": "2026-12-18T10:49:33-06:00",
+  "hash": "bf383726e4198e3b5f9e1806fac823a553a1836e",
+  "asked": "2026-12-18T20:11:06-06:00",
   "on": "2026-12-18",
   "events": []
  },
@@ -1300,26 +1245,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "c709149b20d9bfcbea04e5c1075b8953ded3272c",
-  "asked": "2026-12-17T20:19:57-06:00",
-  "on": "2026-12-17",
+  "hash": "384a9ce55d3f5b9278eae3eac0a80e775af77f0b",
+  "asked": "2026-12-18T20:11:03-06:00",
+  "on": "2026-12-18",
   "events": [
-   {
-    "title": "Dream Bus Mobile Library @ Fun Friday Stops",
-    "date": "2026-12-18",
-    "start": "14:45",
-    "end": "17:00",
-    "price": null,
-    "description": "Dream Bus Mobile Library at Fun Friday stops; for family, children, teens and adults.",
-    "category": "other"
-   },
    {
     "title": "Puzzle Club",
     "date": "2026-12-19",
     "start": "10:00",
     "end": "14:00",
     "price": null,
-    "description": "Puzzle Club at Sun Prairie Public Library; for family, children, teens and adults.",
+    "description": "Puzzle club at Sun Prairie Public Library. Ages: family, children 0-8, teens, adults.",
     "category": "other"
    },
    {
@@ -1328,7 +1264,7 @@
     "start": "14:00",
     "end": "15:00",
     "price": null,
-    "description": "Cookie exchange with Punky Egan; for adults.",
+    "description": "Cookie exchange led by Punky Egan at Sun Prairie Public Library. Adults.",
     "category": "food"
    },
    {
@@ -1337,7 +1273,7 @@
     "start": "14:00",
     "end": "16:30",
     "price": null,
-    "description": "Teen Anime Club at Sun Prairie Public Library; for teens.",
+    "description": "Anime club for teens at Sun Prairie Public Library.",
     "category": "other"
    },
    {
@@ -1346,7 +1282,16 @@
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Screening of Toy Story at Sun Prairie Public Library; for family, children and teens.",
+    "description": "Screening of Toy Story at Sun Prairie Public Library. Ages: family, children 0-8, teens.",
+    "category": "film"
+   },
+   {
+    "title": "Toy Story 2",
+    "date": "2026-12-22",
+    "start": "10:30",
+    "end": "12:30",
+    "price": null,
+    "description": "Screening of Toy Story 2 at Sun Prairie Public Library. Ages: family, children 0-8, teens.",
     "category": "film"
    }
   ]
@@ -1364,38 +1309,10 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "e5c7d64f9d0591a78e5d4714f049695a9cfc0166",
-  "asked": "2026-12-18T10:49:55-06:00",
+  "hash": "00cf335369a3a67f7e9806ce3f9c443019c62745",
+  "asked": "2026-12-18T20:11:19-06:00",
   "on": "2026-12-18",
-  "events": [
-   {
-    "title": "Baby Play Date",
-    "date": "2026-12-18",
-    "start": "10:30",
-    "end": "11:30",
-    "price": null,
-    "description": "Casual playdate for babies birth to 24 months and their caregivers, with play materials, books and early literacy resources.",
-    "category": "other"
-   },
-   {
-    "title": "MMSD Play & Learn",
-    "date": "2026-12-18",
-    "start": "13:00",
-    "end": "15:00",
-    "price": 0,
-    "description": "Free interactive program for families with children prenatal to five years old.",
-    "category": "other"
-   },
-   {
-    "title": "Podcasting Kit Tutorial",
-    "date": "2026-12-19",
-    "start": "10:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Demo of the Library Podcasting Kit covering basics of recording and sound editing.",
-    "category": "other"
-   }
-  ]
+  "events": []
  },
  "https://artlitlab.org/calendar": {
   "hash": "792e0fa963e14fc3322163484b96eb208e96067e",
@@ -1414,23 +1331,14 @@
   ]
  },
  "https://bartelltheatre.org/": {
-  "hash": "2abe5b073220586dfe44dd5bee5451de051adbd6",
-  "asked": "2026-12-18T10:49:47-06:00",
+  "hash": "d17cece58098ca02cf81da6c4b43b27cc142b4d7",
+  "asked": "2026-12-18T20:11:17-06:00",
   "on": "2026-12-18",
   "events": [
    {
     "title": "Ball Drop Blitz 2026",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Mercury and Knowbetter Productions present short plays written, directed and performed in 24 hours. Proceeds benefit the Bartell.",
-    "category": "theater"
-   },
-   {
-    "title": "Ball Drop Blitz 2026",
-    "date": "2026-12-31",
-    "start": "20:00",
     "end": null,
     "price": null,
     "description": "Mercury and Knowbetter Productions present short plays written, directed and performed in 24 hours. Proceeds benefit the Bartell.",
@@ -1439,8 +1347,8 @@
   ]
  },
  "https://www.tenpinalleys.com/childrens-entertainment-oregon-wi": {
-  "hash": "534d736f209fd1960e246d3cb5c42fba2eb9d990",
-  "asked": "2026-12-18T10:49:54-06:00",
+  "hash": "4da2c791949956d9723df18e67c5ea077de66da8",
+  "asked": "2026-12-18T20:11:19-06:00",
   "on": "2026-12-18",
   "events": []
  },
@@ -1568,8 +1476,8 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "b4a7fbf82068937267c94221589f9f68aab4f6f3",
-  "asked": "2026-12-18T10:49:38-06:00",
+  "hash": "4b288e553435f907f810478fbb5f1487f0b1c928",
+  "asked": "2026-12-18T20:11:03-06:00",
   "on": "2026-12-18",
   "events": [
    {
@@ -1578,7 +1486,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays at the Verona Public Library.",
+    "description": "Drop-in help with devices or apps on Tuesdays.",
     "category": "other"
    },
    {
@@ -1587,7 +1495,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays at the Verona Public Library.",
+    "description": "Drop-in help with devices or apps on Tuesdays.",
     "category": "other"
    }
   ]
@@ -1720,26 +1628,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "cc6b438dc2e94f464a44492aa1d567d2b606a605",
-  "asked": "2026-12-17T20:20:00-06:00",
-  "on": "2026-12-17",
+  "hash": "024f314512ed9b1494368feef233546cf92152ce",
+  "asked": "2026-12-18T20:11:06-06:00",
+  "on": "2026-12-18",
   "events": [
-   {
-    "title": "Dream Bus Mobile Library @ Fun Friday Stops",
-    "date": "2026-12-18",
-    "start": "14:45",
-    "end": "17:00",
-    "price": null,
-    "description": "Mobile library stop at Fun Friday; ages family, children 0-8, teens, adults.",
-    "category": "other"
-   },
    {
     "title": "Puzzle Club",
     "date": "2026-12-19",
     "start": "10:00",
     "end": "14:00",
     "price": null,
-    "description": "Library puzzle club; open to family, children, teens and adults.",
+    "description": "Puzzle Club at Sun Prairie Public Library. Ages: family, children, teens, adults.",
     "category": "other"
    },
    {
@@ -1748,7 +1647,7 @@
     "start": "14:00",
     "end": "15:00",
     "price": null,
-    "description": "Cookie exchange led by Punky Egan; adults.",
+    "description": "Cookie Exchange with Punky Egan. Adults.",
     "category": "other"
    },
    {
@@ -1757,7 +1656,7 @@
     "start": "14:00",
     "end": "16:30",
     "price": null,
-    "description": "Anime club for teens at the library.",
+    "description": "Teen Anime Club. Teens.",
     "category": "other"
    },
    {
@@ -1766,7 +1665,16 @@
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Screening of Toy Story at the library; family, children, teens.",
+    "description": "Toy Story 1 screening. Family, children, teens.",
+    "category": "film"
+   },
+   {
+    "title": "Toy Story 2",
+    "date": "2026-12-22",
+    "start": "10:30",
+    "end": "12:30",
+    "price": null,
+    "description": "Toy Story 2 screening. Family, children, teens.",
     "category": "film"
    }
   ]
@@ -2418,19 +2326,10 @@
   "events": []
  },
  "https://www.wisconsinhistory.org/research/our-publications/book-author-events/": {
-  "hash": "8dc49045f2bfd3460d8d0f0c25ed6971a5b46bac",
-  "asked": "2026-12-17T11:15:08-06:00",
-  "on": "2026-12-17",
+  "hash": "55d510828b5499b69c4d7bac6b3b14f98d929c44",
+  "asked": "2026-12-18T20:11:10-06:00",
+  "on": "2026-12-18",
   "events": [
-   {
-    "title": "Meet the authors! Jesse Brookstein & Robin Shepard",
-    "date": "2026-12-17",
-    "start": "17:00",
-    "end": "19:00",
-    "price": null,
-    "description": "Full Mile Beer Co. & Kitchen welcomes authors Jesse Brookstein and Robin Shepard to share and sign their books on beer history and Wisconsin sausage.",
-    "category": "other"
-   },
    {
     "title": "Holiday book signing: The ABCs of Wisconsin Cheese with Susan Apps-Bodilly and Renée Graef",
     "date": "2026-12-19",
@@ -2446,7 +2345,7 @@
     "start": "18:00",
     "end": "19:00",
     "price": null,
-    "description": "Little Chute Public Library event with authors discussing the women who helped build a Packers dynasty.",
+    "description": "At Little Chute Public Library, the authors discuss the women who helped build a Packers dynasty.",
     "category": "other"
    }
   ]
@@ -2458,8 +2357,8 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "d16ecbabe0b89df9e5f0b8a2e844c3203cce2d9f",
-  "asked": "2026-12-18T10:48:25-06:00",
+  "hash": "340e802d427e12a8a06c23bbe0aca9d627170a94",
+  "asked": "2026-12-18T20:10:10-06:00",
   "on": "2026-12-18",
   "events": []
  },
@@ -2567,9 +2466,9 @@
   ]
  },
  "https://thekickback.bar/meat-raffle-at-the-kickback-dec/": {
-  "hash": "cafce5996652f043e2154e5dcfc8a3dcfe426c41",
-  "asked": "2026-12-16T21:16:16-06:00",
-  "on": "2026-12-16",
+  "hash": "cc0eff5b19e25c369e3f3281ada7fdc0504935c4",
+  "asked": "2026-12-18T20:10:12-06:00",
+  "on": "2026-12-18",
   "events": [
    {
     "title": "Meat Raffle at The Kickback with SANTA!!",
@@ -2577,7 +2476,7 @@
     "start": "13:00",
     "end": null,
     "price": 3,
-    "description": "Monthly meat raffle with premium cuts from Jenny St Market; 5 rounds, $3 per paddle, 30 prizes total.",
+    "description": "Monthly meat raffle featuring premium cuts from Jenny St Market. Five rounds, $3 per paddle, 30 total prizes including meat, cheese, brewery and Kickback prizes.",
     "category": "other"
    }
   ]

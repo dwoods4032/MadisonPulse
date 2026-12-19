@@ -1,39 +1,32 @@
 {
- "generated_at": "2026-12-18T10:50:49-06:00",
- "total_events": 316,
- "in_more_than_one_source": 11,
+ "generated_at": "2026-12-18T20:11:43-06:00",
+ "total_events": 297,
+ "in_more_than_one_source": 8,
  "sources": {
   "AI page reading": {
-   "events": 111,
-   "unique_events": 104,
+   "events": 93,
+   "unique_events": 87,
    "overlap": {
-    "Isthmus": 2,
+    "Isthmus": 1,
     "Ticketmaster": 5,
     "Venue websites": 0
    },
-   "venues": 34,
+   "venues": 27,
    "unique_venues": [
-    "Aftershock Classic Arcade",
     "Alicia Ashman Library",
     "Arts + Literature Laboratory",
-    "Central Library",
-    "Children's Theater of Madison",
+    "Delta Beer Lab",
     "Flight Wine & Bourbon Bar",
     "Goodman Community Center",
     "Harmony Bar & Grill",
     "Italian Workmen's Club",
     "Karben4 Brewing",
-    "Lakeside St. Coffee House",
-    "Lakeside Street Coffee House",
     "Laurel Tavern",
     "Lazy Oaf Lounge",
     "Madison Youth Arts (MYArts)",
     "Monkeyshines Bar & Grill",
-    "Monroe Street Library",
     "Old Sugar Distillery",
     "Overture Center for the Arts",
-    "Pinney Library",
-    "Reindahl Park Pavillion",
     "Sequoya Library",
     "State Line Distillery",
     "Sun Prairie Public Library",
@@ -42,18 +35,19 @@
     "Verona Community Center",
     "Verona Public Library",
     "Veterans Memorial Park",
-    "Wando's Bar & Grill"
+    "Wando's Bar & Grill",
+    "Wisconsin Historical Society"
    ]
   },
   "Isthmus": {
-   "events": 146,
-   "unique_events": 140,
+   "events": 141,
+   "unique_events": 138,
    "overlap": {
-    "AI page reading": 2,
+    "AI page reading": 1,
     "Ticketmaster": 0,
-    "Venue websites": 4
+    "Venue websites": 2
    },
-   "venues": 74,
+   "venues": 73,
    "unique_venues": [
     "Bernell's",
     "Bierock",
@@ -65,6 +59,7 @@
     "Cargo Coffee-East Washington",
     "Cave of the Mounds",
     "Christ Presbyterian Church",
+    "Crucible",
     "Dane County Regional Airport",
     "Essen Haus",
     "FEED Kitchens",
@@ -76,7 +71,6 @@
     "Hidden Cave Cidery",
     "Hop Garden",
     "Hop Garden Brewing & Tap Room",
-    "Kadampa Meditation Center Madison",
     "KurNiki's",
     "Lake Louie Brewing/Wisconsin Brewing Co.",
     "Lakeview Library",
@@ -124,38 +118,39 @@
    ]
   },
   "Ticketmaster": {
-   "events": 19,
-   "unique_events": 14,
+   "events": 21,
+   "unique_events": 16,
    "overlap": {
     "AI page reading": 5,
     "Isthmus": 0,
     "Venue websites": 0
    },
-   "venues": 5,
+   "venues": 6,
    "unique_venues": [
     "Kohl Center",
+    "Legacy20 Arena at Deforest Yards",
     "Majestic",
     "The Sylvee",
     "Veterans Memorial Coliseum at Alliant Energy Center"
    ]
   },
   "Venue websites": {
-   "events": 51,
-   "unique_events": 47,
+   "events": 50,
+   "unique_events": 48,
    "overlap": {
     "AI page reading": 0,
-    "Isthmus": 4,
+    "Isthmus": 2,
     "Ticketmaster": 0
    },
    "venues": 11,
    "unique_venues": [
     "Atwood Music Hall",
-    "Bayview Community Center",
     "Come Back Inn",
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
     "Lone Girl Tap Room And Pizza Company",
-    "State Street Brats"
+    "State Street Brats",
+    "Waunakee Public Library"
    ]
   }
  }
