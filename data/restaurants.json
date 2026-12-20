@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-18T10:46:54-06:00",
- "count": 498,
+ "count": 497,
  "with_hours": 261,
  "with_website": 248,
  "restaurants": [
@@ -9551,48 +9551,6 @@
    ],
    "bar": false,
    "website_ok": null
-  },
-  {
-   "group": "asian",
-   "dinner": true,
-   "alcohol": true,
-   "alcohol_src": "AI website check",
-   "id": "osm:node/6496279986",
-   "name": "Nam's Noodle",
-   "cuisine": "vietnamese",
-   "fast": false,
-   "price": 16,
-   "vibes": [],
-   "address": "1336 Regent Street",
-   "lat": 43.067876,
-   "lon": -89.408457,
-   "website": "https://www.namnoodle.com/",
-   "menu": "https://www.namnoodle.com/nams-noodle-menu",
-   "hours": [
-    [
-     [
-      0,
-      1,
-      2,
-      3,
-      6
-     ],
-     "11:00",
-     "21:30"
-    ],
-    [
-     [
-      4,
-      5
-     ],
-     "11:00",
-     "22:00"
-    ]
-   ],
-   "bar": false,
-   "menu_src": "OpenStreetMap tag",
-   "image": "https://static.wixstatic.com/media/ff6dfd_a3267e35583d10f29d3e5798a652d974.jpg/v1/fit/w_2500,h_1330,al_c/ff6dfd_a3267e35583d10f29d3e5798a652d974.jpg",
-   "website_ok": true
   },
   {
    "group": "sushi",

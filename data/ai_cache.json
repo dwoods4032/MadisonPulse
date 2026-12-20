@@ -37,9 +37,9 @@
   "events": []
  },
  "https://www.doubletapbeercade.com/location/madison/": {
-  "hash": "3f5acd04079a8422d52cbb49dd575fe18941130d",
-  "asked": "2026-12-18T10:48:00-06:00",
-  "on": "2026-12-18",
+  "hash": "93be21aacac40e1bfab878bcd8ee10cada92e86f",
+  "asked": "2026-12-20T10:09:24-06:00",
+  "on": "2026-12-20",
   "events": []
  },
  "https://www.dexterspubmadison.com/fish-fry": {
@@ -80,26 +80,17 @@
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "c5b3a42ac60f66875d4cd6d4697d215950b7c434",
-  "asked": "2026-12-19T09:54:44-06:00",
-  "on": "2026-12-19",
+  "hash": "c247acd15693026e60793db8d7b37876a7882329",
+  "asked": "2026-12-20T10:09:26-06:00",
+  "on": "2026-12-20",
   "events": [
-   {
-    "title": "The Local Honeys w/ Hemma",
-    "date": "2026-12-19",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "Doors 7pm.",
-    "category": "music"
-   },
    {
     "title": "A Very Violet Christmas ft. Wild Violets & Friends",
     "date": "2026-12-20",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Doors 6pm.",
+    "description": "Show at 7pm; doors at 6pm.",
     "category": "music"
    },
    {
@@ -108,7 +99,7 @@
     "start": "17:30",
     "end": null,
     "price": null,
-    "description": "Doors 5pm.",
+    "description": "Show at 5:30pm; doors at 5pm.",
     "category": "music"
    },
    {
@@ -117,7 +108,7 @@
     "start": "22:00",
     "end": null,
     "price": null,
-    "description": "Doors 9:45pm.",
+    "description": "Show at 10pm; doors at 9:45pm.",
     "category": "music"
    },
    {
@@ -126,7 +117,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Doors 7pm.",
+    "description": "Show at 8pm; doors at 7pm.",
     "category": "music"
    }
   ]
@@ -208,26 +199,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "326198108bfcac205e6d0aa0a9d1253db821f9fd",
-  "asked": "2026-12-18T10:48:09-06:00",
-  "on": "2026-12-18",
+  "hash": "b69c85f193335b4b2904a33427be84bcfc83130f",
+  "asked": "2026-12-20T10:09:32-06:00",
+  "on": "2026-12-20",
   "events": [
-   {
-    "title": "Dusty Struggles Band",
-    "date": "2026-12-19",
-    "start": "20:00",
-    "end": "22:00",
-    "price": 0,
-    "description": "Milwaukee bluegrass-based four-piece exploring blues, rock, jazz, jam and folk. No cover.",
-    "category": "music"
-   },
    {
     "title": "Cajun Strangers w/ special guests Josh Baca & the Hot Tamales",
     "date": "2026-12-20",
     "start": "16:00",
-    "end": "18:30",
+    "end": null,
     "price": 10,
-    "description": "Cajun Strangers play traditional Cajun dance music; Josh Baca & the Hot Tamales play Conjunto, Zydeco, Swamp Pop and Cumbia. $10 suggested donation.",
+    "description": "Cajun Strangers start at 4pm, Josh Baca at 6pm. $10 suggested donation.",
     "category": "music"
    },
    {
@@ -245,7 +227,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Bluegrass-inspired band mixing bluegrass standards and original songs; joined this month by TBD. No cover.",
+    "description": "Bluegrass-inspired band Bigtooth; this month joined by TBD. No cover.",
     "category": "music"
    },
    {
@@ -254,16 +236,16 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Madison bluegrass band, good for holiday visitors. No cover.",
+    "description": "Madison bluegrass band. No cover.",
     "category": "music"
    },
    {
     "title": "Robert J",
-    "date": "2026-12-29",
+    "date": "2025-12-29",
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Solo show by Madison singer/songwriter Robert J with original songs and classics, using acoustic guitar, looper and harmonica. No cover.",
+    "description": "Solo show by Madison singer/songwriter Robert J with original songs and classics. No cover.",
     "category": "music"
    },
    {
@@ -272,16 +254,34 @@
     "start": "17:30",
     "end": "19:30",
     "price": 25,
-    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band; doors at 5pm. $25 advance, $35 at the door (includes $10 food/drink token at the door). General admission.",
+    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30. $25 advance, $35 day of show.",
     "category": "music"
    },
    {
-    "title": "3 Sheeps Brewing Co Presents: A Very Harmonious New Year's Eve",
+    "title": "A Very Harmonious New Year's Eve (3 Sheeps Brewing Co presents)",
     "date": "2026-12-31",
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "New Year's Eve show with Racing Pulse and Marigold Motel, champagne toast at midnight. $12 advance, $15 at the door. 21+. Doors at 9pm.",
+    "description": "Racing Pulse and Marigold Motel, champagne toast at midnight, $1 off 3 Sheeps taps. 21+. Doors 9pm. $12 advance, $15 day of show.",
+    "category": "music"
+   },
+   {
+    "title": "The New Roots Rockers",
+    "date": "2027-01-02",
+    "start": "21:00",
+    "end": "00:00",
+    "price": 10,
+    "description": "Reggae roots band with Latin influences playing originals and covers. 21+. $10 cover.",
+    "category": "music"
+   },
+   {
+    "title": "Gaines & Wagoner Trio with guest Erik Radloff",
+    "date": "2027-01-03",
+    "start": "16:00",
+    "end": "19:00",
+    "price": 15,
+    "description": "Madison Americana duo Mary Gaines and Chris Wagoner with Milwaukee drummer Erik Radloff as this month's guest. $15 suggested donation.",
     "category": "music"
    }
   ]
@@ -409,44 +409,35 @@
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "fb3eaf19c38eb7d581cfa94b647877b266fd0a51",
-  "asked": "2026-12-19T09:54:46-06:00",
-  "on": "2026-12-19",
+  "hash": "dc54f019a0007959aefe9a7178736b558a4dc96a",
+  "asked": "2026-12-20T10:09:28-06:00",
+  "on": "2026-12-20",
   "events": [
-   {
-    "title": "Waylan St. Palan & The Magic Elves",
-    "date": "2026-12-19",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents at High Noon Saloon. Doors 7:00 pm.",
-    "category": "music"
-   },
    {
     "title": "Wheelhouse and Lucas Cates Band: 12th Annual Ugly Sweater Party",
     "date": "2026-12-20",
     "start": "16:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents at High Noon Saloon. Doors 3:00 pm.",
+    "description": "FPC Live presents. Doors 3:00 pm, show 4:00 pm. Tickets via Buy Tickets.",
     "category": "music"
    },
    {
-    "title": "The Kissers Irish New Year's Eve",
+    "title": "The Kissers: Irish New Year's Eve",
     "date": "2026-12-31",
     "start": "17:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents at High Noon Saloon. Doors 4:00 pm.",
+    "description": "FPC Live presents. Doors 4:00 pm, show 5:00 pm. Tickets via Buy Tickets.",
     "category": "music"
    },
    {
-    "title": "A Very Jerry New Year's with Mission (Jerry Garcia Band tribute) and Bigtooth (Old & In The Way tribute)",
+    "title": "A Very Jerry New Year's (Mission, Bigtooth)",
     "date": "2026-12-31",
     "start": "22:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents at High Noon Saloon. Doors 9:00 pm.",
+    "description": "FPC Live presents Jerry Garcia Band tribute Mission with Old & In The Way tribute Bigtooth. Doors 9:00 pm, show 10:00 pm.",
     "category": "music"
    }
   ]
@@ -1005,9 +996,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "9ca66c8e623fe6c2527ec5374a2bb9d384eb8316",
-  "asked": "2026-12-19T19:56:13-06:00",
-  "on": "2026-12-19",
+  "hash": "f0f9dee2cbc7e59c30a0bd147d5630888e147594",
+  "asked": "2026-12-20T10:09:48-06:00",
+  "on": "2026-12-20",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -1148,26 +1139,17 @@
   ]
  },
  "https://www.cityofmadison.com/parks/events": {
-  "hash": "55c28fe027bf429408a7a69b89117b69c0047adc",
-  "asked": "2026-12-16T21:17:51-06:00",
-  "on": "2026-12-16",
+  "hash": "1725df9c4814489fafd7a2fcca973222a94149d5",
+  "asked": "2026-12-20T10:10:25-06:00",
+  "on": "2026-12-20",
   "events": [
-   {
-    "title": "Bird & Nature Adventures | Starkweather Creek Area",
-    "date": "2026-12-19",
-    "start": "10:00",
-    "end": "11:30",
-    "price": null,
-    "description": "Bird and nature walk at Starkweather Creek Area, meeting outside Goodman Community Center, 214 Waubesa St.",
-    "category": "other"
-   },
    {
     "title": "Bird & Nature Adventures | Warner Park",
     "date": "2026-12-20",
     "start": "13:30",
     "end": "15:00",
     "price": null,
-    "description": "Bird and nature walk at Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
+    "description": "Bird and nature adventure at Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
     "category": "other"
    },
    {
@@ -1176,7 +1158,7 @@
     "start": "10:00",
     "end": "11:30",
     "price": null,
-    "description": "Bird and nature walk at Aldo Leopold Nature Center, 330 Femrite Drive.",
+    "description": "Bird and nature adventure at Aldo Leopold Nature Center, 330 Femrite Drive.",
     "category": "other"
    }
   ]
@@ -1261,33 +1243,23 @@
   "events": []
  },
  "https://artlitlab.org/calendar": {
-  "hash": "792e0fa963e14fc3322163484b96eb208e96067e",
-  "asked": "2026-12-16T21:18:39-06:00",
-  "on": "2026-12-16",
-  "events": [
-   {
-    "title": "Bridge Work Madison: Gallery Walkthroughs",
-    "date": "2026-12-19",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Gallery walkthroughs for the Bridge Work exhibition at Arts + Literature Laboratory.",
-    "category": "other"
-   }
-  ]
+  "hash": "2d6d8ba45fd8ea58df5465a5d725bc1a01042df2",
+  "asked": "2026-12-20T10:10:14-06:00",
+  "on": "2026-12-20",
+  "events": []
  },
  "https://bartelltheatre.org/": {
-  "hash": "2abe5b073220586dfe44dd5bee5451de051adbd6",
-  "asked": "2026-12-19T09:55:51-06:00",
-  "on": "2026-12-19",
+  "hash": "8000e79205585db5f462172b2695c5b66b4ebcd1",
+  "asked": "2026-12-20T10:10:21-06:00",
+  "on": "2026-12-20",
   "events": [
    {
     "title": "Ball Drop Blitz 2026",
-    "date": "2026-12-19",
-    "start": "19:00",
+    "date": "2026-12-20",
+    "start": "14:00",
     "end": null,
     "price": null,
-    "description": "Mercury and Knowbetter Productions write, direct and present short plays in 24 hours. Proceeds benefit the Bartell.",
+    "description": "Mercury and Knowbetter Productions present short plays written, directed and performed in 24 hours; proceeds benefit the Bartell.",
     "category": "theater"
    }
   ]
@@ -1619,9 +1591,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "4844fed729870982aec9ddad717cf88a0348a807",
-  "asked": "2026-12-19T09:54:51-06:00",
-  "on": "2026-12-19",
+  "hash": "c1fda5854f4dc9246e6a5e146ed494d063b1e037",
+  "asked": "2026-12-20T10:09:34-06:00",
+  "on": "2026-12-20",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -2284,9 +2256,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "18383aca379a9aef69706a713ad208f8be34443e",
-  "asked": "2026-12-19T19:55:51-06:00",
-  "on": "2026-12-19",
+  "hash": "d7f7a4c3e58b97c61b83fd7315c781476f4da770",
+  "asked": "2026-12-20T10:09:30-06:00",
+  "on": "2026-12-20",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -2410,9 +2382,19 @@
  },
  "https://www.motherfools.com/event/20270103/january-art-reception-alyssa-reynolds": {
   "hash": "8ae3ec2a9f4c79739807d2f39653c896957b0b0b",
-  "asked": "2026-12-16T21:16:58-06:00",
-  "on": "2026-12-16",
-  "events": []
+  "asked": "2026-12-20T10:09:47-06:00",
+  "on": "2026-12-20",
+  "events": [
+   {
+    "title": "January Art Reception - Alyssa Reynolds",
+    "date": "2027-01-03",
+    "start": "15:00",
+    "end": "17:00",
+    "price": 0,
+    "description": "Meet the artist at the January art show, As If It Could Be Helped. Free and open to the public.",
+    "category": "other"
+   }
+  ]
  },
  "https://www.veracourt.org/events": {
   "hash": "95a9bda27545fa38d5e5d8610ff2bc4bcb0c30b6",
