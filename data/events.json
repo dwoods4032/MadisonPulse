@@ -1,61 +1,11 @@
 {
- "generated_at": "2026-12-19T09:57:00-06:00",
+ "generated_at": "2026-12-19T19:57:03-06:00",
  "window": {
-  "from": "2026-12-19T03:54-06:00",
-  "to": "2027-01-02T09:54-06:00"
+  "from": "2026-12-19T13:55-06:00",
+  "to": "2027-01-02T19:55-06:00"
  },
- "count": 278,
+ "count": 269,
  "events": [
-  {
-   "id": "5d6aae6d60c8",
-   "title": "UW-Madison BioCore Students",
-   "start": "2026-12-19T10:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 6.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Black Earth Children's Museum",
-   "venue_id": "cal:black-earth-children-s-museum",
-   "venue_kind": "venue",
-   "address": "Spring Street",
-   "lat": 43.138376,
-   "lon": -89.747662,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Black Earth",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "8f110dfd30a4",
-   "title": "Cool School",
-   "start": "2026-12-19T10:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "comedy",
-   "price": 0.0,
-   "description": "",
-   "url": "https://cafecoda.club",
-   "image": "",
-   "venue": "Cafe CODA",
-   "venue_id": "osm:way/385639191",
-   "venue_kind": "bar",
-   "address": "1224 Williamson Street",
-   "lat": 43.0839938,
-   "lon": -89.3638172,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Madison",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": true
-  },
   {
    "id": "74e7ed338717",
    "title": "FMBC&K / Eight Year Anniversary Party",
@@ -78,30 +28,6 @@
     "Venue websites"
    ],
    "link_ok": true
-  },
-  {
-   "id": "0e85562783ce",
-   "title": "Bird & Nature Adventure",
-   "start": "2026-12-19T10:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Goodman Community Center-Brassworks",
-   "venue_id": "cal:goodman-community-center-brassworks",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
   },
   {
    "id": "b9fae8c104d9",
@@ -176,99 +102,6 @@
    "link_ok": null
   },
   {
-   "id": "d0ff0871d21a",
-   "title": "Puzzle Club",
-   "start": "2026-12-19T10:00-06:00",
-   "end": "2026-12-19T13:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Library puzzle club for family, children, teens and adults.",
-   "url": "https://www.sunprairiepubliclibrary.org/",
-   "image": "",
-   "venue": "Sun Prairie Public Library",
-   "venue_id": "osm:way/600866560",
-   "venue_kind": "library",
-   "address": "1350 Linnerud Drive",
-   "lat": 43.1757638,
-   "lon": -89.2353561,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "6db1e11a11d2",
-   "title": "Bird & Nature Adventures | Starkweather Creek Area",
-   "start": "2026-12-19T10:00-06:00",
-   "end": "2026-12-19T11:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Bird and nature walk at Starkweather Creek Area, meeting outside Goodman Community Center, 214 Waubesa St.",
-   "url": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
-   "image": "",
-   "venue": "Veterans Memorial Park",
-   "venue_id": "osm:way/406680688",
-   "venue_kind": "veterans",
-   "address": "4601 Star Spangled Trail",
-   "lat": 43.0324635,
-   "lon": -89.2926519,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "40a7feac672e",
-   "title": "Story Crafters",
-   "start": "2026-12-19T10:00-06:00",
-   "end": "2026-12-19T10:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "https://www.waunakeepubliclibrary.org/event/story-crafters-25815",
-   "image": "",
-   "venue": "Waunakee Public Library",
-   "venue_id": "osm:way/708130272",
-   "venue_kind": "library",
-   "address": "201 North Madison Street",
-   "lat": 43.1940495,
-   "lon": -89.450474,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "deaa6f963ff9",
-   "title": "Wisconsin Executive Residence Holiday Tours",
-   "start": "2026-12-19T10:00-06:00",
-   "end": "2026-12-19T12:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Wisconsin Executive Residence",
-   "venue_id": "cal:wisconsin-executive-residence",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "d9eb0200a6ce",
    "title": "Holiday Black Bazaar",
    "start": "2026-12-19T11:00-06:00",
@@ -285,101 +118,6 @@
    "address": "2344 South Park Street",
    "lat": 43.040376,
    "lon": -89.394401,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "a00b8d4d69b3",
-   "title": "Community Sing-Along",
-   "start": "2026-12-19T11:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Dane County Regional Airport",
-   "venue_id": "cal:dane-county-regional-airport",
-   "venue_kind": "venue",
-   "address": "4000 International Lane",
-   "lat": 43.142082,
-   "lon": -89.337745,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "2ad434ba8f22",
-   "title": "Conversaciones en Espanol",
-   "start": "2026-12-19T11:00-06:00",
-   "end": "2026-12-19T12:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Event Description Join us the first and third Saturdays of the month for an hour-long informal conversation in Spanish. Each meeting will have a number of suggested topics to discuss and attendees should have at least a basic ability to carry out simple conversations in Spanish. This is not a teachi",
-   "url": "https://www.mcfarlandlibrary.org/home",
-   "image": "",
-   "venue": "E.D. Locke Public Library",
-   "venue_id": "osm:way/386578862",
-   "venue_kind": "library",
-   "address": "5920 Milwaukee Street",
-   "lat": 43.0136038,
-   "lon": -89.2883391,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "2a3d24a52aef",
-   "title": "Wreaths Across America",
-   "start": "2026-12-19T11:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Forest Hill Cemetery",
-   "venue_id": "cal:forest-hill-cemetery",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.063204,
-   "lon": -89.432015,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "5227020c1f92",
-   "title": "Santa Saturday",
-   "start": "2026-12-19T11:00-06:00",
-   "end": "2026-12-19T13:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Location not listed",
-   "venue_id": "cal:unknown",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
    "source": "extra",
    "via": "Isthmus",
    "sources": [
@@ -412,30 +150,6 @@
    "link_ok": null
   },
   {
-   "id": "04f793cdaa1e",
-   "title": "Madison Community Orchestra",
-   "start": "2026-12-19T12:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Capitol Theater",
-   "venue_id": "osm:node/5017012836",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0742723,
-   "lon": -89.3886214,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "d774f58f2f55",
    "title": "Christian Cafe Auditions",
    "start": "2026-12-19T12:00-06:00",
@@ -452,30 +166,6 @@
    "address": "West Badger Road",
    "lat": 43.037848,
    "lon": -89.390464,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "8ed58bc2a5b4",
-   "title": "Chris Elinchev",
-   "start": "2026-12-19T12:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "PhotoMidwest",
-   "venue_id": "cal:photomidwest",
-   "venue_kind": "venue",
-   "address": "700 Rayovac Drive",
-   "lat": 43.049118,
-   "lon": -89.491516,
    "source": "extra",
    "via": "Isthmus",
    "sources": [
@@ -504,54 +194,6 @@
    "sources": [
     "Venue websites",
     "Isthmus"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "79eeee045d13",
-   "title": "David Hecht",
-   "start": "2026-12-19T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Bailey's Run Vineyard",
-   "venue_id": "cal:bailey-s-run-vineyard",
-   "venue_kind": "venue",
-   "address": "N8523",
-   "lat": 42.815085,
-   "lon": -89.658984,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Town of New Glarus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "146cbc638403",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-   "start": "2026-12-19T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "Children's Theater of Madison holiday show.",
-   "url": "https://ctmtheater.org/",
-   "image": "",
-   "venue": "Children's Theater of Madison",
-   "venue_id": "osm:node/10833984405",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": 43.0853024,
-   "lon": -89.3708699,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -603,124 +245,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "c1940199284f",
-   "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-   "start": "2026-12-19T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Madison Youth Arts",
-   "venue_id": "cal:madison-youth-arts",
-   "venue_kind": "venue",
-   "address": "1055 East Mifflin Street",
-   "lat": 43.085128,
-   "lon": -89.371081,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "c4b556b3052e",
-   "title": "Drag Brunch",
-   "start": "2026-12-19T13:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "food",
-   "price": 15.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "The Rigby",
-   "venue_id": "cal:the-rigby",
-   "venue_kind": "venue",
-   "address": "119 East Main Street",
-   "lat": 43.074986,
-   "lon": -89.381085,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "736274dc6b9f",
-   "title": "Sports for Active Seniors Hiking",
-   "start": "2026-12-19T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Indian Lake County Park",
-   "venue_id": "cal:indian-lake-county-park",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "1450b7df9d9f",
-   "title": "Distillery Tour",
-   "start": "2026-12-19T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "Saturday distillery tour at 1:30PM. Book online.",
-   "url": "https://oldsugardistillery.com/",
-   "image": "",
-   "venue": "Old Sugar Distillery",
-   "venue_id": "osm:node/8250181191",
-   "venue_kind": "brewery",
-   "address": "",
-   "lat": 43.0823931,
-   "lon": -89.3706293,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "9b3f8e8439a8",
-   "title": "Tango Class & Social",
-   "start": "2026-12-19T14:00-06:00",
-   "end": "2026-12-19T17:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "https://www.cafecoda.club/events-1/tango-class-2-3-pm-social-3-5-pm-2aden-s34kk-erc3e-ldek9",
-   "image": "https://images.squarespace-cdn.com/content/v1/6914abebeed4305fd5ea6ea5/1784038869530-B4ID22SVH6B1RB3W4F2Y/Tango+and+Social-2.png",
-   "venue": "Cafe CODA",
-   "venue_id": "osm:way/385639191",
-   "venue_kind": "bar",
-   "address": "1224 Williamson Street",
-   "lat": 43.0839938,
-   "lon": -89.3638172,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "1c562a60e042",
@@ -916,29 +440,6 @@
    "link_ok": null
   },
   {
-   "id": "3d9a1ac5fd9c",
-   "title": "Cookie Exchange with Punky Egan",
-   "start": "2026-12-19T14:00-06:00",
-   "end": "2026-12-19T15:00-06:00",
-   "all_day": false,
-   "category": "food",
-   "price": null,
-   "description": "Adult cookie exchange with Punky Egan at Sun Prairie Public Library.",
-   "url": "https://www.sunprairiepubliclibrary.org/",
-   "image": "",
-   "venue": "Sun Prairie Public Library",
-   "venue_id": "osm:way/600866560",
-   "venue_kind": "library",
-   "address": "1350 Linnerud Drive",
-   "lat": 43.1757638,
-   "lon": -89.2353561,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "23aacac29aab",
    "title": "Madison Choral Project",
    "start": "2026-12-19T14:00-06:00",
@@ -1081,29 +582,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "ff3b9ce79b73",
-   "title": "Wisconsin @ Auburn",
-   "start": "2026-12-19T15:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "https://statestreetbrats.com/event/wisconsin-auburn-20261219/",
-   "image": "",
-   "venue": "State Street Brats",
-   "venue_id": "osm:way/886357869",
-   "venue_kind": "bar",
-   "address": "603 State Street",
-   "lat": 43.0746889,
-   "lon": -89.395998,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "4ef211966115",
@@ -1369,29 +847,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "444023abd0ee",
-   "title": "Xavier @ Marquette",
-   "start": "2026-12-19T17:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "https://statestreetbrats.com/event/xavier-marquette-20261219/",
-   "image": "",
-   "venue": "State Street Brats",
-   "venue_id": "osm:way/886357869",
-   "venue_kind": "bar",
-   "address": "603 State Street",
-   "lat": 43.0746889,
-   "lon": -89.395998,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
   },
   {
    "id": "e69da4a30afb",
@@ -2700,7 +2155,7 @@
    "all_day": false,
    "category": "other",
    "price": 5.0,
-   "description": "Yoga class. $5 drop-in fee required.",
+   "description": "All levels yoga; $5 drop-in fee required.",
    "url": "https://www.goodmancenter.org/",
    "image": "",
    "venue": "Goodman Community Center",
@@ -2876,6 +2331,29 @@
    "source": "ai",
    "sources": [
     "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "b642b4c9f733",
+   "title": "Dolphins @ Packers",
+   "start": "2026-12-20T12:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/dolphins-packers-20261220/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
    ],
    "link_ok": true
   },
@@ -3589,6 +3067,52 @@
    "link_ok": true
   },
   {
+   "id": "193aac412139",
+   "title": "Pen Pals Writing Group",
+   "start": "2026-12-21T18:30-06:00",
+   "end": "2026-12-21T20:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Writing group for people working on fiction or other writing projects and looking for writing companions.",
+   "url": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "image": "",
+   "venue": "Alicia Ashman Library",
+   "venue_id": "osm:node/790662052",
+   "venue_kind": "library",
+   "address": "733 North High Point Road",
+   "lat": 43.0760994,
+   "lon": -89.5175827,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "b80054726114",
+   "title": "Pen Pals Writing Group",
+   "start": "2026-12-21T18:30-06:00",
+   "end": "2026-12-21T20:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Writing group in Community Room A at Pinney Library.",
+   "url": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "image": "",
+   "venue": "Pinney Library",
+   "venue_id": "osm:node/7234376294",
+   "venue_kind": "library",
+   "address": "516 Cottage Grove Road",
+   "lat": 43.0841729,
+   "lon": -89.3176486,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "0161f203b93a",
    "title": "Trivia Night",
    "start": "2026-12-21T19:00-06:00",
@@ -3681,6 +3205,29 @@
    "link_ok": true
   },
   {
+   "id": "dd8a2287548b",
+   "title": "Adult Volleyball - Tuesday Women's Intermediate (12 team)",
+   "start": "2026-12-22T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Tuesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "93755716db7e",
    "title": "Technology Tuesdays",
    "start": "2026-12-22T00:00-06:00",
@@ -3688,7 +3235,7 @@
    "all_day": true,
    "category": "other",
    "price": null,
-   "description": "Drop-in help with devices or apps on Tuesdays.",
+   "description": "Drop-in help with your device or app on Tuesdays.",
    "url": "https://www.veronapubliclibrary.org/",
    "image": "",
    "venue": "Verona Public Library",
@@ -3985,6 +3532,29 @@
    "link_ok": null
   },
   {
+   "id": "2b0dc74b38ad",
+   "title": "Adult Volleyball - Wednesday Co-ed Intermediate",
+   "start": "2026-12-23T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Wednesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "ce97de1049f0",
    "title": "Holiday Express",
    "start": "2026-12-23T10:00-06:00",
@@ -4239,6 +3809,29 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "c375ef997f9d",
+   "title": "Adult Volleyball - Thursday Men's Power",
+   "start": "2026-12-24T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Thursday adult volleyball league. Season schedule is in a linked PDF, not on this page. Games are cancelled if Verona schools are closed or afterschool activities are cancelled.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -4517,6 +4110,29 @@
    "address": "2505 Monroe Street",
    "lat": 43.0579453,
    "lon": -89.4273621,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "2e66d584f9c9",
+   "title": "Puzzle Swap!",
+   "start": "2026-12-26T09:00-06:00",
+   "end": "2026-12-26T16:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "All-day puzzle swap at Sequoya Library, Meeting Rooms A and B combined.",
+   "url": "https://www.madisonpubliclibrary.org/sequoya",
+   "image": "",
+   "venue": "Sequoya Library",
+   "venue_id": "osm:node/1473488018",
+   "venue_kind": "library",
+   "address": "4340 Tokay Boulevard",
+   "lat": 43.0537698,
+   "lon": -89.4505289,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -5347,6 +4963,29 @@
    "link_ok": true
   },
   {
+   "id": "2b70a7ae12d3",
+   "title": "Adult Volleyball - Tuesday Women's Intermediate (12 team)",
+   "start": "2026-12-29T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Tuesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "1c50c352ffb8",
    "title": "Technology Tuesdays",
    "start": "2026-12-29T00:00-06:00",
@@ -5354,7 +4993,7 @@
    "all_day": true,
    "category": "other",
    "price": null,
-   "description": "Drop-in help with devices or apps on Tuesdays.",
+   "description": "Drop-in help with your device or app on Tuesdays.",
    "url": "https://www.veronapubliclibrary.org/",
    "image": "",
    "venue": "Verona Public Library",
@@ -5553,6 +5192,29 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "ee63fdadbd6d",
+   "title": "Adult Volleyball - Wednesday Co-ed Intermediate",
+   "start": "2026-12-30T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Wednesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -5786,6 +5448,29 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "fd7ecbffc381",
+   "title": "Adult Volleyball - Thursday Men's Power",
+   "start": "2026-12-31T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Thursday adult volleyball league. Season schedule is in a linked PDF, not on this page. Games are cancelled if Verona schools are closed or afterschool activities are cancelled.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -6370,6 +6055,29 @@
    "link_ok": true
   },
   {
+   "id": "21839de28641",
+   "title": "New Years Eve Celebration - Dj IllxstMami & DJ IronMikeTDP",
+   "start": "2026-12-31T23:59-06:00",
+   "end": "2027-01-01T04:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "",
+   "url": "https://www.cafecoda.club/events-1/new-years-eve-celebration-dj-illxstmami-dj-ironmiketdp",
+   "image": "https://images.squarespace-cdn.com/content/v1/6914abebeed4305fd5ea6ea5/1797705941898-GHOQX8529NIG2PPI2NIR/NYE+DJ+FB+Post.png",
+   "venue": "Cafe CODA",
+   "venue_id": "osm:way/385639191",
+   "venue_kind": "bar",
+   "address": "1224 Williamson Street",
+   "lat": 43.0839938,
+   "lon": -89.3638172,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "5833469976b3",
    "title": "Friday Night Fish Fry",
    "start": "2027-01-01T00:00-06:00",
@@ -6576,6 +6284,75 @@
     "Venue websites"
    ],
    "link_ok": true
+  },
+  {
+   "id": "af8e718c6d9b",
+   "title": "Conversaciones en Espanol",
+   "start": "2027-01-02T11:00-06:00",
+   "end": "2027-01-02T12:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Event Description Join us the first and third Saturdays of the month for an hour-long informal conversation in Spanish. Each meeting will have a number of suggested topics to discuss and attendees should have at least a basic ability to carry out simple conversations in Spanish. This is not a teachi",
+   "url": "https://www.mcfarlandlibrary.org/home",
+   "image": "",
+   "venue": "E.D. Locke Public Library",
+   "venue_id": "osm:way/386578862",
+   "venue_kind": "library",
+   "address": "5920 Milwaukee Street",
+   "lat": 43.0136038,
+   "lon": -89.2883391,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "b5bf12c08403",
+   "title": "Tim Dillon",
+   "start": "2027-01-02T19:00-06:00",
+   "end": "2027-01-02T20:30-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. Tim Dillon […] \\n",
+   "url": "https://www.madisoncomedy.com/event/timdillon27/2027-01-02/1/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/TImDillon27.png",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "368754a744db",
+   "title": "Wisconsin Badgers Mens Basketball vs. Illinois Fighting Illini Mens Basketball",
+   "start": "2027-01-02T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "Basketball / College",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvgoZ",
+   "image": "https://s1.ticketm.net/dam/a/8d2/8c0ae06b-7a6f-4ab8-9747-05509c79f8d2_1260851_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "Kohl Center",
+   "venue_id": "tm:Z6r9jZaaee",
+   "venue_kind": "venue",
+   "address": "601 W. Dayton St.",
+   "lat": 43.016399,
+   "lon": -89.420097,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
   }
  ]
 }

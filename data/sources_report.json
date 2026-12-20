@@ -1,19 +1,20 @@
 {
- "generated_at": "2026-12-19T09:57:00-06:00",
- "total_events": 278,
+ "generated_at": "2026-12-19T19:57:03-06:00",
+ "total_events": 269,
  "in_more_than_one_source": 7,
  "sources": {
   "AI page reading": {
-   "events": 85,
-   "unique_events": 79,
+   "events": 89,
+   "unique_events": 83,
    "overlap": {
     "Isthmus": 3,
     "Ticketmaster": 4,
     "Venue websites": 0
    },
-   "venues": 23,
+   "venues": 26,
    "unique_venues": [
     "Aftershock Classic Arcade",
+    "Alicia Ashman Library",
     "Arts + Literature Laboratory",
     "Children's Theater of Madison",
     "Delta Beer Lab",
@@ -25,50 +26,44 @@
     "Madison Youth Arts (MYArts)",
     "Monkeyshines Bar & Grill",
     "Old Sugar Distillery",
-    "Sun Prairie Public Library",
+    "Pinney Library",
     "The Kickback",
     "The Malt House",
+    "Verona Community Center",
     "Verona Public Library",
     "Veterans Memorial Park",
     "Wando's Bar & Grill"
    ]
   },
   "Isthmus": {
-   "events": 136,
-   "unique_events": 132,
+   "events": 123,
+   "unique_events": 119,
    "overlap": {
     "AI page reading": 3,
     "Ticketmaster": 1,
     "Venue websites": 1
    },
-   "venues": 70,
+   "venues": 62,
    "unique_venues": [
-    "Bailey's Run Vineyard",
     "Bernell's",
     "Bierock",
     "Black Business Hub",
-    "Black Earth Children's Museum",
     "Bowl-A-Vard Lanes",
     "Cafe Carpe",
-    "Capitol Theater",
     "Cargo Coffee-East Washington",
     "Crucible",
-    "Dane County Regional Airport",
     "DoubleTree by Hilton Madison East",
     "Essen Haus",
-    "Forest Hill Cemetery",
     "Forward Club",
     "Fountain of Life Covenant Church",
     "Frank Lloyd Wright Visitor Center",
     "Friends Applaud",
     "Glass Nickel Pizza - Atwood Ave.",
-    "Goodman Community Center-Brassworks",
     "Hawthorne Library",
     "Henry Vilas Zoo",
     "Hidden Cave Cidery",
     "Hop Garden",
     "Hop Garden Brewing & Tap Room",
-    "Indian Lake County Park",
     "Ivory Room",
     "Kadampa Meditation Center Madison",
     "KurNiki's",
@@ -87,7 +82,6 @@
     "Paoli Schoolhouse American Bistro",
     "PhotoMidwest",
     "Roxxy",
-    "Sequoya Library",
     "Skip's After Market",
     "Sotto",
     "Starkweather Brewing Company",
@@ -102,13 +96,12 @@
     "UW Memorial Union-Shannon Hall",
     "Village Park",
     "Wil-Mar Center",
-    "Wisconsin Executive Residence",
     "Yahara Bay Distillers"
    ]
   },
   "Ticketmaster": {
-   "events": 20,
-   "unique_events": 16,
+   "events": 21,
+   "unique_events": 17,
    "overlap": {
     "AI page reading": 4,
     "Isthmus": 1,
@@ -123,14 +116,14 @@
    ]
   },
   "Venue websites": {
-   "events": 45,
-   "unique_events": 44,
+   "events": 44,
+   "unique_events": 43,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 1,
     "Ticketmaster": 0
    },
-   "venues": 11,
+   "venues": 10,
    "unique_venues": [
     "Atwood Music Hall",
     "Barrymore Theatre",
@@ -138,8 +131,7 @@
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
     "Lone Girl Tap Room And Pizza Company",
-    "State Street Brats",
-    "Waunakee Public Library"
+    "State Street Brats"
    ]
   }
  }

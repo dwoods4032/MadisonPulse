@@ -3239,11 +3239,6 @@
   "why": "",
   "checked": "2026-12-15T02:41:33.736020-06:00"
  },
- "https://www.sunprairiepubliclibrary.org/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-15T23:04:29.811660-06:00"
- },
  "https://www.veronapubliclibrary.org/": {
   "ok": true,
   "why": "",
@@ -3364,11 +3359,6 @@
   "why": "",
   "checked": "2026-12-18T10:50:53.119261-06:00"
  },
- "https://statestreetbrats.com/event/wisconsin-auburn-20261219/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-18T10:50:53.119274-06:00"
- },
  "https://www.goodmancenter.org/": {
   "ok": true,
   "why": "",
@@ -3454,16 +3444,6 @@
   "why": "",
   "checked": "2026-12-18T20:11:45.154337-06:00"
  },
- "https://www.waunakeepubliclibrary.org/event/story-crafters-25815": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-18T20:11:46.975048-06:00"
- },
- "https://www.cafecoda.club/events-1/tango-class-2-3-pm-social-3-5-pm-2aden-s34kk-erc3e-ldek9": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-18T20:11:46.975058-06:00"
- },
  "https://www.madisonyoutharts.org/": {
   "ok": true,
   "why": "",
@@ -3509,11 +3489,6 @@
   "why": "",
   "checked": "2026-12-19T09:57:00.836302-06:00"
  },
- "https://statestreetbrats.com/event/xavier-marquette-20261219/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-19T09:57:00.932007-06:00"
- },
  "https://www.cafecoda.club/events-1/naughty-nice-afrovibe-soiree": {
   "ok": true,
   "why": "",
@@ -3528,5 +3503,40 @@
   "ok": null,
   "why": "robots.txt asks bots not to visit",
   "checked": "2026-12-19T09:57:13.007974-06:00"
+ },
+ "https://statestreetbrats.com/event/dolphins-packers-20261220/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-19T19:57:04.436136-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/about/ashman.html": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-19T19:57:05.089625-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/locations/pinney-library": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-19T19:57:05.089652-06:00"
+ },
+ "https://www.veronawi.gov/941/Community-Center": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-19T19:57:05.089658-06:00"
+ },
+ "https://www.cafecoda.club/events-1/new-years-eve-celebration-dj-illxstmami-dj-ironmiketdp": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-19T19:57:05.089663-06:00"
+ },
+ "https://www.madisoncomedy.com/event/timdillon27/2027-01-02/1/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-19T19:57:05.089668-06:00"
+ },
+ "https://www.ticketmaster.com/event/Z7r9jZ1AAvgoZ": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-19T19:57:05.089674-06:00"
  }
 }

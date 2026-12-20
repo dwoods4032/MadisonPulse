@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T09:57:00-06:00",
+ "generated_at": "2026-12-19T19:57:03-06:00",
  "venues_checked": 218,
- "venues_with_events": 44,
- "venues_with_feeds": 63,
- "events": 278,
- "filtered_out": 50,
+ "venues_with_events": 47,
+ "venues_with_feeds": 66,
+ "events": 269,
+ "filtered_out": 58,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -14,7 +14,7 @@
     "calendar"
    ],
    "raw_events": 138,
-   "error": ""
+   "error": "used today's copy (read once a day)"
   },
   {
    "name": "AI page reading",
@@ -23,12 +23,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 105,
+   "raw_events": 118,
    "error": "",
    "calls": 18,
-   "tokens_in": 30683,
-   "tokens_out": 6392,
-   "est_cost_usd": 0.0063
+   "tokens_in": 44287,
+   "tokens_out": 16346,
+   "est_cost_usd": 0.0126
   },
   {
    "name": "Comedy Club on State",
@@ -65,7 +65,7 @@
    "feeds": [
     "ticketmaster"
    ],
-   "raw_events": 25,
+   "raw_events": 24,
    "error": ""
   },
   {
@@ -142,16 +142,6 @@
    "error": ""
   },
   {
-   "name": "Sun Prairie Public Library",
-   "kind": "library",
-   "website": "https://www.sunprairiepubliclibrary.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 10,
-   "error": ""
-  },
-  {
    "name": "Children's Theater of Madison",
    "kind": "venue",
    "website": "https://ctmtheater.org/",
@@ -159,6 +149,16 @@
     "ai"
    ],
    "raw_events": 9,
+   "error": ""
+  },
+  {
+   "name": "Sun Prairie Public Library",
+   "kind": "library",
+   "website": "https://www.sunprairiepubliclibrary.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 8,
    "error": ""
   },
   {
@@ -173,16 +173,6 @@
     "jsonld"
    ],
    "raw_events": 7,
-   "error": ""
-  },
-  {
-   "name": "Arts + Literature Laboratory",
-   "kind": "venue",
-   "website": "https://artlitlab.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 6,
    "error": ""
   },
   {
@@ -232,6 +222,36 @@
    "error": ""
   },
   {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Verona Community Center",
+   "kind": "community",
+   "website": "https://www.veronawi.gov/941/Community-Center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Arts + Literature Laboratory",
+   "kind": "venue",
+   "website": "https://artlitlab.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
    "name": "Bridge Lakepoint Waunona Neighborhood Center",
    "kind": "community",
    "website": "https://www.blwcenter.org/",
@@ -274,16 +294,6 @@
    "error": ""
   },
   {
-   "name": "Laurel Tavern",
-   "kind": "bar",
-   "website": "http://www.thelaureltavern.com",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
    "name": "State Line Distillery",
    "kind": "brewery",
    "website": "https://www.statelinedistillery.com/",
@@ -307,6 +317,16 @@
    "error": ""
   },
   {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
    "name": "Goodman Community Center",
    "kind": "community",
    "website": "https://www.goodmancenter.org/",
@@ -320,6 +340,26 @@
    "name": "Goodman Community Center",
    "kind": "community",
    "website": "https://www.goodmancenter.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Laurel Tavern",
+   "kind": "bar",
+   "website": "http://www.thelaureltavern.com",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [
     "ai"
    ],
@@ -459,19 +499,9 @@
    "error": ""
   },
   {
-   "name": "Karben4 Brewing",
-   "kind": "brewery",
-   "website": "https://www.karben4.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 1,
-   "error": ""
-  },
-  {
-   "name": "Overture Center for the Arts",
-   "kind": "venue",
-   "website": "http://overturecenter.com",
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
    "feeds": [
     "ai"
    ],
@@ -500,14 +530,6 @@
    "name": "Alice Good",
    "kind": "cafe",
    "website": "https://alicegood.co/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -886,7 +908,7 @@
    "website": "http://www.fitchburgwi.gov/822/Library",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /calendar.aspx?CID=24 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgwi.g; ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /calendar.aspx?CID=22 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgwi.g"
+   "error": ""
   },
   {
    "name": "Fitchburg Senior Center",
@@ -894,7 +916,7 @@
    "website": "http://www.fitchburgwi.gov/621/Senior-Center",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /Calendar.aspx?EID=20075 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgw; ai: ConnectTimeout: HTTPConnectionPool(host='www.fitchburgwi.gov', port=80): Max retries exceeded with url: /Calendar.aspx?EID=19921 (Caused by ConnectTimeoutError(<HTTPConnection(host='www.fitchburgw"
+   "error": ""
   },
   {
    "name": "Flynn Hall",
@@ -1078,6 +1100,14 @@
    "error": ""
   },
   {
+   "name": "Karben4 Brewing",
+   "kind": "brewery",
+   "website": "https://www.karben4.com/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Kehl School of Dance",
    "kind": "venue",
    "website": "https://www.kehldance.com/",
@@ -1183,7 +1213,7 @@
    "website": "https://madison-tap.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ReadTimeout: HTTPSConnectionPool(host='madison-tap.com', port=443): Read timed out. (read timeout=15)"
   },
   {
    "name": "Masjid Us-Sunnah",
@@ -1274,14 +1304,6 @@
    "error": ""
   },
   {
-   "name": "Monroe Street Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Mother Fool's",
    "kind": "cafe",
    "website": "https://www.motherfools.com/",
@@ -1364,6 +1386,14 @@
    "error": ""
   },
   {
+   "name": "Overture Center for the Arts",
+   "kind": "venue",
+   "website": "http://overturecenter.com",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Oz by Oz",
    "kind": "bar",
    "website": "https://www.ozbyozmadison.com/",
@@ -1394,14 +1424,6 @@
    "feeds": [],
    "raw_events": 0,
    "error": "PermissionError: robots.txt disallows https://linktr.ee/pksuw"
-  },
-  {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
   },
   {
    "name": "Plaza Bar",
@@ -1473,14 +1495,6 @@
    "name": "Roxxy",
    "kind": "bar",
    "website": "https://www.roxxybar.com/location/madison/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1815,14 +1829,6 @@
    "error": ""
   },
   {
-   "name": "Verona Community Center",
-   "kind": "community",
-   "website": "https://www.veronawi.gov/941/Community-Center",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.veronawi.gov', port=443): Max retries exceeded with url: /513/Schedules (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.veronawi.gov', port="
-  },
-  {
    "name": "Vintage Spirits and Grill",
    "kind": "bar",
    "website": "https://vintagemadison.com/",
@@ -1844,7 +1850,7 @@
    "website": "https://www.vil.waunakee.wi.us/187/Village-Center",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.waunakee.gov', port=443): Max retries exceeded with url: /473/Gym-Schedule (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.waunakee.gov', po; ai: ConnectTimeout: HTTPSConnectionPool(host='www.waunakee.gov', port=443): Max retries exceeded with url: /328/Group-Fitness-Schedules (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.waunak"
+   "error": ""
   },
   {
    "name": "Whisky Jack's Saloon",
