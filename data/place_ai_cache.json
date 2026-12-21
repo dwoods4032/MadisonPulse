@@ -837,5 +837,10 @@
  "osm:way/1594213984": {
   "alcohol": true,
   "alcohol_how": "keywords"
+ },
+ "osm:node/2527415786": {
+  "group": "asian",
+  "alcohol": true,
+  "alcohol_how": "AI"
  }
 }

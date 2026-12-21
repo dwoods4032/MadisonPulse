@@ -24,11 +24,6 @@
   "why": "",
   "checked": "2026-12-18T10:50:53.119279-06:00"
  },
- "http://www.thelaureltavern.com": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-18T10:50:51.835005-06:00"
- },
  "https://www.aftershockclassicarcade.com/": {
   "ok": true,
   "why": "",
@@ -2619,16 +2614,6 @@
   "why": "",
   "checked": "2026-12-20T10:10:53.571054-06:00"
  },
- "https://www.ticketmaster.com/wheelhouse-and-lucas-cates-band-12th-madison-wisconsin-12-20-2026/event/0700653123D8BD28": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-15T02:41:33.736010-06:00"
- },
- "https://www.fullmilebeercompany.com/events/2026/12/20-karaoke": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-15T02:41:33.736015-06:00"
- },
  "https://www.ticketmaster.com/lovb-madison-v-lovb-nebraska-madison-wisconsin-12-21-2026/event/07006557C1187F80": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
@@ -3072,27 +3057,27 @@
  "https://barrymorelive.com/event/guys-on-ice-dec-27/": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-13T20:31:53.246346-06:00"
+  "checked": "2026-12-21T14:16:23.734233-06:00"
  },
  "https://www.ticketmaster.com/limited-edition-rivals-replica-game-ball-madison-wisconsin-12-27-2026/event/070064FED24163DC": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-13T20:31:54.411021-06:00"
+  "checked": "2026-12-21T14:16:26.871679-06:00"
  },
  "https://www.ticketmaster.com/mvp-court-pass-check-in-by-madison-wisconsin-12-27-2026/event/070064FED23B63D8": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-13T20:31:55.700171-06:00"
+  "checked": "2026-12-21T14:16:26.871706-06:00"
  },
  "https://www.ticketmaster.com/harlem-globetrotters-rivalry-tour-madison-wisconsin-12-27-2026/event/070064FED23063CF": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-13T20:31:56.822564-06:00"
+  "checked": "2026-12-21T14:16:26.871713-06:00"
  },
  "https://www.ticketmaster.com/ultimate-fan-pass-30min-exclusive-oncourt-madison-wisconsin-12-27-2026/event/070064FED24563E1": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-13T20:31:58.486520-06:00"
+  "checked": "2026-12-21T14:16:26.871719-06:00"
  },
  "https://barrymorelive.com/event/guys-on-ice-dec-28/": {
   "ok": true,
@@ -3118,16 +3103,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-15T23:04:29.811688-06:00"
- },
- "https://www.northstreetcabaret.com/": {
-  "ok": null,
-  "why": "robots.txt asks bots not to visit",
-  "checked": "2026-12-16T14:18:59.022525-06:00"
- },
- "https://thekickback.bar/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-16T21:19:40.267468-06:00"
  },
  "https://barrymorelive.com/event/guys-on-ice-dec-30/": {
   "ok": true,
@@ -3208,11 +3183,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-18T10:50:53.119297-06:00"
- },
- "https://thelonegirl.com/event/meat-raffle-126-3/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-18T10:50:56.331578-06:00"
  },
  "http://malthousetavern.com/": {
   "ok": true,
@@ -3329,11 +3299,6 @@
   "why": "robots.txt asks bots not to visit",
   "checked": "2026-12-19T09:57:13.007974-06:00"
  },
- "https://www.veronawi.gov/941/Community-Center": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-19T19:57:05.089658-06:00"
- },
  "https://www.cafecoda.club/events-1/new-years-eve-celebration-dj-illxstmami-dj-ironmiketdp": {
   "ok": true,
   "why": "",
@@ -3348,36 +3313,6 @@
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
   "checked": "2026-12-19T19:57:05.089674-06:00"
- },
- "https://statestreetbrats.com/event/warriors-bucks-20261220/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T10:10:52.944038-06:00"
- },
- "https://www.mickeysmadison.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T10:10:53.043667-06:00"
- },
- "https://www.fivenightclubmadison.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T10:10:53.043686-06:00"
- },
- "https://neighborhoodhousemadison.org": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T10:10:53.571084-06:00"
- },
- "https://www.publicparkingbar.com": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T10:10:53.571097-06:00"
- },
- "https://www.workingdraftbeer.com/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T10:10:53.571108-06:00"
  },
  "https://www.ticketmaster.com/nate-craig-madison-wisconsin-01-02-2027/event/070064DECAA944FE": {
   "ok": null,
@@ -4079,20 +4014,10 @@
   "why": "",
   "checked": "2026-12-20T10:11:46.118205-06:00"
  },
- "https://www.madisonpubliclibrary.org/locations/pinney-library": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T20:03:39.083316-06:00"
- },
  "https://statestreetbrats.com/event/bucks-spurs-20261221/": {
   "ok": true,
   "why": "",
   "checked": "2026-12-20T20:03:39.083340-06:00"
- },
- "https://www.madisonpubliclibrary.org/sequoya": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-20T20:03:39.083347-06:00"
  },
  "https://www.motherfools.com/": {
   "ok": true,
@@ -4218,5 +4143,30 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-20T20:04:03.669889-06:00"
+ },
+ "https://ctmtheater.org/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-21T14:16:23.734195-06:00"
+ },
+ "https://statestreetbrats.com/event/purdue-fw-wisconsin-20261222/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-21T14:16:23.734225-06:00"
+ },
+ "https://www.karben4.com/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-21T14:16:26.871723-06:00"
+ },
+ "https://www.madisoncomedy.com/event/timdillon27/2027-01-03/2/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-21T14:16:26.871729-06:00"
+ },
+ "https://www.vil.waunakee.wi.us/187/Village-Center": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-21T14:16:26.871733-06:00"
  }
 }

@@ -6910,8 +6910,8 @@
   {
    "group": "asian",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:node/2527415786",
    "name": "Ichiban Sichuan",
    "cuisine": "chinese",

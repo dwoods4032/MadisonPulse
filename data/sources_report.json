@@ -1,102 +1,45 @@
 {
- "generated_at": "2026-12-20T20:03:37-06:00",
- "total_events": 246,
- "in_more_than_one_source": 3,
+ "generated_at": "2026-12-21T14:16:23-06:00",
+ "total_events": 117,
+ "in_more_than_one_source": 2,
  "sources": {
   "AI page reading": {
-   "events": 73,
-   "unique_events": 70,
+   "events": 63,
+   "unique_events": 61,
    "overlap": {
-    "Isthmus": 1,
-    "Ticketmaster": 3,
+    "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 24,
+   "venues": 22,
    "unique_venues": [
     "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
+    "Bartell Theatre",
+    "Children's Theater of Madison",
     "Delta Beer Lab",
     "Flight Wine & Bourbon Bar",
+    "Gamma Ray Bar",
     "Goodman Community Center",
+    "Harmony Bar & Grill",
     "Italian Workmen's Club",
-    "Laurel Tavern",
+    "Karben4 Brewing",
     "Lazy Oaf Lounge",
     "Monkeyshines Bar & Grill",
     "Mother Fool's",
     "Old Sugar Distillery",
-    "Pinney Library",
-    "Sequoya Library",
     "State Line Distillery",
     "The Malt House",
-    "Verona Community Center",
     "Verona Public Library",
     "Veterans Memorial Park",
-    "Wando's Bar & Grill"
-   ]
-  },
-  "Isthmus": {
-   "events": 119,
-   "unique_events": 118,
-   "overlap": {
-    "AI page reading": 1,
-    "Ticketmaster": 1,
-    "Venue websites": 0
-   },
-   "venues": 51,
-   "unique_venues": [
-    "Aikido of Madison",
-    "Alliant Energy Center-Coliseum",
-    "Brix Cider",
-    "Buck and Honey's",
-    "Capitol Square",
-    "Cargo Coffee-East Washington",
-    "Dancesport",
-    "Diamond Way Buddhist Center",
-    "FIVE Nightclub",
-    "FreeWheel Community Bike Shop",
-    "Gates of Heaven",
-    "Glenwood Children's Park",
-    "GlouGlou",
-    "Grand Inspired",
-    "Headquarters",
-    "Henry Vilas Zoo",
-    "KurNiki's",
-    "Lakeview Library",
-    "Location not listed",
-    "Lola's Hi/Lo Lounge",
-    "Madison Children's Museum",
-    "Madison Circus Space",
-    "Madison Youth Arts",
-    "Mickey's Tavern",
-    "Muskellounge and Sporting Club",
-    "Muso",
-    "Octopi Brewing",
-    "Olbrich Gardens",
-    "Olbrich Park",
-    "Overture Center-Capitol Theater",
-    "Park Hotel-The Post",
-    "Public Parking",
-    "Quarry Arts Building",
-    "River Arts on Water",
-    "Spring Green General Store and Cafe",
-    "Starkweather Brewing Company",
-    "The Cardinal Bar",
-    "The Neighborhood House",
-    "The North Street Cabaret",
-    "The Perch",
-    "UW Stock Pavilion",
-    "Up North Pub",
-    "Village Park",
-    "Vintage Brewing Company Capitol East",
-    "Wil-Mar Center"
+    "Wando's Bar & Grill",
+    "Waunakee Village Center"
    ]
   },
   "Ticketmaster": {
-   "events": 19,
+   "events": 18,
    "unique_events": 16,
    "overlap": {
-    "AI page reading": 3,
-    "Isthmus": 1,
+    "AI page reading": 2,
     "Venue websites": 0
    },
    "venues": 6,
@@ -109,11 +52,10 @@
    ]
   },
   "Venue websites": {
-   "events": 39,
-   "unique_events": 39,
+   "events": 38,
+   "unique_events": 38,
    "overlap": {
     "AI page reading": 0,
-    "Isthmus": 0,
     "Ticketmaster": 0
    },
    "venues": 10,
@@ -126,7 +68,8 @@
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
     "Lone Girl Tap Room And Pizza Company",
-    "State Street Brats"
+    "State Street Brats",
+    "Working Draft Beer Company"
    ]
   }
  }

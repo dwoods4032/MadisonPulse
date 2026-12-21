@@ -7,17 +7,24 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-20T20:01:56.816880-06:00"
+  "at": "2026-12-21T14:14:24.377653-06:00"
  },
  "restaurant": {
   "what": "restaurant",
   "to_check": 24,
-  "answered": 0,
-  "no_page": 24,
+  "answered": 1,
+  "no_page": 23,
   "skipped_site": 0,
   "api_errors": {},
+  "samples": [
+   {
+    "place": "Ichiban Sichuan",
+    "reply": "{\"group\": \"asian\", \"alcohol\": \"yes\"}",
+    "stop": "end_turn"
+   }
+  ],
   "key_present": true,
-  "at": "2026-12-20T20:02:05.938014-06:00"
+  "at": "2026-12-21T14:14:31.080083-06:00"
  },
  "activity": {
   "what": "activity",
@@ -27,6 +34,6 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-20T20:02:18.233139-06:00"
+  "at": "2026-12-21T14:14:36.661804-06:00"
  }
 }

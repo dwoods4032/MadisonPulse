@@ -1,14 +1,14 @@
 {
  "https://www.dvinomadison.com/events": {
   "hash": "c7b112b80a65704cdfbf2fbcdc796e283a80c493",
-  "asked": "2026-12-18T10:48:02-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:44-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://aftershockclassicarcade.com/specials/": {
   "hash": "b49a17dae8ef2e5b65f0a891af566a794ebb29e0",
-  "asked": "2026-12-18T10:48:05-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:42-06:00",
+  "on": "2026-12-21",
   "events": [
    {
     "title": "Monday Madness",
@@ -16,7 +16,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Discounted token pricing and special deals every Monday.",
+    "description": "Discounted token pricing and special deals every Monday",
     "category": "other"
    },
    {
@@ -25,7 +25,16 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Discounted token pricing and special deals every Monday.",
+    "description": "Discounted token pricing and special deals every Monday",
+    "category": "other"
+   },
+   {
+    "title": "Monday Madness",
+    "date": "2027-01-04",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Discounted token pricing and special deals every Monday",
     "category": "other"
    }
   ]
@@ -44,22 +53,31 @@
  },
  "https://www.dexterspubmadison.com/fish-fry": {
   "hash": "12ee55c61daa9adecccc650475b15c1112f3c8e9",
-  "asked": "2026-12-18T10:48:04-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:44-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://flightwi.com/events": {
   "hash": "2ef2390bf8835f74ecd25edd61dd088f6337f514",
-  "asked": "2026-12-18T10:48:01-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:41-06:00",
+  "on": "2026-12-21",
   "events": [
+   {
+    "title": "Bingo, Brunch & Bevvies",
+    "date": "2027-01-03",
+    "start": "12:00",
+    "end": "15:00",
+    "price": 0,
+    "description": "Bingo at Flight, first Sunday of the month. Open 11am-3pm, bingo starts at 12pm. Free to play, first come first served.",
+    "category": "bingo"
+   },
    {
     "title": "Trivia Tuesdays",
     "date": "2026-12-22",
     "start": "18:00",
     "end": null,
     "price": 0,
-    "description": "Free trivia with Wi Premier Trivia at Flight Wine & Bourbon Bar.",
+    "description": "Free weekly trivia at Flight Wine & Bourbon Bar, hosted with Wi Premier Trivia.",
     "category": "trivia"
    },
    {
@@ -68,38 +86,29 @@
     "start": "18:00",
     "end": null,
     "price": 0,
-    "description": "Free trivia with Wi Premier Trivia at Flight Wine & Bourbon Bar.",
+    "description": "Free weekly trivia at Flight Wine & Bourbon Bar, hosted with Wi Premier Trivia.",
     "category": "trivia"
    }
   ]
  },
  "https://www.greatdanepub.com/large-party-events/": {
   "hash": "851330dc3de1f0495c03c46f1a6c8b213975d643",
-  "asked": "2026-12-18T10:48:03-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:42-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "c247acd15693026e60793db8d7b37876a7882329",
-  "asked": "2026-12-20T10:09:26-06:00",
-  "on": "2026-12-20",
+  "hash": "edc726fdbd79c4d2e84249044904366b1156aa88",
+  "asked": "2026-12-21T14:14:43-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "A Very Violet Christmas ft. Wild Violets & Friends",
-    "date": "2026-12-20",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Show at 7pm; doors at 6pm.",
-    "category": "music"
-   },
    {
     "title": "Kickstart My Heart II – Rökkers Annual Re-Birth Party ft. Mars Hall, Iron Plow, Barby Lane",
     "date": "2026-12-26",
     "start": "17:30",
     "end": null,
     "price": null,
-    "description": "Show at 5:30pm; doors at 5pm.",
+    "description": "Doors 5pm. Bands Mars Hall, Iron Plow, Barby Lane.",
     "category": "music"
    },
    {
@@ -108,7 +117,7 @@
     "start": "22:00",
     "end": null,
     "price": null,
-    "description": "Show at 10pm; doors at 9:45pm.",
+    "description": "Doors 9:45pm. DJs Lalo and Choko Loko.",
     "category": "music"
    },
    {
@@ -117,7 +126,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Show at 8pm; doors at 7pm.",
+    "description": "Doors 7pm. Bands Brass Tacks, Diskonekt, Warhawks, Dogsblood; DJs Major Tom and Emmeran.",
     "category": "music"
    }
   ]
@@ -130,55 +139,9 @@
  },
  "http://www.thelaureltavern.com/specials-1.html": {
   "hash": "e29b32223cc2e13aeda50e66a0d9672eccc0dada",
-  "asked": "2026-12-18T10:48:07-06:00",
-  "on": "2026-12-18",
-  "events": [
-   {
-    "title": "Friday Night Fish Fry",
-    "date": "2026-12-18",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Friday fish fry with choice of potato, soup/salad/coleslaw, and roll. Fried or baked cod or walleye pike.",
-    "category": "food"
-   },
-   {
-    "title": "Saturday Night Prime Rib",
-    "date": "2026-12-19",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Saturday roast prime rib with au jus and horseradish, choice of potato and soup/salad/coleslaw.",
-    "category": "food"
-   },
-   {
-    "title": "Friday Night Fish Fry",
-    "date": "2026-12-25",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Friday fish fry with choice of potato, soup/salad/coleslaw, and roll. Fried or baked cod or walleye pike.",
-    "category": "food"
-   },
-   {
-    "title": "Saturday Night Prime Rib",
-    "date": "2026-12-26",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Saturday roast prime rib with au jus and horseradish, choice of potato and soup/salad/coleslaw.",
-    "category": "food"
-   },
-   {
-    "title": "Friday Night Fish Fry",
-    "date": "2027-01-01",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Friday fish fry with choice of potato, soup/salad/coleslaw, and roll. Fried or baked cod or walleye pike.",
-    "category": "food"
-   }
-  ]
+  "asked": "2026-12-21T14:14:45-06:00",
+  "on": "2026-12-21",
+  "events": []
  },
  "https://www.madisongreymarket.com/schedule": {
   "hash": "844721c54672b70d90c49d8df79664186255d7e5",
@@ -188,37 +151,28 @@
  },
  "https://www.mickeysmadison.com/": {
   "hash": "e02d5769890e7d8de6396bf007f716baa059e289",
-  "asked": "2026-12-18T10:48:06-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:45-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://mondaysbar.com/": {
   "hash": "7a513894a41487013056bc26674d05fe4b624b38",
-  "asked": "2026-12-18T10:48:07-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:46-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "b69c85f193335b4b2904a33427be84bcfc83130f",
-  "asked": "2026-12-20T10:09:32-06:00",
-  "on": "2026-12-20",
+  "hash": "111e14871b762136b25b39e3f80fe607ec58bf67",
+  "asked": "2026-12-21T14:14:50-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "Cajun Strangers w/ special guests Josh Baca & the Hot Tamales",
-    "date": "2026-12-20",
-    "start": "16:00",
-    "end": null,
-    "price": 10,
-    "description": "Cajun Strangers start at 4pm, Josh Baca at 6pm. $10 suggested donation.",
-    "category": "music"
-   },
    {
     "title": "David Landau Kid Show",
     "date": "2026-12-21",
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau; kid menu available. $5 cover.",
+    "description": "Kids music show with David Landau, with the kid menu available. Family-friendly.",
     "category": "music"
    },
    {
@@ -227,7 +181,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Bluegrass-inspired band Bigtooth; this month joined by TBD. No cover.",
+    "description": "Bluegrass-inspired band Bigtooth, joined this month by TBD. No cover.",
     "category": "music"
    },
    {
@@ -236,34 +190,34 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Madison bluegrass band. No cover.",
+    "description": "Madison bluegrass band Cork n' Bottle String Band. No cover.",
     "category": "music"
    },
    {
     "title": "Robert J",
-    "date": "2025-12-29",
+    "date": "2026-12-29",
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Solo show by Madison singer/songwriter Robert J with original songs and classics. No cover.",
+    "description": "Solo show by Madison singer/songwriter Robert J with acoustic guitar, looper, and harmonica. No cover.",
     "category": "music"
    },
    {
     "title": "A Very Geezer NYE ft the SpareTime Bluegrass Band",
     "date": "2026-12-31",
-    "start": "17:30",
+    "start": "17:00",
     "end": "19:30",
     "price": 25,
-    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30. $25 advance, $35 day of show.",
+    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. $25 advance, $35 at the door (includes $10 food/drink token, door only). Doors 5pm, show 5:30pm. General admission.",
     "category": "music"
    },
    {
-    "title": "A Very Harmonious New Year's Eve (3 Sheeps Brewing Co presents)",
+    "title": "3 Sheeps Brewing Co Presents: A Very Harmonious New Year's Eve",
     "date": "2026-12-31",
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "Racing Pulse and Marigold Motel, champagne toast at midnight, $1 off 3 Sheeps taps. 21+. Doors 9pm. $12 advance, $15 day of show.",
+    "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with a champagne toast at midnight and $1 off 3 Sheeps taps. $12 advance, $15 at the door. 21+. Doors 9pm.",
     "category": "music"
    },
    {
@@ -272,36 +226,36 @@
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Reggae roots band with Latin influences playing originals and covers. 21+. $10 cover.",
+    "description": "Madison reggae roots band with Latin influences, playing originals and covers. 21+.",
     "category": "music"
    },
    {
-    "title": "Gaines & Wagoner Trio with guest Erik Radloff",
+    "title": "Gaines & Wagoner Trio",
     "date": "2027-01-03",
     "start": "16:00",
     "end": "19:00",
     "price": 15,
-    "description": "Madison Americana duo Mary Gaines and Chris Wagoner with Milwaukee drummer Erik Radloff as this month's guest. $15 suggested donation.",
+    "description": "Madison Americana duo Mary Gaines and Chris Wagoner, joined this month by Milwaukee drummer Erik Radloff. $15 suggested donation.",
     "category": "music"
    }
   ]
  },
  "https://www.fivenightclubmadison.com/": {
   "hash": "1d1a9fb10ebac90570eae6e01438ce4fd6578497",
-  "asked": "2026-12-18T10:48:09-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:48-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://theplazatavern.com/": {
   "hash": "1a9fb85ec59388bea20a7b73e3dfe797a196f594",
-  "asked": "2026-12-18T10:48:10-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:48-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://parchedeaglebrewpub.com/category/events/": {
   "hash": "9515457b50759b9d37cdf54356fecb0f89b2ca97",
-  "asked": "2026-12-18T10:48:15-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:48-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "http://www.monkeyshinesbarandgrill.com/events/": {
@@ -409,35 +363,26 @@
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "dc54f019a0007959aefe9a7178736b558a4dc96a",
-  "asked": "2026-12-20T10:09:28-06:00",
-  "on": "2026-12-20",
+  "hash": "f0c680b3d99e66c8155a43cac4d343900eb52dc4",
+  "asked": "2026-12-21T14:14:45-06:00",
+  "on": "2026-12-21",
   "events": [
    {
-    "title": "Wheelhouse and Lucas Cates Band: 12th Annual Ugly Sweater Party",
-    "date": "2026-12-20",
-    "start": "16:00",
-    "end": null,
-    "price": null,
-    "description": "FPC Live presents. Doors 3:00 pm, show 4:00 pm. Tickets via Buy Tickets.",
-    "category": "music"
-   },
-   {
-    "title": "The Kissers: Irish New Year's Eve",
+    "title": "The Kissers Irish New Year's Eve",
     "date": "2026-12-31",
     "start": "17:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents. Doors 4:00 pm, show 5:00 pm. Tickets via Buy Tickets.",
+    "description": "Irish New Year's Eve show at High Noon Saloon; doors 4:00 pm.",
     "category": "music"
    },
    {
-    "title": "A Very Jerry New Year's (Mission, Bigtooth)",
+    "title": "A Very Jerry New Year's",
     "date": "2026-12-31",
     "start": "22:00",
     "end": null,
     "price": null,
-    "description": "FPC Live presents Jerry Garcia Band tribute Mission with Old & In The Way tribute Bigtooth. Doors 9:00 pm, show 10:00 pm.",
+    "description": "Jerry Garcia Band tribute by Mission, with Bigtooth (Old & In The Way tribute); doors 9:00 pm.",
     "category": "music"
    }
   ]
@@ -450,8 +395,8 @@
  },
  "https://www.lazyoaflounge.com/specials": {
   "hash": "4a2d517e6293fd98262af8eca6d9f981c4e79283",
-  "asked": "2026-12-18T10:48:14-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:48-06:00",
+  "on": "2026-12-21",
   "events": [
    {
     "title": "Taco Tuesday",
@@ -459,16 +404,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Taco Tuesday at Lazy Oaf Lounge.",
-    "category": "food"
-   },
-   {
-    "title": "Friday Fish Fry",
-    "date": "2026-12-18",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Friday Fish Fry at Lazy Oaf Lounge.",
+    "description": "Weekly Taco Tuesday at Lazy Oaf Lounge (no time listed).",
     "category": "food"
    },
    {
@@ -477,7 +413,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Taco Tuesday at Lazy Oaf Lounge.",
+    "description": "Weekly Taco Tuesday at Lazy Oaf Lounge (no time listed).",
     "category": "food"
    },
    {
@@ -486,7 +422,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Friday Fish Fry at Lazy Oaf Lounge.",
+    "description": "Weekly Friday Fish Fry at Lazy Oaf Lounge (no time listed).",
     "category": "food"
    },
    {
@@ -495,7 +431,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Weekly Friday Fish Fry at Lazy Oaf Lounge.",
+    "description": "Weekly Friday Fish Fry at Lazy Oaf Lounge (no time listed).",
     "category": "food"
    }
   ]
@@ -576,14 +512,14 @@
  },
  "https://tipsycowmadison.com/": {
   "hash": "b27fbdcf56b172bb5012f44d59314c6f8a76bd35",
-  "asked": "2026-12-18T10:48:21-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:55-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://whiskeyjacksmadtown.com/calendar/": {
   "hash": "8369bb8764d25462e5af6d2c153c96c0804ed0f1",
-  "asked": "2026-12-18T10:48:29-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:55-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.capitalbrewery.com/events-2/": {
@@ -600,34 +536,43 @@
  },
  "http://malthousetavern.com/": {
   "hash": "be2225c7f9001b32e2e9124d18e36aabc17946f2",
-  "asked": "2026-12-18T10:48:17-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:54-06:00",
+  "on": "2026-12-21",
   "events": [
    {
-    "title": "Material Boys (Bluegrass) - Acoustic Music Monday",
+    "title": "Material Boys (Acoustic Music Monday)",
     "date": "2026-12-21",
     "start": null,
     "end": null,
     "price": null,
-    "description": "3rd Monday acoustic music: Material Boys, bluegrass.",
+    "description": "Bluegrass, 3rd Monday acoustic set",
     "category": "music"
    },
    {
-    "title": "Barley Brothers (Old-Time American string band) - Acoustic Music Monday",
+    "title": "Barley Brothers (Acoustic Music Monday)",
     "date": "2026-12-28",
     "start": null,
     "end": null,
     "price": null,
-    "description": "4th Monday acoustic music: Barley Brothers, old-time American string band.",
+    "description": "Old-time American string band, 4th Monday acoustic set",
     "category": "music"
    },
    {
-    "title": "Dollar Bill and The Bucks (Honky Tonk) - Tuesday Music",
+    "title": "Grandpa's Elixir (Acoustic Music Monday)",
+    "date": "2027-01-04",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Bluegrassy acoustic set, 1st Monday",
+    "category": "music"
+   },
+   {
+    "title": "Dollar Bill and The Bucks (Tuesday Music)",
     "date": "2026-12-22",
     "start": null,
     "end": null,
     "price": null,
-    "description": "4th Tuesday music: Dollar Bill and The Bucks, honky tonk.",
+    "description": "Honky tonk, 4th Tuesday",
     "category": "music"
    }
   ]
@@ -640,15 +585,25 @@
  },
  "https://whiskeyjacksmadtown.com/weekly-specials/": {
   "hash": "92355b3a18cd4383d591b74f0b3c8c1e2817d99f",
-  "asked": "2026-12-18T10:48:32-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:58-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.karben4.com/events": {
-  "hash": "0f2827b075f2a2530c511d5163d3eef0d9d02932",
-  "asked": "2026-12-20T20:02:30-06:00",
-  "on": "2026-12-20",
-  "events": []
+  "hash": "124328c85afcaeecebdfe0037623d598ec8b6ab5",
+  "asked": "2026-12-21T14:14:58-06:00",
+  "on": "2026-12-21",
+  "events": [
+   {
+    "title": "Food Truck: Taqueria Los Dos Carnales",
+    "date": "2026-12-31",
+    "start": "16:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Taco food truck at the taproom, with Mexican favorites. The page also mentions trivia night.",
+    "category": "food"
+   }
+  ]
  },
  "https://oldsugardistillery.com/private-events/": {
   "hash": "84cba732ced6ecb8f6a0b7047c48ae7e951eb5de",
@@ -747,14 +702,14 @@
  },
  "https://www.garthsbrewbar.com/": {
   "hash": "cc8d8eafdd76964ab5afa272b19306092ae68ff2",
-  "asked": "2026-12-18T10:48:19-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:55-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.statelinedistillery.com/cocktail-lounge/events": {
-  "hash": "6f08d65fbd7f5be48ca08d94f51c6aba706797ee",
-  "asked": "2026-12-20T20:02:32-06:00",
-  "on": "2026-12-20",
+  "hash": "b215f0926e36576670affd1deb24ee066b50f4a9",
+  "asked": "2026-12-21T14:14:59-06:00",
+  "on": "2026-12-21",
   "events": [
    {
     "title": "Inspired Alchemy Chocolate Pop Up",
@@ -762,7 +717,7 @@
     "start": "18:00",
     "end": "21:00",
     "price": null,
-    "description": "Chocolate pop-up at State Line Distillery.",
+    "description": "Chocolate pop-up at State Line Distillery Cocktail Lounge.",
     "category": "food"
    },
    {
@@ -780,21 +735,21 @@
     "start": "15:00",
     "end": "00:00",
     "price": null,
-    "description": "New Year's Eve party with Level 5 Donuts; runs until midnight.",
+    "description": "New Year's Eve party with Level 5 Donuts at State Line Distillery.",
     "category": "other"
    }
   ]
  },
  "https://www.youngbloodbeerco.com/": {
   "hash": "83a1f0d585808418d93aea6afa5495330bf1ad85",
-  "asked": "2026-12-18T10:48:23-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:58-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://yaharabay.com/pages/event-space": {
   "hash": "ab0083685df964a49e2728a03f0fc5e1342898d7",
-  "asked": "2026-12-18T10:48:22-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:59-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
@@ -824,14 +779,14 @@
  },
  "https://madwoofs.com/specials.html": {
   "hash": "7962231257d0bcd2c3b1bdaa1adf5c38bfd2d02e",
-  "asked": "2026-12-18T10:48:31-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:03-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://barriquesmarket.com/pages/events": {
   "hash": "8982757f1bea0d4d390c5241829834e7157131ba",
-  "asked": "2026-12-18T10:48:24-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:00-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.ancoracafes.com/monona-drive/": {
@@ -847,9 +802,9 @@
   "events": []
  },
  "https://vintagemadison.com/specials/": {
-  "hash": "ab89aa5c43cf7a512c6382c4442688f725417cd6",
-  "asked": "2026-12-18T10:48:17-06:00",
-  "on": "2026-12-18",
+  "hash": "8ac8e88b0f9df183234da2b661bde56a9c032d1f",
+  "asked": "2026-12-21T14:14:52-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.mymonona.com/1587/Special-Events": {
@@ -860,20 +815,20 @@
  },
  "https://www.candycloudcompany.com/locations/madison": {
   "hash": "56675790ccda038c9f50b89482a9d58682ffa44f",
-  "asked": "2026-12-18T10:48:33-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:05-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "http://www.cafedomestiquemadison.com/": {
   "hash": "d996454ebb3f52e26eaa5c7339f2f17ca8d1e156",
-  "asked": "2026-12-18T10:48:32-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:04-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.cafedomestiquemadison.com/": {
   "hash": "d996454ebb3f52e26eaa5c7339f2f17ca8d1e156",
-  "asked": "2026-12-18T10:48:34-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:06-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.mymonona.com/2781/Trivia-Nights": {
@@ -890,8 +845,8 @@
  },
  "https://colectivo.com/pages/on-the-square": {
   "hash": "3ae5f26864a3bf3596a39c57df708278495ce5df",
-  "asked": "2026-12-18T10:48:36-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:08-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://union.wisc.edu/events-and-activities": {
@@ -902,26 +857,26 @@
  },
  "https://barriquesmarket.com/pages/tastings-events": {
   "hash": "7a2edf789e1e2625cec2f1c0794d2f90f49deedc",
-  "asked": "2026-12-18T10:48:28-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:07-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://colectivo.com/pages/monroe-street": {
   "hash": "9892b266187b17da7f1159e8259f5ca702113a62",
-  "asked": "2026-12-18T10:48:38-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:10-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://colectivo.com/pages/madison-cafes": {
   "hash": "a570608bd11c5d3be1bff0eae968cc9ff8c0d604",
-  "asked": "2026-12-18T10:48:39-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:12-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.lazyjanes.com/": {
   "hash": "49105d1f49595c33fa9c4e052c327824a2259e47",
-  "asked": "2026-12-18T10:48:44-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:14-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://lakesidestcoffeehouse.com/music-calendar": {
@@ -959,9 +914,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "f0f9dee2cbc7e59c30a0bd147d5630888e147594",
-  "asked": "2026-12-20T10:09:48-06:00",
-  "on": "2026-12-20",
+  "hash": "eba2ca68607418a5ce999cb1afd4ffaa887085f6",
+  "asked": "2026-12-21T14:15:17-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -972,8 +927,8 @@
  },
  "https://mymokacoffee.com/pages/events": {
   "hash": "3c9c5dfd06b3c34cb02c9f43cd9a7ce2108ca0a2",
-  "asked": "2026-12-18T10:48:51-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:16-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.livsdrinks.com/events/": {
@@ -984,20 +939,20 @@
  },
  "https://slowfood-uw.org/calendar/": {
   "hash": "05ee6db98061d4a74acae6e1d9783f9fb20c25b2",
-  "asked": "2026-12-18T10:48:54-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:17-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://tacomadrewi.com/": {
   "hash": "112c80b18ffdc42710dec5ce81385ce5df090c7a",
-  "asked": "2026-12-18T10:49:06-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:31-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.teasider.com/": {
   "hash": "2be54b0c416721a2ed360deb0ca7135fe5f1aa08",
-  "asked": "2026-12-18T10:49:07-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:32-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://wakenbakery.net/events/": {
@@ -1020,14 +975,14 @@
  },
  "https://www.madisonmuslims.org/events": {
   "hash": "ac97f1be534939d321950145c577a3f3669933aa",
-  "asked": "2026-12-18T10:49:26-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:38-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://iwcmadison.com/calendar/": {
   "hash": "d36217d17019fb3b8d8e606398a250c485770061",
-  "asked": "2026-12-18T10:49:17-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:40-06:00",
+  "on": "2026-12-21",
   "events": [
    {
     "title": "Italian Language Conversation",
@@ -1035,86 +990,22 @@
     "start": "18:30",
     "end": "20:00",
     "price": null,
-    "description": "Open to members, friends, and anyone who wants to learn or speak some basic Italian. Location: Italian Workmen's Club.",
+    "description": "Open to members, friends, and anyone who wants to learn or speak some basic Italian.",
     "category": "other"
    }
   ]
  },
  "https://www.veronawi.gov/513/Schedules": {
   "hash": "24ccda5d62a8bb9cfc97c77b44deda271f1a0f51",
-  "asked": "2026-12-18T10:49:26-06:00",
-  "on": "2026-12-18",
-  "events": [
-   {
-    "title": "Adult Volleyball - Tuesday Women's Intermediate (12 team)",
-    "date": "2026-12-22",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Tuesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball - Tuesday Women's Intermediate (12 team)",
-    "date": "2026-12-29",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Tuesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball - Wednesday Co-ed Intermediate",
-    "date": "2026-12-23",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Wednesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball - Wednesday Co-ed Intermediate",
-    "date": "2026-12-30",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Wednesday adult volleyball league. Season schedule is in a linked PDF, not on this page.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball - Thursday Men's Power",
-    "date": "2026-12-24",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Thursday adult volleyball league. Season schedule is in a linked PDF, not on this page. Games are cancelled if Verona schools are closed or afterschool activities are cancelled.",
-    "category": "sports"
-   },
-   {
-    "title": "Adult Volleyball - Thursday Men's Power",
-    "date": "2026-12-31",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Weekly Thursday adult volleyball league. Season schedule is in a linked PDF, not on this page. Games are cancelled if Verona schools are closed or afterschool activities are cancelled.",
-    "category": "sports"
-   }
-  ]
+  "asked": "2026-12-21T14:15:43-06:00",
+  "on": "2026-12-21",
+  "events": []
  },
  "https://www.cityofmadison.com/parks/events": {
-  "hash": "1725df9c4814489fafd7a2fcca973222a94149d5",
-  "asked": "2026-12-20T10:10:25-06:00",
-  "on": "2026-12-20",
+  "hash": "6c18c7fc8ecbe0531ee02bdefb43907fe0b3000c",
+  "asked": "2026-12-21T14:16:02-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "Bird & Nature Adventures | Warner Park",
-    "date": "2026-12-20",
-    "start": "13:30",
-    "end": "15:00",
-    "price": null,
-    "description": "Bird and nature adventure at Warner Park (Rainbow Shelter), 2930 N. Sherman Ave.",
-    "category": "other"
-   },
    {
     "title": "Bird & Nature Adventures | Edna Taylor",
     "date": "2026-12-26",
@@ -1128,43 +1019,34 @@
  },
  "https://www.madisonmuslims.org/events/lesson-on-delivering-the-friday-khutbah": {
   "hash": "9490797fa2fb2bb85e8d1c173402c1acdd2dbae6",
-  "asked": "2026-12-18T10:49:28-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:40-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "29e2afa93d3ca30a6fb44f24c6c337a157b14a4e",
-  "asked": "2026-12-20T20:03:21-06:00",
-  "on": "2026-12-20",
+  "hash": "5372a6cc4a7f2b110ff6d5ef8d08a86664fb0888",
+  "asked": "2026-12-21T14:15:53-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.library.wisc.edu/music/": {
-  "hash": "03545c28a4b15d7a6c771342a49cecae08b101a0",
-  "asked": "2026-12-19T09:55:35-06:00",
-  "on": "2026-12-19",
+  "hash": "cafc95c3ffab3945c76aefa202dfd359cf7676c1",
+  "asked": "2026-12-21T14:15:46-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "3c1e2e1aa9c2157f90b8139bc0b1fffe08ee6940",
-  "asked": "2026-12-20T20:03:13-06:00",
-  "on": "2026-12-20",
+  "hash": "c12f2c19692688efe5a1d8faf5afee1841115fc8",
+  "asked": "2026-12-21T14:15:50-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "Toy Story 1",
-    "date": "2026-12-21",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Library event for family, children (0-5, 5-8) and teens. Listed as a Toy Story 1 screening.",
-    "category": "film"
-   },
    {
     "title": "Toy Story 2",
     "date": "2026-12-22",
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Library event for family, children (0-5, 5-8) and teens. Listed as a Toy Story 2 screening.",
+    "description": "Library screening for family, children and teens.",
     "category": "film"
    },
    {
@@ -1173,56 +1055,37 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Mobile library visit at Creekside and Westside Elementary for families, children, teens and adults.",
+    "description": "Dream Bus mobile library stop at Creekside and Westside Elementary, open to families, children, teens and adults.",
     "category": "other"
+   },
+   {
+    "title": "Toy Story 3",
+    "date": "2026-12-28",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Library screening for family, children and teens.",
+    "category": "film"
    }
   ]
  },
  "https://library.edgewood.edu/home": {
   "hash": "5057c4d26560d10247c2486eea8c540b2b7943ec",
-  "asked": "2026-12-18T10:49:33-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:46-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://wil-mar.org/weekly-events": {
   "hash": "e0359c79dbdba34d3edecb2c542be1f51739d413",
-  "asked": "2026-12-18T10:49:37-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:54-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "091557086d01276d9e58980f50453be5382efb32",
-  "asked": "2026-12-20T20:03:23-06:00",
-  "on": "2026-12-20",
-  "events": [
-   {
-    "title": "Baby Play Date",
-    "date": "2026-12-21",
-    "start": "11:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Casual playdate for babies birth to 18 months and caregivers with play materials, books, and early literacy resources.",
-    "category": "other"
-   },
-   {
-    "title": "Pen Pals Writing Group",
-    "date": "2026-12-21",
-    "start": "18:30",
-    "end": "20:30",
-    "price": null,
-    "description": "Writing group for fiction and other creative work, for people who want to write or get past writer's block.",
-    "category": "other"
-   },
-   {
-    "title": "Growing Voices Music Class",
-    "date": "2026-12-22",
-    "start": "10:00",
-    "end": "10:45",
-    "price": null,
-    "description": "Interactive music class for caregivers and children birth-5 to sing, play instruments, and dance together.",
-    "category": "other"
-   }
-  ]
+  "hash": "03130289a07cdb308aedbd0035c40f916a7bdbc4",
+  "asked": "2026-12-21T14:15:59-06:00",
+  "on": "2026-12-21",
+  "events": []
  },
  "https://artlitlab.org/calendar": {
   "hash": "2d6d8ba45fd8ea58df5465a5d725bc1a01042df2",
@@ -1263,14 +1126,14 @@
  },
  "https://www.monroestreetarts.org/private-music": {
   "hash": "aa2d67560356ab03cc351d6759d57b8eafe6c6c0",
-  "asked": "2026-12-18T10:49:49-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:16:00-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://madisonorpheum.com/calendar/": {
   "hash": "aece33627d1f68d5dd06e9136e09747f1e14cd07",
-  "asked": "2026-12-18T10:49:49-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:16:01-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.overture.org/tickets-events/": {
@@ -1281,80 +1144,61 @@
  },
  "https://artlitlab.org/events/write-ins": {
   "hash": "6210adc3de4fc79c738094a150fdaefec53d7b85",
-  "asked": "2026-12-18T10:49:46-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:15:56-06:00",
+  "on": "2026-12-21",
   "events": [
    {
-    "title": "Online Write-In (Sunday)",
-    "date": "2026-12-20",
-    "start": "09:00",
-    "end": null,
-    "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
-    "category": "other"
-   },
-   {
-    "title": "Online Write-In (Thursday)",
+    "title": "Online Write-In (Zoom)",
     "date": "2026-12-24",
     "start": "10:00",
     "end": null,
     "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Sunday)",
+    "title": "Online Write-In (Zoom)",
     "date": "2026-12-27",
     "start": "09:00",
     "end": null,
     "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "In-Person Write-In at ArtLitLab",
+    "title": "In-Person Write-In, Ellen Kort Mezzanine",
     "date": "2026-12-27",
     "start": "10:30",
     "end": "12:30",
     "price": 0,
-    "description": "Last-Sunday write-in on the Ellen Kort Mezzanine, using the Pomodoro method and ending with group sharing. Registration is free.",
+    "description": "Monthly in-person write-in at ArtLitLab using the Pomodoro method, followed by group sharing with popcorn-style feedback. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Thursday)",
+    "title": "Online Write-In (Zoom)",
     "date": "2026-12-31",
     "start": "10:00",
     "end": null,
     "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
+    "category": "other"
+   },
+   {
+    "title": "Online Write-In (Zoom)",
+    "date": "2027-01-03",
+    "start": "09:00",
+    "end": null,
+    "price": 0,
+    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
     "category": "other"
    }
   ]
  },
  "https://madisonyoutharts.org/upcoming-events/": {
   "hash": "888de0e0d8758f4d1e2cef29dc9f87fa84a1a7ca",
-  "asked": "2026-12-18T10:49:58-06:00",
-  "on": "2026-12-18",
-  "events": [
-   {
-    "title": "\"Windows\" (matinee) by Liz Sexe Dance",
-    "date": "2026-12-19",
-    "start": "14:30",
-    "end": null,
-    "price": 25,
-    "description": "Dance performance at Sunrise Theater (4th floor) with a set that splits the theater in half, with a soundtrack by avoidancepolicy. General admission $25; family ticket $55.",
-    "category": "dance"
-   },
-   {
-    "title": "\"Windows\" (evening) by Liz Sexe Dance",
-    "date": "2026-12-19",
-    "start": "19:30",
-    "end": null,
-    "price": 25,
-    "description": "Dance performance at Sunrise Theater (4th floor) with a set that splits the theater in half, with a soundtrack by avoidancepolicy. General admission $25; family ticket $55.",
-    "category": "dance"
-   }
-  ]
+  "asked": "2026-12-21T14:15:59-06:00",
+  "on": "2026-12-21",
+  "events": []
  },
  "https://madisonyoutharts.org/upcoming-events/news/": {
   "hash": "d5f0a03c7b9473c6f2850a66cb87b3229e3f6e73",
@@ -1375,9 +1219,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "b4a7fbf82068937267c94221589f9f68aab4f6f3",
-  "asked": "2026-12-19T19:56:38-06:00",
-  "on": "2026-12-19",
+  "hash": "de6b1590f840684306d27cf48911ac771523b991",
+  "asked": "2026-12-21T14:15:50-06:00",
+  "on": "2026-12-21",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -1385,7 +1229,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in with your device for help with a device or app.",
     "category": "other"
    },
    {
@@ -1394,7 +1238,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in with your device for help with a device or app.",
     "category": "other"
    }
   ]
@@ -1522,31 +1366,22 @@
  },
  "https://gammaray.bar/show/almost-a-m-moony-tba/": {
   "hash": "fd4bb3c02aaae3f1da3e5f3317975f21ce80c449",
-  "asked": "2026-12-18T10:48:01-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:44-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "e54d8fe302ca16b90f7a9138ff6ebc1f460f0be2",
-  "asked": "2026-12-20T20:03:17-06:00",
-  "on": "2026-12-20",
+  "hash": "ee8b51e3a4ca53a1d77b2a9db6be241c190b6535",
+  "asked": "2026-12-21T14:15:53-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "Toy Story 1",
-    "date": "2026-12-21",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Library event listed on the events calendar; open to family, children ages 0-8, and teens.",
-    "category": "film"
-   },
    {
     "title": "Toy Story 2",
     "date": "2026-12-22",
     "start": "10:30",
     "end": "12:30",
     "price": null,
-    "description": "Library event listed on the events calendar; open to family, children ages 0-8, and teens.",
+    "description": "Family movie screening at the Sun Prairie Public Library. Age group: family, children 0-8, teens.",
     "category": "film"
    },
    {
@@ -1555,8 +1390,17 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Mobile library visit at Creekside and Westside Elementary; open to all ages.",
+    "description": "Dream Bus mobile library stop at Creekside and Westside Elementary. Open to all ages.",
     "category": "other"
+   },
+   {
+    "title": "Toy Story 3",
+    "date": "2026-12-28",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Family movie screening at the Sun Prairie Public Library. Age group: family, children 0-8, teens.",
+    "category": "film"
    }
   ]
  },
@@ -2134,8 +1978,8 @@
  },
  "https://madisonorpheum.com/event/kenny-g/": {
   "hash": "08931944aab8103ef065889cd3638d77e2033976",
-  "asked": "2026-12-18T10:49:52-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:16:03-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://indiecoffee.net/index.html": {
@@ -2202,9 +2046,28 @@
  },
  "https://www.waunakee.gov/328/Group-Fitness-Schedules": {
   "hash": "ab77e5883394f8350b8b5462d2a5c5cce21e259b",
-  "asked": "2026-12-17T20:19:53-06:00",
-  "on": "2026-12-17",
-  "events": []
+  "asked": "2026-12-21T14:15:46-06:00",
+  "on": "2026-12-21",
+  "events": [
+   {
+    "title": "Winter Group Fitness Session begins (8 weeks)",
+    "date": "2027-01-04",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Winter group fitness session runs January 4 to February 27 at Waunakee Village Center. Class times are in the linked winter schedule.",
+    "category": "other"
+   },
+   {
+    "title": "2026 Winter Holiday Break Group Fitness Class Schedule",
+    "date": "2026-12-21",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Holiday break group fitness class schedule covers December 21-30 at Waunakee Village Center. Specific class times are not listed on the page.",
+    "category": "other"
+   }
+  ]
  },
  "https://www.wisconsinhistory.org/research/our-publications/book-author-events/": {
   "hash": "55d510828b5499b69c4d7bac6b3b14f98d929c44",
@@ -2238,9 +2101,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "18e753b74b2ec4997a47aea29aa98caf67ffa7be",
-  "asked": "2026-12-20T20:02:27-06:00",
-  "on": "2026-12-20",
+  "hash": "08bcbf9f4d214983ebddff73a9c9afb53ee63795",
+  "asked": "2026-12-21T14:14:47-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -2251,52 +2114,16 @@
  },
  "https://ctmtheater.org/": {
   "hash": "2830b566aed6313d10e39b5584b9e1c872736d47",
-  "asked": "2026-12-17T20:20:07-06:00",
-  "on": "2026-12-17",
+  "asked": "2026-12-21T14:15:57-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "A Christmas Carol",
-    "date": "2026-12-18",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
-    "category": "theater"
-   },
-   {
-    "title": "A Christmas Carol",
-    "date": "2026-12-19",
-    "start": "14:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
-    "category": "theater"
-   },
-   {
-    "title": "A Christmas Carol",
-    "date": "2026-12-19",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
-    "category": "theater"
-   },
-   {
-    "title": "A Christmas Carol",
-    "date": "2026-12-20",
-    "start": "14:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
-    "category": "theater"
-   },
    {
     "title": "A Christmas Carol",
     "date": "2026-12-22",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
+    "description": "Holiday production of A Christmas Carol at Children's Theater of Madison.",
     "category": "theater"
    },
    {
@@ -2305,43 +2132,7 @@
     "start": "14:00",
     "end": null,
     "price": null,
-    "description": "Children's Theater of Madison holiday production of A Christmas Carol.",
-    "category": "theater"
-   },
-   {
-    "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-    "date": "2026-12-19",
-    "start": "13:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday show.",
-    "category": "theater"
-   },
-   {
-    "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-    "date": "2026-12-19",
-    "start": "16:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday show.",
-    "category": "theater"
-   },
-   {
-    "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-    "date": "2026-12-20",
-    "start": "13:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday show.",
-    "category": "theater"
-   },
-   {
-    "title": "The Pigeon Gets A Big Time Holiday Extravaganza!",
-    "date": "2026-12-20",
-    "start": "16:00",
-    "end": null,
-    "price": null,
-    "description": "Children's Theater of Madison holiday show.",
+    "description": "Matinee performance of A Christmas Carol at Children's Theater of Madison.",
     "category": "theater"
    }
   ]
@@ -2392,8 +2183,8 @@
  },
  "http://www.monkeyshinesbarandgrill.com/": {
   "hash": "2de153edf0d6a8576cda9d9b7ecb2ffa6cb7c93b",
-  "asked": "2026-12-18T10:48:10-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:49-06:00",
+  "on": "2026-12-21",
   "events": [
    {
     "title": "Meat Raffle",
@@ -2401,7 +2192,7 @@
     "start": "16:30",
     "end": "18:00",
     "price": null,
-    "description": "Weekly Thursday meat raffle at Monkeyshines Bar and Grill.",
+    "description": "Weekly Thursday meat raffle at Monkeyshines, 4:30 to 6:00.",
     "category": "other"
    },
    {
@@ -2410,72 +2201,72 @@
     "start": "16:30",
     "end": "18:00",
     "price": null,
-    "description": "Weekly Thursday meat raffle at Monkeyshines Bar and Grill.",
+    "description": "Weekly Thursday meat raffle at Monkeyshines, 4:30 to 6:00.",
     "category": "other"
    }
   ]
  },
  "https://onesocialmadison.com/vendor/one-social-bar/": {
   "hash": "8d9f949daf39477acafbfaf3b97843b72f88bfa9",
-  "asked": "2026-12-18T10:48:11-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:49-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://oldsugardistillery.com/": {
   "hash": "9f5a46afdaff56e1df13515df3cb68c173240ef9",
-  "asked": "2026-12-18T10:48:23-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T14:14:58-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "Distillery Tour",
-    "date": "2026-12-19",
-    "start": "13:30",
-    "end": null,
-    "price": null,
-    "description": "Saturday distillery tour at 1:30PM. Book online.",
-    "category": "other"
-   },
    {
     "title": "Distillery Tour",
     "date": "2026-12-26",
     "start": "13:30",
     "end": null,
     "price": null,
-    "description": "Saturday distillery tour at 1:30PM. Book online.",
+    "description": "Saturday distillery tour at 1:30PM, listed under Tours on the page. Booking is online.",
+    "category": "other"
+   },
+   {
+    "title": "Distillery Tour",
+    "date": "2027-01-02",
+    "start": "13:30",
+    "end": null,
+    "price": null,
+    "description": "Saturday distillery tour at 1:30PM, listed under Tours on the page. Booking is online.",
     "category": "other"
    }
   ]
  },
  "https://www.goodmancenter.org/": {
-  "hash": "71ae415091e09ada5caa167491b069d9d72f965f",
-  "asked": "2026-12-19T19:56:35-06:00",
-  "on": "2026-12-19",
+  "hash": "0a25a86f4eb02351784b148349a03f9c9b7d2d85",
+  "asked": "2026-12-21T14:15:46-06:00",
+  "on": "2026-12-21",
   "events": [
    {
-    "title": "All Levels Yoga with Kelsey",
-    "date": "2026-12-20",
-    "start": "09:00",
-    "end": "10:00",
+    "title": "All Levels Yoga with Brad",
+    "date": "2026-12-21",
+    "start": "17:30",
+    "end": "18:30",
     "price": 5,
-    "description": "All-levels yoga; $5 drop-in fee required.",
+    "description": "All levels yoga led by Brad, $5 drop-in fee. The page also says the fitness center is closed Dec. 21 to Jan. 1, so confirm this class is running.",
     "category": "other"
    },
    {
-    "title": "Narcotics Anonymous Badgerland Area Service Meeting",
-    "date": "2026-12-20",
-    "start": "10:00",
-    "end": "11:30",
+    "title": "Tuesday Food Pantry",
+    "date": "2026-12-22",
+    "start": "09:00",
+    "end": "12:00",
     "price": null,
-    "description": "Narcotics Anonymous area service meeting.",
-    "category": "other"
+    "description": "Goodman Community Center food pantry open Tuesday morning.",
+    "category": "food"
    },
    {
-    "title": "Weekly Fundamentals: Movement with Meyer Course",
-    "date": "2026-12-20",
-    "start": "15:30",
-    "end": "17:00",
-    "price": null,
-    "description": "Fencing fundamentals and the historical context of the 16th century.",
+    "title": "All Levels Yoga with Brad",
+    "date": "2027-01-04",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5,
+    "description": "Weekly Monday all levels yoga led by Brad, $5 drop-in fee.",
     "category": "other"
    }
   ]
@@ -2484,6 +2275,12 @@
   "hash": "ec8a6a3b1e9d90e4823ed1537f3f4e609a925b31",
   "asked": "2026-12-19T09:55:24-06:00",
   "on": "2026-12-19",
+  "events": []
+ },
+ "https://ebling.library.wisc.edu/ebling-library-classes-events/": {
+  "hash": "2d1b096768ea47f34c18a8ed372f1a83c212440b",
+  "asked": "2026-12-21T14:15:44-06:00",
+  "on": "2026-12-21",
   "events": []
  }
 }
