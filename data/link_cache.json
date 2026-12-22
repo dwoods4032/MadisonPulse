@@ -2614,11 +2614,6 @@
   "why": "",
   "checked": "2026-12-20T10:10:53.571054-06:00"
  },
- "https://www.ticketmaster.com/lovb-madison-v-lovb-nebraska-madison-wisconsin-12-21-2026/event/07006557C1187F80": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-15T23:04:29.811674-06:00"
- },
  "https://iwcmadison.com/": {
   "ok": true,
   "why": "",
@@ -3082,7 +3077,7 @@
  "https://barrymorelive.com/event/guys-on-ice-dec-28/": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-15T02:41:33.736020-06:00"
+  "checked": "2026-12-22T12:00:05.842768-06:00"
  },
  "https://www.veronapubliclibrary.org/": {
   "ok": true,
@@ -3178,11 +3173,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-18T10:50:53.119261-06:00"
- },
- "https://www.goodmancenter.org/": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-18T10:50:53.119297-06:00"
  },
  "http://malthousetavern.com/": {
   "ok": true,
@@ -4223,5 +4213,25 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-21T21:57:31.346152-06:00"
+ },
+ "https://ctmtheater.org/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-22T12:00:03.585657-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/central": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-22T12:00:04.373954-06:00"
+ },
+ "https://statestreetbrats.com/event/timberwolves-bucks-20261223/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-22T12:00:04.373977-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/locations/pinney-library": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-22T12:00:05.842743-06:00"
  }
 }

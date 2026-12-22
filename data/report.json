@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T21:57:27-06:00",
+ "generated_at": "2026-12-22T12:00:03-06:00",
  "venues_checked": 218,
- "venues_with_events": 42,
- "venues_with_feeds": 61,
- "events": 282,
- "filtered_out": 49,
+ "venues_with_events": 46,
+ "venues_with_feeds": 65,
+ "events": 281,
+ "filtered_out": 72,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -13,7 +13,7 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 173,
+   "raw_events": 170,
    "error": ""
   },
   {
@@ -23,12 +23,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 79,
+   "raw_events": 108,
    "error": "",
-   "calls": 16,
-   "tokens_in": 41827,
-   "tokens_out": 21060,
-   "est_cost_usd": 0.0147
+   "calls": 24,
+   "tokens_in": 55111,
+   "tokens_out": 25520,
+   "est_cost_usd": 0.0183
   },
   {
    "name": "Comedy Club on State",
@@ -70,16 +70,6 @@
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
-   "name": "Ticketmaster",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ticketmaster"
-   ],
-   "raw_events": 20,
-   "error": ""
-  },
-  {
    "name": "Cafe CODA",
    "kind": "bar",
    "website": "https://cafecoda.club",
@@ -90,17 +80,27 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 18,
+   "raw_events": 19,
    "error": ""
   },
   {
-   "name": "Harmony Bar & Grill",
-   "kind": "bar",
-   "website": "https://www.harmonybarandgrill.com/",
+   "name": "Ticketmaster",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ticketmaster"
+   ],
+   "raw_events": 19,
+   "error": ""
+  },
+  {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
    "feeds": [
     "ai"
    ],
-   "raw_events": 14,
+   "raw_events": 18,
    "error": ""
   },
   {
@@ -113,6 +113,16 @@
     "jsonld",
     "jsonld",
     "jsonld"
+   ],
+   "raw_events": 12,
+   "error": ""
+  },
+  {
+   "name": "Harmony Bar & Grill",
+   "kind": "bar",
+   "website": "https://www.harmonybarandgrill.com/",
+   "feeds": [
+    "ai"
    ],
    "raw_events": 12,
    "error": ""
@@ -178,6 +188,16 @@
    "error": ""
   },
   {
+   "name": "Goodman Community Center",
+   "kind": "community",
+   "website": "https://www.goodmancenter.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
    "name": "Sun Prairie Public Library",
    "kind": "library",
    "website": "https://www.sunprairiepubliclibrary.org/",
@@ -222,6 +242,26 @@
    "error": ""
   },
   {
+   "name": "Goodman Community Center",
+   "kind": "community",
+   "website": "https://www.goodmancenter.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
    "name": "Waunakee Public Library",
    "kind": "library",
    "website": "https://www.waunakeepubliclibrary.org/",
@@ -232,18 +272,6 @@
     "jsonld"
    ],
    "raw_events": 4,
-   "error": ""
-  },
-  {
-   "name": "Bridge Lakepoint Waunona Neighborhood Center",
-   "kind": "community",
-   "website": "https://www.blwcenter.org/",
-   "feeds": [
-    "squarespace",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 3,
    "error": ""
   },
   {
@@ -260,16 +288,6 @@
    "name": "Gamma Ray Bar",
    "kind": "bar",
    "website": "https://gammaray.bar",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
-   "name": "Goodman Community Center",
-   "kind": "community",
-   "website": "https://www.goodmancenter.org/",
    "feeds": [
     "ai"
    ],
@@ -309,6 +327,16 @@
    "error": ""
   },
   {
+   "name": "Aftershock Classic Arcade",
+   "kind": "bar",
+   "website": "https://www.aftershockclassicarcade.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
    "name": "Bartell Theatre",
    "kind": "venue",
    "website": "https://bartelltheatre.org/",
@@ -319,9 +347,21 @@
    "error": ""
   },
   {
-   "name": "Goodman Community Center",
+   "name": "Bridge Lakepoint Waunona Neighborhood Center",
    "kind": "community",
-   "website": "https://www.goodmancenter.org/",
+   "website": "https://www.blwcenter.org/",
+   "feeds": [
+    "squarespace",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Children's Theater of Madison",
+   "kind": "venue",
+   "website": "https://ctmtheater.org/",
    "feeds": [
     "ai"
    ],
@@ -359,9 +399,9 @@
    "error": ""
   },
   {
-   "name": "Sequoya Library",
+   "name": "Pinney Library",
    "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
    "feeds": [
     "ai"
    ],
@@ -475,14 +515,6 @@
    "feeds": [],
    "raw_events": 0,
    "error": "site unreachable"
-  },
-  {
-   "name": "Aftershock Classic Arcade",
-   "kind": "bar",
-   "website": "https://www.aftershockclassicarcade.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /events/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassicar; ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /specials/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassic"
   },
   {
    "name": "Alice Good",
@@ -685,28 +717,12 @@
    "error": "PermissionError: robots.txt disallows https://www.facebook.com/cargocoffeeeast/"
   },
   {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Centro",
    "kind": "community",
    "website": "https://www.micentro.org/",
    "feeds": [
     "squarespace"
    ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Children's Theater of Madison",
-   "kind": "venue",
-   "website": "https://ctmtheater.org/",
-   "feeds": [],
    "raw_events": 0,
    "error": ""
   },
@@ -1187,7 +1203,7 @@
    "website": "https://madison-tap.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ReadTimeout: HTTPSConnectionPool(host='madison-tap.com', port=443): Read timed out. (read timeout=15)"
+   "error": ""
   },
   {
    "name": "Madison Youth Arts (MYArts)",
@@ -1408,14 +1424,6 @@
    "error": "PermissionError: robots.txt disallows https://linktr.ee/pksuw"
   },
   {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Plaza Bar",
    "kind": "bar",
    "website": "https://theplazatavern.com/",
@@ -1463,7 +1471,7 @@
    "website": "https://redroostermadison.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectionError: HTTPSConnectionPool(host='redroostermadison.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='redroostermadison.com', port=443"
+   "error": ""
   },
   {
    "name": "Right Bauer Brewing",
@@ -1505,7 +1513,7 @@
    "website": "https://www.shamrockbarandgrille.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "SSLError: HTTPSConnectionPool(host='www.shamrockbarandgrille.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v"
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
    "name": "Slow Food UW Student Cafe",
@@ -1518,7 +1526,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
+   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1526,7 +1534,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
+   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""

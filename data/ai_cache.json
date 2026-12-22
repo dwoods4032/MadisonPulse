@@ -162,26 +162,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "60ff0d54a32ceedddabb8e6276cf37009e1f5cf1",
-  "asked": "2026-12-21T21:56:00-06:00",
-  "on": "2026-12-21",
+  "hash": "4bd47c7dd92d0606a15ee77de2a6f8e6b741aa67",
+  "asked": "2026-12-22T11:58:40-06:00",
+  "on": "2026-12-22",
   "events": [
-   {
-    "title": "David Landau Kid Show",
-    "date": "2026-12-21",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5,
-    "description": "Kids music show with David Landau, with the kid menu in full swing. $5 cover.",
-    "category": "music"
-   },
    {
     "title": "Bigtooth",
     "date": "2026-12-22",
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Bluegrass-inspired band Bigtooth, joined this month by TBD. No cover.",
+    "description": "Bluegrass-inspired band; TBD guest. No cover.",
     "category": "music"
    },
    {
@@ -190,7 +181,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Madison bluegrass band Cork n' Bottle String Band. No cover.",
+    "description": "Madison bluegrass band. No cover.",
     "category": "music"
    },
    {
@@ -199,7 +190,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau, with the kid menu in full swing. $5 cover.",
+    "description": "Kids music show with the kid menu in full swing. $5 cover.",
     "category": "music"
    },
    {
@@ -217,7 +208,7 @@
     "start": "17:00",
     "end": "19:30",
     "price": 25,
-    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show starts 5:30. $25 advance, $35 day of show (includes $10 food/drink token, day-of only). General admission.",
+    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30. $25 advance, $35 day of show.",
     "category": "music"
    },
    {
@@ -226,7 +217,7 @@
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with a midnight champagne toast and $1 off 3 Sheeps taps. $12 advance, $15 day of show. 21+. Doors 9pm.",
+    "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with champagne toast at midnight. 21+. $12 advance, $15 day of show. Doors 9pm.",
     "category": "music"
    },
    {
@@ -235,7 +226,7 @@
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Madison reggae roots band with a Latin slice, playing originals and covers. $10 cover. 21+.",
+    "description": "Madison reggae roots band with a Latin touch. 21+. $10 cover.",
     "category": "music"
    },
    {
@@ -244,8 +235,17 @@
     "start": "16:00",
     "end": "19:00",
     "price": 15,
-    "description": "Madison Americana duo Mary Gaines and Chris Wagoner, with Milwaukee drummer Erik Radloff as guest. $15 suggested donation.",
+    "description": "Americana duo Mary Gaines and Chris Wagoner with guest drummer Erik Radloff. $15 suggested donation.",
     "category": "music"
+   },
+   {
+    "title": "Mixed Open Mic",
+    "date": "2027-01-05",
+    "start": "19:00",
+    "end": "21:00",
+    "price": null,
+    "description": "Open mic hosted by Max. Sign-up at 6:30, performances start at 7pm.",
+    "category": "open_mic"
    }
   ]
  },
@@ -312,20 +312,11 @@
  },
  "https://www.lazyoaflounge.com/events": {
   "hash": "f1633ae9ec881a81a0957829b59bff725fb9f324",
-  "asked": "2026-12-19T09:54:46-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T11:58:38-06:00",
+  "on": "2026-12-22",
   "events": [
    {
-    "title": "Trivia Night",
-    "date": "2026-12-21",
-    "start": "19:00",
-    "end": "21:00",
-    "price": 0,
-    "description": "Test your knowledge with friends. Free to play, great prizes.",
-    "category": "trivia"
-   },
-   {
-    "title": "Trivia Night",
+    "title": "Trivia Nights",
     "date": "2026-12-28",
     "start": "19:00",
     "end": "21:00",
@@ -334,21 +325,30 @@
     "category": "trivia"
    },
    {
-    "title": "Karaoke Night",
+    "title": "Trivia Nights",
+    "date": "2027-01-04",
+    "start": "19:00",
+    "end": "21:00",
+    "price": 0,
+    "description": "Test your knowledge with friends. Free to play, great prizes.",
+    "category": "trivia"
+   },
+   {
+    "title": "Karaoke Nights",
     "date": "2026-12-24",
     "start": "20:00",
     "end": "00:00",
     "price": null,
-    "description": "Sing your heart out or dress up for a themed celebration.",
+    "description": "Sing your heart out or dress up for lively themed celebrations.",
     "category": "karaoke"
    },
    {
-    "title": "Karaoke Night",
+    "title": "Karaoke Nights",
     "date": "2026-12-31",
     "start": "20:00",
     "end": "00:00",
     "price": null,
-    "description": "Sing your heart out or dress up for a themed celebration.",
+    "description": "Sing your heart out or dress up for lively themed celebrations.",
     "category": "karaoke"
    },
    {
@@ -357,7 +357,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Weekly music bingo at Lazy Oaf Lounge.",
+    "description": "Weekly music bingo night.",
     "category": "bingo"
    },
    {
@@ -366,7 +366,7 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Weekly music bingo at Lazy Oaf Lounge.",
+    "description": "Weekly music bingo night.",
     "category": "bingo"
    }
   ]
@@ -542,8 +542,8 @@
  },
  "https://www.capitalbrewery.com/events-2/": {
   "hash": "3671ded7b4520d928f3a0e41c8c3ea7b3c0eb1b2",
-  "asked": "2026-12-19T09:54:51-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T11:58:42-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://tinystaphouse.com/": {
@@ -597,8 +597,8 @@
  },
  "https://doundrins.com/pages/events": {
   "hash": "0302aa6ae58d2aedbbec664199859ddae71f7bf5",
-  "asked": "2026-12-19T09:54:51-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T11:58:43-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://whiskeyjacksmadtown.com/weekly-specials/": {
@@ -806,8 +806,8 @@
  },
  "https://www.statelinedistillery.com/cocktail-lounge/private-events": {
   "hash": "4f8a7cd7baaaa38e990197e4ec80d5f2cf9be37d",
-  "asked": "2026-12-19T09:54:54-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T11:58:45-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://vintagemadison.com/specials/": {
@@ -923,9 +923,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "eba2ca68607418a5ce999cb1afd4ffaa887085f6",
-  "asked": "2026-12-21T14:15:17-06:00",
-  "on": "2026-12-21",
+  "hash": "58183e21a62c958c590ad562f379d5daee0941d8",
+  "asked": "2026-12-22T11:59:00-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -978,8 +978,8 @@
  },
  "https://www.micentro.org/events": {
   "hash": "ac27a7f751ae100a302887fde099db4345395c7b",
-  "asked": "2026-12-19T09:55:28-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T11:59:18-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://www.madisonmuslims.org/events": {
@@ -1033,9 +1033,9 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "f1588af935cf12176850ea5dcfcb7916d0d84dba",
-  "asked": "2026-12-21T21:57:00-06:00",
-  "on": "2026-12-21",
+  "hash": "cf0734f81dc0343a0f836a76aacea8bfa78b0a7b",
+  "asked": "2026-12-22T11:59:36-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://www.library.wisc.edu/music/": {
@@ -1079,9 +1079,9 @@
   ]
  },
  "https://library.edgewood.edu/home": {
-  "hash": "5057c4d26560d10247c2486eea8c540b2b7943ec",
-  "asked": "2026-12-21T14:15:46-06:00",
-  "on": "2026-12-21",
+  "hash": "df42a7a8c246ccf41b7a17a0be22ddddce729eb8",
+  "asked": "2026-12-22T11:59:28-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://wil-mar.org/weekly-events": {
@@ -1091,15 +1091,15 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "dbdd8c1d42210b915205e72c34aa8a5322ec2488",
-  "asked": "2026-12-21T21:57:14-06:00",
-  "on": "2026-12-21",
+  "hash": "4ee77922ec22466f31236091c428c2de84e466b6",
+  "asked": "2026-12-22T11:59:48-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://artlitlab.org/calendar": {
-  "hash": "2d6d8ba45fd8ea58df5465a5d725bc1a01042df2",
-  "asked": "2026-12-20T10:10:14-06:00",
-  "on": "2026-12-20",
+  "hash": "177b445150aab55f62d8042169a7389aceb0c643",
+  "asked": "2026-12-22T11:59:31-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://bartelltheatre.org/": {
@@ -1415,8 +1415,8 @@
  },
  "https://www.capitalbrewery.com/on-site-events/": {
   "hash": "00ffb5249128fdd6fa9195187286019b5c1b79d6",
-  "asked": "2026-12-19T09:54:53-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T11:58:44-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-11/words-nerds": {
@@ -1929,9 +1929,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "9fe2d7157492787af8e69e24d535d7b26244a567",
-  "asked": "2026-12-21T21:55:59-06:00",
-  "on": "2026-12-21",
+  "hash": "78bfbac708b9a1e5cf2a2815c4d23cc2861bfba4",
+  "asked": "2026-12-22T11:58:38-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -2066,34 +2066,52 @@
   ]
  },
  "https://www.goodmancenter.org/": {
-  "hash": "7760b2db0b13fcca3937aadf7478e9e9cc63d23b",
-  "asked": "2026-12-21T21:56:54-06:00",
-  "on": "2026-12-21",
+  "hash": "3a011c897b76addd8800956cb17f3be33bbea7f9",
+  "asked": "2026-12-22T11:59:28-06:00",
+  "on": "2026-12-22",
   "events": [
-   {
-    "title": "All Levels Yoga with Brad",
-    "date": "2027-01-04",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5,
-    "description": "Weekly Monday yoga class; $5 drop-in fee. Listed as Mondays on the page. Dec 21 is excluded because the fitness center is closed that day.",
-    "category": "other"
-   },
    {
     "title": "Tuesday Food Pantry",
     "date": "2026-12-22",
     "start": "09:00",
     "end": "12:00",
     "price": null,
-    "description": "Food pantry open to the community.",
+    "description": "Food pantry open Tuesday morning.",
+    "category": "food"
+   },
+   {
+    "title": "Goodman Menders: A Free Mending Service",
+    "date": "2026-12-22",
+    "start": "09:00",
+    "end": "11:30",
+    "price": 0,
+    "description": "Free clothing and fabric mending for anyone who needs simple fixes (4th Tuesday).",
+    "category": "other"
+   },
+   {
+    "title": "Food Pantry (regular open day)",
+    "date": "2026-12-23",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Food pantry is open Tuesdays, Wednesdays and Thursdays; no times listed on the page.",
+    "category": "food"
+   },
+   {
+    "title": "Food Pantry (regular open day)",
+    "date": "2027-01-05",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Food pantry is open Tuesdays, Wednesdays and Thursdays; no times listed on the page.",
     "category": "food"
    }
   ]
  },
  "https://www.bayviewfoundation.org/": {
   "hash": "ec8a6a3b1e9d90e4823ed1537f3f4e609a925b31",
-  "asked": "2026-12-19T09:55:24-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T11:59:16-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://ebling.library.wisc.edu/ebling-library-classes-events/": {

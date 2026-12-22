@@ -1,293 +1,11 @@
 {
- "generated_at": "2026-12-21T21:57:27-06:00",
+ "generated_at": "2026-12-22T12:00:03-06:00",
  "window": {
-  "from": "2026-12-21T15:55-06:00",
-  "to": "2027-01-04T21:55-06:00"
+  "from": "2026-12-22T05:58-06:00",
+  "to": "2027-01-05T11:58-06:00"
  },
- "count": 282,
+ "count": 281,
  "events": [
-  {
-   "id": "5578de014ab3",
-   "title": "Holiday Express",
-   "start": "2026-12-21T10:00-06:00",
-   "end": "2026-12-21T16:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 6.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Olbrich Gardens",
-   "venue_id": "cal:olbrich-gardens",
-   "venue_kind": "venue",
-   "address": "3330 Atwood Avenue",
-   "lat": 43.092979,
-   "lon": -89.336733,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "83aa2fe91aa8",
-   "title": "The Last-Minute Fair Trade Christmas Market",
-   "start": "2026-12-21T11:00-06:00",
-   "end": "2026-12-21T17:00-06:00",
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Trinity Lutheran Church",
-   "venue_id": "cal:trinity-lutheran-church",
-   "venue_kind": "venue",
-   "address": "South First Street",
-   "lat": 43.090758,
-   "lon": -89.356682,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "334843bdef07",
-   "title": "Zoo Lights",
-   "start": "2026-12-21T16:30-06:00",
-   "end": "2026-12-21T19:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 12.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Henry Vilas Zoo",
-   "venue_id": "cal:henry-vilas-zoo",
-   "venue_kind": "venue",
-   "address": "702 South Randall Avenue",
-   "lat": 43.059821,
-   "lon": -89.410476,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "55cc5058b74f",
-   "title": "Rotary Lights",
-   "start": "2026-12-21T17:00-06:00",
-   "end": "2026-12-21T21:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Village Park",
-   "venue_id": "cal:village-park",
-   "venue_kind": "venue",
-   "address": "400",
-   "lat": 43.189401,
-   "lon": -89.448877,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Waunakee",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "c2efa22aeba9",
-   "title": "D&D for Adults",
-   "start": "2026-12-21T17:30-06:00",
-   "end": "2026-12-21T19:30-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Event Description NEW CAMPAIGN STARTS AUGUST 17! Join us the 3rd Monday of the month as we work our way through our next D&D campaign! Players are encouraged to bring personal devices to use D&D Beyond, although paper sheets will be provided if you'd prefer not to use a device. You may bring your ow",
-   "url": "https://www.mcfarlandlibrary.org/home",
-   "image": "",
-   "venue": "E.D. Locke Public Library",
-   "venue_id": "osm:way/386578862",
-   "venue_kind": "library",
-   "address": "5920 Milwaukee Street",
-   "lat": 43.0136038,
-   "lon": -89.2883391,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "7e39053b59eb",
-   "title": "All Levels Yoga with Brad",
-   "start": "2026-12-21T17:30-06:00",
-   "end": "2026-12-21T18:30-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 5.0,
-   "description": "All-levels yoga led by Brad; $5 drop-in fee.",
-   "url": "https://www.goodmancenter.org/",
-   "image": "",
-   "venue": "Goodman Community Center",
-   "venue_id": "osm:way/158454817",
-   "venue_kind": "community",
-   "address": "214 Waubesa Street",
-   "lat": 43.0970171,
-   "lon": -89.3436965,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "0161f203b93a",
-   "title": "Trivia Night",
-   "start": "2026-12-21T19:00-06:00",
-   "end": "2026-12-21T21:00-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "Test your knowledge with friends. Free to play, great prizes.",
-   "url": "https://www.lazyoaflounge.com/",
-   "image": "",
-   "venue": "Lazy Oaf Lounge",
-   "venue_id": "osm:node/1743291684",
-   "venue_kind": "bar",
-   "address": "1617 North Stoughton Road",
-   "lat": 43.1199361,
-   "lon": -89.3244342,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "c2c400165a57",
-   "title": "LOVB Madison v LOVB Nebraska",
-   "start": "2026-12-21T19:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "Volleyball / Volleyball",
-   "url": "https://www.ticketmaster.com/lovb-madison-v-lovb-nebraska-madison-wisconsin-12-21-2026/event/07006557C1187F80",
-   "image": "https://s1.ticketm.net/dam/a/6ff/dee1d9e9-62c8-4a2d-9139-4282239cd6ff_RETINA_PORTRAIT_16_9.jpg",
-   "venue": "Veterans Memorial Coliseum at Alliant Energy Center",
-   "venue_id": "tm:KovZpZAF6nvA",
-   "venue_kind": "venue",
-   "address": "1919 Alliant Energy Center Way ",
-   "lat": 43.0469591,
-   "lon": -89.3733638,
-   "source": "ticketmaster",
-   "sources": [
-    "Ticketmaster"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "d6e33380a5b5",
-   "title": "Taco Tuesday",
-   "start": "2026-12-22T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "food",
-   "price": null,
-   "description": "Weekly Taco Tuesday at Lazy Oaf Lounge (no time listed).",
-   "url": "https://www.lazyoaflounge.com/",
-   "image": "",
-   "venue": "Lazy Oaf Lounge",
-   "venue_id": "osm:node/1743291684",
-   "venue_kind": "bar",
-   "address": "1617 North Stoughton Road",
-   "lat": 43.1199361,
-   "lon": -89.3244342,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "aa76f756d8c4",
-   "title": "Dollar Bill and The Bucks (Tuesday Music)",
-   "start": "2026-12-22T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "music",
-   "price": null,
-   "description": "Honky tonk, 4th Tuesday",
-   "url": "http://malthousetavern.com/",
-   "image": "",
-   "venue": "The Malt House",
-   "venue_id": "osm:way/592859743",
-   "venue_kind": "bar",
-   "address": "2609 East Washington Avenue",
-   "lat": 43.1005011,
-   "lon": -89.3482198,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "93755716db7e",
-   "title": "Technology Tuesdays",
-   "start": "2026-12-22T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "other",
-   "price": null,
-   "description": "Drop-in with your device for help with a device or app.",
-   "url": "https://www.veronapubliclibrary.org/",
-   "image": "",
-   "venue": "Verona Public Library",
-   "venue_id": "osm:way/104542099",
-   "venue_kind": "library",
-   "address": "500 Silent Street",
-   "lat": 42.9974113,
-   "lon": -89.5280271,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "72b2c4aef359",
-   "title": "Fair Meadows Birding Day",
-   "start": "2026-12-22T06:00-06:00",
-   "end": "2026-12-22T12:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Location not listed",
-   "venue_id": "cal:unknown",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
   {
    "id": "929c0ce73200",
    "title": "Holiday Market",
@@ -342,7 +60,7 @@
    "start": "2026-12-22T11:00-06:00",
    "end": "2026-12-22T17:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "other",
    "price": null,
    "description": "",
    "url": "",
@@ -935,6 +653,29 @@
    "city": "Madison",
    "sources": [
     "Isthmus"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "f29f216f5c80",
+   "title": "A Christmas Carol",
+   "start": "2026-12-22T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "Holiday production of A Christmas Carol at Children's Theater of Madison.",
+   "url": "https://ctmtheater.org/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -1570,7 +1311,7 @@
    "start": "2026-12-23T11:00-06:00",
    "end": "2026-12-23T17:00-06:00",
    "all_day": false,
-   "category": "music",
+   "category": "other",
    "price": null,
    "description": "",
    "url": "",
@@ -1660,6 +1401,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "66fd2526c411",
+   "title": "A Christmas Carol",
+   "start": "2026-12-23T14:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "theater",
+   "price": null,
+   "description": "Matinee performance of A Christmas Carol at Children's Theater of Madison.",
+   "url": "https://ctmtheater.org/",
+   "image": "",
+   "venue": "Children's Theater of Madison",
+   "venue_id": "osm:node/10833984405",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0853024,
+   "lon": -89.3708699,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
   },
   {
    "id": "1ac0f10fbe7a",
@@ -1929,6 +1693,29 @@
    "link_ok": null
   },
   {
+   "id": "f71544d63ab7",
+   "title": "Knitting at the Library",
+   "start": "2026-12-23T18:00-06:00",
+   "end": "2026-12-23T20:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Knitting at Lakeview Library, Community Room fireplace side.",
+   "url": "https://www.madisonpubliclibrary.org/central",
+   "image": "",
+   "venue": "Central Library",
+   "venue_id": "osm:way/102316433",
+   "venue_kind": "library",
+   "address": "201 West Mifflin Street",
+   "lat": 43.0736214,
+   "lon": -89.3875186,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "c47bb9bfe95f",
    "title": "Rusty Bumper",
    "start": "2026-12-23T18:00-06:00",
@@ -2182,7 +1969,7 @@
    "all_day": false,
    "category": "bingo",
    "price": null,
-   "description": "Weekly music bingo at Lazy Oaf Lounge.",
+   "description": "Weekly music bingo night.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -2484,6 +2271,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "2a151c6b220b",
+   "title": "Timberwolves @ Bucks",
+   "start": "2026-12-23T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/timberwolves-bucks-20261223/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   },
   {
    "id": "aa44f697c805",
@@ -2844,6 +2654,31 @@
    "link_ok": null
   },
   {
+   "id": "999e91c97f36",
+   "title": "It's A Wonderful Life",
+   "start": "2026-12-24T14:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "dance",
+   "price": 5.0,
+   "description": "",
+   "url": "",
+   "image": "",
+   "venue": "Mineral Point Opera House",
+   "venue_id": "cal:mineral-point-opera-house",
+   "venue_kind": "venue",
+   "address": "139 High Street",
+   "lat": 42.860048,
+   "lon": -90.179116,
+   "source": "extra",
+   "via": "Isthmus",
+   "city": "Mineral Point",
+   "sources": [
+    "Isthmus"
+   ],
+   "link_ok": null
+  },
+  {
    "id": "0647a66b4ddf",
    "title": "Meat Raffle",
    "start": "2026-12-24T16:30-06:00",
@@ -2892,14 +2727,14 @@
    "link_ok": null
   },
   {
-   "id": "2bfc13357b3c",
-   "title": "Karaoke Night",
+   "id": "bdfe1a1ed855",
+   "title": "Karaoke Nights",
    "start": "2026-12-24T20:00-06:00",
    "end": "2026-12-25T00:00-06:00",
    "all_day": false,
    "category": "karaoke",
    "price": null,
-   "description": "Sing your heart out or dress up for a themed celebration.",
+   "description": "Sing your heart out or dress up for lively themed celebrations.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -3032,6 +2867,29 @@
    "link_ok": true
   },
   {
+   "id": "fc95934c5300",
+   "title": "Puzzle Swap!",
+   "start": "2026-12-26T09:00-06:00",
+   "end": "2026-12-26T16:00-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "All-day puzzle swap at Sequoya Library, Meeting Rooms A and B.",
+   "url": "https://www.madisonpubliclibrary.org/central",
+   "image": "",
+   "venue": "Central Library",
+   "venue_id": "osm:way/102316433",
+   "venue_kind": "library",
+   "address": "201 West Mifflin Street",
+   "lat": 43.0736214,
+   "lon": -89.3875186,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "b72399672f05",
    "title": "Holiday Market",
    "start": "2026-12-26T09:00-06:00",
@@ -3063,7 +2921,7 @@
    "all_day": false,
    "category": "other",
    "price": null,
-   "description": "Drop-in puzzle trade for all ages. Bring puzzles you've finished and swap them for new-to-you ones.",
+   "description": "All-day puzzle swap at Sequoya Library, Meeting Rooms A and B Combined.",
    "url": "https://www.madisonpubliclibrary.org/sequoya",
    "image": "",
    "venue": "Sequoya Library",
@@ -3592,6 +3450,29 @@
    "link_ok": null
   },
   {
+   "id": "6d4e108565f6",
+   "title": "Monday Madness",
+   "start": "2026-12-28T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Discounted token pricing and special deals every Monday",
+   "url": "https://www.aftershockclassicarcade.com/",
+   "image": "",
+   "venue": "Aftershock Classic Arcade",
+   "venue_id": "osm:node/6431684446",
+   "venue_kind": "bar",
+   "address": "1444 East Washington Avenue",
+   "lat": 43.0897796,
+   "lon": -89.3632278,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "b8015605126e",
    "title": "Barley Brothers (Acoustic Music Monday)",
    "start": "2026-12-28T00:00-06:00",
@@ -3664,6 +3545,52 @@
    "link_ok": null
   },
   {
+   "id": "c5443fbf347b",
+   "title": "Pen Pals Writing Group",
+   "start": "2026-12-28T18:30-06:00",
+   "end": "2026-12-28T20:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Writing group at Pinney Library, Community Room A.",
+   "url": "https://www.madisonpubliclibrary.org/central",
+   "image": "",
+   "venue": "Central Library",
+   "venue_id": "osm:way/102316433",
+   "venue_kind": "library",
+   "address": "201 West Mifflin Street",
+   "lat": 43.0736214,
+   "lon": -89.3875186,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "c332fc5b62de",
+   "title": "Pen Pals Writing Group",
+   "start": "2026-12-28T18:30-06:00",
+   "end": "2026-12-28T20:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Pen Pals Writing Group in Community Room A at Pinney Library.",
+   "url": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "image": "",
+   "venue": "Pinney Library",
+   "venue_id": "osm:node/7234376294",
+   "venue_kind": "library",
+   "address": "516 Cottage Grove Road",
+   "lat": 43.0841729,
+   "lon": -89.3176486,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "c3a0ee369651",
    "title": "Guys On Ice",
    "start": "2026-12-28T19:00-06:00",
@@ -3687,8 +3614,8 @@
    "link_ok": true
   },
   {
-   "id": "8d07b8bd0b6e",
-   "title": "Trivia Night",
+   "id": "611c8f31d6b2",
+   "title": "Trivia Nights",
    "start": "2026-12-28T19:00-06:00",
    "end": "2026-12-28T21:00-06:00",
    "all_day": false,
@@ -4754,7 +4681,7 @@
    "all_day": false,
    "category": "bingo",
    "price": null,
-   "description": "Weekly music bingo at Lazy Oaf Lounge.",
+   "description": "Weekly music bingo night.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -5502,8 +5429,8 @@
    "link_ok": true
   },
   {
-   "id": "8c8b03a8689d",
-   "title": "Coda New Years Eve All Star Bash: Gerri DeMaggio. Jamile Shaw & Friends with Hanah Jon Taylor and Rob Dz",
+   "id": "b265f218975c",
+   "title": "Coda New Years Eve All Star Bash: Gerri DeMaggio. Jamill Shaw & Friends with Hanah Jon Taylor and Rob Dz",
    "start": "2026-12-31T17:00-06:00",
    "end": "2027-01-01T00:00-06:00",
    "all_day": false,
@@ -5555,7 +5482,7 @@
    "all_day": false,
    "category": "music",
    "price": 25.0,
-   "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show starts 5:30. $25 advance, $35 day of show (includes $10 food/drink token, day-of only). General admission.",
+   "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30. $25 advance, $35 day of show.",
    "url": "https://www.harmonybarandgrill.com/",
    "image": "",
    "venue": "Harmony Bar & Grill",
@@ -5782,14 +5709,14 @@
    "link_ok": true
   },
   {
-   "id": "d10dac95ff97",
-   "title": "Karaoke Night",
+   "id": "d5a9d936f89f",
+   "title": "Karaoke Nights",
    "start": "2026-12-31T20:00-06:00",
    "end": "2027-01-01T00:00-06:00",
    "all_day": false,
    "category": "karaoke",
    "price": null,
-   "description": "Sing your heart out or dress up for a themed celebration.",
+   "description": "Sing your heart out or dress up for lively themed celebrations.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -5881,7 +5808,7 @@
    "all_day": false,
    "category": "music",
    "price": 12.0,
-   "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with a midnight champagne toast and $1 off 3 Sheeps taps. $12 advance, $15 day of show. 21+. Doors 9pm.",
+   "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with champagne toast at midnight. 21+. $12 advance, $15 day of show. Doors 9pm.",
    "url": "https://www.harmonybarandgrill.com/",
    "image": "",
    "venue": "Harmony Bar & Grill",
@@ -6346,7 +6273,7 @@
    "all_day": false,
    "category": "music",
    "price": 10.0,
-   "description": "Madison reggae roots band with a Latin slice, playing originals and covers. $10 cover. 21+.",
+   "description": "Madison reggae roots band with a Latin touch. 21+. $10 cover.",
    "url": "https://www.harmonybarandgrill.com/",
    "image": "",
    "venue": "Harmony Bar & Grill",
@@ -6531,7 +6458,7 @@
    "all_day": false,
    "category": "music",
    "price": 15.0,
-   "description": "Madison Americana duo Mary Gaines and Chris Wagoner, with Milwaukee drummer Erik Radloff as guest. $15 suggested donation.",
+   "description": "Americana duo Mary Gaines and Chris Wagoner with guest drummer Erik Radloff. $15 suggested donation.",
    "url": "https://www.harmonybarandgrill.com/",
    "image": "",
    "venue": "Harmony Bar & Grill",
@@ -6640,6 +6567,29 @@
    "link_ok": true
   },
   {
+   "id": "993dfd7cdad2",
+   "title": "Monday Madness",
+   "start": "2027-01-04T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Discounted token pricing and special deals every Monday",
+   "url": "https://www.aftershockclassicarcade.com/",
+   "image": "",
+   "venue": "Aftershock Classic Arcade",
+   "venue_id": "osm:node/6431684446",
+   "venue_kind": "bar",
+   "address": "1444 East Washington Avenue",
+   "lat": 43.0897796,
+   "lon": -89.3632278,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "d477e8d9bf84",
    "title": "Grandpa's Elixir (Acoustic Music Monday)",
    "start": "2027-01-04T00:00-06:00",
@@ -6686,27 +6636,51 @@
    "link_ok": true
   },
   {
-   "id": "2ef26d1873bf",
-   "title": "All Levels Yoga with Brad",
-   "start": "2027-01-04T17:30-06:00",
-   "end": "2027-01-04T18:30-06:00",
+   "id": "cfe5d64cdeab",
+   "title": "Trivia Nights",
+   "start": "2027-01-04T19:00-06:00",
+   "end": "2027-01-04T21:00-06:00",
    "all_day": false,
-   "category": "other",
-   "price": 5.0,
-   "description": "All-levels yoga led by Brad (weekly Monday class); $5 drop-in fee.",
-   "url": "https://www.goodmancenter.org/",
+   "category": "trivia",
+   "price": 0.0,
+   "description": "Test your knowledge with friends. Free to play, great prizes.",
+   "url": "https://www.lazyoaflounge.com/",
    "image": "",
-   "venue": "Goodman Community Center",
-   "venue_id": "osm:way/158454817",
-   "venue_kind": "community",
-   "address": "214 Waubesa Street",
-   "lat": 43.0970171,
-   "lon": -89.3436965,
+   "venue": "Lazy Oaf Lounge",
+   "venue_id": "osm:node/1743291684",
+   "venue_kind": "bar",
+   "address": "1617 North Stoughton Road",
+   "lat": 43.1199361,
+   "lon": -89.3244342,
    "source": "ai",
    "sources": [
     "AI page reading"
    ],
    "link_ok": true
+  },
+  {
+   "id": "64843afd166a",
+   "title": "Holiday Market",
+   "start": "2027-01-05T09:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "",
+   "url": "",
+   "image": "",
+   "venue": "River Arts on Water",
+   "venue_id": "cal:river-arts-on-water",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "source": "extra",
+   "via": "Isthmus",
+   "sources": [
+    "Isthmus"
+   ],
+   "link_ok": null
   }
  ]
 }
