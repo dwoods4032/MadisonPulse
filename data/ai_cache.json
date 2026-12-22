@@ -162,8 +162,8 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "111e14871b762136b25b39e3f80fe607ec58bf67",
-  "asked": "2026-12-21T14:14:50-06:00",
+  "hash": "60ff0d54a32ceedddabb8e6276cf37009e1f5cf1",
+  "asked": "2026-12-21T21:56:00-06:00",
   "on": "2026-12-21",
   "events": [
    {
@@ -172,7 +172,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau, with the kid menu available. Family-friendly.",
+    "description": "Kids music show with David Landau, with the kid menu in full swing. $5 cover.",
     "category": "music"
    },
    {
@@ -194,12 +194,21 @@
     "category": "music"
    },
    {
+    "title": "David Landau Kid Show",
+    "date": "2026-12-28",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5,
+    "description": "Kids music show with David Landau, with the kid menu in full swing. $5 cover.",
+    "category": "music"
+   },
+   {
     "title": "Robert J",
     "date": "2026-12-29",
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Solo show by Madison singer/songwriter Robert J with acoustic guitar, looper, and harmonica. No cover.",
+    "description": "Solo show by Madison singer/songwriter Robert J with original songs and classics. No cover.",
     "category": "music"
    },
    {
@@ -208,7 +217,7 @@
     "start": "17:00",
     "end": "19:30",
     "price": 25,
-    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. $25 advance, $35 at the door (includes $10 food/drink token, door only). Doors 5pm, show 5:30pm. General admission.",
+    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show starts 5:30. $25 advance, $35 day of show (includes $10 food/drink token, day-of only). General admission.",
     "category": "music"
    },
    {
@@ -217,7 +226,7 @@
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with a champagne toast at midnight and $1 off 3 Sheeps taps. $12 advance, $15 at the door. 21+. Doors 9pm.",
+    "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with a midnight champagne toast and $1 off 3 Sheeps taps. $12 advance, $15 day of show. 21+. Doors 9pm.",
     "category": "music"
    },
    {
@@ -226,7 +235,7 @@
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Madison reggae roots band with Latin influences, playing originals and covers. 21+.",
+    "description": "Madison reggae roots band with a Latin slice, playing originals and covers. $10 cover. 21+.",
     "category": "music"
    },
    {
@@ -235,7 +244,7 @@
     "start": "16:00",
     "end": "19:00",
     "price": 15,
-    "description": "Madison Americana duo Mary Gaines and Chris Wagoner, joined this month by Milwaukee drummer Erik Radloff. $15 suggested donation.",
+    "description": "Madison Americana duo Mary Gaines and Chris Wagoner, with Milwaukee drummer Erik Radloff as guest. $15 suggested donation.",
     "category": "music"
    }
   ]
@@ -438,40 +447,22 @@
  },
  "https://www.thegritty.com/charity-events/": {
   "hash": "a52366806b9094491f7ce3bb8945940cdfa7c8e7",
-  "asked": "2026-12-18T20:10:07-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T21:56:01-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
-  "hash": "2c3d1e382a4c0420bc5e7b2a26429cdb50fbeefc",
-  "asked": "2026-12-18T20:09:57-06:00",
-  "on": "2026-12-18",
+  "hash": "87ec973bdec17bf86f16fc69850275a33db482f0",
+  "asked": "2026-12-21T21:56:06-06:00",
+  "on": "2026-12-21",
   "events": [
-   {
-    "title": "David Landau Kids Show",
-    "date": "2026-12-21",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5.0,
-    "description": "Kids show with David Landau, listed as every Monday.",
-    "category": "music"
-   },
-   {
-    "title": "David Landau Kids Show",
-    "date": "2026-12-28",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5.0,
-    "description": "Kids show with David Landau, listed as every Monday.",
-    "category": "music"
-   },
    {
     "title": "Mixed Mic",
     "date": "2026-12-22",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mixed mic listed for Tuesday Dec 22; the page also describes it as every first Tuesday of the month.",
+    "description": "Mixed Mic listed for Tuesday Dec 22; the page also says every first Tuesday of the month.",
     "category": "open_mic"
    },
    {
@@ -480,8 +471,35 @@
     "start": "11:00",
     "end": "22:00",
     "price": null,
-    "description": "Friday fish fry special.",
+    "description": "Friday fish fry.",
     "category": "food"
+   },
+   {
+    "title": "David Landau Kids Show",
+    "date": "2026-12-21",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5.0,
+    "description": "Weekly kids show every Monday.",
+    "category": "music"
+   },
+   {
+    "title": "David Landau Kids Show",
+    "date": "2026-12-28",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5.0,
+    "description": "Weekly kids show every Monday.",
+    "category": "music"
+   },
+   {
+    "title": "David Landau Kids Show",
+    "date": "2027-01-04",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5.0,
+    "description": "Weekly kids show every Monday.",
+    "category": "music"
    }
   ]
  },
@@ -632,8 +650,8 @@
  },
  "https://www.delta.beer/events": {
   "hash": "4507e4c7bf4adcae8573fe4b56e0e44ab1098932",
-  "asked": "2026-12-18T20:10:20-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T21:56:13-06:00",
+  "on": "2026-12-21",
   "events": [
    {
     "title": "Trivia Night (Premier Trivia)",
@@ -641,7 +659,7 @@
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Live hosted trivia with Premier Trivia. Teams of all sizes welcome; come early to sign up. Gift certificates for 1st-3rd place.",
+    "description": "Hosted trivia with musical hints and media clips, hosted by Premier Trivia. Teams of all sizes welcome; gift certificates for top 3 teams.",
     "category": "trivia"
    },
    {
@@ -650,17 +668,8 @@
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Live hosted trivia with Premier Trivia. Teams of all sizes welcome; come early to sign up. Gift certificates for 1st-3rd place.",
+    "description": "Hosted trivia with musical hints and media clips, hosted by Premier Trivia. Teams of all sizes welcome; gift certificates for top 3 teams.",
     "category": "trivia"
-   },
-   {
-    "title": "Euchre Night",
-    "date": "2026-12-18",
-    "start": "18:30",
-    "end": "21:30",
-    "price": null,
-    "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
-    "category": "other"
    },
    {
     "title": "Euchre Night",
@@ -668,7 +677,7 @@
     "start": "18:30",
     "end": "21:30",
     "price": null,
-    "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
+    "description": "Old-fashioned euchre; space limited to first 32 signups. Some Fridays excluded for other programming.",
     "category": "other"
    },
    {
@@ -677,12 +686,12 @@
     "start": "18:30",
     "end": "21:30",
     "price": null,
-    "description": "Friday euchre, limited to the first 32 people who sign up (email deltaeuchre@gmail.com). Some Fridays are excluded for other programming.",
+    "description": "Old-fashioned euchre; space limited to first 32 signups. Some Fridays excluded for other programming.",
     "category": "other"
    },
    {
-    "title": "Sundays are for the Dogs",
-    "date": "2026-12-20",
+    "title": "Sundays are for the Dogs!",
+    "date": "2026-12-27",
     "start": "12:00",
     "end": "18:00",
     "price": null,
@@ -690,8 +699,8 @@
     "category": "other"
    },
    {
-    "title": "Sundays are for the Dogs",
-    "date": "2026-12-27",
+    "title": "Sundays are for the Dogs!",
+    "date": "2027-01-03",
     "start": "12:00",
     "end": "18:00",
     "price": null,
@@ -1024,8 +1033,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "5372a6cc4a7f2b110ff6d5ef8d08a86664fb0888",
-  "asked": "2026-12-21T14:15:53-06:00",
+  "hash": "f1588af935cf12176850ea5dcfcb7916d0d84dba",
+  "asked": "2026-12-21T21:57:00-06:00",
   "on": "2026-12-21",
   "events": []
  },
@@ -1082,8 +1091,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "03130289a07cdb308aedbd0035c40f916a7bdbc4",
-  "asked": "2026-12-21T14:15:59-06:00",
+  "hash": "dbdd8c1d42210b915205e72c34aa8a5322ec2488",
+  "asked": "2026-12-21T21:57:14-06:00",
   "on": "2026-12-21",
   "events": []
  },
@@ -1120,8 +1129,8 @@
  },
  "https://www.tenpinalleys.com/childrens-entertainment-oregon-wi": {
   "hash": "4da2c791949956d9723df18e67c5ea077de66da8",
-  "asked": "2026-12-18T20:11:19-06:00",
-  "on": "2026-12-18",
+  "asked": "2026-12-21T21:57:07-06:00",
+  "on": "2026-12-21",
   "events": []
  },
  "https://www.monroestreetarts.org/private-music": {
@@ -1143,53 +1152,53 @@
   "events": []
  },
  "https://artlitlab.org/events/write-ins": {
-  "hash": "6210adc3de4fc79c738094a150fdaefec53d7b85",
-  "asked": "2026-12-21T14:15:56-06:00",
+  "hash": "5ec3c115a148e2d7a63f1db584ac4c2a440dafca",
+  "asked": "2026-12-21T21:57:01-06:00",
   "on": "2026-12-21",
   "events": [
    {
-    "title": "Online Write-In (Zoom)",
+    "title": "Online Write-In (Thursday)",
     "date": "2026-12-24",
     "start": "10:00",
     "end": null,
     "price": 0,
-    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Zoom)",
+    "title": "Online Write-In (Sunday)",
     "date": "2026-12-27",
     "start": "09:00",
     "end": null,
     "price": 0,
-    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "In-Person Write-In, Ellen Kort Mezzanine",
+    "title": "In-Person Write-In on the Ellen Kort Mezzanine",
     "date": "2026-12-27",
     "start": "10:30",
     "end": "12:30",
     "price": 0,
-    "description": "Monthly in-person write-in at ArtLitLab using the Pomodoro method, followed by group sharing with popcorn-style feedback. Registration is free.",
+    "description": "Last-Sunday monthly in-person write-in at ArtLitLab using the Pomodoro method, followed by group sharing and recall-style feedback. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Zoom)",
+    "title": "Online Write-In (Thursday)",
     "date": "2026-12-31",
     "start": "10:00",
     "end": null,
     "price": 0,
-    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Zoom)",
+    "title": "Online Write-In (Sunday)",
     "date": "2027-01-03",
     "start": "09:00",
     "end": null,
     "price": 0,
-    "description": "Online Pomodoro write-in via Zoom with check-in, muted writing blocks, a break, and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
     "category": "other"
    }
   ]
@@ -1584,187 +1593,6 @@
    }
   ]
  },
- "http://www.fitchburgwi.gov/Calendar.aspx?EID=19916": {
-  "hash": "b6319941bfbc7fd32449ae2ff35e0b9b6307ffb5",
-  "asked": "2026-11-21T21:11:31-06:00",
-  "on": "2026-11-21",
-  "events": []
- },
- "http://www.fitchburgwi.gov/calendar.aspx?CID=24": {
-  "hash": "9f3bd60910aef64e25692bbc4c6c9a8f33e1c026",
-  "asked": "2026-11-21T21:11:31-06:00",
-  "on": "2026-11-21",
-  "events": []
- },
- "http://www.fitchburgwi.gov/Calendar.aspx?EID=19968": {
-  "hash": "facfdc0ba14ed86d9ea1ed965b2dd929157d66c1",
-  "asked": "2026-11-21T21:11:39-06:00",
-  "on": "2026-11-21",
-  "events": [
-   {
-    "title": "¡A Comer!",
-    "date": "2026-11-23",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Senior Center activity listed as ¡A Comer! (Spanish-language program).",
-    "category": "food"
-   },
-   {
-    "title": "Tuesday Indoor Pickleball",
-    "date": "2026-11-24",
-    "start": "10:00",
-    "end": "14:00",
-    "price": null,
-    "description": "Indoor pickleball at the Fitchburg Senior Center.",
-    "category": "sports"
-   },
-   {
-    "title": "Healthy Mind, Healthy Life",
-    "date": "2026-11-24",
-    "start": "10:30",
-    "end": "12:00",
-    "price": null,
-    "description": "Senior Center activity, Healthy Mind, Healthy Life.",
-    "category": "other"
-   },
-   {
-    "title": "FItchburg Ukelele Network!",
-    "date": "2026-11-24",
-    "start": "13:00",
-    "end": "14:30",
-    "price": null,
-    "description": "Ukulele network meeting at the Senior Center.",
-    "category": "other"
-   },
-   {
-    "title": "Open Mic!",
-    "date": "2026-11-25",
-    "start": "11:45",
-    "end": "12:45",
-    "price": null,
-    "description": "Open mic at the Senior Center.",
-    "category": "open_mic"
-   },
-   {
-    "title": "Sticks & Hooks: Calling all Yarnies!!",
-    "date": "2026-11-25",
-    "start": "13:00",
-    "end": "15:00",
-    "price": null,
-    "description": "Knitting and crochet group for yarn enthusiasts.",
-    "category": "other"
-   },
-   {
-    "title": "Tai Chi",
-    "date": "2026-11-26",
-    "start": "10:00",
-    "end": "11:00",
-    "price": null,
-    "description": "Tai Chi class at the Senior Center.",
-    "category": "other"
-   },
-   {
-    "title": "¡A Comer!",
-    "date": "2026-11-26",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Senior Center activity listed as ¡A Comer! (Spanish-language program).",
-    "category": "food"
-   },
-   {
-    "title": "¡A Jugar! (BINGO)",
-    "date": "2026-11-26",
-    "start": "12:30",
-    "end": "13:30",
-    "price": null,
-    "description": "Spanish-language bingo at the Senior Center.",
-    "category": "bingo"
-   },
-   {
-    "title": "Mesa de Conversación: A Friendly Spanish Conversation Group",
-    "date": "2026-11-26",
-    "start": "13:30",
-    "end": "14:30",
-    "price": null,
-    "description": "Friendly Spanish conversation group.",
-    "category": "other"
-   },
-   {
-    "title": "Informal Writing Group",
-    "date": "2026-11-27",
-    "start": "11:00",
-    "end": "12:30",
-    "price": null,
-    "description": "Informal writing group at the Senior Center.",
-    "category": "other"
-   },
-   {
-    "title": "¡A Comer!",
-    "date": "2026-11-30",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Senior Center activity listed as ¡A Comer! (Spanish-language program).",
-    "category": "food"
-   },
-   {
-    "title": "Tuesday Indoor Pickleball",
-    "date": "2026-12-01",
-    "start": "10:00",
-    "end": "14:00",
-    "price": null,
-    "description": "Indoor pickleball at the Fitchburg Senior Center.",
-    "category": "sports"
-   },
-   {
-    "title": "FItchburg Ukelele Network!",
-    "date": "2026-12-01",
-    "start": "13:00",
-    "end": "14:30",
-    "price": null,
-    "description": "Ukulele network meeting at the Senior Center.",
-    "category": "other"
-   },
-   {
-    "title": "Tai Chi",
-    "date": "2026-12-03",
-    "start": "10:00",
-    "end": "11:00",
-    "price": null,
-    "description": "Tai Chi class at the Senior Center.",
-    "category": "other"
-   },
-   {
-    "title": "¡A Comer!",
-    "date": "2026-12-03",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Senior Center activity listed as ¡A Comer! (Spanish-language program).",
-    "category": "food"
-   },
-   {
-    "title": "¡A Jugar! (BINGO)",
-    "date": "2026-12-03",
-    "start": "12:30",
-    "end": "13:30",
-    "price": null,
-    "description": "Spanish-language bingo at the Senior Center.",
-    "category": "bingo"
-   },
-   {
-    "title": "Informal Writing Group",
-    "date": "2026-12-04",
-    "start": "11:00",
-    "end": "12:30",
-    "price": null,
-    "description": "Informal writing group at the Senior Center.",
-    "category": "other"
-   }
-  ]
- },
  "http://www.fitchburgwi.gov/calendar.aspx?CID=22": {
   "hash": "a479c7110da17894e237969b3dbdfb38ca5d278c",
   "asked": "2026-11-22T12:31:45-06:00",
@@ -2101,8 +1929,8 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "08bcbf9f4d214983ebddff73a9c9afb53ee63795",
-  "asked": "2026-12-21T14:14:47-06:00",
+  "hash": "9fe2d7157492787af8e69e24d535d7b26244a567",
+  "asked": "2026-12-21T21:55:59-06:00",
   "on": "2026-12-21",
   "events": []
  },
@@ -2238,17 +2066,17 @@
   ]
  },
  "https://www.goodmancenter.org/": {
-  "hash": "0a25a86f4eb02351784b148349a03f9c9b7d2d85",
-  "asked": "2026-12-21T14:15:46-06:00",
+  "hash": "7760b2db0b13fcca3937aadf7478e9e9cc63d23b",
+  "asked": "2026-12-21T21:56:54-06:00",
   "on": "2026-12-21",
   "events": [
    {
     "title": "All Levels Yoga with Brad",
-    "date": "2026-12-21",
+    "date": "2027-01-04",
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "All levels yoga led by Brad, $5 drop-in fee. The page also says the fitness center is closed Dec. 21 to Jan. 1, so confirm this class is running.",
+    "description": "Weekly Monday yoga class; $5 drop-in fee. Listed as Mondays on the page. Dec 21 is excluded because the fitness center is closed that day.",
     "category": "other"
    },
    {
@@ -2257,17 +2085,8 @@
     "start": "09:00",
     "end": "12:00",
     "price": null,
-    "description": "Goodman Community Center food pantry open Tuesday morning.",
+    "description": "Food pantry open to the community.",
     "category": "food"
-   },
-   {
-    "title": "All Levels Yoga with Brad",
-    "date": "2027-01-04",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5,
-    "description": "Weekly Monday all levels yoga led by Brad, $5 drop-in fee.",
-    "category": "other"
    }
   ]
  },
