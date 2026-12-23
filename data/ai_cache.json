@@ -47,8 +47,8 @@
  },
  "https://www.doubletapbeercade.com/location/madison/": {
   "hash": "93be21aacac40e1bfab878bcd8ee10cada92e86f",
-  "asked": "2026-12-20T10:09:24-06:00",
-  "on": "2026-12-20",
+  "asked": "2026-12-23T11:54:14-06:00",
+  "on": "2026-12-23",
   "events": []
  },
  "https://www.dexterspubmadison.com/fish-fry": {
@@ -162,26 +162,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "4bd47c7dd92d0606a15ee77de2a6f8e6b741aa67",
-  "asked": "2026-12-22T11:58:40-06:00",
-  "on": "2026-12-22",
+  "hash": "33e3d6e0dfa4a2af2f7e9f34a36849b8e821e613",
+  "asked": "2026-12-23T11:54:18-06:00",
+  "on": "2026-12-23",
   "events": [
-   {
-    "title": "Bigtooth",
-    "date": "2026-12-22",
-    "start": "18:30",
-    "end": "20:30",
-    "price": 0,
-    "description": "Bluegrass-inspired band; TBD guest. No cover.",
-    "category": "music"
-   },
    {
     "title": "Cork n' Bottle String Band",
     "date": "2026-12-23",
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Madison bluegrass band. No cover.",
+    "description": "Madison bluegrass band; no cover.",
     "category": "music"
    },
    {
@@ -190,7 +181,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with the kid menu in full swing. $5 cover.",
+    "description": "Kids music show with kid menu; $5 cover.",
     "category": "music"
    },
    {
@@ -199,7 +190,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Solo show by Madison singer/songwriter Robert J with original songs and classics. No cover.",
+    "description": "Solo singer/songwriter show with acoustic guitar, looper and harmonica; no cover.",
     "category": "music"
    },
    {
@@ -208,16 +199,16 @@
     "start": "17:00",
     "end": "19:30",
     "price": 25,
-    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30. $25 advance, $35 day of show.",
+    "description": "New Year's Eve gathering with SpareTime Bluegrass Band; $25 advance, $35 at the door, general admission.",
     "category": "music"
    },
    {
-    "title": "3 Sheeps Brewing Co Presents: A Very Harmonious New Year's Eve",
+    "title": "A Very Harmonious New Year's Eve (3 Sheeps Brewing Co presents)",
     "date": "2026-12-31",
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with champagne toast at midnight. 21+. $12 advance, $15 day of show. Doors 9pm.",
+    "description": "21+ NYE show featuring Racing Pulse and Marigold Motel, with midnight champagne toast; $12 advance, $15 at the door.",
     "category": "music"
    },
    {
@@ -226,7 +217,7 @@
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Madison reggae roots band with a Latin touch. 21+. $10 cover.",
+    "description": "Reggae roots band with a Latin touch; 21+, $10 cover.",
     "category": "music"
    },
    {
@@ -235,7 +226,7 @@
     "start": "16:00",
     "end": "19:00",
     "price": 15,
-    "description": "Americana duo Mary Gaines and Chris Wagoner with guest drummer Erik Radloff. $15 suggested donation.",
+    "description": "Madison Americana duo with special guest drummer Erik Radloff; $15 suggested donation.",
     "category": "music"
    },
    {
@@ -244,8 +235,17 @@
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Open mic hosted by Max. Sign-up at 6:30, performances start at 7pm.",
+    "description": "Open mic hosted by Max; sign-up at 6:30, performances from 7pm.",
     "category": "open_mic"
+   },
+   {
+    "title": "Smarter Than You Trivia",
+    "date": "2027-01-06",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Trivia hosted by Paul; free, held the 1st and 3rd Wednesday of each month.",
+    "category": "trivia"
    }
   ]
  },
@@ -452,36 +452,18 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
-  "hash": "87ec973bdec17bf86f16fc69850275a33db482f0",
-  "asked": "2026-12-21T21:56:06-06:00",
-  "on": "2026-12-21",
+  "hash": "1e1e88321b6e80a73c3e4ad7d0dac554f6f9f623",
+  "asked": "2026-12-23T11:54:23-06:00",
+  "on": "2026-12-23",
   "events": [
-   {
-    "title": "Mixed Mic",
-    "date": "2026-12-22",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Mixed Mic listed for Tuesday Dec 22; the page also says every first Tuesday of the month.",
-    "category": "open_mic"
-   },
    {
     "title": "Friday Fish Fry",
     "date": "2026-12-25",
     "start": "11:00",
     "end": "22:00",
     "price": null,
-    "description": "Friday fish fry.",
+    "description": "Friday fish fry special at The Harmony Bar and Grill.",
     "category": "food"
-   },
-   {
-    "title": "David Landau Kids Show",
-    "date": "2026-12-21",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5.0,
-    "description": "Weekly kids show every Monday.",
-    "category": "music"
    },
    {
     "title": "David Landau Kids Show",
@@ -489,7 +471,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Weekly kids show every Monday.",
+    "description": "Weekly Monday kids show with David Landau.",
     "category": "music"
    },
    {
@@ -498,8 +480,17 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5.0,
-    "description": "Weekly kids show every Monday.",
+    "description": "Weekly Monday kids show with David Landau.",
     "category": "music"
+   },
+   {
+    "title": "Mixed Mic",
+    "date": "2027-01-05",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Mixed mic on the first Tuesday of the month. The page lists the date as Tuesday December 29, but the recurring rule points to the first Tuesday, January 5.",
+    "category": "open_mic"
    }
   ]
  },
@@ -923,9 +914,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "58183e21a62c958c590ad562f379d5daee0941d8",
-  "asked": "2026-12-22T11:59:00-06:00",
-  "on": "2026-12-22",
+  "hash": "e9b3eab823d5f7b90b6daf8f9bf0ffb25473a87e",
+  "asked": "2026-12-23T11:54:37-06:00",
+  "on": "2026-12-23",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -1033,35 +1024,17 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "60a6a304f861cea429b817aa179330067510038b",
-  "asked": "2026-12-22T21:20:32-06:00",
-  "on": "2026-12-22",
+  "hash": "b2fe929d273f25609901c50a2d617996ece0647b",
+  "asked": "2026-12-23T11:55:11-06:00",
+  "on": "2026-12-23",
   "events": [
-   {
-    "title": "Baby & Toddler Storytime (ages birth to 3)",
-    "date": "2026-12-23",
-    "start": "09:30",
-    "end": "10:15",
-    "price": null,
-    "description": "Storytime for babies and toddlers, Central Library Youth Program Room.",
-    "category": "other"
-   },
-   {
-    "title": "Multi Age Storytime (children & families 5 & under)",
-    "date": "2026-12-23",
-    "start": "10:30",
-    "end": "11:00",
-    "price": null,
-    "description": "Storytime for children and families, Central Library Youth Program Room.",
-    "category": "other"
-   },
    {
     "title": "Baby Play Date",
     "date": "2026-12-23",
     "start": "11:30",
     "end": "12:30",
     "price": null,
-    "description": "Play date for babies at Goodman South Madison Library, Meeting Room 115.",
+    "description": "Baby play date at Goodman South Madison Library, Meeting Room 115.",
     "category": "other"
    },
    {
@@ -1088,7 +1061,7 @@
     "start": "10:00",
     "end": "12:00",
     "price": null,
-    "description": "Scrabble game at Lakeview Library, Community Room table side.",
+    "description": "Scrabble at Lakeview Library, Community Room, table side.",
     "category": "other"
    },
    {
@@ -1097,11 +1070,11 @@
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Knitting group at Lakeview Library, Community Room fireplace side.",
+    "description": "Knitting at Lakeview Library, Community Room, fireplace side.",
     "category": "other"
    },
    {
-    "title": "All-ages knitting circle",
+    "title": "All-ages Knitting Circle",
     "date": "2026-12-23",
     "start": "15:00",
     "end": "16:30",
@@ -1119,12 +1092,30 @@
     "category": "other"
    },
    {
+    "title": "Phoenix Force Winter STEM Workshop: Float or Sink",
+    "date": "2026-12-28",
+    "start": "10:30",
+    "end": "12:00",
+    "price": null,
+    "description": "Winter STEM workshop at Central Library, Youth Program Room.",
+    "category": "other"
+   },
+   {
+    "title": "Personal Archiving Lab Tutorials",
+    "date": "2026-12-28",
+    "start": "14:00",
+    "end": "16:00",
+    "price": null,
+    "description": "Personal archiving tutorials at Central Library, Media Lab.",
+    "category": "other"
+   },
+   {
     "title": "Munch Mobile Meals",
     "date": "2026-12-28",
     "start": "13:45",
     "end": "14:00",
     "price": null,
-    "description": "Munch Mobile Meals program at Goodman South Madison Library.",
+    "description": "Munch Mobile Meals at Goodman South Madison Library.",
     "category": "food"
    },
    {
@@ -1142,7 +1133,7 @@
     "start": "17:00",
     "end": "20:00",
     "price": null,
-    "description": "Evening open office hours at Imagination Center Library.",
+    "description": "Open office hours at Imagination Center Library.",
     "category": "other"
    },
    {
@@ -1155,6 +1146,15 @@
     "category": "other"
    },
    {
+    "title": "Family Matinee: Rascal",
+    "date": "2026-12-29",
+    "start": "14:00",
+    "end": "15:45",
+    "price": null,
+    "description": "Family film matinee at Pinney Library, Community Rooms A and B.",
+    "category": "film"
+   },
+   {
     "title": "Adult Knitting Group",
     "date": "2026-12-29",
     "start": "13:00",
@@ -1162,15 +1162,6 @@
     "price": null,
     "description": "Adult knitting group at Sequoya Library, Meeting Rooms A and B.",
     "category": "other"
-   },
-   {
-    "title": "Family Matinee: Rascal",
-    "date": "2026-12-29",
-    "start": "14:00",
-    "end": "15:45",
-    "price": null,
-    "description": "Family matinee screening of Rascal at Pinney Library, Community Rooms A and B.",
-    "category": "film"
    }
   ]
  },
@@ -1227,16 +1218,44 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "46ade465cce75be1085d39b45d85f01dd9712bcf",
-  "asked": "2026-12-22T21:20:40-06:00",
-  "on": "2026-12-22",
+  "hash": "ac179470e40578a5b2c8d644b05fb4f59f2f6982",
+  "asked": "2026-12-23T11:55:20-06:00",
+  "on": "2026-12-23",
   "events": []
  },
  "https://artlitlab.org/calendar": {
-  "hash": "177b445150aab55f62d8042169a7389aceb0c643",
-  "asked": "2026-12-22T11:59:31-06:00",
-  "on": "2026-12-22",
-  "events": []
+  "hash": "ea947ec828923941f5b16ac698fd5002479c451c",
+  "asked": "2026-12-23T11:55:09-06:00",
+  "on": "2026-12-23",
+  "events": [
+   {
+    "title": "Bridge Work: Processing Powers",
+    "date": "2026-12-23",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Exhibition running December 23, 2026 to January 9, 2027.",
+    "category": "other"
+   },
+   {
+    "title": "Bridge Work: The Sound That Only I Can Hear",
+    "date": "2026-12-23",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Exhibition running December 23, 2026 to January 9, 2027.",
+    "category": "other"
+   },
+   {
+    "title": "Bridge Work: Family // History",
+    "date": "2026-12-23",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Exhibition running December 23, 2026 to January 9, 2027.",
+    "category": "other"
+   }
+  ]
  },
  "https://bartelltheatre.org/": {
   "hash": "c5f49407978f2562bab3fa9e78569cc066ff84c3",
@@ -1571,9 +1590,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "c1fda5854f4dc9246e6a5e146ed494d063b1e037",
-  "asked": "2026-12-20T10:09:34-06:00",
-  "on": "2026-12-20",
+  "hash": "691e834f44c827663ca3e45c0103065212dd9527",
+  "asked": "2026-12-23T11:54:22-06:00",
+  "on": "2026-12-23",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -2040,9 +2059,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "78bfbac708b9a1e5cf2a2815c4d23cc2861bfba4",
-  "asked": "2026-12-22T11:58:38-06:00",
-  "on": "2026-12-22",
+  "hash": "97c60a84668e4f919e91aed1e7cb4c5e07b520bc",
+  "asked": "2026-12-23T11:54:18-06:00",
+  "on": "2026-12-23",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -2094,8 +2113,8 @@
  },
  "https://www.motherfools.com/event/20270103/january-art-reception-alyssa-reynolds": {
   "hash": "8ae3ec2a9f4c79739807d2f39653c896957b0b0b",
-  "asked": "2026-12-20T10:09:47-06:00",
-  "on": "2026-12-20",
+  "asked": "2026-12-23T11:54:37-06:00",
+  "on": "2026-12-23",
   "events": [
    {
     "title": "January Art Reception - Alyssa Reynolds",
@@ -2103,7 +2122,7 @@
     "start": "15:00",
     "end": "17:00",
     "price": 0,
-    "description": "Meet the artist at the January art show, As If It Could Be Helped. Free and open to the public.",
+    "description": "January art show opening; meet the artist. Free and open to the public.",
     "category": "other"
    }
   ]
@@ -2177,45 +2196,27 @@
   ]
  },
  "https://www.goodmancenter.org/": {
-  "hash": "b0f087574c180fed9af9aba10384efb9048605d2",
-  "asked": "2026-12-22T21:20:25-06:00",
-  "on": "2026-12-22",
+  "hash": "4ffbb5a4fd55e41d3eddebb0c97ee7b2bfdc2ec1",
+  "asked": "2026-12-23T11:55:03-06:00",
+  "on": "2026-12-23",
   "events": [
    {
-    "title": "Tuesday Food Pantry",
-    "date": "2026-12-22",
-    "start": "09:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Food pantry open Tuesday.",
-    "category": "food"
-   },
-   {
-    "title": "Goodman Menders: A Free Mending Service",
-    "date": "2026-12-22",
-    "start": "09:00",
-    "end": "11:30",
-    "price": 0,
-    "description": "Free simple clothing and fabric repair for anyone who needs it (4th Tuesdays).",
+    "title": "All Levels Yoga with Kelsey",
+    "date": "2026-12-23",
+    "start": "17:00",
+    "end": "18:00",
+    "price": 5,
+    "description": "All levels yoga, $5 drop-in fee required.",
     "category": "other"
    },
    {
-    "title": "Food Pantry (Wednesday)",
-    "date": "2026-12-23",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Food pantry open Wednesdays. Times not listed on the page.",
-    "category": "food"
-   },
-   {
-    "title": "Tuesday Food Pantry",
-    "date": "2027-01-05",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Food pantry open Tuesdays. Times not listed on the page.",
-    "category": "food"
+    "title": "All Levels Yoga with Kelsey",
+    "date": "2027-01-06",
+    "start": "17:00",
+    "end": "18:00",
+    "price": 5,
+    "description": "All levels yoga, $5 drop-in fee required.",
+    "category": "other"
    }
   ]
  },
@@ -2229,6 +2230,12 @@
   "hash": "2d1b096768ea47f34c18a8ed372f1a83c212440b",
   "asked": "2026-12-21T14:15:44-06:00",
   "on": "2026-12-21",
+  "events": []
+ },
+ "https://fairtradecoffeehouse.com/": {
+  "hash": "e71b9aecff28e8fe15a12dbf3ed638238c08b76b",
+  "asked": "2026-12-23T11:54:30-06:00",
+  "on": "2026-12-23",
   "events": []
  }
 }
