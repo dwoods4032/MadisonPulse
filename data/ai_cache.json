@@ -1033,10 +1033,146 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "cf0734f81dc0343a0f836a76aacea8bfa78b0a7b",
-  "asked": "2026-12-22T11:59:36-06:00",
+  "hash": "60a6a304f861cea429b817aa179330067510038b",
+  "asked": "2026-12-22T21:20:32-06:00",
   "on": "2026-12-22",
-  "events": []
+  "events": [
+   {
+    "title": "Baby & Toddler Storytime (ages birth to 3)",
+    "date": "2026-12-23",
+    "start": "09:30",
+    "end": "10:15",
+    "price": null,
+    "description": "Storytime for babies and toddlers, Central Library Youth Program Room.",
+    "category": "other"
+   },
+   {
+    "title": "Multi Age Storytime (children & families 5 & under)",
+    "date": "2026-12-23",
+    "start": "10:30",
+    "end": "11:00",
+    "price": null,
+    "description": "Storytime for children and families, Central Library Youth Program Room.",
+    "category": "other"
+   },
+   {
+    "title": "Baby Play Date",
+    "date": "2026-12-23",
+    "start": "11:30",
+    "end": "12:30",
+    "price": null,
+    "description": "Play date for babies at Goodman South Madison Library, Meeting Room 115.",
+    "category": "other"
+   },
+   {
+    "title": "Free Mending",
+    "date": "2026-12-23",
+    "start": "12:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Free mending session at Hawthorne Library.",
+    "category": "other"
+   },
+   {
+    "title": "Literacy Network Open Office Hours",
+    "date": "2026-12-23",
+    "start": "13:30",
+    "end": "16:30",
+    "price": null,
+    "description": "Open office hours at Imagination Center Library.",
+    "category": "other"
+   },
+   {
+    "title": "Scrabble at the Library",
+    "date": "2026-12-23",
+    "start": "10:00",
+    "end": "12:00",
+    "price": null,
+    "description": "Scrabble game at Lakeview Library, Community Room table side.",
+    "category": "other"
+   },
+   {
+    "title": "Knitting at the Library",
+    "date": "2026-12-23",
+    "start": "18:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Knitting group at Lakeview Library, Community Room fireplace side.",
+    "category": "other"
+   },
+   {
+    "title": "All-ages knitting circle",
+    "date": "2026-12-23",
+    "start": "15:00",
+    "end": "16:30",
+    "price": null,
+    "description": "All-ages knitting circle at Meadowridge Library.",
+    "category": "other"
+   },
+   {
+    "title": "Puzzle Swap!",
+    "date": "2026-12-26",
+    "start": "09:00",
+    "end": "16:00",
+    "price": null,
+    "description": "All-day puzzle swap at Sequoya Library, Meeting Rooms A and B.",
+    "category": "other"
+   },
+   {
+    "title": "Munch Mobile Meals",
+    "date": "2026-12-28",
+    "start": "13:45",
+    "end": "14:00",
+    "price": null,
+    "description": "Munch Mobile Meals program at Goodman South Madison Library.",
+    "category": "food"
+   },
+   {
+    "title": "Junk Journals",
+    "date": "2026-12-28",
+    "start": "14:00",
+    "end": "15:30",
+    "price": null,
+    "description": "Junk journal making session at Hawthorne Library, Community Room.",
+    "category": "other"
+   },
+   {
+    "title": "Literacy Network Open Office Hours",
+    "date": "2026-12-28",
+    "start": "17:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Evening open office hours at Imagination Center Library.",
+    "category": "other"
+   },
+   {
+    "title": "Pen Pals Writing Group",
+    "date": "2026-12-28",
+    "start": "18:30",
+    "end": "20:30",
+    "price": null,
+    "description": "Writing group at Pinney Library, Community Room A.",
+    "category": "other"
+   },
+   {
+    "title": "Adult Knitting Group",
+    "date": "2026-12-29",
+    "start": "13:00",
+    "end": "16:00",
+    "price": null,
+    "description": "Adult knitting group at Sequoya Library, Meeting Rooms A and B.",
+    "category": "other"
+   },
+   {
+    "title": "Family Matinee: Rascal",
+    "date": "2026-12-29",
+    "start": "14:00",
+    "end": "15:45",
+    "price": null,
+    "description": "Family matinee screening of Rascal at Pinney Library, Community Rooms A and B.",
+    "category": "film"
+   }
+  ]
  },
  "https://www.library.wisc.edu/music/": {
   "hash": "cafc95c3ffab3945c76aefa202dfd359cf7676c1",
@@ -1045,26 +1181,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "c12f2c19692688efe5a1d8faf5afee1841115fc8",
-  "asked": "2026-12-21T14:15:50-06:00",
-  "on": "2026-12-21",
+  "hash": "e7be4a395b3d74bdbfb378960c1cc4a5abe81c0d",
+  "asked": "2026-12-22T21:20:30-06:00",
+  "on": "2026-12-22",
   "events": [
-   {
-    "title": "Toy Story 2",
-    "date": "2026-12-22",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Library screening for family, children and teens.",
-    "category": "film"
-   },
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
     "date": "2026-12-24",
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Dream Bus mobile library stop at Creekside and Westside Elementary, open to families, children, teens and adults.",
+    "description": "Dream Bus Mobile Library at Creekside and Westside Elementary. Age group: family, children, teens, adults.",
     "category": "other"
    },
    {
@@ -1073,7 +1200,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Library screening for family, children and teens.",
+    "description": "Library screening of Toy Story 3. Age group: family, children, teens.",
+    "category": "film"
+   },
+   {
+    "title": "Toy Story 4",
+    "date": "2026-12-29",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Library screening of Toy Story 4. Age group: family, children, teens.",
     "category": "film"
    }
   ]
@@ -1091,8 +1227,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "4ee77922ec22466f31236091c428c2de84e466b6",
-  "asked": "2026-12-22T11:59:48-06:00",
+  "hash": "46ade465cce75be1085d39b45d85f01dd9712bcf",
+  "asked": "2026-12-22T21:20:40-06:00",
   "on": "2026-12-22",
   "events": []
  },
@@ -1147,8 +1283,8 @@
  },
  "https://www.overture.org/tickets-events/": {
   "hash": "8432ac64daf3a19c832544fe4d35ed12fce62b14",
-  "asked": "2026-12-19T19:56:52-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T21:20:42-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://artlitlab.org/events/write-ins": {
@@ -1228,9 +1364,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "de6b1590f840684306d27cf48911ac771523b991",
-  "asked": "2026-12-21T14:15:50-06:00",
-  "on": "2026-12-21",
+  "hash": "78ba8ce938aa21a6c94c5921056a707133804dff",
+  "asked": "2026-12-22T21:20:31-06:00",
+  "on": "2026-12-22",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -1238,7 +1374,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in with your device for help with a device or app.",
+    "description": "Drop-in help with devices or apps on Tuesdays.",
     "category": "other"
    },
    {
@@ -1247,7 +1383,16 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in with your device for help with a device or app.",
+    "description": "Drop-in help with devices or apps on Tuesdays.",
+    "category": "other"
+   },
+   {
+    "title": "Technology Tuesdays",
+    "date": "2027-01-05",
+    "start": null,
+    "end": null,
+    "price": null,
+    "description": "Drop-in help with devices or apps on Tuesdays.",
     "category": "other"
    }
   ]
@@ -1380,26 +1525,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "ee8b51e3a4ca53a1d77b2a9db6be241c190b6535",
-  "asked": "2026-12-21T14:15:53-06:00",
-  "on": "2026-12-21",
+  "hash": "2a1fe0a34916c2b8a4f8c5091a9f70625185947d",
+  "asked": "2026-12-22T21:20:33-06:00",
+  "on": "2026-12-22",
   "events": [
-   {
-    "title": "Toy Story 2",
-    "date": "2026-12-22",
-    "start": "10:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Family movie screening at the Sun Prairie Public Library. Age group: family, children 0-8, teens.",
-    "category": "film"
-   },
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
     "date": "2026-12-24",
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Dream Bus mobile library stop at Creekside and Westside Elementary. Open to all ages.",
+    "description": "Mobile library visit at Creekside and Westside Elementary. Ages: family, children 0-8, teens, adults.",
     "category": "other"
    },
    {
@@ -1408,7 +1544,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Family movie screening at the Sun Prairie Public Library. Age group: family, children 0-8, teens.",
+    "description": "Film screening. Ages: family, children 0-8, teens.",
+    "category": "film"
+   },
+   {
+    "title": "Toy Story 4",
+    "date": "2026-12-29",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Film screening. Ages: family, children 0-8, teens.",
     "category": "film"
    }
   ]
@@ -1590,40 +1735,6 @@
     "price": null,
     "description": "Share a 5-minute true, personal story at the mic, or come to listen. Sign-up starts at 6:30pm.",
     "category": "other"
-   }
-  ]
- },
- "http://www.fitchburgwi.gov/calendar.aspx?CID=22": {
-  "hash": "a479c7110da17894e237969b3dbdfb38ca5d278c",
-  "asked": "2026-11-22T12:31:45-06:00",
-  "on": "2026-11-22",
-  "events": [
-   {
-    "title": "Preschool Storytime",
-    "date": "2026-11-30",
-    "start": "09:30",
-    "end": "10:00",
-    "price": null,
-    "description": "30-minute storytime for preschool ages 2-5 with stories, songs, and movement.",
-    "category": "other"
-   },
-   {
-    "title": "Preschool Storytime",
-    "date": "2026-11-30",
-    "start": "11:00",
-    "end": "11:30",
-    "price": null,
-    "description": "30-minute storytime for preschool ages 2-5 with stories, songs, and movement.",
-    "category": "other"
-   },
-   {
-    "title": "Movie and Hot Cocoa",
-    "date": "2026-11-30",
-    "start": "18:00",
-    "end": "19:30",
-    "price": null,
-    "description": "Movie and hot cocoa at the Fitchburg Public Library, kids' program.",
-    "category": "film"
    }
   ]
  },
@@ -1811,9 +1922,9 @@
   "events": []
  },
  "https://indiecoffee.net/index.html": {
-  "hash": "5f6a29e8bcff3ea93f09beefad44bf04b548ecc2",
-  "asked": "2026-11-28T21:45:10-06:00",
-  "on": "2026-11-28",
+  "hash": "a1f264489e90c6ce25fb27eab3e62e74499e8bf4",
+  "asked": "2026-12-22T21:19:54-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-11/dark-holiday-bazaar": {
@@ -1999,8 +2110,8 @@
  },
  "https://www.veracourt.org/events": {
   "hash": "95a9bda27545fa38d5e5d8610ff2bc4bcb0c30b6",
-  "asked": "2026-12-19T19:56:35-06:00",
-  "on": "2026-12-19",
+  "asked": "2026-12-22T21:20:23-06:00",
+  "on": "2026-12-22",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-12/words-nerds": {
@@ -2066,8 +2177,8 @@
   ]
  },
  "https://www.goodmancenter.org/": {
-  "hash": "3a011c897b76addd8800956cb17f3be33bbea7f9",
-  "asked": "2026-12-22T11:59:28-06:00",
+  "hash": "b0f087574c180fed9af9aba10384efb9048605d2",
+  "asked": "2026-12-22T21:20:25-06:00",
   "on": "2026-12-22",
   "events": [
    {
@@ -2076,7 +2187,7 @@
     "start": "09:00",
     "end": "12:00",
     "price": null,
-    "description": "Food pantry open Tuesday morning.",
+    "description": "Food pantry open Tuesday.",
     "category": "food"
    },
    {
@@ -2085,25 +2196,25 @@
     "start": "09:00",
     "end": "11:30",
     "price": 0,
-    "description": "Free clothing and fabric mending for anyone who needs simple fixes (4th Tuesday).",
+    "description": "Free simple clothing and fabric repair for anyone who needs it (4th Tuesdays).",
     "category": "other"
    },
    {
-    "title": "Food Pantry (regular open day)",
+    "title": "Food Pantry (Wednesday)",
     "date": "2026-12-23",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Food pantry is open Tuesdays, Wednesdays and Thursdays; no times listed on the page.",
+    "description": "Food pantry open Wednesdays. Times not listed on the page.",
     "category": "food"
    },
    {
-    "title": "Food Pantry (regular open day)",
+    "title": "Tuesday Food Pantry",
     "date": "2027-01-05",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Food pantry is open Tuesdays, Wednesdays and Thursdays; no times listed on the page.",
+    "description": "Food pantry open Tuesdays. Times not listed on the page.",
     "category": "food"
    }
   ]

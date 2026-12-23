@@ -1,19 +1,20 @@
 {
- "generated_at": "2026-12-22T12:00:03-06:00",
- "total_events": 281,
+ "generated_at": "2026-12-22T21:20:54-06:00",
+ "total_events": 283,
  "in_more_than_one_source": 6,
  "sources": {
   "AI page reading": {
-   "events": 67,
-   "unique_events": 63,
+   "events": 72,
+   "unique_events": 68,
    "overlap": {
     "Isthmus": 2,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 25,
+   "venues": 26,
    "unique_venues": [
     "Aftershock Classic Arcade",
+    "Alicia Ashman Library",
     "Arts + Literature Laboratory",
     "Bartell Theatre",
     "Central Library",
@@ -38,8 +39,8 @@
    ]
   },
   "Isthmus": {
-   "events": 166,
-   "unique_events": 162,
+   "events": 164,
+   "unique_events": 160,
    "overlap": {
     "AI page reading": 2,
     "Ticketmaster": 0,
@@ -115,8 +116,8 @@
    ]
   },
   "Ticketmaster": {
-   "events": 17,
-   "unique_events": 15,
+   "events": 16,
+   "unique_events": 14,
    "overlap": {
     "AI page reading": 2,
     "Isthmus": 0,
