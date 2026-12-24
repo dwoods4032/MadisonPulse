@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T21:16:17-06:00",
+ "generated_at": "2026-12-24T11:47:26-06:00",
  "venues_checked": 218,
- "venues_with_events": 45,
- "venues_with_feeds": 64,
- "events": 268,
- "filtered_out": 56,
+ "venues_with_events": 42,
+ "venues_with_feeds": 62,
+ "events": 233,
+ "filtered_out": 49,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -13,22 +13,8 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 163,
-   "error": "used today's copy (read once a day)"
-  },
-  {
-   "name": "AI page reading",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 96,
-   "error": "",
-   "calls": 15,
-   "tokens_in": 31962,
-   "tokens_out": 12201,
-   "est_cost_usd": 0.0093
+   "raw_events": 131,
+   "error": ""
   },
   {
    "name": "Comedy Club on State",
@@ -41,8 +27,22 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 79,
+   "raw_events": 78,
    "error": ""
+  },
+  {
+   "name": "AI page reading",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 72,
+   "error": "",
+   "calls": 16,
+   "tokens_in": 27816,
+   "tokens_out": 7494,
+   "est_cost_usd": 0.0065
   },
   {
    "name": "Atwood Music Hall",
@@ -69,7 +69,7 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 25,
+   "raw_events": 24,
    "error": ""
   },
   {
@@ -84,16 +84,6 @@
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 17,
-   "error": ""
-  },
-  {
    "name": "Ticketmaster",
    "kind": "source",
    "website": "",
@@ -101,16 +91,6 @@
     "ticketmaster"
    ],
    "raw_events": 16,
-   "error": ""
-  },
-  {
-   "name": "Harmony Bar & Grill",
-   "kind": "bar",
-   "website": "https://www.harmonybarandgrill.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 13,
    "error": ""
   },
   {
@@ -123,6 +103,16 @@
     "jsonld",
     "jsonld",
     "jsonld"
+   ],
+   "raw_events": 12,
+   "error": ""
+  },
+  {
+   "name": "Harmony Bar & Grill",
+   "kind": "bar",
+   "website": "https://www.harmonybarandgrill.com/",
+   "feeds": [
+    "ai"
    ],
    "raw_events": 12,
    "error": ""
@@ -148,21 +138,17 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 9,
+   "raw_events": 8,
    "error": ""
   },
   {
-   "name": "Lone Girl Tap Room And Pizza Company",
-   "kind": "bar",
-   "website": "https://thelonegirl.com",
+   "name": "Sun Prairie Public Library",
+   "kind": "library",
+   "website": "https://www.sunprairiepubliclibrary.org/",
    "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
+    "ai"
    ],
-   "raw_events": 7,
+   "raw_events": 8,
    "error": ""
   },
   {
@@ -191,20 +177,23 @@
    "error": ""
   },
   {
-   "name": "Delta Beer Lab",
-   "kind": "brewery",
-   "website": "https://www.delta.beer/",
+   "name": "Lone Girl Tap Room And Pizza Company",
+   "kind": "bar",
+   "website": "https://thelonegirl.com",
    "feeds": [
-    "squarespace",
-    "ai"
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
    ],
    "raw_events": 6,
    "error": ""
   },
   {
-   "name": "Sun Prairie Public Library",
-   "kind": "library",
-   "website": "https://www.sunprairiepubliclibrary.org/",
+   "name": "The Kickback",
+   "kind": "bar",
+   "website": "https://thekickback.bar/",
    "feeds": [
     "ai"
    ],
@@ -222,6 +211,17 @@
    "error": ""
   },
   {
+   "name": "Delta Beer Lab",
+   "kind": "brewery",
+   "website": "https://www.delta.beer/",
+   "feeds": [
+    "squarespace",
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
    "name": "Full Mile Beer Company & Kitchen",
    "kind": "brewery",
    "website": "https://www.fullmilebeercompany.com/",
@@ -232,23 +232,11 @@
    "error": ""
   },
   {
-   "name": "The Kickback",
+   "name": "One Social Bar",
    "kind": "bar",
-   "website": "https://thekickback.bar/",
+   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
    "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
-   "name": "Waunakee Public Library",
-   "kind": "library",
-   "website": "https://www.waunakeepubliclibrary.org/",
-   "feeds": [
-    "jsonld",
-    "jsonld",
-    "jsonld",
+    "tribe",
     "jsonld"
    ],
    "raw_events": 4,
@@ -297,29 +285,19 @@
    "error": ""
   },
   {
+   "name": "Crystal Corner Bar",
+   "kind": "bar",
+   "website": "https://thecrystalcornerbar.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
    "name": "Flight Wine & Bourbon Bar",
    "kind": "bar",
    "website": "https://flightwi.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Goodman Community Center",
-   "kind": "community",
-   "website": "https://www.goodmancenter.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Goodman Community Center",
-   "kind": "community",
-   "website": "https://www.goodmancenter.org/",
    "feeds": [
     "ai"
    ],
@@ -350,26 +328,6 @@
    "name": "Old Sugar Distillery",
    "kind": "brewery",
    "website": "https://oldsugardistillery.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [
     "ai"
    ],
@@ -417,23 +375,23 @@
    "error": ""
   },
   {
+   "name": "Waunakee Public Library",
+   "kind": "library",
+   "website": "https://www.waunakeepubliclibrary.org/",
+   "feeds": [
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
    "name": "Bridge Lakepoint Waunona Neighborhood Center",
    "kind": "community",
    "website": "https://www.blwcenter.org/",
    "feeds": [
     "squarespace",
-    "jsonld",
     "jsonld"
-   ],
-   "raw_events": 1,
-   "error": ""
-  },
-  {
-   "name": "Children's Theater of Madison",
-   "kind": "venue",
-   "website": "https://ctmtheater.org/",
-   "feeds": [
-    "ai"
    ],
    "raw_events": 1,
    "error": ""
@@ -443,7 +401,28 @@
    "kind": "bar",
    "website": "https://comebackintavern.com/",
    "feeds": [
-    "tribe"
+    "tribe",
+    "jsonld"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
+   "name": "Goodman Community Center",
+   "kind": "community",
+   "website": "https://www.goodmancenter.org/",
+   "feeds": [
+    "jsonld"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
+   "name": "Goodman Community Center",
+   "kind": "community",
+   "website": "https://www.goodmancenter.org/",
+   "feeds": [
+    "jsonld"
    ],
    "raw_events": 1,
    "error": ""
@@ -482,16 +461,6 @@
    "name": "Veterans Memorial Park",
    "kind": "veterans",
    "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 1,
-   "error": ""
-  },
-  {
-   "name": "Waunakee Village Center",
-   "kind": "community",
-   "website": "https://www.vil.waunakee.wi.us/187/Village-Center",
    "feeds": [
     "ai"
    ],
@@ -624,7 +593,7 @@
    "website": "https://blacklocustcafe.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "site unreachable"
+   "error": ""
   },
   {
    "name": "Bowl-A-Vard Lanes",
@@ -632,7 +601,7 @@
    "website": "https://bowlavard.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ConnectionError: HTTPSConnectionPool(host='bowlavard.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='bowlavard.com', port=443): Failed to establi"
   },
   {
    "name": "Bradbury's Coffee",
@@ -707,11 +676,29 @@
    "error": "PermissionError: robots.txt disallows https://www.facebook.com/cargocoffeeeast/"
   },
   {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Centro",
    "kind": "community",
    "website": "https://www.micentro.org/",
    "feeds": [
     "squarespace"
+   ],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Children's Theater of Madison",
+   "kind": "venue",
+   "website": "https://ctmtheater.org/",
+   "feeds": [
+    "tribe"
    ],
    "raw_events": 0,
    "error": ""
@@ -773,14 +760,6 @@
    "feeds": [],
    "raw_events": 0,
    "error": "ReadTimeout: HTTPSConnectionPool(host='order.irongrillbbqbrew.com', port=443): Read timed out. (read timeout=15)"
-  },
-  {
-   "name": "Crystal Corner Bar",
-   "kind": "bar",
-   "website": "https://thecrystalcornerbar.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
   },
   {
    "name": "D'Vino",
@@ -1262,7 +1241,7 @@
   {
    "name": "Moka",
    "kind": "cafe",
-   "website": "https://www.mymokacoffee.com/",
+   "website": "https://mymokacoffee.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1270,7 +1249,7 @@
   {
    "name": "Moka",
    "kind": "cafe",
-   "website": "https://mymokacoffee.com/",
+   "website": "https://www.mymokacoffee.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1350,14 +1329,6 @@
    "error": ""
   },
   {
-   "name": "One Social Bar",
-   "kind": "bar",
-   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Orpheum Theatre",
    "kind": "venue",
    "website": "https://madisonorpheum.com/",
@@ -1420,6 +1391,14 @@
    "feeds": [],
    "raw_events": 0,
    "error": "PermissionError: robots.txt disallows https://linktr.ee/pksuw"
+  },
+  {
+   "name": "Pinney Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
   },
   {
    "name": "Plaza Bar",
@@ -1491,6 +1470,14 @@
    "name": "Roxxy",
    "kind": "bar",
    "website": "https://www.roxxybar.com/location/madison/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1620,14 +1607,6 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Starbucks",
-   "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/1030659/rimrock-beltline-2157-rimrock-rd-madison-wi-537131443-us",
    "feeds": [],
    "raw_events": 0,
@@ -1637,6 +1616,14 @@
    "name": "Starbucks",
    "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/1040048/verona-ave-west-end-circle-147-west-end-circle-verona-wi-53593-us",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Starbucks",
+   "kind": "cafe",
+   "website": "https://www.starbucks.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1849,6 +1836,14 @@
    "error": ""
   },
   {
+   "name": "Waunakee Village Center",
+   "kind": "community",
+   "website": "https://www.vil.waunakee.wi.us/187/Village-Center",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Whisky Jack's Saloon",
    "kind": "bar",
    "website": "https://www.whiskeyjacksmadtown.com/",
@@ -1880,7 +1875,7 @@
    "website": "https://www.wisconsinhistory.org",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "site unreachable"
   },
   {
    "name": "Wonderstate Coffee",

@@ -40,10 +40,20 @@
   ]
  },
  "https://thecrystalcornerbar.com/Calendar.htm": {
-  "hash": "1e63d4e54a924b2c0fd846e259e223df9c88d57e",
-  "asked": "2026-12-16T14:17:16-06:00",
-  "on": "2026-12-16",
-  "events": []
+  "hash": "703c66b4cfd314fb5d6cc5d80e630e7717b732e2",
+  "asked": "2026-12-24T11:44:00-06:00",
+  "on": "2026-12-24",
+  "events": [
+   {
+    "title": "Rock N Roll, Totally Cashed, Whippets, The Scratch-Offs, Lunar Moth",
+    "date": "2026-12-31",
+    "start": "21:00",
+    "end": null,
+    "price": 15,
+    "description": "Live music bill with five bands at Crystal Corner Bar.",
+    "category": "music"
+   }
+  ]
  },
  "https://www.doubletapbeercade.com/location/madison/": {
   "hash": "93be21aacac40e1bfab878bcd8ee10cada92e86f",
@@ -132,10 +142,20 @@
   ]
  },
  "https://www.thecrystalcornerbar.com/Calendar.htm": {
-  "hash": "1e63d4e54a924b2c0fd846e259e223df9c88d57e",
-  "asked": "2026-12-16T14:17:17-06:00",
-  "on": "2026-12-16",
-  "events": []
+  "hash": "703c66b4cfd314fb5d6cc5d80e630e7717b732e2",
+  "asked": "2026-12-24T11:44:02-06:00",
+  "on": "2026-12-24",
+  "events": [
+   {
+    "title": "Rock N Roll, Totally Cashed, Whippets, The Scratch-Offs, Lunar Moth",
+    "date": "2026-12-31",
+    "start": "21:00",
+    "end": null,
+    "price": 15,
+    "description": "Live rock show with five bands, $15, starting 9:00 PM.",
+    "category": "music"
+   }
+  ]
  },
  "http://www.thelaureltavern.com/specials-1.html": {
   "hash": "e29b32223cc2e13aeda50e66a0d9672eccc0dada",
@@ -162,26 +182,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "33e3d6e0dfa4a2af2f7e9f34a36849b8e821e613",
-  "asked": "2026-12-23T11:54:18-06:00",
-  "on": "2026-12-23",
+  "hash": "946d5c741736ce23180239159e67aee7e47ca0d8",
+  "asked": "2026-12-24T11:44:12-06:00",
+  "on": "2026-12-24",
   "events": [
-   {
-    "title": "Cork n' Bottle String Band",
-    "date": "2026-12-23",
-    "start": "18:30",
-    "end": "20:30",
-    "price": 0,
-    "description": "Madison bluegrass band; no cover.",
-    "category": "music"
-   },
    {
     "title": "David Landau Kid Show",
     "date": "2026-12-28",
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with kid menu; $5 cover.",
+    "description": "Kids music show with David Landau, with the kid menu available. $5 cover, 5:30 start.",
     "category": "music"
    },
    {
@@ -190,7 +201,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Solo singer/songwriter show with acoustic guitar, looper and harmonica; no cover.",
+    "description": "Solo show by Madison singer/songwriter Robert J. with acoustic guitar, looper, and harmonica. No cover.",
     "category": "music"
    },
    {
@@ -199,16 +210,16 @@
     "start": "17:00",
     "end": "19:30",
     "price": 25,
-    "description": "New Year's Eve gathering with SpareTime Bluegrass Band; $25 advance, $35 at the door, general admission.",
+    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30. $25 advance, $35 at the door; general admission.",
     "category": "music"
    },
    {
-    "title": "A Very Harmonious New Year's Eve (3 Sheeps Brewing Co presents)",
+    "title": "A Very Harmonious New Year's Eve (3 Sheeps Brewing Co Presents)",
     "date": "2026-12-31",
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "21+ NYE show featuring Racing Pulse and Marigold Motel, with midnight champagne toast; $12 advance, $15 at the door.",
+    "description": "New Year's Eve show featuring the Racing Pulse and Marigold Motel, with a champagne toast at midnight and $1 off 3 Sheeps taps. $12 advance, $15 at the door. 21+. Doors 9pm.",
     "category": "music"
    },
    {
@@ -217,7 +228,7 @@
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Reggae roots band with a Latin touch; 21+, $10 cover.",
+    "description": "Reggae roots band with Latin influences playing originals and covers. $10 cover, 21+.",
     "category": "music"
    },
    {
@@ -226,7 +237,7 @@
     "start": "16:00",
     "end": "19:00",
     "price": 15,
-    "description": "Madison Americana duo with special guest drummer Erik Radloff; $15 suggested donation.",
+    "description": "Madison husband-and-wife Americana duo with special guest drummer Erik Radloff. $15 suggested donation.",
     "category": "music"
    },
    {
@@ -235,7 +246,7 @@
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Open mic hosted by Max; sign-up at 6:30, performances from 7pm.",
+    "description": "Open mic hosted by Max. Sign-up at 6:30, performances starting at 7pm.",
     "category": "open_mic"
    },
    {
@@ -244,8 +255,17 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Trivia hosted by Paul; free, held the 1st and 3rd Wednesday of each month.",
+    "description": "Trivia hosted by Paul. Free, 6:30 start.",
     "category": "trivia"
+   },
+   {
+    "title": "Dan McGuire/Dave Tamkin",
+    "date": "2027-01-07",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Slow-cooked rock 'n roll from Dan McGuire of Rockford, IL, with Dave Tamkin. No cover, 6:30 start.",
+    "category": "music"
    }
   ]
  },
@@ -269,44 +289,35 @@
  },
  "http://www.monkeyshinesbarandgrill.com/events/": {
   "hash": "166312ea2b4df53011098a651bf1fe0f38aa10b0",
-  "asked": "2026-12-15T02:39:46-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-24T11:44:16-06:00",
+  "on": "2026-12-24",
   "events": [
-   {
-    "title": "Thursday Meat Raffle",
-    "date": "2026-12-17",
-    "start": "16:30",
-    "end": "18:00",
-    "price": null,
-    "description": "Weekly Thursday meat raffle, 4:30 pm to 6:00 pm.",
-    "category": "other"
-   },
-   {
-    "title": "Friday Night Fish Fry",
-    "date": "2026-12-18",
-    "start": "16:30",
-    "end": "21:00",
-    "price": null,
-    "description": "Weekly Friday night fish fry, 4:30 pm to 9:00 pm.",
-    "category": "food"
-   },
    {
     "title": "Thursday Meat Raffle",
     "date": "2026-12-24",
     "start": "16:30",
     "end": "18:00",
     "price": null,
-    "description": "Weekly Thursday meat raffle, 4:30 pm to 6:00 pm.",
+    "description": "Weekly meat raffle at Monkeyshines.",
     "category": "other"
    },
    {
-    "title": "Friday Night Fish Fry",
-    "date": "2026-12-25",
+    "title": "Thursday Meat Raffle",
+    "date": "2026-12-31",
     "start": "16:30",
-    "end": "21:00",
+    "end": "18:00",
     "price": null,
-    "description": "Weekly Friday night fish fry, 4:30 pm to 9:00 pm.",
-    "category": "food"
+    "description": "Weekly meat raffle at Monkeyshines.",
+    "category": "other"
+   },
+   {
+    "title": "Thursday Meat Raffle",
+    "date": "2027-01-07",
+    "start": "16:30",
+    "end": "18:00",
+    "price": null,
+    "description": "Weekly meat raffle at Monkeyshines.",
+    "category": "other"
    }
   ]
  },
@@ -616,25 +627,25 @@
  },
  "https://oldsugardistillery.com/private-events/": {
   "hash": "84cba732ced6ecb8f6a0b7047c48ae7e951eb5de",
-  "asked": "2026-12-15T02:39:56-06:00",
-  "on": "2026-12-15",
+  "asked": "2026-12-24T11:44:31-06:00",
+  "on": "2026-12-24",
   "events": [
-   {
-    "title": "Distillery Tour",
-    "date": "2026-12-19",
-    "start": "13:30",
-    "end": null,
-    "price": null,
-    "description": "Recurring Saturday distillery tour at 1:30PM, listed in the page footer.",
-    "category": "other"
-   },
    {
     "title": "Distillery Tour",
     "date": "2026-12-26",
     "start": "13:30",
     "end": null,
     "price": null,
-    "description": "Recurring Saturday distillery tour at 1:30PM, listed in the page footer.",
+    "description": "Saturday distillery tour at 1:30PM, per the Tours listing.",
+    "category": "other"
+   },
+   {
+    "title": "Distillery Tour",
+    "date": "2027-01-02",
+    "start": "13:30",
+    "end": null,
+    "price": null,
+    "description": "Saturday distillery tour at 1:30PM, per the Tours listing.",
     "category": "other"
    }
   ]
@@ -707,26 +718,17 @@
   "events": []
  },
  "https://www.statelinedistillery.com/cocktail-lounge/events": {
-  "hash": "b215f0926e36576670affd1deb24ee066b50f4a9",
-  "asked": "2026-12-21T14:14:59-06:00",
-  "on": "2026-12-21",
+  "hash": "0486f59eec77a24f903d4e9404155dccb1eacbd3",
+  "asked": "2026-12-24T11:44:34-06:00",
+  "on": "2026-12-24",
   "events": [
-   {
-    "title": "Inspired Alchemy Chocolate Pop Up",
-    "date": "2026-12-22",
-    "start": "18:00",
-    "end": "21:00",
-    "price": null,
-    "description": "Chocolate pop-up at State Line Distillery Cocktail Lounge.",
-    "category": "food"
-   },
    {
     "title": "Out of Town Party",
     "date": "2026-12-26",
     "start": "15:00",
     "end": "22:00",
     "price": null,
-    "description": "Out of Town Party at State Line Distillery.",
+    "description": "Out of Town Party at State Line Distillery Cocktail Lounge.",
     "category": "other"
    },
    {
@@ -735,7 +737,7 @@
     "start": "15:00",
     "end": "00:00",
     "price": null,
-    "description": "New Year's Eve party with Level 5 Donuts at State Line Distillery.",
+    "description": "New Year's Eve party with Level 5 Donuts at State Line Distillery Cocktail Lounge.",
     "category": "other"
    }
   ]
@@ -1042,157 +1044,21 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "d426976318b8a84cf04bb1ce75da5f5094ab75f1",
-  "asked": "2026-12-23T21:15:59-06:00",
-  "on": "2026-12-23",
-  "events": [
-   {
-    "title": "Knitting at the Library",
-    "date": "2026-12-23",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Knitting at Lakeview Library, Community Room - Fireplace Side.",
-    "category": "other"
-   },
-   {
-    "title": "Puzzle Swap!",
-    "date": "2026-12-26",
-    "start": "09:00",
-    "end": "16:00",
-    "price": null,
-    "description": "All-day puzzle swap at Sequoya Library, Meeting Rooms A and B.",
-    "category": "other"
-   },
-   {
-    "title": "Phoenix Force Winter STEM Workshop: Float or Sink",
-    "date": "2026-12-28",
-    "start": "10:30",
-    "end": "12:00",
-    "price": null,
-    "description": "Winter STEM workshop at Central Library, Youth Program Room.",
-    "category": "other"
-   },
-   {
-    "title": "Personal Archiving Lab Tutorials",
-    "date": "2026-12-28",
-    "start": "14:00",
-    "end": "16:00",
-    "price": null,
-    "description": "Archiving tutorials at Central Library, Media Lab.",
-    "category": "other"
-   },
-   {
-    "title": "Munch Mobile Meals",
-    "date": "2026-12-28",
-    "start": "13:45",
-    "end": "14:00",
-    "price": null,
-    "description": "Mobile meals pickup at Goodman South Madison Library.",
-    "category": "other"
-   },
-   {
-    "title": "Free Mending at Goodman South Library",
-    "date": "2026-12-28",
-    "start": "16:00",
-    "end": "18:00",
-    "price": null,
-    "description": "Free mending session at Goodman South Madison Library, Meeting Room 115.",
-    "category": "other"
-   },
-   {
-    "title": "Junk Journals",
-    "date": "2026-12-28",
-    "start": "14:00",
-    "end": "15:30",
-    "price": null,
-    "description": "Junk journal making at Hawthorne Library, Community Room.",
-    "category": "other"
-   },
-   {
-    "title": "Literacy Network Open Office Hours",
-    "date": "2026-12-28",
-    "start": "17:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Open office hours at Imagination Center Library.",
-    "category": "other"
-   },
-   {
-    "title": "We Read to a Dog",
-    "date": "2026-12-28",
-    "start": "15:00",
-    "end": "16:00",
-    "price": null,
-    "description": "Children read to a dog at Lakeview Library, Community Room - Fireplace Side.",
-    "category": "other"
-   },
-   {
-    "title": "Qigong at Meadowridge",
-    "date": "2026-12-28",
-    "start": "13:00",
-    "end": "14:00",
-    "price": null,
-    "description": "Qigong session at Meadowridge Library, Quiet/Socializing Room.",
-    "category": "other"
-   },
-   {
-    "title": "Pajama Storytime",
-    "date": "2026-12-28",
-    "start": "17:30",
-    "end": "18:30",
-    "price": null,
-    "description": "Pajama storytime at Meadowridge Library.",
-    "category": "other"
-   },
-   {
-    "title": "Pen Pals Writing Group",
-    "date": "2026-12-28",
-    "start": "18:30",
-    "end": "20:30",
-    "price": null,
-    "description": "Writing group at Pinney Library, Community Room A.",
-    "category": "other"
-   },
-   {
-    "title": "Literacy Network Open Office Hours",
-    "date": "2026-12-29",
-    "start": "10:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Open office hours at Imagination Center Library.",
-    "category": "other"
-   },
-   {
-    "title": "Family Matinee: Rascal",
-    "date": "2026-12-29",
-    "start": "14:00",
-    "end": "15:45",
-    "price": null,
-    "description": "Family film matinee at Pinney Library, Community Rooms A and B.",
-    "category": "film"
-   },
-   {
-    "title": "Adult Knitting Group",
-    "date": "2026-12-29",
-    "start": "13:00",
-    "end": "16:00",
-    "price": null,
-    "description": "Adult knitting group at Sequoya Library, Meeting Rooms A and B.",
-    "category": "other"
-   }
-  ]
+  "hash": "2ae712199549f087bd904d5310cc993d1b12c19d",
+  "asked": "2026-12-24T11:46:49-06:00",
+  "on": "2026-12-24",
+  "events": []
  },
  "https://www.library.wisc.edu/music/": {
-  "hash": "cafc95c3ffab3945c76aefa202dfd359cf7676c1",
-  "asked": "2026-12-21T14:15:46-06:00",
-  "on": "2026-12-21",
+  "hash": "ef1a74efc745ad0ff5df5bffdfede2cbe8e1a6d8",
+  "asked": "2026-12-24T11:46:11-06:00",
+  "on": "2026-12-24",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "e7be4a395b3d74bdbfb378960c1cc4a5abe81c0d",
-  "asked": "2026-12-22T21:20:30-06:00",
-  "on": "2026-12-22",
+  "hash": "52704425b98c50fe425a45fef9d31e5480f1ef2b",
+  "asked": "2026-12-24T11:46:25-06:00",
+  "on": "2026-12-24",
   "events": [
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
@@ -1200,7 +1066,7 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Dream Bus Mobile Library at Creekside and Westside Elementary. Age group: family, children, teens, adults.",
+    "description": "Dream Bus Mobile Library stop at Creekside and Westside Elementary; all ages.",
     "category": "other"
    },
    {
@@ -1209,7 +1075,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Library screening of Toy Story 3. Age group: family, children, teens.",
+    "description": "Film screening; family and children ages 0-8, teens.",
     "category": "film"
    },
    {
@@ -1218,7 +1084,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Library screening of Toy Story 4. Age group: family, children, teens.",
+    "description": "Film screening; family and children ages 0-8, teens.",
+    "category": "film"
+   },
+   {
+    "title": "Toy Story 5",
+    "date": "2026-12-30",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Film screening; family and children ages 0-8, teens.",
     "category": "film"
    }
   ]
@@ -1547,9 +1422,9 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "2a1fe0a34916c2b8a4f8c5091a9f70625185947d",
-  "asked": "2026-12-22T21:20:33-06:00",
-  "on": "2026-12-22",
+  "hash": "1caa3c1756d09def4fd87a3a1eb318d1b27a6f6a",
+  "asked": "2026-12-24T11:46:27-06:00",
+  "on": "2026-12-24",
   "events": [
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
@@ -1557,7 +1432,7 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Mobile library visit at Creekside and Westside Elementary. Ages: family, children 0-8, teens, adults.",
+    "description": "Dream Bus Mobile Library stop at Creekside and Westside Elementary; ages family, children, teens, and adults.",
     "category": "other"
    },
    {
@@ -1566,7 +1441,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Film screening. Ages: family, children 0-8, teens.",
+    "description": "Library movie screening for family, children, and teens.",
     "category": "film"
    },
    {
@@ -1575,7 +1450,16 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Film screening. Ages: family, children 0-8, teens.",
+    "description": "Library movie screening for family, children, and teens.",
+    "category": "film"
+   },
+   {
+    "title": "Toy Story 5",
+    "date": "2026-12-30",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Library movie screening for family, children, and teens.",
     "category": "film"
    }
   ]
@@ -1587,9 +1471,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "691e834f44c827663ca3e45c0103065212dd9527",
-  "asked": "2026-12-23T11:54:22-06:00",
-  "on": "2026-12-23",
+  "hash": "e38a3358b01ae04c477b05f05351359024d7a5ec",
+  "asked": "2026-12-24T11:44:26-06:00",
+  "on": "2026-12-24",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -1701,40 +1585,6 @@
   "on": "2026-11-30",
   "events": []
  },
- "https://thekickback.bar/premier-trivia-tuesday-nov-24/": {
-  "hash": "c532359b2c99e16ef374bb860bf2c4022f44fda4",
-  "asked": "2026-11-24T01:05:37-06:00",
-  "on": "2026-11-24",
-  "events": [
-   {
-    "title": "Premier Trivia Tuesday",
-    "date": "2026-11-24",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Wisconsin's live trivia with multiple rounds; play solo or in a team for prizes.",
-    "category": "trivia"
-   },
-   {
-    "title": "Premier Trivia Tuesday",
-    "date": "2026-12-01",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Wisconsin's live trivia with multiple rounds; play solo or in a team for prizes.",
-    "category": "trivia"
-   },
-   {
-    "title": "Premier Trivia Tuesday",
-    "date": "2026-12-08",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Wisconsin's live trivia with multiple rounds; play solo or in a team for prizes.",
-    "category": "trivia"
-   }
-  ]
- },
  "https://motherfools.com/event/20261204/mad-city-story-slam-surprise": {
   "hash": "e33eb9adb1bcec571cee214ea2346af0e828e332",
   "asked": "2026-12-07T18:31:34-06:00",
@@ -1832,46 +1682,6 @@
   "on": "2026-11-25",
   "events": []
  },
- "https://www.fitchburgwi.gov/m/calendar?cat=24": {
-  "hash": "9f3bd60910aef64e25692bbc4c6c9a8f33e1c026",
-  "asked": "2026-11-24T01:07:46-06:00",
-  "on": "2026-11-24",
-  "events": []
- },
- "https://www.fitchburgwi.gov/m/calendar?cat=22": {
-  "hash": "a479c7110da17894e237969b3dbdfb38ca5d278c",
-  "asked": "2026-11-24T01:07:48-06:00",
-  "on": "2026-11-24",
-  "events": [
-   {
-    "title": "Preschool Storytime",
-    "date": "2026-11-30",
-    "start": "09:30",
-    "end": "10:00",
-    "price": null,
-    "description": "30-minute storytime for preschool-age children (ages 2-5) with stories, songs, and movement.",
-    "category": "other"
-   },
-   {
-    "title": "Preschool Storytime",
-    "date": "2026-11-30",
-    "start": "11:00",
-    "end": "11:30",
-    "price": null,
-    "description": "30-minute storytime for preschool-age children (ages 2-5) with stories, songs, and movement.",
-    "category": "other"
-   },
-   {
-    "title": "Movie and Hot Cocoa",
-    "date": "2026-11-30",
-    "start": "18:00",
-    "end": "19:30",
-    "price": null,
-    "description": "Movie and hot cocoa at the library, listed under Library - Kids.",
-    "category": "film"
-   }
-  ]
- },
  "https://madisonorpheum.com/event/kenny-g/": {
   "hash": "08931944aab8103ef065889cd3638d77e2033976",
   "asked": "2026-12-21T14:16:03-06:00",
@@ -1941,29 +1751,10 @@
   "events": []
  },
  "https://www.waunakee.gov/328/Group-Fitness-Schedules": {
-  "hash": "ab77e5883394f8350b8b5462d2a5c5cce21e259b",
-  "asked": "2026-12-21T14:15:46-06:00",
-  "on": "2026-12-21",
-  "events": [
-   {
-    "title": "Winter Group Fitness Session begins (8 weeks)",
-    "date": "2027-01-04",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Winter group fitness session runs January 4 to February 27 at Waunakee Village Center. Class times are in the linked winter schedule.",
-    "category": "other"
-   },
-   {
-    "title": "2026 Winter Holiday Break Group Fitness Class Schedule",
-    "date": "2026-12-21",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Holiday break group fitness class schedule covers December 21-30 at Waunakee Village Center. Specific class times are not listed on the page.",
-    "category": "other"
-   }
-  ]
+  "hash": "5d14c2e7a47c384d52b063b9ffde5180a11f2ea5",
+  "asked": "2026-12-24T11:46:17-06:00",
+  "on": "2026-12-24",
+  "events": []
  },
  "https://www.wisconsinhistory.org/research/our-publications/book-author-events/": {
   "hash": "55d510828b5499b69c4d7bac6b3b14f98d929c44",
@@ -1997,9 +1788,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "86d4ddb22967b7e5ea16e48508683cfde826b2fc",
-  "asked": "2026-12-23T21:15:10-06:00",
-  "on": "2026-12-23",
+  "hash": "3569f6af759c8865eb6dcd3438d1cbef774c044b",
+  "asked": "2026-12-24T11:44:06-06:00",
+  "on": "2026-12-24",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -2180,6 +1971,43 @@
   "hash": "00ad0da3eeb19d43bb81bd24eab0f14d7953dcef",
   "asked": "2026-12-23T21:16:05-06:00",
   "on": "2026-12-23",
+  "events": []
+ },
+ "https://thekickback.bar/premier-trivia-tuesday-dec-29/": {
+  "hash": "9c638f996f65cd4c03ce8c7d2123f55a76381155",
+  "asked": "2026-12-24T11:45:03-06:00",
+  "on": "2026-12-24",
+  "events": [
+   {
+    "title": "Premier Trivia Tuesday",
+    "date": "2026-12-29",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Wisconsin's live Premier Trivia, multiple rounds, solo or team play, prizes. Happy hour 3-6 PM.",
+    "category": "trivia"
+   },
+   {
+    "title": "Premier Trivia Tuesday",
+    "date": "2027-01-05",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Weekly Premier Trivia at The Kickback, multiple rounds, solo or team play, prizes.",
+    "category": "trivia"
+   }
+  ]
+ },
+ "https://ctmtheater.org/see-a-show/2023-2024-season-calendar/": {
+  "hash": "c700683c3f13d2ad7e2659a3636c9ba090f02cf0",
+  "asked": "2026-12-24T11:46:54-06:00",
+  "on": "2026-12-24",
+  "events": []
+ },
+ "https://ctmtheater.org/raffle/": {
+  "hash": "b16228c7de2319017c664996a77913eaefeb1752",
+  "asked": "2026-12-24T11:46:55-06:00",
+  "on": "2026-12-24",
   "events": []
  }
 }
