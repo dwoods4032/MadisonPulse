@@ -1,22 +1,21 @@
 {
- "generated_at": "2026-12-23T11:55:38-06:00",
- "total_events": 267,
+ "generated_at": "2026-12-23T21:16:17-06:00",
+ "total_events": 268,
  "in_more_than_one_source": 10,
  "sources": {
   "AI page reading": {
-   "events": 65,
-   "unique_events": 62,
+   "events": 68,
+   "unique_events": 65,
    "overlap": {
     "Isthmus": 1,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 25,
+   "venues": 24,
    "unique_venues": [
     "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
     "Central Library",
-    "Children's Theater of Madison",
     "Delta Beer Lab",
     "Flight Wine & Bourbon Bar",
     "Goodman Community Center",
@@ -36,14 +35,14 @@
    ]
   },
   "Isthmus": {
-   "events": 159,
-   "unique_events": 151,
+   "events": 154,
+   "unique_events": 146,
    "overlap": {
     "AI page reading": 1,
     "Ticketmaster": 0,
     "Venue websites": 7
    },
-   "venues": 76,
+   "venues": 74,
    "unique_venues": [
     "Aikido of Madison",
     "Aldo Leopold Nature Center",
@@ -56,7 +55,6 @@
     "Buck and Honey's",
     "Buffalo Wild Wings - Monona",
     "Cafe Carpe",
-    "Capitol Theater",
     "Diamond Way Buddhist Center",
     "DoubleTree by Hilton Madison East",
     "Edgewater Hotel-Boathouse",
@@ -92,7 +90,6 @@
     "Muso",
     "Olbrich Gardens",
     "Orchid Heights Park",
-    "Overture Center-Capitol Theater",
     "Paddy Mac's Pub",
     "Palette Bar & Grill",
     "PhotoMidwest",
@@ -133,8 +130,8 @@
    ]
   },
   "Venue websites": {
-   "events": 37,
-   "unique_events": 30,
+   "events": 40,
+   "unique_events": 33,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 7,

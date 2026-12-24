@@ -496,25 +496,25 @@
  },
  "https://wandosbar.com/madison-downtown-wando-s-events-happenings": {
   "hash": "54386949d5d5fd82615935432a9e34514565e67e",
-  "asked": "2026-12-20T20:02:29-06:00",
-  "on": "2026-12-20",
+  "asked": "2026-12-23T21:15:13-06:00",
+  "on": "2026-12-23",
   "events": [
    {
-    "title": "Christmas at Wando's",
+    "title": "Christmas",
     "date": "2026-12-25",
     "start": "11:00",
     "end": "02:00",
     "price": null,
-    "description": "Holiday celebration for fans and their family and friends.",
+    "description": "Holiday celebration at Wando's with family and friends.",
     "category": "other"
    },
    {
-    "title": "New Year's Eve at Wando's",
+    "title": "New Year's Eve",
     "date": "2026-12-31",
     "start": "11:00",
     "end": "02:30",
     "price": null,
-    "description": "Celebrate the New Year with Wando's on New Year's Eve.",
+    "description": "New Year's Eve celebration at Wando's.",
     "category": "other"
    }
   ]
@@ -587,9 +587,9 @@
   ]
  },
  "https://doundrins.com/pages/events": {
-  "hash": "0302aa6ae58d2aedbbec664199859ddae71f7bf5",
-  "asked": "2026-12-22T11:58:43-06:00",
-  "on": "2026-12-22",
+  "hash": "adeb0f08d7515e6359f70b0b2a763f26218df95e",
+  "asked": "2026-12-23T21:15:14-06:00",
+  "on": "2026-12-23",
   "events": []
  },
  "https://whiskeyjacksmadtown.com/weekly-specials/": {
@@ -754,16 +754,16 @@
  },
  "https://thekickback.bar/upcoming-events/": {
   "hash": "1886def7d674d8c388c6fb20a43978191b2549eb",
-  "asked": "2026-12-20T20:02:46-06:00",
-  "on": "2026-12-20",
+  "asked": "2026-12-23T21:15:22-06:00",
+  "on": "2026-12-23",
   "events": [
    {
-    "title": "Premier Trivia Tuesday! (Tuesday Trivia)",
+    "title": "Premier Trivia Tuesday!",
     "date": "2026-12-29",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Premier Trivia Tuesday at The Kickback.",
+    "description": "Tuesday Trivia at The Kickback",
     "category": "trivia"
    },
    {
@@ -772,7 +772,25 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday Night Strikes with Craft Beer and Pinball.",
+    "description": "Friday Night Strikes with craft beer and pinball",
+    "category": "other"
+   },
+   {
+    "title": "Premier Trivia Tuesday!",
+    "date": "2027-01-05",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Tuesday Trivia at The Kickback",
+    "category": "trivia"
+   },
+   {
+    "title": "State Championship Pinball League Sponsored by Warm Belly",
+    "date": "2027-01-06",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Pinball league night sponsored by Warm Belly Farms",
     "category": "other"
    }
   ]
@@ -914,8 +932,8 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "e9b3eab823d5f7b90b6daf8f9bf0ffb25473a87e",
-  "asked": "2026-12-23T11:54:37-06:00",
+  "hash": "e376dd0045dbe3e9df8729e9576710738fb9b1fc",
+  "asked": "2026-12-23T21:15:30-06:00",
   "on": "2026-12-23",
   "events": []
  },
@@ -1024,62 +1042,17 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "b2fe929d273f25609901c50a2d617996ece0647b",
-  "asked": "2026-12-23T11:55:11-06:00",
+  "hash": "d426976318b8a84cf04bb1ce75da5f5094ab75f1",
+  "asked": "2026-12-23T21:15:59-06:00",
   "on": "2026-12-23",
   "events": [
-   {
-    "title": "Baby Play Date",
-    "date": "2026-12-23",
-    "start": "11:30",
-    "end": "12:30",
-    "price": null,
-    "description": "Baby play date at Goodman South Madison Library, Meeting Room 115.",
-    "category": "other"
-   },
-   {
-    "title": "Free Mending",
-    "date": "2026-12-23",
-    "start": "12:00",
-    "end": "14:00",
-    "price": null,
-    "description": "Free mending session at Hawthorne Library.",
-    "category": "other"
-   },
-   {
-    "title": "Literacy Network Open Office Hours",
-    "date": "2026-12-23",
-    "start": "13:30",
-    "end": "16:30",
-    "price": null,
-    "description": "Open office hours at Imagination Center Library.",
-    "category": "other"
-   },
-   {
-    "title": "Scrabble at the Library",
-    "date": "2026-12-23",
-    "start": "10:00",
-    "end": "12:00",
-    "price": null,
-    "description": "Scrabble at Lakeview Library, Community Room, table side.",
-    "category": "other"
-   },
    {
     "title": "Knitting at the Library",
     "date": "2026-12-23",
     "start": "18:00",
     "end": "20:00",
     "price": null,
-    "description": "Knitting at Lakeview Library, Community Room, fireplace side.",
-    "category": "other"
-   },
-   {
-    "title": "All-ages Knitting Circle",
-    "date": "2026-12-23",
-    "start": "15:00",
-    "end": "16:30",
-    "price": null,
-    "description": "All-ages knitting circle at Meadowridge Library.",
+    "description": "Knitting at Lakeview Library, Community Room - Fireplace Side.",
     "category": "other"
    },
    {
@@ -1106,7 +1079,7 @@
     "start": "14:00",
     "end": "16:00",
     "price": null,
-    "description": "Personal archiving tutorials at Central Library, Media Lab.",
+    "description": "Archiving tutorials at Central Library, Media Lab.",
     "category": "other"
    },
    {
@@ -1115,8 +1088,17 @@
     "start": "13:45",
     "end": "14:00",
     "price": null,
-    "description": "Munch Mobile Meals at Goodman South Madison Library.",
-    "category": "food"
+    "description": "Mobile meals pickup at Goodman South Madison Library.",
+    "category": "other"
+   },
+   {
+    "title": "Free Mending at Goodman South Library",
+    "date": "2026-12-28",
+    "start": "16:00",
+    "end": "18:00",
+    "price": null,
+    "description": "Free mending session at Goodman South Madison Library, Meeting Room 115.",
+    "category": "other"
    },
    {
     "title": "Junk Journals",
@@ -1124,7 +1106,7 @@
     "start": "14:00",
     "end": "15:30",
     "price": null,
-    "description": "Junk journal making session at Hawthorne Library, Community Room.",
+    "description": "Junk journal making at Hawthorne Library, Community Room.",
     "category": "other"
    },
    {
@@ -1137,12 +1119,48 @@
     "category": "other"
    },
    {
+    "title": "We Read to a Dog",
+    "date": "2026-12-28",
+    "start": "15:00",
+    "end": "16:00",
+    "price": null,
+    "description": "Children read to a dog at Lakeview Library, Community Room - Fireplace Side.",
+    "category": "other"
+   },
+   {
+    "title": "Qigong at Meadowridge",
+    "date": "2026-12-28",
+    "start": "13:00",
+    "end": "14:00",
+    "price": null,
+    "description": "Qigong session at Meadowridge Library, Quiet/Socializing Room.",
+    "category": "other"
+   },
+   {
+    "title": "Pajama Storytime",
+    "date": "2026-12-28",
+    "start": "17:30",
+    "end": "18:30",
+    "price": null,
+    "description": "Pajama storytime at Meadowridge Library.",
+    "category": "other"
+   },
+   {
     "title": "Pen Pals Writing Group",
     "date": "2026-12-28",
     "start": "18:30",
     "end": "20:30",
     "price": null,
     "description": "Writing group at Pinney Library, Community Room A.",
+    "category": "other"
+   },
+   {
+    "title": "Literacy Network Open Office Hours",
+    "date": "2026-12-29",
+    "start": "10:00",
+    "end": "12:00",
+    "price": null,
+    "description": "Open office hours at Imagination Center Library.",
     "category": "other"
    },
    {
@@ -1218,8 +1236,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "ac179470e40578a5b2c8d644b05fb4f59f2f6982",
-  "asked": "2026-12-23T11:55:20-06:00",
+  "hash": "e416e18995ce5d7e4cfb72d3856e419904fabe0e",
+  "asked": "2026-12-23T21:16:08-06:00",
   "on": "2026-12-23",
   "events": []
  },
@@ -1259,8 +1277,8 @@
  },
  "https://bartelltheatre.org/": {
   "hash": "c5f49407978f2562bab3fa9e78569cc066ff84c3",
-  "asked": "2026-12-20T20:03:22-06:00",
-  "on": "2026-12-20",
+  "asked": "2026-12-23T21:16:03-06:00",
+  "on": "2026-12-23",
   "events": [
    {
     "title": "OPERATION: EDELWEISS (a panto)",
@@ -1277,7 +1295,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Mercury and Knowbetter Productions present short plays written, directed and performed in 24 hours. Proceeds benefit the Bartell.",
+    "description": "Short plays written, directed and presented in 24 hours by Mercury and Knowbetter Productions; proceeds benefit the Bartell.",
     "category": "theater"
    }
   ]
@@ -1301,9 +1319,9 @@
   "events": []
  },
  "https://www.overture.org/tickets-events/": {
-  "hash": "8432ac64daf3a19c832544fe4d35ed12fce62b14",
-  "asked": "2026-12-22T21:20:42-06:00",
-  "on": "2026-12-22",
+  "hash": "b738ccba52c251cca093da5388f1440b1ba3d0ad",
+  "asked": "2026-12-23T21:16:07-06:00",
+  "on": "2026-12-23",
   "events": []
  },
  "https://artlitlab.org/events/write-ins": {
@@ -1370,12 +1388,6 @@
   "on": "2026-12-07",
   "events": []
  },
- "https://madisonorpheum.com/event/kip-moore/": {
-  "hash": "df6d72813111099d240d41e544d227869936967d",
-  "asked": "2026-11-23T16:40:17-06:00",
-  "on": "2026-11-23",
-  "events": []
- },
  "https://rootedwi.org/get-involved/events-calendar/": {
   "hash": "35dd7890c3aedecaa1159c53e954bc336f2c3e7d",
   "asked": "2026-11-29T22:15:21-06:00",
@@ -1383,26 +1395,17 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "78ba8ce938aa21a6c94c5921056a707133804dff",
-  "asked": "2026-12-22T21:20:31-06:00",
-  "on": "2026-12-22",
+  "hash": "427d37e79b0a3393e473b445f080a37322b604dd",
+  "asked": "2026-12-23T21:15:56-06:00",
+  "on": "2026-12-23",
   "events": [
-   {
-    "title": "Technology Tuesdays",
-    "date": "2026-12-22",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Drop-in help with devices or apps on Tuesdays.",
-    "category": "other"
-   },
    {
     "title": "Technology Tuesdays",
     "date": "2026-12-29",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with devices or apps on Tuesdays.",
+    "description": "Drop-in help with your device or app at the library.",
     "category": "other"
    },
    {
@@ -1411,7 +1414,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with devices or apps on Tuesdays.",
+    "description": "Drop-in help with your device or app at the library.",
     "category": "other"
    }
   ]
@@ -1583,12 +1586,6 @@
   "on": "2026-12-22",
   "events": []
  },
- "https://www.cruciblemadison.com/events/2026-11/words-nerds": {
-  "hash": "912005ab2437da288b3e09a8675ed58e3d9721ee",
-  "asked": "2026-11-23T16:38:51-06:00",
-  "on": "2026-11-23",
-  "events": []
- },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
   "hash": "691e834f44c827663ca3e45c0103065212dd9527",
   "asked": "2026-12-23T11:54:22-06:00",
@@ -1692,70 +1689,11 @@
    }
   ]
  },
- "https://www.waunakeepubliclibrary.org/": {
-  "hash": "77b21c2f30dd4dfe0c12e9cb1ef9e237f5db1173",
-  "asked": "2026-11-23T16:40:04-06:00",
-  "on": "2026-11-23",
-  "events": [
-   {
-    "title": "Crafternoon: Buttons",
-    "date": "2026-11-24",
-    "start": "14:00",
-    "end": "15:00",
-    "price": null,
-    "description": "Grades 5 and up make personalized buttons with the button maker. Waunakee Public Library, Storytime Room.",
-    "category": "other"
-   },
-   {
-    "title": "Watercolors for Beginners: Blustery Leaves",
-    "date": "2026-11-24",
-    "start": "18:00",
-    "end": "19:30",
-    "price": null,
-    "description": "Adult watercolor class, registration required; page lists it as full. Rescheduled from 11/10. Waunakee Public Library, Community Hall.",
-    "category": "other"
-   },
-   {
-    "title": "Open Art Studio",
-    "date": "2026-11-25",
-    "start": "15:30",
-    "end": "16:30",
-    "price": null,
-    "description": "Drop-in self-directed art for grades K-4, no registration required. Waunakee Public Library, Storytime Room.",
-    "category": "other"
-   },
-   {
-    "title": "Jammie Jams",
-    "date": "2026-11-30",
-    "start": "18:30",
-    "end": "19:00",
-    "price": null,
-    "description": "Evening storytime; wear pajamas. Stories, rhymes and activities for all ages with caregivers. No registration required. Waunakee Public Library, Storytime Room.",
-    "category": "other"
-   }
-  ]
- },
  "https://www.waltzingmatildasmadison.com/": {
   "hash": "1aa49d74d92eb5a88ca71300464174d70ce822e6",
   "asked": "2026-12-18T10:49:10-06:00",
   "on": "2026-12-18",
   "events": []
- },
- "https://www.motherfools.com/": {
-  "hash": "3bf5c3ba5a5bbb9341999bbb7474b13315b64fda",
-  "asked": "2026-11-23T16:39:28-06:00",
-  "on": "2026-11-23",
-  "events": [
-   {
-    "title": "Mad City Story Slam: Surprise",
-    "date": "2026-12-04",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Share a 5-minute true, personal story at the mic, or come to listen. Sign-up starts at 6:30pm.",
-    "category": "other"
-   }
-  ]
  },
  "https://www.cruciblemadison.com/events/2026-11/deviance": {
   "hash": "dc7332ed48f28267a16dee08927aafef0ffea1f3",
@@ -2059,8 +1997,8 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "97c60a84668e4f919e91aed1e7cb4c5e07b520bc",
-  "asked": "2026-12-23T11:54:18-06:00",
+  "hash": "86d4ddb22967b7e5ea16e48508683cfde826b2fc",
+  "asked": "2026-12-23T21:15:10-06:00",
   "on": "2026-12-23",
   "events": []
  },
@@ -2235,6 +2173,12 @@
  "https://fairtradecoffeehouse.com/": {
   "hash": "e71b9aecff28e8fe15a12dbf3ed638238c08b76b",
   "asked": "2026-12-23T11:54:30-06:00",
+  "on": "2026-12-23",
+  "events": []
+ },
+ "https://www.overture.org/calendar/": {
+  "hash": "00ad0da3eeb19d43bb81bd24eab0f14d7953dcef",
+  "asked": "2026-12-23T21:16:05-06:00",
   "on": "2026-12-23",
   "events": []
  }
