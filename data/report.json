@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T11:47:26-06:00",
+ "generated_at": "2026-12-24T21:06:55-06:00",
  "venues_checked": 218,
- "venues_with_events": 42,
- "venues_with_feeds": 62,
- "events": 233,
+ "venues_with_events": 44,
+ "venues_with_feeds": 64,
+ "events": 251,
  "filtered_out": 49,
  "venues": [
   {
@@ -14,7 +14,21 @@
     "calendar"
    ],
    "raw_events": 131,
-   "error": ""
+   "error": "used today's copy (read once a day)"
+  },
+  {
+   "name": "AI page reading",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 87,
+   "error": "",
+   "calls": 52,
+   "tokens_in": 76744,
+   "tokens_out": 18321,
+   "est_cost_usd": 0.0168
   },
   {
    "name": "Comedy Club on State",
@@ -29,20 +43,6 @@
    ],
    "raw_events": 78,
    "error": ""
-  },
-  {
-   "name": "AI page reading",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 72,
-   "error": "",
-   "calls": 16,
-   "tokens_in": 27816,
-   "tokens_out": 7494,
-   "est_cost_usd": 0.0065
   },
   {
    "name": "Atwood Music Hall",
@@ -80,7 +80,7 @@
     "ical",
     "ical"
    ],
-   "raw_events": 21,
+   "raw_events": 23,
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
@@ -94,6 +94,16 @@
    "error": ""
   },
   {
+   "name": "Harmony Bar & Grill",
+   "kind": "bar",
+   "website": "https://www.harmonybarandgrill.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 13,
+   "error": ""
+  },
+  {
    "name": "Broom Street Theater",
    "kind": "venue",
    "website": "https://bstonline.org/",
@@ -103,16 +113,6 @@
     "jsonld",
     "jsonld",
     "jsonld"
-   ],
-   "raw_events": 12,
-   "error": ""
-  },
-  {
-   "name": "Harmony Bar & Grill",
-   "kind": "bar",
-   "website": "https://www.harmonybarandgrill.com/",
-   "feeds": [
-    "ai"
    ],
    "raw_events": 12,
    "error": ""
@@ -138,17 +138,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 8,
-   "error": ""
-  },
-  {
-   "name": "Sun Prairie Public Library",
-   "kind": "library",
-   "website": "https://www.sunprairiepubliclibrary.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 8,
+   "raw_events": 9,
    "error": ""
   },
   {
@@ -191,9 +181,29 @@
    "error": ""
   },
   {
+   "name": "Sun Prairie Public Library",
+   "kind": "library",
+   "website": "https://www.sunprairiepubliclibrary.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
    "name": "The Kickback",
    "kind": "bar",
    "website": "https://thekickback.bar/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 6,
+   "error": ""
+  },
+  {
+   "name": "Verona Community Center",
+   "kind": "community",
+   "website": "https://www.veronawi.gov/941/Community-Center",
    "feeds": [
     "ai"
    ],
@@ -222,11 +232,31 @@
    "error": ""
   },
   {
+   "name": "Flight Wine & Bourbon Bar",
+   "kind": "bar",
+   "website": "https://flightwi.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
    "name": "Full Mile Beer Company & Kitchen",
    "kind": "brewery",
    "website": "https://www.fullmilebeercompany.com/",
    "feeds": [
     "squarespace"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Laurel Tavern",
+   "kind": "bar",
+   "website": "http://www.thelaureltavern.com",
+   "feeds": [
+    "ai"
    ],
    "raw_events": 4,
    "error": ""
@@ -243,9 +273,29 @@
    "error": ""
   },
   {
+   "name": "The Malt House",
+   "kind": "bar",
+   "website": "http://malthousetavern.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
    "name": "Gamma Ray Bar",
    "kind": "bar",
    "website": "https://gammaray.bar",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Monkeyshines Bar & Grill",
+   "kind": "bar",
+   "website": "http://www.monkeyshinesbarandgrill.com/",
    "feeds": [
     "ai"
    ],
@@ -295,29 +345,9 @@
    "error": ""
   },
   {
-   "name": "Flight Wine & Bourbon Bar",
-   "kind": "bar",
-   "website": "https://flightwi.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
    "name": "High Noon Saloon",
    "kind": "bar",
    "website": "https://www.high-noon.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Monkeyshines Bar & Grill",
-   "kind": "bar",
-   "website": "http://www.monkeyshinesbarandgrill.com/",
    "feeds": [
     "ai"
    ],
@@ -338,16 +368,6 @@
    "name": "State Line Distillery",
    "kind": "brewery",
    "website": "https://www.statelinedistillery.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "The Malt House",
-   "kind": "bar",
-   "website": "http://malthousetavern.com/",
    "feeds": [
     "ai"
    ],
@@ -1075,14 +1095,6 @@
    "error": ""
   },
   {
-   "name": "Laurel Tavern",
-   "kind": "bar",
-   "website": "http://www.thelaureltavern.com",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Lazy Jane's Cafe and Bakery",
    "kind": "cafe",
    "website": "https://www.lazyjanes.com",
@@ -1241,7 +1253,7 @@
   {
    "name": "Moka",
    "kind": "cafe",
-   "website": "https://mymokacoffee.com/",
+   "website": "https://www.mymokacoffee.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1249,7 +1261,7 @@
   {
    "name": "Moka",
    "kind": "cafe",
-   "website": "https://www.mymokacoffee.com/",
+   "website": "https://mymokacoffee.com/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1607,6 +1619,14 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
+   "website": "https://www.starbucks.com",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Starbucks",
+   "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/1030659/rimrock-beltline-2157-rimrock-rd-madison-wi-537131443-us",
    "feeds": [],
    "raw_events": 0,
@@ -1616,14 +1636,6 @@
    "name": "Starbucks",
    "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/1040048/verona-ave-west-end-circle-147-west-end-circle-verona-wi-53593-us",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Starbucks",
-   "kind": "cafe",
-   "website": "https://www.starbucks.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1808,14 +1820,6 @@
    "feeds": [
     "squarespace"
    ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Verona Community Center",
-   "kind": "community",
-   "website": "https://www.veronawi.gov/941/Community-Center",
-   "feeds": [],
    "raw_events": 0,
    "error": ""
   },

@@ -1,34 +1,11 @@
 {
- "generated_at": "2026-12-24T11:47:26-06:00",
+ "generated_at": "2026-12-24T21:06:55-06:00",
  "window": {
-  "from": "2026-12-24T05:43-06:00",
-  "to": "2027-01-07T11:43-06:00"
+  "from": "2026-12-24T15:05-06:00",
+  "to": "2027-01-07T21:05-06:00"
  },
- "count": 233,
+ "count": 251,
  "events": [
-  {
-   "id": "0fc0b2741e19",
-   "title": "Online Write-In (Thursday)",
-   "start": "2026-12-24T10:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
-   "url": "https://artlitlab.org/",
-   "image": "",
-   "venue": "Arts + Literature Laboratory",
-   "venue_id": "osm:node/10815180247",
-   "venue_kind": "venue",
-   "address": "111 South Livingston Street",
-   "lat": 43.0804026,
-   "lon": -89.3734803,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
   {
    "id": "a0a4f6117acf",
    "title": "Holiday Express",
@@ -48,31 +25,6 @@
    "lon": -89.336733,
    "source": "extra",
    "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "999e91c97f36",
-   "title": "It's A Wonderful Life",
-   "start": "2026-12-24T14:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "dance",
-   "price": 5.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Mineral Point Opera House",
-   "venue_id": "cal:mineral-point-opera-house",
-   "venue_kind": "venue",
-   "address": "139 High Street",
-   "lat": 42.860048,
-   "lon": -90.179116,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Mineral Point",
    "sources": [
     "Isthmus"
    ],
@@ -173,6 +125,29 @@
    "link_ok": true
   },
   {
+   "id": "a6eb9feb92ed",
+   "title": "Friday Night Fish Fry",
+   "start": "2026-12-25T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Weekly Friday night fish fry with cod or walleye, a potato choice, soup, salad or coleslaw, and roll.",
+   "url": "http://www.thelaureltavern.com",
+   "image": "",
+   "venue": "Laurel Tavern",
+   "venue_id": "osm:way/158465758",
+   "venue_kind": "bar",
+   "address": "2505 Monroe Street",
+   "lat": 43.0579453,
+   "lon": -89.4273621,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "fe39ed1fcb06",
    "title": "Friday Fish Fry",
    "start": "2026-12-25T00:00-06:00",
@@ -180,7 +155,7 @@
    "all_day": true,
    "category": "food",
    "price": null,
-   "description": "Weekly Friday Fish Fry at Lazy Oaf Lounge (no time listed).",
+   "description": "Weekly Friday fish fry special at Lazy Oaf Lounge",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -306,6 +281,29 @@
    "address": "167 East Badger Road",
    "lat": 43.0373542,
    "lon": -89.3823463,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "e9c9569b7171",
+   "title": "Saturday Night Prime Rib",
+   "start": "2026-12-26T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Weekly Saturday night roast prime rib with au jus and horseradish, a potato choice, soup, salad or coleslaw, and roll.",
+   "url": "http://www.thelaureltavern.com",
+   "image": "",
+   "venue": "Laurel Tavern",
+   "venue_id": "osm:way/158465758",
+   "venue_kind": "bar",
+   "address": "2505 Monroe Street",
+   "lat": 43.0579453,
+   "lon": -89.4273621,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -681,7 +679,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Doors 5pm. Bands Mars Hall, Iron Plow, Barby Lane.",
+   "description": "Doors 5pm. Bands Mars Hall, Iron Plow and Barby Lane.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -2092,7 +2090,7 @@
    "all_day": true,
    "category": "food",
    "price": null,
-   "description": "Discounted token pricing and special deals every Monday",
+   "description": "Discounted token pricing and special deals every Monday.",
    "url": "https://www.aftershockclassicarcade.com/",
    "image": "",
    "venue": "Aftershock Classic Arcade",
@@ -2108,14 +2106,14 @@
    "link_ok": true
   },
   {
-   "id": "b8015605126e",
-   "title": "Barley Brothers (Acoustic Music Monday)",
+   "id": "0052b5f63be2",
+   "title": "Barley Brothers",
    "start": "2026-12-28T00:00-06:00",
    "end": null,
    "all_day": true,
    "category": "music",
    "price": null,
-   "description": "Old-time American string band, 4th Monday acoustic set",
+   "description": "Acoustic Music Monday (4th Monday): Old-Time American string band",
    "url": "http://malthousetavern.com/",
    "image": "",
    "venue": "The Malt House",
@@ -2623,7 +2621,7 @@
    "all_day": true,
    "category": "food",
    "price": null,
-   "description": "Weekly Taco Tuesday at Lazy Oaf Lounge (no time listed).",
+   "description": "Weekly Taco Tuesday special at Lazy Oaf Lounge",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -2632,6 +2630,29 @@
    "address": "1617 North Stoughton Road",
    "lat": 43.1199361,
    "lon": -89.3244342,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "0e60a4b77860",
+   "title": "Adult Volleyball: Tuesday Women's Intermediate",
+   "start": "2026-12-29T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Tuesday women's intermediate volleyball (12 teams). Full schedule is linked on the page; times not stated.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -2861,7 +2882,7 @@
    "all_day": false,
    "category": "trivia",
    "price": 0.0,
-   "description": "Free weekly trivia at Flight Wine & Bourbon Bar, hosted with Wi Premier Trivia.",
+   "description": "Free trivia with Flight, in partnership with Wi Premier Trivia.",
    "url": "https://flightwi.com/",
    "image": "",
    "venue": "Flight Wine & Bourbon Bar",
@@ -2966,6 +2987,29 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "ee63fdadbd6d",
+   "title": "Adult Volleyball: Wednesday Co-ed Intermediate",
+   "start": "2026-12-30T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Wednesday co-ed intermediate volleyball. Full schedule is linked on the page; times not stated.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -3251,6 +3295,29 @@
    "link_ok": true
   },
   {
+   "id": "fd7ecbffc381",
+   "title": "Adult Volleyball: Thursday Men's Power",
+   "start": "2026-12-31T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Thursday men's power volleyball. Full schedule is linked on the page; times not stated. Games canceled if Verona schools are closed.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "cb560aba5200",
    "title": "Holiday Market",
    "start": "2026-12-31T09:00-06:00",
@@ -3445,7 +3512,7 @@
    "all_day": false,
    "category": "food",
    "price": null,
-   "description": "Taco food truck at the taproom, with Mexican favorites. The page also mentions trivia night.",
+   "description": "Taco and Mexican food truck at the taproom, with trivia night mentioned on the page.",
    "url": "https://www.karben4.com/",
    "image": "",
    "venue": "Karben4 Brewing",
@@ -3749,7 +3816,7 @@
    "all_day": false,
    "category": "music",
    "price": null,
-   "description": "Doors 7pm. Bands Brass Tacks, Diskonekt, Warhawks, Dogsblood; DJs Major Tom and Emmeran.",
+   "description": "Doors 7pm. Bands Brass Tacks, Diskonekt, Warhawks, Dogsblood and DJs Major Tom and Emmeran.",
    "url": "https://gammaray.bar",
    "image": "",
    "venue": "Gamma Ray Bar",
@@ -3973,6 +4040,29 @@
    "link_ok": true
   },
   {
+   "id": "5833469976b3",
+   "title": "Friday Night Fish Fry",
+   "start": "2027-01-01T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Weekly Friday night fish fry with cod or walleye, a potato choice, soup, salad or coleslaw, and roll.",
+   "url": "http://www.thelaureltavern.com",
+   "image": "",
+   "venue": "Laurel Tavern",
+   "venue_id": "osm:way/158465758",
+   "venue_kind": "bar",
+   "address": "2505 Monroe Street",
+   "lat": 43.0579453,
+   "lon": -89.4273621,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "e88348a3e26f",
    "title": "Friday Fish Fry",
    "start": "2027-01-01T00:00-06:00",
@@ -3980,7 +4070,7 @@
    "all_day": true,
    "category": "food",
    "price": null,
-   "description": "Weekly Friday Fish Fry at Lazy Oaf Lounge (no time listed).",
+   "description": "Weekly Friday fish fry special at Lazy Oaf Lounge",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -4154,6 +4244,29 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "3468215cd890",
+   "title": "Saturday Night Prime Rib",
+   "start": "2027-01-02T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Weekly Saturday night roast prime rib with au jus and horseradish, a potato choice, soup, salad or coleslaw, and roll.",
+   "url": "http://www.thelaureltavern.com",
+   "image": "",
+   "venue": "Laurel Tavern",
+   "venue_id": "osm:way/158465758",
+   "venue_kind": "bar",
+   "address": "2505 Monroe Street",
+   "lat": 43.0579453,
+   "lon": -89.4273621,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -4509,8 +4622,8 @@
    "link_ok": null
   },
   {
-   "id": "6f514d942675",
-   "title": "Franko & Friends: Pink After Hours: DJ Dee Frank0",
+   "id": "9e9c0119307a",
+   "title": "Franko & Friends: Pink After Hours: DJ Dee Franko",
    "start": "2027-01-02T23:00-06:00",
    "end": "2027-01-03T02:00-06:00",
    "all_day": false,
@@ -4627,6 +4740,29 @@
    "link_ok": null
   },
   {
+   "id": "fff210c184b9",
+   "title": "Bingo, Brunch & Bevvies",
+   "start": "2027-01-03T11:00-06:00",
+   "end": "2027-01-03T15:00-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": 0.0,
+   "description": "Open 11am-3pm with bingo starting at 12pm. Free to play; seating first come, first served, no reservations.",
+   "url": "https://flightwi.com/",
+   "image": "",
+   "venue": "Flight Wine & Bourbon Bar",
+   "venue_id": "osm:node/11537268930",
+   "venue_kind": "bar",
+   "address": "4893 Lacy Road",
+   "lat": 43.0112712,
+   "lon": -89.3736621,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "77eceec67719",
    "title": "Sundays are for the Dogs!",
    "start": "2027-01-03T12:00-06:00",
@@ -4643,29 +4779,6 @@
    "address": "167 East Badger Road",
    "lat": 43.0373542,
    "lon": -89.3823463,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "72de5f122929",
-   "title": "Bingo, Brunch & Bevvies",
-   "start": "2027-01-03T12:00-06:00",
-   "end": "2027-01-03T15:00-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": 0.0,
-   "description": "Bingo at Flight, first Sunday of the month. Open 11am-3pm, bingo starts at 12pm. Free to play, first come first served.",
-   "url": "https://flightwi.com/",
-   "image": "",
-   "venue": "Flight Wine & Bourbon Bar",
-   "venue_id": "osm:node/11537268930",
-   "venue_kind": "bar",
-   "address": "4893 Lacy Road",
-   "lat": 43.0112712,
-   "lon": -89.3736621,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -4917,7 +5030,7 @@
    "all_day": true,
    "category": "food",
    "price": null,
-   "description": "Discounted token pricing and special deals every Monday",
+   "description": "Discounted token pricing and special deals every Monday.",
    "url": "https://www.aftershockclassicarcade.com/",
    "image": "",
    "venue": "Aftershock Classic Arcade",
@@ -4933,14 +5046,14 @@
    "link_ok": true
   },
   {
-   "id": "d477e8d9bf84",
-   "title": "Grandpa's Elixir (Acoustic Music Monday)",
+   "id": "d8d69ff5c894",
+   "title": "Grandpa's Elixir",
    "start": "2027-01-04T00:00-06:00",
    "end": null,
    "all_day": true,
    "category": "music",
    "price": null,
-   "description": "Bluegrassy acoustic set, 1st Monday",
+   "description": "Acoustic Music Monday (1st Monday): Bluegrassy",
    "url": "http://malthousetavern.com/",
    "image": "",
    "venue": "The Malt House",
@@ -5173,6 +5286,75 @@
    "link_ok": null
   },
   {
+   "id": "54b76db7a923",
+   "title": "Taco Tuesday",
+   "start": "2027-01-05T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "food",
+   "price": null,
+   "description": "Weekly Taco Tuesday special at Lazy Oaf Lounge",
+   "url": "https://www.lazyoaflounge.com/",
+   "image": "",
+   "venue": "Lazy Oaf Lounge",
+   "venue_id": "osm:node/1743291684",
+   "venue_kind": "bar",
+   "address": "1617 North Stoughton Road",
+   "lat": 43.1199361,
+   "lon": -89.3244342,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "f2f2903b2b09",
+   "title": "Cajun Strangers",
+   "start": "2027-01-05T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "music",
+   "price": null,
+   "description": "Tuesday Music (1st Tuesday)",
+   "url": "http://malthousetavern.com/",
+   "image": "",
+   "venue": "The Malt House",
+   "venue_id": "osm:way/592859743",
+   "venue_kind": "bar",
+   "address": "2609 East Washington Avenue",
+   "lat": 43.1005011,
+   "lon": -89.3482198,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "f9ee8b8b4d31",
+   "title": "Adult Volleyball: Tuesday Women's Intermediate",
+   "start": "2027-01-05T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Tuesday women's intermediate volleyball (12 teams). Full schedule is linked on the page; times not stated.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "3b486609c8cb",
    "title": "Technology Tuesdays",
    "start": "2027-01-05T00:00-06:00",
@@ -5218,6 +5400,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "10deee9366a5",
+   "title": "Trivia Tuesdays",
+   "start": "2027-01-05T18:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "trivia",
+   "price": 0.0,
+   "description": "Free trivia with Flight, in partnership with Wi Premier Trivia.",
+   "url": "https://flightwi.com/",
+   "image": "",
+   "venue": "Flight Wine & Bourbon Bar",
+   "venue_id": "osm:node/11537268930",
+   "venue_kind": "bar",
+   "address": "4893 Lacy Road",
+   "lat": 43.0112712,
+   "lon": -89.3736621,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
   },
   {
    "id": "3b2a119571bf",
@@ -5331,6 +5536,52 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "7c065efda5f9",
+   "title": "The North Westerns",
+   "start": "2027-01-06T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "music",
+   "price": null,
+   "description": "Wednesday Music (1st Wednesday): Western Swing",
+   "url": "http://malthousetavern.com/",
+   "image": "",
+   "venue": "The Malt House",
+   "venue_id": "osm:way/592859743",
+   "venue_kind": "bar",
+   "address": "2609 East Washington Avenue",
+   "lat": 43.1005011,
+   "lon": -89.3482198,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "f78805fef4be",
+   "title": "Adult Volleyball: Wednesday Co-ed Intermediate",
+   "start": "2027-01-06T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Wednesday co-ed intermediate volleyball. Full schedule is linked on the page; times not stated.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -5498,6 +5749,29 @@
    "link_ok": true
   },
   {
+   "id": "58d50ba5522d",
+   "title": "Adult Volleyball: Thursday Men's Power",
+   "start": "2027-01-07T00:00-06:00",
+   "end": null,
+   "all_day": true,
+   "category": "sports",
+   "price": null,
+   "description": "Weekly Thursday men's power volleyball. Full schedule is linked on the page; times not stated. Games canceled if Verona schools are closed.",
+   "url": "https://www.veronawi.gov/941/Community-Center",
+   "image": "",
+   "venue": "Verona Community Center",
+   "venue_id": "osm:way/675800916",
+   "venue_kind": "community",
+   "address": "130 North Franklin Street",
+   "lat": 42.9935325,
+   "lon": -89.5330812,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "c479a996e4eb",
    "title": "Holiday Market",
    "start": "2027-01-07T09:00-06:00",
@@ -5520,6 +5794,144 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "5930f271fb94",
+   "title": "Thursday Meat Raffle",
+   "start": "2027-01-07T16:30-06:00",
+   "end": "2027-01-07T18:00-06:00",
+   "all_day": false,
+   "category": "bingo",
+   "price": null,
+   "description": "Weekly meat raffle at Monkeyshines.",
+   "url": "http://www.monkeyshinesbarandgrill.com/",
+   "image": "",
+   "venue": "Monkeyshines Bar & Grill",
+   "venue_id": "osm:way/107655168",
+   "venue_kind": "bar",
+   "address": "6209 McKee Road",
+   "lat": 43.0146693,
+   "lon": -89.4753418,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "bd62e6ca59a9",
+   "title": "Puzzle Night",
+   "start": "2027-01-07T17:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": 40.0,
+   "description": "Team puzzle competition; puzzles drop at 5:30 PM and the first team to finish wins. Teams of up to 4, $40 team registration, limited spots.",
+   "url": "https://flightwi.com/",
+   "image": "",
+   "venue": "Flight Wine & Bourbon Bar",
+   "venue_id": "osm:node/11537268930",
+   "venue_kind": "bar",
+   "address": "4893 Lacy Road",
+   "lat": 43.0112712,
+   "lon": -89.3736621,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "78fe0a14766a",
+   "title": "Dan McGuire/Dave Tamkin",
+   "start": "2027-01-07T18:30-06:00",
+   "end": "2027-01-07T20:30-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 0.0,
+   "description": "Slow-cooked rock 'n roll from Dan McGuire of Rockford, IL, with Dave Tamkin. No cover, 6:30 start.",
+   "url": "https://www.harmonybarandgrill.com/",
+   "image": "",
+   "venue": "Harmony Bar & Grill",
+   "venue_id": "osm:way/345773988",
+   "venue_kind": "bar",
+   "address": "2201 Atwood Avenue",
+   "lat": 43.0930561,
+   "lon": -89.3492054,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "826e2eec9e8b",
+   "title": "Trivia With King Trivia",
+   "start": "2027-01-07T18:30-06:00",
+   "end": "2027-01-07T20:00-06:00",
+   "all_day": false,
+   "category": "trivia",
+   "price": 0.0,
+   "description": "Put your knowledge to the test at Trivia Night at One Social Food Hall, hosted by King Trivia! Gather your team, grab a drink, and dive into a fun, fast-paced evening of questions spanning pop culture, history, music, and more. With great food vendors, craft cocktails, and a lively atmosphere, it’s ",
+   "url": "https://onesocialmadison.com/event/trivia-with-king-trivia-8/",
+   "image": "",
+   "venue": "One Social Bar",
+   "venue_id": "osm:node/13312456631",
+   "venue_kind": "bar",
+   "address": "",
+   "lat": 43.0738511,
+   "lon": -89.378883,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "824bf1f69bb8",
+   "title": "Dustin Nickerson",
+   "start": "2027-01-07T19:00-06:00",
+   "end": "2027-01-07T20:30-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. A Seattle […] \\n",
+   "url": "https://www.madisoncomedy.com/event/dustin-nickerson27/2027-01-07/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/DustinNickerson25-3.jpeg",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0748765,
+   "lon": -89.3882212,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "bee5ddee8661",
+   "title": "Night of the Improvisor: An Avant-garde Jam Session, hosted by Hanah Jon Taylor, with special guests",
+   "start": "2027-01-07T20:00-06:00",
+   "end": "2027-01-07T23:00-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": null,
+   "description": "Experience jazz without boundaries. Every first Thursday of the month, Cafe CODA brings together some of Madison’s most exciting improvisers, composers, and musicians for an evening dedicated to creativity, collaboration, and spontaneous musical expression. Hosted by Hanah Jon Taylor , international",
+   "url": "https://www.cafecoda.club/events-1/night-of-the-improviser-avant-gard-jam-session-hosted-by-hanah-jon-taylor-with-special-guests",
+   "image": "https://images.squarespace-cdn.com/content/v1/6914abebeed4305fd5ea6ea5/1797919491082-7T8RF79TN2VQCYD1X4TH/Copy+of+night+of+the+Improvisor+Standard13+x+19+in+2.png",
+   "venue": "Cafe CODA",
+   "venue_id": "osm:way/385639191",
+   "venue_kind": "bar",
+   "address": "1224 Williamson Street",
+   "lat": 43.0839938,
+   "lon": -89.3638172,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
   }
  ]
 }

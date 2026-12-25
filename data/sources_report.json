@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-24T11:47:26-06:00",
- "total_events": 233,
+ "generated_at": "2026-12-24T21:06:55-06:00",
+ "total_events": 251,
  "in_more_than_one_source": 7,
  "sources": {
   "AI page reading": {
-   "events": 58,
-   "unique_events": 56,
+   "events": 74,
+   "unique_events": 72,
    "overlap": {
     "Isthmus": 0,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 20,
+   "venues": 22,
    "unique_venues": [
     "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
@@ -19,6 +19,7 @@
     "Delta Beer Lab",
     "Flight Wine & Bourbon Bar",
     "Karben4 Brewing",
+    "Laurel Tavern",
     "Lazy Oaf Lounge",
     "Monkeyshines Bar & Grill",
     "Mother Fool's",
@@ -26,20 +27,21 @@
     "State Line Distillery",
     "The Kickback",
     "The Malt House",
+    "Verona Community Center",
     "Verona Public Library",
     "Veterans Memorial Park",
     "Wando's Bar & Grill"
    ]
   },
   "Isthmus": {
-   "events": 125,
-   "unique_events": 120,
+   "events": 124,
+   "unique_events": 119,
    "overlap": {
     "AI page reading": 0,
     "Ticketmaster": 0,
     "Venue websites": 5
    },
-   "venues": 61,
+   "venues": 60,
    "unique_venues": [
     "Aikido of Madison",
     "Aldo Leopold Nature Center",
@@ -74,7 +76,6 @@
     "Madison Children's Museum",
     "Madison Circus Space",
     "Mickey's Tavern",
-    "Mineral Point Opera House",
     "Muskellounge and Sporting Club",
     "Muso",
     "Ohio Tavern",
@@ -116,8 +117,8 @@
    ]
   },
   "Venue websites": {
-   "events": 41,
-   "unique_events": 36,
+   "events": 44,
+   "unique_events": 39,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 5,
