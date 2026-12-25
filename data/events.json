@@ -1,175 +1,11 @@
 {
- "generated_at": "2026-12-24T21:06:55-06:00",
+ "generated_at": "2026-12-25T11:47:17-06:00",
  "window": {
-  "from": "2026-12-24T15:05-06:00",
-  "to": "2027-01-07T21:05-06:00"
+  "from": "2026-12-25T05:45-06:00",
+  "to": "2027-01-08T11:45-06:00"
  },
- "count": 251,
+ "count": 223,
  "events": [
-  {
-   "id": "a0a4f6117acf",
-   "title": "Holiday Express",
-   "start": "2026-12-24T10:00-06:00",
-   "end": "2026-12-24T16:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 6.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Olbrich Gardens",
-   "venue_id": "cal:olbrich-gardens",
-   "venue_kind": "venue",
-   "address": "3330 Atwood Avenue",
-   "lat": 43.092979,
-   "lon": -89.336733,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "1fc925b58881",
-   "title": "Thursday Meat Raffle",
-   "start": "2026-12-24T16:30-06:00",
-   "end": "2026-12-24T18:00-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": null,
-   "description": "Weekly meat raffle at Monkeyshines.",
-   "url": "http://www.monkeyshinesbarandgrill.com/",
-   "image": "",
-   "venue": "Monkeyshines Bar & Grill",
-   "venue_id": "osm:way/107655168",
-   "venue_kind": "bar",
-   "address": "6209 McKee Road",
-   "lat": 43.0146693,
-   "lon": -89.4753418,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "ccd74ac4ab72",
-   "title": "Rotary Lights",
-   "start": "2026-12-24T17:00-06:00",
-   "end": "2026-12-24T21:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Village Park",
-   "venue_id": "cal:village-park",
-   "venue_kind": "venue",
-   "address": "400",
-   "lat": 43.189401,
-   "lon": -89.448877,
-   "source": "extra",
-   "via": "Isthmus",
-   "city": "Waunakee",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "cd90cec1149d",
-   "title": "Texans @ Eagles",
-   "start": "2026-12-24T19:15-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "",
-   "url": "https://statestreetbrats.com/event/texans-eagles-20261224/",
-   "image": "",
-   "venue": "State Street Brats",
-   "venue_id": "osm:way/886357869",
-   "venue_kind": "bar",
-   "address": "603 State Street",
-   "lat": 43.0746889,
-   "lon": -89.395998,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "bdfe1a1ed855",
-   "title": "Karaoke Nights",
-   "start": "2026-12-24T20:00-06:00",
-   "end": "2026-12-25T00:00-06:00",
-   "all_day": false,
-   "category": "karaoke",
-   "price": null,
-   "description": "Sing your heart out or dress up for lively themed celebrations.",
-   "url": "https://www.lazyoaflounge.com/",
-   "image": "",
-   "venue": "Lazy Oaf Lounge",
-   "venue_id": "osm:node/1743291684",
-   "venue_kind": "bar",
-   "address": "1617 North Stoughton Road",
-   "lat": 43.1199361,
-   "lon": -89.3244342,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "a6eb9feb92ed",
-   "title": "Friday Night Fish Fry",
-   "start": "2026-12-25T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "food",
-   "price": null,
-   "description": "Weekly Friday night fish fry with cod or walleye, a potato choice, soup, salad or coleslaw, and roll.",
-   "url": "http://www.thelaureltavern.com",
-   "image": "",
-   "venue": "Laurel Tavern",
-   "venue_id": "osm:way/158465758",
-   "venue_kind": "bar",
-   "address": "2505 Monroe Street",
-   "lat": 43.0579453,
-   "lon": -89.4273621,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "fe39ed1fcb06",
-   "title": "Friday Fish Fry",
-   "start": "2026-12-25T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "food",
-   "price": null,
-   "description": "Weekly Friday fish fry special at Lazy Oaf Lounge",
-   "url": "https://www.lazyoaflounge.com/",
-   "image": "",
-   "venue": "Lazy Oaf Lounge",
-   "venue_id": "osm:node/1743291684",
-   "venue_kind": "bar",
-   "address": "1617 North Stoughton Road",
-   "lat": 43.1199361,
-   "lon": -89.3244342,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
   {
    "id": "79325c3551a8",
    "title": "Friday Fish Fry",
@@ -272,7 +108,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Old-fashioned euchre; space limited to first 32 signups. Some Fridays excluded for other programming.",
+   "description": "Friday euchre, limited to the first 32 sign-ups. Some Fridays are excluded for other programming, including themed trivia nights.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -477,29 +313,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "cff34fd15f76",
-   "title": "Distillery Tour",
-   "start": "2026-12-26T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "Saturday distillery tour at 1:30PM, per the Tours listing.",
-   "url": "https://oldsugardistillery.com/",
-   "image": "",
-   "venue": "Old Sugar Distillery",
-   "venue_id": "osm:node/8250181191",
-   "venue_kind": "brewery",
-   "address": "",
-   "lat": 43.0823931,
-   "lon": -89.3706293,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "2e7ff6dd612a",
@@ -791,30 +604,6 @@
    "link_ok": null
   },
   {
-   "id": "373221b382a3",
-   "title": "Trivia",
-   "start": "2026-12-26T18:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Hidden Cave Cidery",
-   "venue_id": "cal:hidden-cave-cidery",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
    "id": "fcadcaaa9c3d",
    "title": "Guys On Ice",
    "start": "2026-12-26T19:00-06:00",
@@ -835,29 +624,6 @@
    "sources": [
     "Venue websites",
     "Isthmus"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "6558817f05e2",
-   "title": "OPERATION: EDELWEISS (a panto)",
-   "start": "2026-12-26T19:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "A panto spoof of The Sound of Music: an undercover agent poses as a singing nanny to infiltrate a retired Captain's home.",
-   "url": "https://bartelltheatre.org/",
-   "image": "",
-   "venue": "Bartell Theatre",
-   "venue_id": "osm:way/265137656",
-   "venue_kind": "venue",
-   "address": "113 East Mifflin Street",
-   "lat": 43.0765157,
-   "lon": -89.3833376,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -1247,8 +1013,8 @@
    "link_ok": null
   },
   {
-   "id": "a2f8f414881c",
-   "title": "Online Write-In (Sunday)",
+   "id": "8fed9431d320",
+   "title": "Write-In (Online via Zoom)",
    "start": "2026-12-27T09:00-06:00",
    "end": null,
    "all_day": false,
@@ -1318,14 +1084,14 @@
    "link_ok": null
   },
   {
-   "id": "f519d6fbed89",
-   "title": "In-Person Write-In on the Ellen Kort Mezzanine",
+   "id": "72308c8a4808",
+   "title": "Write-In (In-Person, Ellen Kort Mezzanine)",
    "start": "2026-12-27T10:30-06:00",
    "end": "2026-12-27T12:30-06:00",
    "all_day": false,
    "category": "other",
    "price": 0.0,
-   "description": "Last-Sunday monthly in-person write-in at ArtLitLab using the Pomodoro method, followed by group sharing and recall-style feedback. Registration is free.",
+   "description": "Monthly in-person write-in at ArtLitLab using the Pomodoro method, with group sharing at the end. Registration is free.",
    "url": "https://artlitlab.org/",
    "image": "",
    "venue": "Arts + Literature Laboratory",
@@ -1337,29 +1103,6 @@
    "source": "ai",
    "sources": [
     "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "7fca44e4af88",
-   "title": "Bingo 10:30am and 1:00pm, Beer & Bloodies – #SundayFunday",
-   "start": "2026-12-27T10:30-06:00",
-   "end": "2026-12-27T10:30-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": 0.0,
-   "description": "Double the Bingo, Double the FUN! Your #SundayFunday just leveled up — we’re serving up two rounds of Bingo mayhem every Sunday: 10:30AM and 1:00PM! Sip on bloodies, mimosas, or a cold craft beer while you munch, mingle, and shout BINGO! for awesome prizes. It’s F REE TO PLAY , family friendly, 10 r",
-   "url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2025/01/20231112_130804-e1737130911633.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
    ],
    "link_ok": true
   },
@@ -1389,7 +1132,7 @@
   },
   {
    "id": "07d964794098",
-   "title": "Sundays are for the Dogs!",
+   "title": "Sundays are for the Dogs",
    "start": "2026-12-27T12:00-06:00",
    "end": "2026-12-27T18:00-06:00",
    "all_day": false,
@@ -2079,52 +1822,6 @@
    "city": "Madison",
    "sources": [
     "Isthmus"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "6d4e108565f6",
-   "title": "Monday Madness",
-   "start": "2026-12-28T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "food",
-   "price": null,
-   "description": "Discounted token pricing and special deals every Monday.",
-   "url": "https://www.aftershockclassicarcade.com/",
-   "image": "",
-   "venue": "Aftershock Classic Arcade",
-   "venue_id": "osm:node/6431684446",
-   "venue_kind": "bar",
-   "address": "1444 East Washington Avenue",
-   "lat": 43.0897796,
-   "lon": -89.3632278,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "0052b5f63be2",
-   "title": "Barley Brothers",
-   "start": "2026-12-28T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "music",
-   "price": null,
-   "description": "Acoustic Music Monday (4th Monday): Old-Time American string band",
-   "url": "http://malthousetavern.com/",
-   "image": "",
-   "venue": "The Malt House",
-   "venue_id": "osm:way/592859743",
-   "venue_kind": "bar",
-   "address": "2609 East Washington Avenue",
-   "lat": 43.1005011,
-   "lon": -89.3482198,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -2850,6 +2547,30 @@
    "link_ok": null
   },
   {
+   "id": "08d7d652456d",
+   "title": "Dungeons & Dragons",
+   "start": "2026-12-29T17:00-06:00",
+   "end": "2026-12-29T21:00-06:00",
+   "all_day": false,
+   "category": "theater",
+   "price": 0.0,
+   "description": "",
+   "url": "https://doundrinsdistilling.com/",
+   "image": "",
+   "venue": "Doundrins Distilling",
+   "venue_id": "osm:node/12209575339",
+   "venue_kind": "brewery",
+   "address": "300 Progress Drive",
+   "lat": 43.0773194,
+   "lon": -89.2058376,
+   "source": "extra",
+   "via": "Isthmus",
+   "sources": [
+    "Isthmus"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "f2cc54f1d0db",
    "title": "Rotary Lights",
    "start": "2026-12-29T17:00-06:00",
@@ -2914,29 +2635,6 @@
    "address": "2201 Atwood Avenue",
    "lat": 43.0930561,
    "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "a1c8ed079515",
-   "title": "Premier Trivia Tuesday!",
-   "start": "2026-12-29T18:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Tuesday Trivia at The Kickback",
-   "url": "https://thekickback.bar/",
-   "image": "",
-   "venue": "The Kickback",
-   "venue_id": "osm:node/12292190391",
-   "venue_kind": "bar",
-   "address": "7622 Lisa Lane",
-   "lat": 43.1092621,
-   "lon": -89.5123266,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -3110,29 +2808,6 @@
    "link_ok": true
   },
   {
-   "id": "abb763cdaf58",
-   "title": "Trivia Nights • Every Wednesday at The Lone Girl with King Trivia",
-   "start": "2026-12-30T18:30-06:00",
-   "end": "2026-12-30T20:30-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "PUB TRIVIA with King Trivia every Wednesday night at LG-Waunakee at 6:30PM! Free to Play! Grab your crew. Let the bragging rights begin. Drink Up. Dig In. Have Fun. Repeat weekly. Through the end of December, join the Lone Girl Trivia Challenge for even more chances to win cool prizes!",
-   "url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2-2-2/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2026/04/Lone-Girl-Social-Square.jpg",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "1e40c84bd2d0",
    "title": "Guys On Ice",
    "start": "2026-12-30T19:00-06:00",
@@ -3163,7 +2838,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Hosted trivia with musical hints and media clips, hosted by Premier Trivia. Teams of all sizes welcome; gift certificates for top 3 teams.",
+   "description": "Hosted trivia with teams of all sizes. Gift certificates for 1st to 3rd place.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -3342,8 +3017,8 @@
    "link_ok": null
   },
   {
-   "id": "6d88d7526800",
-   "title": "Online Write-In (Thursday)",
+   "id": "e5ec15c35025",
+   "title": "Write-In (Online via Zoom)",
    "start": "2026-12-31T10:00-06:00",
    "end": null,
    "all_day": false,
@@ -3361,29 +3036,6 @@
    "source": "ai",
    "sources": [
     "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "8765e49e1c3e",
-   "title": "NOON YEAR’S EVE! A family-friendly countdown to 2027",
-   "start": "2026-12-31T10:00-06:00",
-   "end": "2026-12-31T13:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "NOON YEAR’S EVE! A New Year’s Eve Celebration Families Will Love! Why wait until midnight? Bring the whole family out for Noon Year’s Eve, a kid-friendly New Year’s Eve celebration packed with fun, activities, and a countdown everyone can stay awake for! RVSP TODAY to help with planning – thanks! Jo",
-   "url": "https://thelonegirl.com/event/noon-years-eve-a-family-friendly-countdown-to-2027/",
-   "image": "https://thelonegirl.com/wp-content/uploads/2026/12/Noon-Year-Party-Flyer-FB-event.png",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
    ],
    "link_ok": true
   },
@@ -3521,29 +3173,6 @@
    "address": "3698 Kinsman Boulevard",
    "lat": 43.1261629,
    "lon": -89.3257286,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "e23760eb0299",
-   "title": "Thursday Meat Raffle",
-   "start": "2026-12-31T16:30-06:00",
-   "end": "2026-12-31T18:00-06:00",
-   "all_day": false,
-   "category": "bingo",
-   "price": null,
-   "description": "Weekly meat raffle at Monkeyshines.",
-   "url": "http://www.monkeyshinesbarandgrill.com/",
-   "image": "",
-   "venue": "Monkeyshines Bar & Grill",
-   "venue_id": "osm:way/107655168",
-   "venue_kind": "bar",
-   "address": "6209 McKee Road",
-   "lat": 43.0146693,
-   "lon": -89.4753418,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -3786,29 +3415,6 @@
    "link_ok": true
   },
   {
-   "id": "229f58d248da",
-   "title": "Ball Drop Blitz 2026",
-   "start": "2026-12-31T20:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "theater",
-   "price": null,
-   "description": "Short plays written, directed and presented in 24 hours by Mercury and Knowbetter Productions; proceeds benefit the Bartell.",
-   "url": "https://bartelltheatre.org/",
-   "image": "",
-   "venue": "Bartell Theatre",
-   "venue_id": "osm:way/265137656",
-   "venue_kind": "venue",
-   "address": "113 East Mifflin Street",
-   "lat": 43.0765157,
-   "lon": -89.3833376,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "c753347fec43",
    "title": "New Years Eve Punk Party w/ Brass Tacks, Diskonekt, Warhawks, Dogsblood, DJ Major Tom and DJ Emmeran",
    "start": "2026-12-31T20:00-06:00",
@@ -3848,29 +3454,6 @@
    "address": "1617 North Stoughton Road",
    "lat": 43.1199361,
    "lon": -89.3244342,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "8507d0558af6",
-   "title": "Rock N Roll, Totally Cashed, Whippets, The Scratch-Offs, Lunar Moth",
-   "start": "2026-12-31T21:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": 15.0,
-   "description": "Live music bill with five bands at Crystal Corner Bar.",
-   "url": "https://thecrystalcornerbar.com/",
-   "image": "",
-   "venue": "Crystal Corner Bar",
-   "venue_id": "osm:node/567936558",
-   "venue_kind": "bar",
-   "address": "1302 Williamson Street",
-   "lat": 43.0846749,
-   "lon": -89.36254,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -4117,7 +3700,7 @@
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Old-fashioned euchre; space limited to first 32 signups. Some Fridays excluded for other programming.",
+   "description": "Friday euchre, limited to the first 32 sign-ups. Some Fridays are excluded for other programming, including themed trivia nights.",
    "url": "https://www.delta.beer/",
    "image": "",
    "venue": "Delta Beer Lab",
@@ -4152,29 +3735,6 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "56e3ea48c7c8",
-   "title": "Friday Night Strikes",
-   "start": "2027-01-01T19:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Friday Night Strikes with craft beer and pinball",
-   "url": "https://thekickback.bar/",
-   "image": "",
-   "venue": "The Kickback",
-   "venue_id": "osm:node/12292190391",
-   "venue_kind": "bar",
-   "address": "7622 Lisa Lane",
-   "lat": 43.1092621,
-   "lon": -89.5123266,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -4388,29 +3948,6 @@
    "link_ok": true
   },
   {
-   "id": "f2addf80fee4",
-   "title": "Distillery Tour",
-   "start": "2027-01-02T13:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "music",
-   "price": null,
-   "description": "Saturday distillery tour at 1:30PM, per the Tours listing.",
-   "url": "https://oldsugardistillery.com/",
-   "image": "",
-   "venue": "Old Sugar Distillery",
-   "venue_id": "osm:node/8250181191",
-   "venue_kind": "brewery",
-   "address": "",
-   "lat": 43.0823931,
-   "lon": -89.3706293,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "540f2bdac2b3",
    "title": "Monkey Business Institute",
    "start": "2027-01-02T17:30-06:00",
@@ -4447,30 +3984,6 @@
    "image": "",
    "venue": "Louisianne's",
    "venue_id": "cal:louisianne-s",
-   "venue_kind": "venue",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "source": "extra",
-   "via": "Isthmus",
-   "sources": [
-    "Isthmus"
-   ],
-   "link_ok": null
-  },
-  {
-   "id": "632aa29e6f97",
-   "title": "Trivia",
-   "start": "2027-01-02T18:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "",
-   "url": "",
-   "image": "",
-   "venue": "Hidden Cave Cidery",
-   "venue_id": "cal:hidden-cave-cidery",
    "venue_kind": "venue",
    "address": "",
    "lat": null,
@@ -4645,8 +4158,8 @@
    "link_ok": true
   },
   {
-   "id": "4e1d3806efc1",
-   "title": "Online Write-In (Sunday)",
+   "id": "52419385174c",
+   "title": "Write-In (Online via Zoom)",
    "start": "2027-01-03T09:00-06:00",
    "end": null,
    "all_day": false,
@@ -4764,7 +4277,7 @@
   },
   {
    "id": "77eceec67719",
-   "title": "Sundays are for the Dogs!",
+   "title": "Sundays are for the Dogs",
    "start": "2027-01-03T12:00-06:00",
    "end": "2027-01-03T18:00-06:00",
    "all_day": false,
@@ -5023,52 +4536,6 @@
    "link_ok": true
   },
   {
-   "id": "993dfd7cdad2",
-   "title": "Monday Madness",
-   "start": "2027-01-04T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "food",
-   "price": null,
-   "description": "Discounted token pricing and special deals every Monday.",
-   "url": "https://www.aftershockclassicarcade.com/",
-   "image": "",
-   "venue": "Aftershock Classic Arcade",
-   "venue_id": "osm:node/6431684446",
-   "venue_kind": "bar",
-   "address": "1444 East Washington Avenue",
-   "lat": 43.0897796,
-   "lon": -89.3632278,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "d8d69ff5c894",
-   "title": "Grandpa's Elixir",
-   "start": "2027-01-04T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "music",
-   "price": null,
-   "description": "Acoustic Music Monday (1st Monday): Bluegrassy",
-   "url": "http://malthousetavern.com/",
-   "image": "",
-   "venue": "The Malt House",
-   "venue_id": "osm:way/592859743",
-   "venue_kind": "bar",
-   "address": "2609 East Washington Avenue",
-   "lat": 43.1005011,
-   "lon": -89.3482198,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "5e783316d123",
    "title": "Dairyland Dancers",
    "start": "2027-01-04T17:00-06:00",
@@ -5239,29 +4706,6 @@
    "link_ok": null
   },
   {
-   "id": "5466b7001f57",
-   "title": "Packers Watch Party",
-   "start": "2027-01-04T19:00-06:00",
-   "end": "2027-01-04T21:00-06:00",
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "",
-   "url": "https://onesocialmadison.com/event/packers-watch-party-7/",
-   "image": "",
-   "venue": "One Social Bar",
-   "venue_id": "osm:node/13312456631",
-   "venue_kind": "bar",
-   "address": "",
-   "lat": 43.0738511,
-   "lon": -89.378883,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "d42b182e81de",
    "title": "Trivia",
    "start": "2027-01-04T19:00-06:00",
@@ -5302,29 +4746,6 @@
    "address": "1617 North Stoughton Road",
    "lat": 43.1199361,
    "lon": -89.3244342,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "f2f2903b2b09",
-   "title": "Cajun Strangers",
-   "start": "2027-01-05T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "music",
-   "price": null,
-   "description": "Tuesday Music (1st Tuesday)",
-   "url": "http://malthousetavern.com/",
-   "image": "",
-   "venue": "The Malt House",
-   "venue_id": "osm:way/592859743",
-   "venue_kind": "bar",
-   "address": "2609 East Washington Avenue",
-   "lat": 43.1005011,
-   "lon": -89.3482198,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -5425,29 +4846,6 @@
    "link_ok": true
   },
   {
-   "id": "3b2a119571bf",
-   "title": "Premier Trivia Tuesday!",
-   "start": "2027-01-05T18:30-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Tuesday Trivia at The Kickback",
-   "url": "https://thekickback.bar/",
-   "image": "",
-   "venue": "The Kickback",
-   "venue_id": "osm:node/12292190391",
-   "venue_kind": "bar",
-   "address": "7622 Lisa Lane",
-   "lat": 43.1092621,
-   "lon": -89.5123266,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "e0481c1f8827",
    "title": "Tango/Bachata Class and Social with Madison Tango Society",
    "start": "2027-01-05T19:00-06:00",
@@ -5510,52 +4908,6 @@
    "address": "2201 Atwood Avenue",
    "lat": 43.0930561,
    "lon": -89.3492054,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "9fd106a3601a",
-   "title": "No Trivia",
-   "start": "2027-01-06T00:00-06:00",
-   "end": "2027-01-06T23:59-06:00",
-   "all_day": true,
-   "category": "trivia",
-   "price": null,
-   "description": "",
-   "url": "https://thelonegirl.com/event/no-trivia-2/",
-   "image": "",
-   "venue": "Lone Girl Tap Room And Pizza Company",
-   "venue_id": "osm:node/12641566168",
-   "venue_kind": "bar",
-   "address": "1817 East Washington Avenue",
-   "lat": 43.0907077,
-   "lon": -89.3608921,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "7c065efda5f9",
-   "title": "The North Westerns",
-   "start": "2027-01-06T00:00-06:00",
-   "end": null,
-   "all_day": true,
-   "category": "music",
-   "price": null,
-   "description": "Wednesday Music (1st Wednesday): Western Swing",
-   "url": "http://malthousetavern.com/",
-   "image": "",
-   "venue": "The Malt House",
-   "venue_id": "osm:way/592859743",
-   "venue_kind": "bar",
-   "address": "2609 East Washington Avenue",
-   "lat": 43.1005011,
-   "lon": -89.3482198,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -5656,22 +5008,22 @@
    "link_ok": true
   },
   {
-   "id": "093bc50a7b83",
-   "title": "State Championship Pinball League Sponsored by Warm Belly",
-   "start": "2027-01-06T18:30-06:00",
-   "end": null,
+   "id": "940f90b29d79",
+   "title": "Trivia Night (Premier Trivia)",
+   "start": "2027-01-06T19:00-06:00",
+   "end": "2027-01-06T21:00-06:00",
    "all_day": false,
    "category": "trivia",
    "price": null,
-   "description": "Pinball league night sponsored by Warm Belly Farms",
-   "url": "https://thekickback.bar/",
+   "description": "Hosted trivia with teams of all sizes. Gift certificates for 1st to 3rd place.",
+   "url": "https://www.delta.beer/",
    "image": "",
-   "venue": "The Kickback",
-   "venue_id": "osm:node/12292190391",
-   "venue_kind": "bar",
-   "address": "7622 Lisa Lane",
-   "lat": 43.1092621,
-   "lon": -89.5123266,
+   "venue": "Delta Beer Lab",
+   "venue_id": "osm:node/7006164854",
+   "venue_kind": "brewery",
+   "address": "167 East Badger Road",
+   "lat": 43.0373542,
+   "lon": -89.3823463,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -5796,22 +5148,22 @@
    "link_ok": null
   },
   {
-   "id": "5930f271fb94",
-   "title": "Thursday Meat Raffle",
-   "start": "2027-01-07T16:30-06:00",
-   "end": "2027-01-07T18:00-06:00",
+   "id": "51722d3b6997",
+   "title": "Write-In (Online via Zoom)",
+   "start": "2027-01-07T10:00-06:00",
+   "end": null,
    "all_day": false,
-   "category": "bingo",
-   "price": null,
-   "description": "Weekly meat raffle at Monkeyshines.",
-   "url": "http://www.monkeyshinesbarandgrill.com/",
+   "category": "other",
+   "price": 0.0,
+   "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+   "url": "https://artlitlab.org/",
    "image": "",
-   "venue": "Monkeyshines Bar & Grill",
-   "venue_id": "osm:way/107655168",
-   "venue_kind": "bar",
-   "address": "6209 McKee Road",
-   "lat": 43.0146693,
-   "lon": -89.4753418,
+   "venue": "Arts + Literature Laboratory",
+   "venue_id": "osm:node/10815180247",
+   "venue_kind": "venue",
+   "address": "111 South Livingston Street",
+   "lat": 43.0804026,
+   "lon": -89.3734803,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -5865,29 +5217,6 @@
    "link_ok": true
   },
   {
-   "id": "826e2eec9e8b",
-   "title": "Trivia With King Trivia",
-   "start": "2027-01-07T18:30-06:00",
-   "end": "2027-01-07T20:00-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": 0.0,
-   "description": "Put your knowledge to the test at Trivia Night at One Social Food Hall, hosted by King Trivia! Gather your team, grab a drink, and dive into a fun, fast-paced evening of questions spanning pop culture, history, music, and more. With great food vendors, craft cocktails, and a lively atmosphere, it’s ",
-   "url": "https://onesocialmadison.com/event/trivia-with-king-trivia-8/",
-   "image": "",
-   "venue": "One Social Bar",
-   "venue_id": "osm:node/13312456631",
-   "venue_kind": "bar",
-   "address": "",
-   "lat": 43.0738511,
-   "lon": -89.378883,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "824bf1f69bb8",
    "title": "Dustin Nickerson",
    "start": "2027-01-07T19:00-06:00",
@@ -5932,6 +5261,30 @@
     "Venue websites"
    ],
    "link_ok": true
+  },
+  {
+   "id": "154be7d4028c",
+   "title": "Holiday Market",
+   "start": "2027-01-08T10:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "",
+   "url": "",
+   "image": "",
+   "venue": "River Arts on Water",
+   "venue_id": "cal:river-arts-on-water",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "source": "extra",
+   "via": "Isthmus",
+   "sources": [
+    "Isthmus"
+   ],
+   "link_ok": null
   }
  ]
 }

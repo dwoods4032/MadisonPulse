@@ -495,8 +495,8 @@
  },
  "https://www.thegritty.com/charity-events/": {
   "hash": "a52366806b9094491f7ce3bb8945940cdfa7c8e7",
-  "asked": "2026-12-21T21:56:01-06:00",
-  "on": "2026-12-21",
+  "asked": "2026-12-25T11:45:18-06:00",
+  "on": "2026-12-25",
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
@@ -689,17 +689,17 @@
  },
  "https://www.delta.beer/events": {
   "hash": "4507e4c7bf4adcae8573fe4b56e0e44ab1098932",
-  "asked": "2026-12-21T21:56:13-06:00",
-  "on": "2026-12-21",
+  "asked": "2026-12-25T11:45:28-06:00",
+  "on": "2026-12-25",
   "events": [
    {
-    "title": "Trivia Night (Premier Trivia)",
-    "date": "2026-12-23",
-    "start": "19:00",
-    "end": "21:00",
+    "title": "Euchre Night",
+    "date": "2026-12-25",
+    "start": "18:30",
+    "end": "21:30",
     "price": null,
-    "description": "Hosted trivia with musical hints and media clips, hosted by Premier Trivia. Teams of all sizes welcome; gift certificates for top 3 teams.",
-    "category": "trivia"
+    "description": "Friday euchre, limited to the first 32 sign-ups. Some Fridays are excluded for other programming, including themed trivia nights.",
+    "category": "other"
    },
    {
     "title": "Trivia Night (Premier Trivia)",
@@ -707,17 +707,8 @@
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Hosted trivia with musical hints and media clips, hosted by Premier Trivia. Teams of all sizes welcome; gift certificates for top 3 teams.",
+    "description": "Hosted trivia with teams of all sizes. Gift certificates for 1st to 3rd place.",
     "category": "trivia"
-   },
-   {
-    "title": "Euchre Night",
-    "date": "2026-12-25",
-    "start": "18:30",
-    "end": "21:30",
-    "price": null,
-    "description": "Old-fashioned euchre; space limited to first 32 signups. Some Fridays excluded for other programming.",
-    "category": "other"
    },
    {
     "title": "Euchre Night",
@@ -725,11 +716,11 @@
     "start": "18:30",
     "end": "21:30",
     "price": null,
-    "description": "Old-fashioned euchre; space limited to first 32 signups. Some Fridays excluded for other programming.",
+    "description": "Friday euchre, limited to the first 32 sign-ups. Some Fridays are excluded for other programming, including themed trivia nights.",
     "category": "other"
    },
    {
-    "title": "Sundays are for the Dogs!",
+    "title": "Sundays are for the Dogs",
     "date": "2026-12-27",
     "start": "12:00",
     "end": "18:00",
@@ -738,12 +729,30 @@
     "category": "other"
    },
    {
-    "title": "Sundays are for the Dogs!",
+    "title": "Trivia Night (Premier Trivia)",
+    "date": "2027-01-06",
+    "start": "19:00",
+    "end": "21:00",
+    "price": null,
+    "description": "Hosted trivia with teams of all sizes. Gift certificates for 1st to 3rd place.",
+    "category": "trivia"
+   },
+   {
+    "title": "Sundays are for the Dogs",
     "date": "2027-01-03",
     "start": "12:00",
     "end": "18:00",
     "price": null,
     "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays, noon to 6.",
+    "category": "other"
+   },
+   {
+    "title": "Euchre Night",
+    "date": "2027-01-08",
+    "start": "18:30",
+    "end": "21:30",
+    "price": null,
+    "description": "Friday euchre, limited to the first 32 sign-ups. Some Fridays are excluded for other programming, including themed trivia nights.",
     "category": "other"
    }
   ]
@@ -1147,9 +1156,9 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "d26a02ac3fd3b1f2975e18d28d9d7f3ab9fb9d03",
-  "asked": "2026-12-24T21:06:34-06:00",
-  "on": "2026-12-24",
+  "hash": "ce83ae42bf9944340a5a2c9240b3f0c22ebcf568",
+  "asked": "2026-12-25T11:46:15-06:00",
+  "on": "2026-12-25",
   "events": [
    {
     "title": "Toy Story 3",
@@ -1157,7 +1166,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Family movie screening for ages 0-8 and teens.",
+    "description": "Family film screening at Sun Prairie Public Library. Ages: family, children, teens.",
     "category": "film"
    },
    {
@@ -1166,7 +1175,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Family movie screening for ages 0-8 and teens.",
+    "description": "Family film screening at Sun Prairie Public Library. Ages: family, children, teens.",
     "category": "film"
    },
    {
@@ -1175,8 +1184,17 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Family movie screening for ages 0-8 and teens.",
+    "description": "Family film screening at Sun Prairie Public Library. Ages: family, children, teens.",
     "category": "film"
+   },
+   {
+    "title": "Dream Bus Mobile Library at Creekside and Westside Elementary",
+    "date": "2026-12-31",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Mobile library visit at Creekside and Westside Elementary schools. Open to family, children, teens and adults.",
+    "category": "other"
    }
   ]
  },
@@ -1259,8 +1277,8 @@
  },
  "https://www.tenpinalleys.com/childrens-entertainment-oregon-wi": {
   "hash": "4da2c791949956d9723df18e67c5ea077de66da8",
-  "asked": "2026-12-21T21:57:07-06:00",
-  "on": "2026-12-21",
+  "asked": "2026-12-25T11:46:25-06:00",
+  "on": "2026-12-25",
   "events": []
  },
  "https://www.monroestreetarts.org/private-music": {
@@ -1283,20 +1301,20 @@
  },
  "https://artlitlab.org/events/write-ins": {
   "hash": "5ec3c115a148e2d7a63f1db584ac4c2a440dafca",
-  "asked": "2026-12-21T21:57:01-06:00",
-  "on": "2026-12-21",
+  "asked": "2026-12-25T11:46:20-06:00",
+  "on": "2026-12-25",
   "events": [
    {
-    "title": "Online Write-In (Thursday)",
-    "date": "2026-12-24",
-    "start": "10:00",
-    "end": null,
+    "title": "Write-In (In-Person, Ellen Kort Mezzanine)",
+    "date": "2026-12-27",
+    "start": "10:30",
+    "end": "12:30",
     "price": 0,
-    "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Monthly in-person write-in at ArtLitLab using the Pomodoro method, with group sharing at the end. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Sunday)",
+    "title": "Write-In (Online via Zoom)",
     "date": "2026-12-27",
     "start": "09:00",
     "end": null,
@@ -1305,16 +1323,7 @@
     "category": "other"
    },
    {
-    "title": "In-Person Write-In on the Ellen Kort Mezzanine",
-    "date": "2026-12-27",
-    "start": "10:30",
-    "end": "12:30",
-    "price": 0,
-    "description": "Last-Sunday monthly in-person write-in at ArtLitLab using the Pomodoro method, followed by group sharing and recall-style feedback. Registration is free.",
-    "category": "other"
-   },
-   {
-    "title": "Online Write-In (Thursday)",
+    "title": "Write-In (Online via Zoom)",
     "date": "2026-12-31",
     "start": "10:00",
     "end": null,
@@ -1323,9 +1332,18 @@
     "category": "other"
    },
    {
-    "title": "Online Write-In (Sunday)",
+    "title": "Write-In (Online via Zoom)",
     "date": "2027-01-03",
     "start": "09:00",
+    "end": null,
+    "price": 0,
+    "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "category": "other"
+   },
+   {
+    "title": "Write-In (Online via Zoom)",
+    "date": "2027-01-07",
+    "start": "10:00",
     "end": null,
     "price": 0,
     "description": "Online Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
@@ -1504,9 +1522,9 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "677a13ff520085dbcecc7eabe42172c1e366a55e",
-  "asked": "2026-12-24T21:06:37-06:00",
-  "on": "2026-12-24",
+  "hash": "28b12c250935516324b3d3b7223ce51bc4dffc4d",
+  "asked": "2026-12-25T11:46:17-06:00",
+  "on": "2026-12-25",
   "events": [
    {
     "title": "Toy Story 3",
@@ -1514,7 +1532,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Family movie screening at Sun Prairie Public Library. Age group: family, children, teens.",
+    "description": "Family movie screening at Sun Prairie Public Library. Ages: family, children 0-8, teens.",
     "category": "film"
    },
    {
@@ -1523,7 +1541,7 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Family movie screening at Sun Prairie Public Library. Age group: family, children, teens.",
+    "description": "Family movie screening at Sun Prairie Public Library. Ages: family, children 0-8, teens.",
     "category": "film"
    },
    {
@@ -1532,8 +1550,17 @@
     "start": "13:00",
     "end": "14:00",
     "price": null,
-    "description": "Family movie screening at Sun Prairie Public Library. Age group: family, children, teens.",
+    "description": "Family movie screening at Sun Prairie Public Library. Ages: family, children 0-8, teens.",
     "category": "film"
+   },
+   {
+    "title": "Dream Bus Mobile Library at Creekside and Westside Elementary",
+    "date": "2026-12-31",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Mobile library visit at Creekside and Westside Elementary schools. Open to families, children, teens and adults.",
+    "category": "other"
    }
   ]
  },
@@ -1544,9 +1571,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "e38a3358b01ae04c477b05f05351359024d7a5ec",
-  "asked": "2026-12-24T11:44:26-06:00",
-  "on": "2026-12-24",
+  "hash": "afce616bac517cd717adddd478f4d10062af7543",
+  "asked": "2026-12-25T11:45:22-06:00",
+  "on": "2026-12-25",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -1861,9 +1888,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "eec47fabd8916dad6819ba141d898cb7164436f6",
-  "asked": "2026-12-24T21:05:40-06:00",
-  "on": "2026-12-24",
+  "hash": "4c7473a8107085018c55b45e461e8953c6a0587c",
+  "asked": "2026-12-25T11:45:17-06:00",
+  "on": "2026-12-25",
   "events": []
  },
  "https://crescendomadison.com/": {

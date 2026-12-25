@@ -1,32 +1,26 @@
 {
- "generated_at": "2026-12-24T21:06:55-06:00",
- "total_events": 251,
+ "generated_at": "2026-12-25T11:47:17-06:00",
+ "total_events": 223,
  "in_more_than_one_source": 7,
  "sources": {
   "AI page reading": {
-   "events": 74,
-   "unique_events": 72,
+   "events": 55,
+   "unique_events": 53,
    "overlap": {
     "Isthmus": 0,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 22,
+   "venues": 15,
    "unique_venues": [
-    "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
-    "Crystal Corner Bar",
     "Delta Beer Lab",
     "Flight Wine & Bourbon Bar",
     "Karben4 Brewing",
     "Laurel Tavern",
     "Lazy Oaf Lounge",
-    "Monkeyshines Bar & Grill",
     "Mother Fool's",
-    "Old Sugar Distillery",
     "State Line Distillery",
-    "The Kickback",
-    "The Malt House",
     "Verona Community Center",
     "Verona Public Library",
     "Veterans Memorial Park",
@@ -34,8 +28,8 @@
    ]
   },
   "Isthmus": {
-   "events": 124,
-   "unique_events": 119,
+   "events": 122,
+   "unique_events": 117,
    "overlap": {
     "AI page reading": 0,
     "Ticketmaster": 0,
@@ -48,6 +42,7 @@
     "Alliant Energy Center-Coliseum",
     "Alliant Energy Center-Exhibition Hall",
     "Atlas Improv Company",
+    "Bartell Theatre",
     "Bierock",
     "Black Earth Children's Museum",
     "Brix Cider",
@@ -57,13 +52,13 @@
     "Crucible",
     "Diamond Way Buddhist Center",
     "DoubleTree by Hilton Madison East",
+    "Doundrins Distilling",
     "FIVE Nightclub",
     "Friends Applaud",
     "Garver Feed Mill",
     "Glass Nickel Pizza - Atwood Ave.",
     "GlouGlou",
     "Headquarters",
-    "Hidden Cave Cidery",
     "Hop Garden",
     "Hop Garden Brewing & Tap Room",
     "Hotel Indigo",
@@ -117,14 +112,14 @@
    ]
   },
   "Venue websites": {
-   "events": 44,
-   "unique_events": 39,
+   "events": 37,
+   "unique_events": 32,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 5,
     "Ticketmaster": 0
    },
-   "venues": 12,
+   "venues": 10,
    "unique_venues": [
     "Atwood Music Hall",
     "Cafe CODA",
@@ -132,8 +127,6 @@
     "Comedy Club on State",
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
-    "Lone Girl Tap Room And Pizza Company",
-    "One Social Bar",
     "State Street Brats",
     "Waunakee Public Library",
     "Working Draft Beer Company"

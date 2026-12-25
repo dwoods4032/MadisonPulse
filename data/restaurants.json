@@ -520,7 +520,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "website_ok": false
   },
   {
    "group": "indian",
@@ -2204,7 +2204,8 @@
    "menu_src": "restaurant homepage",
    "image": "https://images.eatermenu.com/banners/Chinese/banner1.jpg",
    "menu_broken": "https://changjiangverona.com/changjiangverona/menu",
-   "website_ok": true
+   "website_ok": true,
+   "menu": "https://changjiangverona.com/changjiangverona/menu"
   },
   {
    "group": "asian",
@@ -3954,7 +3955,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -5034,7 +5035,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -6477,7 +6478,7 @@
     ]
    ],
    "bar": true,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "indian",
@@ -6940,7 +6941,7 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "sushi",
@@ -7897,7 +7898,7 @@
    "menu": "",
    "hours": null,
    "bar": true,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -9974,7 +9975,7 @@
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "med",

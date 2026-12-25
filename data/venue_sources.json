@@ -408,7 +408,7 @@
   "calendar": null
  },
  "osm:node/1743291684": {
-  "checked": "2026-12-18T10:48:02-06:00",
+  "checked": "2026-12-25T11:45:13-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.lazyoaflounge.com/",
@@ -945,95 +945,12 @@
   "calendar": null
  },
  "osm:node/12641566168": {
-  "checked": "2026-12-18T10:48:03-06:00",
-  "feeds": [
-   {
-    "type": "ical",
-    "url": "https://thelonegirl.com/events/?ical=1"
-   },
-   {
-    "type": "ical",
-    "url": "https://thelonegirl.com/events/month/?ical=1"
-   },
-   {
-    "type": "jsonld",
-    "url": "https://thelonegirl.com/events/"
-   },
-   {
-    "type": "ical",
-    "url": "https://thelonegirl.com/event/meat-raffle-126-3/?ical=1"
-   },
-   {
-    "type": "jsonld",
-    "url": "https://thelonegirl.com/event/meat-raffle-126-3/"
-   },
-   {
-    "type": "ical",
-    "url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2/?ical=1"
-   },
-   {
-    "type": "jsonld",
-    "url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2/"
-   },
-   {
-    "type": "ical",
-    "url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2-2/?ical=1"
-   },
-   {
-    "type": "jsonld",
-    "url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2-2/"
-   },
-   {
-    "type": "tribe",
-    "url": "https://thelonegirl.com/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-18&end_date=2027-01-01"
-   }
-  ],
+  "checked": "2026-12-25T11:45:13-06:00",
+  "feeds": [],
   "pages_checked": [
-   "https://thelonegirl.com/",
-   "https://thelonegirl.com/events/",
-   "https://thelonegirl.com/events/",
-   "https://thelonegirl.com/event/meat-raffle-126-3/",
-   "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2/",
-   "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2-2/"
+   "https://thelonegirl.com/"
   ],
-  "weekly": [
-   {
-    "activity": "fish fry",
-    "days": [
-     4
-    ],
-    "time": "18:00",
-    "text": "Madison's Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he'll magically appear... be ready! Enjoy all-day Fish Fry Every Friday!",
-    "source_url": "https://thelonegirl.com/events/"
-   },
-   {
-    "activity": "fish fry",
-    "days": [
-     4
-    ],
-    "time": "18:00",
-    "text": "Madison's Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he'll magically appear... be ready! Enjoy all-day Fish Fry Every Friday!",
-    "source_url": "https://thelonegirl.com/events/"
-   },
-   {
-    "activity": "bingo",
-    "days": [
-     6
-    ],
-    "time": "10:30",
-    "text": "two rounds of Bingo mayhem every Sunday: 10:30AM and 1:00PM!",
-    "source_url": "https://thelonegirl.com/event/sunday-bingo-lone-girl-brewing-2-2-2-2-2-2-2-2/"
-   },
-   {
-    "activity": "trivia",
-    "days": [
-     2
-    ],
-    "time": "18:30",
-    "text": "PUB TRIVIA with King Trivia every Wednesday night at LG-Waunakee at 6:30PM!",
-    "source_url": "https://thelonegirl.com/event/lone-girl-brewing-wednesday-trivia-2-2-2-2-2-2/"
-   }
-  ],
+  "weekly": [],
   "site": "https://thelonegirl.com",
   "calendar": null
  },
@@ -3769,7 +3686,7 @@
   "calendar": null
  },
  "osm:way/107655171": {
-  "checked": "2026-12-18T10:49:49-06:00",
+  "checked": "2026-12-25T11:46:22-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.tenpinalleys.com/",
