@@ -1157,9 +1157,9 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "http://static1.squarespace.com/static/6a21e4c03d712b3bcbddeddf/t/6a344fa71890a327487b2fb6/1781813159435/begonia+logo+Indigo+RGB+3000x1180.png?format=1500w",
+   "website_ok": true,
    "new_since": "2026-08-19",
-   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting",
-   "website_ok": true
+   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting"
   },
   {
    "group": "american",
@@ -13432,9 +13432,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
+   "website_ok": null,
    "new_since": "2026-07-15",
-   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting",
-   "website_ok": null
+   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting"
   },
   {
    "group": "latin",
@@ -14426,9 +14426,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
+   "website_ok": null,
    "new_since": "2026-09-16",
-   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting",
-   "website_ok": null
+   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting"
   },
   {
    "group": "med",
@@ -15113,10 +15113,11 @@
     ]
    ],
    "bar": false,
-   "menu_src": "OpenStreetMap tag",
+   "menu_src": "restaurant homepage",
    "image": "http://static1.squarespace.com/static/63323ae875e692009222a204/t/643371ccdf29aa1cf679e373/1681093073569/turnkey_tuesday_chicken.jpg?format=1500w",
    "menu_broken": "https://www.turnkeymadison.com/eat",
-   "website_ok": true
+   "website_ok": true,
+   "menu": "https://www.turnkeymadison.com/working-menu"
   },
   {
    "group": "pub",
@@ -15353,10 +15354,11 @@
     ]
    ],
    "bar": false,
-   "menu_src": "OpenStreetMap tag",
+   "menu_src": "restaurant homepage",
    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdcPSNt584jiaUa-6CEaKtbLJLEhhwKscO0MjOKbqDHoS49OCvC2A27DFujCztj8_MtHft_zxgGr2AUPfFzUqBxd4ACucLHx2Zt2tgjtEJQSRrlkfczeMAKx6nN5UnukWCCAl5oIKa8dTLBbLZcjtNYZMbJLnZjAnDZnVQH_JRlG3YjZaGYFheQUDqv2lc=w16383",
    "menu_broken": "https://www.viettownmadison.com/category/all-products",
-   "website_ok": true
+   "website_ok": true,
+   "menu": "https://www.google.com/url?q=https%3A%2F%2Fskiplinow.com%2Fshop%2F286936z&sa=D&sntz=1&usg=AOvVaw2Wjyjpa_Wj_r-pE33DO4lY"
   },
   {
    "group": "italian",
@@ -15920,13 +15922,13 @@
    "lat": 43.191295,
    "lon": -89.446391,
    "website": "https://www.zoespizzeria.com/",
-   "menu": "https://www.zoespizzeria.com/",
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "https://www.zoespizzeria.com/wp-content/uploads/2023/12/blog-head2.jpg",
-   "website_ok": true
+   "website_ok": false,
+   "menu_broken": "https://www.zoespizzeria.com/"
   }
  ],
- "with_menu": 182
+ "with_menu": 181
 }

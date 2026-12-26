@@ -31,9 +31,9 @@
   ]
  },
  "https://thecrystalcornerbar.com/Calendar.htm": {
-  "hash": "703c66b4cfd314fb5d6cc5d80e630e7717b732e2",
-  "asked": "2026-12-24T11:44:00-06:00",
-  "on": "2026-12-24",
+  "hash": "e95c6fbaf81bcd86ab9d05f2f0addf5aa46b1673",
+  "asked": "2026-12-26T10:51:44-06:00",
+  "on": "2026-12-26",
   "events": [
    {
     "title": "Rock N Roll, Totally Cashed, Whippets, The Scratch-Offs, Lunar Moth",
@@ -41,7 +41,16 @@
     "start": "21:00",
     "end": null,
     "price": 15,
-    "description": "Live music bill with five bands at Crystal Corner Bar.",
+    "description": "New Year's Eve show with five bands; the page lists the show as starting about 9:00 PM.",
+    "category": "music"
+   },
+   {
+    "title": "Post Rock!, The Central, Ritual Coil, Or Does It Explode?, Sex, Fear",
+    "date": "2027-01-09",
+    "start": "21:00",
+    "end": null,
+    "price": 10,
+    "description": "Post-rock show with five bands.",
     "category": "music"
    }
   ]
@@ -142,9 +151,9 @@
   ]
  },
  "https://www.thecrystalcornerbar.com/Calendar.htm": {
-  "hash": "703c66b4cfd314fb5d6cc5d80e630e7717b732e2",
-  "asked": "2026-12-24T11:44:02-06:00",
-  "on": "2026-12-24",
+  "hash": "e95c6fbaf81bcd86ab9d05f2f0addf5aa46b1673",
+  "asked": "2026-12-26T10:51:47-06:00",
+  "on": "2026-12-26",
   "events": [
    {
     "title": "Rock N Roll, Totally Cashed, Whippets, The Scratch-Offs, Lunar Moth",
@@ -152,7 +161,16 @@
     "start": "21:00",
     "end": null,
     "price": 15,
-    "description": "Live rock show with five bands, $15, starting 9:00 PM.",
+    "description": "New Year's Eve show with five bands listed on the calendar.",
+    "category": "music"
+   },
+   {
+    "title": "Post Rock!, The Central, Ritual Coil, Or Does It Explode?, Sex, Fear",
+    "date": "2027-01-09",
+    "start": "21:00",
+    "end": null,
+    "price": 10,
+    "description": "Post-rock bill with five bands listed on the calendar.",
     "category": "music"
    }
   ]
@@ -494,26 +512,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
-  "hash": "1e1e88321b6e80a73c3e4ad7d0dac554f6f9f623",
-  "asked": "2026-12-23T11:54:23-06:00",
-  "on": "2026-12-23",
+  "hash": "226034711c5a53a04b086f2eaa87e9db2e665768",
+  "asked": "2026-12-26T10:51:49-06:00",
+  "on": "2026-12-26",
   "events": [
-   {
-    "title": "Friday Fish Fry",
-    "date": "2026-12-25",
-    "start": "11:00",
-    "end": "22:00",
-    "price": null,
-    "description": "Friday fish fry special at The Harmony Bar and Grill.",
-    "category": "food"
-   },
    {
     "title": "David Landau Kids Show",
     "date": "2026-12-28",
     "start": "17:30",
     "end": "18:30",
-    "price": 5.0,
-    "description": "Weekly Monday kids show with David Landau.",
+    "price": 5,
+    "description": "Kids show with David Landau at The Harmony Bar and Grill.",
     "category": "music"
    },
    {
@@ -521,9 +530,18 @@
     "date": "2027-01-04",
     "start": "17:30",
     "end": "18:30",
-    "price": 5.0,
-    "description": "Weekly Monday kids show with David Landau.",
+    "price": 5,
+    "description": "Weekly Monday kids show with David Landau at The Harmony Bar and Grill.",
     "category": "music"
+   },
+   {
+    "title": "Mixed Mic",
+    "date": "2026-12-29",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Mixed mic night at The Harmony Bar and Grill.",
+    "category": "open_mic"
    },
    {
     "title": "Mixed Mic",
@@ -531,32 +549,32 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mixed mic on the first Tuesday of the month. The page lists the date as Tuesday December 29, but the recurring rule points to the first Tuesday, January 5.",
+    "description": "Mixed mic on the first Tuesday of the month at The Harmony Bar and Grill.",
     "category": "open_mic"
+   },
+   {
+    "title": "Friday Fish Fry",
+    "date": "2027-01-01",
+    "start": "11:00",
+    "end": "22:00",
+    "price": null,
+    "description": "Friday fish fry at The Harmony Bar and Grill.",
+    "category": "food"
    }
   ]
  },
  "https://wandosbar.com/madison-downtown-wando-s-events-happenings": {
-  "hash": "54386949d5d5fd82615935432a9e34514565e67e",
-  "asked": "2026-12-23T21:15:13-06:00",
-  "on": "2026-12-23",
+  "hash": "9b6876ccb2f3d6b4439934aecc8647e7e54bb04c",
+  "asked": "2026-12-26T10:51:51-06:00",
+  "on": "2026-12-26",
   "events": [
-   {
-    "title": "Christmas",
-    "date": "2026-12-25",
-    "start": "11:00",
-    "end": "02:00",
-    "price": null,
-    "description": "Holiday celebration at Wando's with family and friends.",
-    "category": "other"
-   },
    {
     "title": "New Year's Eve",
     "date": "2026-12-31",
     "start": "11:00",
     "end": "02:30",
     "price": null,
-    "description": "New Year's Eve celebration at Wando's.",
+    "description": "Celebrate the New Year at Wando's on New Year's Eve.",
     "category": "other"
    }
   ]
@@ -795,9 +813,9 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "1886def7d674d8c388c6fb20a43978191b2549eb",
-  "asked": "2026-12-23T21:15:22-06:00",
-  "on": "2026-12-23",
+  "hash": "8a62a6a45e8fb5dc6f25b8e535df4db8f35a45a4",
+  "asked": "2026-12-26T10:52:12-06:00",
+  "on": "2026-12-26",
   "events": [
    {
     "title": "Premier Trivia Tuesday!",
@@ -814,7 +832,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday Night Strikes with craft beer and pinball",
+    "description": "Craft Beer and Pinball night",
     "category": "other"
    },
    {
@@ -832,7 +850,34 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Pinball league night sponsored by Warm Belly Farms",
+    "description": "Pinball league night sponsored by Warm Belly Farms, with craft beer",
+    "category": "other"
+   },
+   {
+    "title": "Friday Night Strikes",
+    "date": "2027-01-08",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Craft Beer and Pinball night",
+    "category": "other"
+   },
+   {
+    "title": "Youth Pinball Free-Play & Tourney!",
+    "date": "2027-01-09",
+    "start": "11:00",
+    "end": null,
+    "price": null,
+    "description": "Youth pinball free-play and tournament, with an introduction to pinball",
+    "category": "other"
+   },
+   {
+    "title": "End-of-Year Pinball Invitational",
+    "date": "2027-01-09",
+    "start": "14:00",
+    "end": null,
+    "price": null,
+    "description": "End-of-year pinball invitational with craft beer and league night",
     "category": "other"
    }
   ]
@@ -956,9 +1001,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "cb9035cd4cfc7b8631b11f6d7e39a436f21f55f8",
-  "asked": "2026-12-24T21:06:07-06:00",
-  "on": "2026-12-24",
+  "hash": "29550d96160d16a67050ca4acaa660a57191a941",
+  "asked": "2026-12-26T10:52:15-06:00",
+  "on": "2026-12-26",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -1120,9 +1165,9 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "2ae712199549f087bd904d5310cc993d1b12c19d",
-  "asked": "2026-12-24T11:46:49-06:00",
-  "on": "2026-12-24",
+  "hash": "3babc877965d699d13a573c1f0beefc9deaa6c25",
+  "asked": "2026-12-26T10:52:46-06:00",
+  "on": "2026-12-26",
   "events": []
  },
  "https://www.library.wisc.edu/music/": {
@@ -1187,9 +1232,9 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "e416e18995ce5d7e4cfb72d3856e419904fabe0e",
-  "asked": "2026-12-23T21:16:08-06:00",
-  "on": "2026-12-23",
+  "hash": "c7f4918291f4e3201bccc13a370d2787db6dae29",
+  "asked": "2026-12-26T10:52:51-06:00",
+  "on": "2026-12-26",
   "events": []
  },
  "https://artlitlab.org/calendar": {
@@ -1227,17 +1272,17 @@
   ]
  },
  "https://bartelltheatre.org/": {
-  "hash": "c5f49407978f2562bab3fa9e78569cc066ff84c3",
-  "asked": "2026-12-23T21:16:03-06:00",
-  "on": "2026-12-23",
+  "hash": "2abe5b073220586dfe44dd5bee5451de051adbd6",
+  "asked": "2026-12-26T10:52:58-06:00",
+  "on": "2026-12-26",
   "events": [
    {
-    "title": "OPERATION: EDELWEISS (a panto)",
+    "title": "Ball Drop Blitz 2026",
     "date": "2026-12-26",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "A panto spoof of The Sound of Music: an undercover agent poses as a singing nanny to infiltrate a retired Captain's home.",
+    "description": "Mercury and Knowbetter Productions present an evening of short plays written, directed and performed in 24 hours; proceeds benefit the Bartell.",
     "category": "theater"
    },
    {
@@ -1246,7 +1291,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Short plays written, directed and presented in 24 hours by Mercury and Knowbetter Productions; proceeds benefit the Bartell.",
+    "description": "Mercury and Knowbetter Productions present an evening of short plays written, directed and performed in 24 hours; proceeds benefit the Bartell. Listed as Coming Soon on the page.",
     "category": "theater"
    }
   ]
@@ -1529,9 +1574,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "afce616bac517cd717adddd478f4d10062af7543",
-  "asked": "2026-12-25T11:45:22-06:00",
-  "on": "2026-12-25",
+  "hash": "2d72abe0fd5d918cd414a88b2bbe2681326be698",
+  "asked": "2026-12-26T10:51:52-06:00",
+  "on": "2026-12-26",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -1663,8 +1708,8 @@
  },
  "https://indiecoffee.net/index.html": {
   "hash": "a1f264489e90c6ce25fb27eab3e62e74499e8bf4",
-  "asked": "2026-12-22T21:19:54-06:00",
-  "on": "2026-12-22",
+  "asked": "2026-12-26T10:52:07-06:00",
+  "on": "2026-12-26",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-11/dark-holiday-bazaar": {
@@ -1761,9 +1806,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "784469f83fcad3a7bd72457dd03ccb00024f7c49",
-  "asked": "2026-12-25T21:01:02-06:00",
-  "on": "2026-12-25",
+  "hash": "c54431af0b8dbfc93eca3bce17b2421aed9eace8",
+  "asked": "2026-12-26T10:51:48-06:00",
+  "on": "2026-12-26",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -1831,8 +1876,8 @@
  },
  "https://www.veracourt.org/events": {
   "hash": "95a9bda27545fa38d5e5d8610ff2bc4bcb0c30b6",
-  "asked": "2026-12-22T21:20:23-06:00",
-  "on": "2026-12-22",
+  "asked": "2026-12-26T10:52:38-06:00",
+  "on": "2026-12-26",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-12/words-nerds": {
@@ -1947,26 +1992,26 @@
   "events": []
  },
  "https://thekickback.bar/premier-trivia-tuesday-dec-29/": {
-  "hash": "9c638f996f65cd4c03ce8c7d2123f55a76381155",
-  "asked": "2026-12-24T11:45:03-06:00",
-  "on": "2026-12-24",
+  "hash": "615a25e591c1167e581662a99beaa8f175390a91",
+  "asked": "2026-12-26T10:52:17-06:00",
+  "on": "2026-12-26",
   "events": [
    {
-    "title": "Premier Trivia Tuesday",
+    "title": "Premier Trivia Tuesday!",
     "date": "2026-12-29",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Wisconsin's live Premier Trivia, multiple rounds, solo or team play, prizes. Happy hour 3-6 PM.",
+    "description": "Wisconsin's live trivia, solo or teams, multiple rounds and prizes. Happy hour 3-6 PM.",
     "category": "trivia"
    },
    {
-    "title": "Premier Trivia Tuesday",
+    "title": "Premier Trivia Tuesday!",
     "date": "2027-01-05",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Weekly Premier Trivia at The Kickback, multiple rounds, solo or team play, prizes.",
+    "description": "Wisconsin's live trivia, solo or teams, multiple rounds and prizes. Happy hour 3-6 PM.",
     "category": "trivia"
    }
   ]
@@ -2015,6 +2060,52 @@
   "hash": "5b037b7d737290846e7b32447b8bb9505fe562b2",
   "asked": "2026-12-25T21:01:43-06:00",
   "on": "2026-12-25",
+  "events": []
+ },
+ "https://thelonegirl.com/": {
+  "hash": "3195a08fb1743238b3ff7e37f85943083819a860",
+  "asked": "2026-12-26T10:51:49-06:00",
+  "on": "2026-12-26",
+  "events": [
+   {
+    "title": "Beer & Bloodies Bingo – #SundayFunday",
+    "date": "2026-12-27",
+    "start": "10:30",
+    "end": null,
+    "price": 0,
+    "description": "Bingo at 10:30am and 1:00pm with food, bloodies, craft beer and mimosas. Free to play; doors open at 10 AM.",
+    "category": "bingo"
+   },
+   {
+    "title": "Trivia Night with King Trivia",
+    "date": "2026-12-30",
+    "start": "18:30",
+    "end": "20:30",
+    "price": null,
+    "description": "Weekly Wednesday trivia at The Lone Girl with King Trivia.",
+    "category": "trivia"
+   },
+   {
+    "title": "Noon Year's Eve",
+    "date": "2026-12-31",
+    "start": "10:00",
+    "end": "13:00",
+    "price": null,
+    "description": "Family-friendly countdown to 2027.",
+    "category": "other"
+   }
+  ]
+ },
+ "https://madwoofs.com/": {
+  "hash": "9762e3d2511a53f873c321a5e11087f0060bd48f",
+  "asked": "2026-12-26T10:51:52-06:00",
+  "on": "2026-12-26",
+  "events": []
+ },
+ "https://bayviewfoundation.org/": {
+  "hash": "ec8a6a3b1e9d90e4823ed1537f3f4e609a925b31",
+  "asked": "2026-12-26T10:52:31-06:00",
+  "on": "2026-12-26",
   "events": []
  }
 }

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T21:03:20-06:00",
+ "generated_at": "2026-12-26T10:54:22-06:00",
  "venues_checked": 236,
- "venues_with_events": 38,
- "venues_with_feeds": 65,
- "events": 236,
- "filtered_out": 46,
+ "venues_with_events": 52,
+ "venues_with_feeds": 77,
+ "events": 267,
+ "filtered_out": 57,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -13,8 +13,22 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 129,
-   "error": "used today's copy (read once a day)"
+   "raw_events": 134,
+   "error": ""
+  },
+  {
+   "name": "AI page reading",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 107,
+   "error": "",
+   "calls": 19,
+   "tokens_in": 37070,
+   "tokens_out": 14079,
+   "est_cost_usd": 0.0107
   },
   {
    "name": "Comedy Club on State",
@@ -29,20 +43,6 @@
    ],
    "raw_events": 78,
    "error": ""
-  },
-  {
-   "name": "AI page reading",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 74,
-   "error": "",
-   "calls": 22,
-   "tokens_in": 34869,
-   "tokens_out": 4411,
-   "est_cost_usd": 0.0057
   },
   {
    "name": "Atwood Music Hall",
@@ -90,7 +90,7 @@
    "feeds": [
     "ticketmaster"
    ],
-   "raw_events": 20,
+   "raw_events": 21,
    "error": ""
   },
   {
@@ -100,7 +100,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 13,
+   "raw_events": 14,
    "error": ""
   },
   {
@@ -172,7 +172,17 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 6,
+   "raw_events": 7,
+   "error": ""
+  },
+  {
+   "name": "The Kickback",
+   "kind": "bar",
+   "website": "https://thekickback.bar/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 7,
    "error": ""
   },
   {
@@ -216,6 +226,36 @@
    "error": ""
   },
   {
+   "name": "Imagination Center",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "The Malt House",
+   "kind": "bar",
+   "website": "http://malthousetavern.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
    "name": "Gamma Ray Bar",
    "kind": "bar",
    "website": "https://gammaray.bar",
@@ -236,6 +276,27 @@
    "error": ""
   },
   {
+   "name": "Lone Girl Tap Room And Pizza Company",
+   "kind": "bar",
+   "website": "https://thelonegirl.com",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "One Social Bar",
+   "kind": "bar",
+   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
+   "feeds": [
+    "tribe",
+    "jsonld"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
    "name": "State Street Brats",
    "kind": "bar",
    "website": "https://statestreetbrats.com/",
@@ -248,9 +309,59 @@
    "error": ""
   },
   {
+   "name": "Aftershock Classic Arcade",
+   "kind": "bar",
+   "website": "https://www.aftershockclassicarcade.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Bartell Theatre",
+   "kind": "venue",
+   "website": "https://bartelltheatre.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Crystal Corner Bar",
+   "kind": "bar",
+   "website": "https://thecrystalcornerbar.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
    "name": "High Noon Saloon",
    "kind": "bar",
    "website": "https://high-noon.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Monkeyshines Bar & Grill",
+   "kind": "bar",
+   "website": "http://www.monkeyshinesbarandgrill.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Old Sugar Distillery",
+   "kind": "brewery",
+   "website": "https://oldsugardistillery.com/",
    "feeds": [
     "ai"
    ],
@@ -289,24 +400,13 @@
    "error": ""
   },
   {
-   "name": "Wando's Bar & Grill",
-   "kind": "bar",
-   "website": "https://wandosbar.com/",
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [
     "ai"
    ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Waunakee Public Library",
-   "kind": "library",
-   "website": "https://www.waunakeepubliclibrary.org/",
-   "feeds": [
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 2,
+   "raw_events": 1,
    "error": ""
   },
   {
@@ -342,11 +442,42 @@
    "error": ""
   },
   {
+   "name": "Cervato Wine & Tapas",
+   "kind": "bar",
+   "website": "https://cervatowine.com/",
+   "feeds": [
+    "tribe",
+    "jsonld"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
    "name": "Come Back Inn",
    "kind": "bar",
    "website": "https://comebackintavern.com/",
    "feeds": [
     "tribe",
+    "jsonld"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
+   "name": "Goodman Community Center",
+   "kind": "community",
+   "website": "https://www.goodmancenter.org/",
+   "feeds": [
+    "jsonld"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
+   "name": "Goodman Community Center",
+   "kind": "community",
+   "website": "https://www.goodmancenter.org/",
+   "feeds": [
     "jsonld"
    ],
    "raw_events": 1,
@@ -423,25 +554,19 @@
    "error": ""
   },
   {
-   "name": "Aftershock Classic Arcade",
+   "name": "Wando's Bar & Grill",
    "kind": "bar",
-   "website": "https://www.aftershockclassicarcade.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.aftershockclassicarcade.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.aftershockclassicarcad"
+   "website": "https://wandosbar.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 1,
+   "error": ""
   },
   {
    "name": "Alice Good",
    "kind": "cafe",
    "website": "https://alicegood.co/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -530,14 +655,6 @@
    "name": "Barriques - West Wash",
    "kind": "cafe",
    "website": "https://barriquesmarket.com/pages/west-wash",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Bartell Theatre",
-   "kind": "venue",
-   "website": "https://bartelltheatre.org/",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -649,14 +766,6 @@
    "error": ""
   },
   {
-   "name": "Cervato Wine & Tapas",
-   "kind": "bar",
-   "website": "https://cervatowine.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='cervatowine.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='cervatowine.com', port=443) at 0x7ff0f0f79"
-  },
-  {
    "name": "Chazen Cafe",
    "kind": "cafe",
    "website": "https://union.wisc.edu/dine/find-food-and-drink/chazen-cafe",
@@ -739,14 +848,6 @@
    "feeds": [],
    "raw_events": 0,
    "error": ""
-  },
-  {
-   "name": "Crystal Corner Bar",
-   "kind": "bar",
-   "website": "https://thecrystalcornerbar.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='thecrystalcornerbar.com', port=443): Max retries exceeded with url: /Calendar.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='thecrystalcornerba; ai: ConnectTimeout: HTTPSConnectionPool(host='www.thecrystalcornerbar.com', port=443): Max retries exceeded with url: /Calendar.htm (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.thecrystal"
   },
   {
    "name": "D'Vino",
@@ -874,7 +975,7 @@
    "website": "https://www.garthsbrewbar.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.garthsbrewbar.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.garthsbrewbar.com', port=443"
+   "error": ""
   },
   {
    "name": "Gates & Brovi",
@@ -911,26 +1012,6 @@
    "error": ""
   },
   {
-   "name": "Goodman Community Center",
-   "kind": "community",
-   "website": "https://www.goodmancenter.org/",
-   "feeds": [
-    "jsonld"
-   ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Goodman Community Center",
-   "kind": "community",
-   "website": "https://www.goodmancenter.org/",
-   "feeds": [
-    "jsonld"
-   ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Grace Coffee Co",
    "kind": "cafe",
    "website": "https://www.gracecoffeewi.com/",
@@ -953,7 +1034,7 @@
   {
    "name": "Grace Coffee Company",
    "kind": "cafe",
-   "website": "https://www.gracecoffeewi.com",
+   "website": "https://www.gracecoffeewi.com/",
    "feeds": [
     "squarespace"
    ],
@@ -963,7 +1044,7 @@
   {
    "name": "Grace Coffee Company",
    "kind": "cafe",
-   "website": "https://www.gracecoffeewi.com/",
+   "website": "https://www.gracecoffeewi.com",
    "feeds": [
     "squarespace"
    ],
@@ -1054,14 +1135,6 @@
    "error": "PermissionError: robots.txt disallows https://imaginary-factory.com/"
   },
   {
-   "name": "Imagination Center",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/imagination-center",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Indie Coffee",
    "kind": "cafe",
    "website": "https://indiecoffee.net/index.html",
@@ -1107,7 +1180,7 @@
    "website": "https://www.library.wisc.edu/art/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.library.wisc.edu', port=443): Max retries exceeded with url: /art/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.library.wisc.edu', port=443) "
+   "error": ""
   },
   {
    "name": "Lazy Jane's Cafe and Bakery",
@@ -1157,14 +1230,6 @@
    "name": "Local Motive",
    "kind": "venue",
    "website": "https://madisonlocalmotive.com",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Lone Girl Tap Room And Pizza Company",
-   "kind": "bar",
-   "website": "https://thelonegirl.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1231,7 +1296,7 @@
    "website": "https://www.library.wisc.edu/memorial/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.library.wisc.edu', port=443): Max retries exceeded with url: /memorial/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.library.wisc.edu', port="
+   "error": ""
   },
   {
    "name": "Mercies",
@@ -1271,7 +1336,7 @@
    "website": "https://www.midlibrary.org/",
    "feeds": [],
    "raw_events": 0,
-   "error": ""
+   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.midlibrary.org', port=443): Max retries exceeded with url: /Events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.midlibrary.org', port=443; ai: ConnectTimeout: HTTPSConnectionPool(host='www.midlibrary.org', port=443): Max retries exceeded with url: /Events-for-Kids (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.midlibrary.org',"
   },
   {
    "name": "Moka",
@@ -1306,14 +1371,6 @@
    "error": ""
   },
   {
-   "name": "Monkeyshines Bar & Grill",
-   "kind": "bar",
-   "website": "http://www.monkeyshinesbarandgrill.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Monona Public Library",
    "kind": "library",
    "website": "https://mymonona.com/131/Library",
@@ -1325,14 +1382,6 @@
    "name": "Monroe Street Arts Center",
    "kind": "venue",
    "website": "https://www.monroestreetarts.org/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Monroe Street Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1384,25 +1433,6 @@
    "kind": "bar",
    "website": "https://www.theohiotavern.com/",
    "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Old Sugar Distillery",
-   "kind": "brewery",
-   "website": "https://oldsugardistillery.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "One Social Bar",
-   "kind": "bar",
-   "website": "https://onesocialmadison.com/vendor/one-social-bar/",
-   "feeds": [
-    "tribe",
-    "jsonld"
-   ],
    "raw_events": 0,
    "error": ""
   },
@@ -1542,7 +1572,7 @@
    "website": "https://redroostermadison.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ConnectionError: HTTPSConnectionPool(host='redroostermadison.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='redroostermadison.com', port=443): F"
+   "error": ""
   },
   {
    "name": "Right Bauer Brewing",
@@ -1613,7 +1643,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
+   "website": "https://www.starbucks.com/store-locator/store/16495/south-gammon-mineral-point-434-gammon-place-3-madison-wi-537191090-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1629,7 +1659,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/16495/south-gammon-mineral-point-434-gammon-place-3-madison-wi-537191090-us",
+   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1803,28 +1833,12 @@
    "error": ""
   },
   {
-   "name": "The Kickback",
-   "kind": "bar",
-   "website": "https://thekickback.bar/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='thekickback.bar', port=443): Max retries exceeded with url: /upcoming-events/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='thekickback.bar', port; ai: ConnectTimeout: HTTPSConnectionPool(host='thekickback.bar', port=443): Max retries exceeded with url: /premier-trivia-tuesday-dec-29/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='thekickb"
-  },
-  {
    "name": "The Library",
    "kind": "bar",
    "website": "https://www.librarycafeandbar.com",
    "feeds": [
     "squarespace"
    ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "The Malt House",
-   "kind": "bar",
-   "website": "http://malthousetavern.com/",
-   "feeds": [],
    "raw_events": 0,
    "error": ""
   },
@@ -1984,6 +1998,17 @@
    "error": ""
   },
   {
+   "name": "Waunakee Public Library",
+   "kind": "library",
+   "website": "https://www.waunakeepubliclibrary.org/",
+   "feeds": [
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Waunakee Village Center",
    "kind": "community",
    "website": "https://www.vil.waunakee.wi.us/187/Village-Center",
@@ -2065,7 +2090,7 @@
     "tribe"
    ],
    "raw_events": 0,
-   "error": "tribe: ConnectTimeout: HTTPSConnectionPool(host='www.youngshakespeareplayers.org', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25&end_date=; ai: ConnectTimeout: HTTPSConnectionPool(host='www.youngshakespeareplayers.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.youngshakespearepl"
+   "error": ""
   }
  ]
 }
