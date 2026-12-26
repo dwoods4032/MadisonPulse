@@ -333,7 +333,7 @@
   "calendar": null
  },
  "osm:node/2853170837": {
-  "checked": "2026-12-18T10:48:05-06:00",
+  "checked": "2026-12-25T21:00:43-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.midtownpub.com/"
@@ -378,13 +378,13 @@
   "calendar": null
  },
  "osm:way/322240003": {
-  "checked": "2026-12-18T20:09:52-06:00",
+  "checked": "2026-12-25T21:00:43-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.theohiotavern.com/"
   ],
   "weekly": [],
-  "site": "https://theohiotavern.com/",
+  "site": "https://www.theohiotavern.com/",
   "calendar": null
  },
  "osm:node/10559841309": {
@@ -443,14 +443,14 @@
   "calendar": null
  },
  "osm:node/6431684444": {
-  "checked": "2026-12-18T20:09:52-06:00",
+  "checked": "2026-12-25T21:00:45-06:00",
   "feeds": [],
   "pages_checked": [
    "https://parchedeaglebrewpub.com/",
    "https://parchedeaglebrewpub.com/category/events/"
   ],
   "weekly": [],
-  "site": "http://parchedeaglebrewpub.com/",
+  "site": "https://parchedeaglebrewpub.com/",
   "calendar": null
  },
  "osm:way/589481664": {
@@ -537,7 +537,7 @@
   "calendar": null
  },
  "osm:node/1348850872": {
-  "checked": "2026-12-18T20:09:50-06:00",
+  "checked": "2026-12-25T21:00:42-06:00",
   "feeds": [],
   "pages_checked": [
    "https://high-noon.com/",
@@ -548,7 +548,7 @@
    "https://high-noon.com/event/susannah-joffe/"
   ],
   "weekly": [],
-  "site": "https://www.high-noon.com/",
+  "site": "https://high-noon.com/",
   "calendar": null
  },
  "osm:node/4479808708": {
@@ -614,13 +614,13 @@
   "calendar": null
  },
  "osm:node/5448871359": {
-  "checked": "2026-12-18T20:10:00-06:00",
+  "checked": "2026-12-25T21:00:55-06:00",
   "feeds": [],
   "pages_checked": [
-   "http://www.robinroombar.com/"
+   "https://www.robinroombar.com/"
   ],
   "weekly": [],
-  "site": "http://www.robinroombar.com/",
+  "site": "https://www.robinroombar.com/",
   "calendar": null
  },
  "osm:node/13312456631": {
@@ -669,13 +669,13 @@
   "calendar": null
  },
  "osm:node/5642308355": {
-  "checked": "2026-12-18T20:10:02-06:00",
+  "checked": "2026-12-25T21:00:56-06:00",
   "feeds": [],
   "pages_checked": [
    "https://tipsycowmadison.com/"
   ],
   "weekly": [],
-  "site": "https://www.tipsycowmadison.com/",
+  "site": "https://tipsycowmadison.com/",
   "calendar": null
  },
  "osm:node/2522840414": {
@@ -731,7 +731,7 @@
   "calendar": null
  },
  "osm:node/13908478268": {
-  "checked": "2026-12-16T21:15:58-06:00",
+  "checked": "2026-12-25T21:00:55-06:00",
   "feeds": [
    {
     "type": "ical",
@@ -739,7 +739,7 @@
    },
    {
     "type": "tribe",
-    "url": "https://tinystaphouse.com/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-16&end_date=2026-12-30"
+    "url": "https://tinystaphouse.com/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-25&end_date=2027-01-08"
    }
   ],
   "pages_checked": [
@@ -762,14 +762,13 @@
   "calendar": null
  },
  "osm:node/2522523816": {
-  "checked": "2026-12-18T20:10:06-06:00",
+  "checked": "2026-12-25T21:00:59-06:00",
   "feeds": [],
   "pages_checked": [
-   "https://madwoofs.com/",
-   "https://madwoofs.com/specials.html"
+   "https://madwoofs.com/"
   ],
   "weekly": [],
-  "site": "http://madwoofs.com/",
+  "site": "https://madwoofs.com/",
   "calendar": null
  },
  "osm:way/875584137": {
@@ -862,7 +861,7 @@
   "calendar": null
  },
  "osm:node/4184659489": {
-  "checked": "2026-12-18T20:10:04-06:00",
+  "checked": "2026-12-25T21:00:59-06:00",
   "feeds": [],
   "pages_checked": [
    "https://whiskeyjacksmadtown.com/",
@@ -871,7 +870,7 @@
    "https://whiskeyjacksmadtown.com/band-submission/"
   ],
   "weekly": [],
-  "site": "https://www.whiskeyjacksmadtown.com/",
+  "site": "https://whiskeyjacksmadtown.com/",
   "calendar": null
  },
  "osm:way/97601507": {
@@ -889,16 +888,15 @@
   "calendar": null
  },
  "osm:node/2424444561": {
-  "checked": "2026-12-18T20:10:12-06:00",
+  "checked": "2026-12-25T21:01:02-06:00",
   "feeds": [],
   "pages_checked": [
-   "https://www.greatdanepub.com/locations/downtown-madison/",
+   "https://www.greatdanepub.com/",
    "https://www.greatdanepub.com/eventmenu/",
-   "https://www.greatdanepub.com/large-party-events/",
    "https://www.greatdanepub.com/large-party-events/"
   ],
   "weekly": [],
-  "site": "https://www.greatdanepub.com/locations/downtown-madison/",
+  "site": "https://www.greatdanepub.com/",
   "calendar": null
  },
  "osm:node/6568529944": {
@@ -1187,7 +1185,7 @@
   "calendar": null
  },
  "osm:node/8632908350": {
-  "checked": "2026-12-11T22:11:42-06:00",
+  "checked": "2026-12-25T21:01:14-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.mymonona.com/1395/Below-Deck-Concession-Stand",
@@ -1302,7 +1300,7 @@
   "calendar": null
  },
  "osm:node/12757595298": {
-  "checked": "2026-12-18T10:48:33-06:00",
+  "checked": "2026-12-25T21:01:17-06:00",
   "feeds": [],
   "pages_checked": [
    "https://union.wisc.edu/dine/find-food-and-drink/chazen-cafe",
@@ -1317,7 +1315,7 @@
   "calendar": null
  },
  "osm:node/5028990698": {
-  "checked": "2026-12-18T20:10:17-06:00",
+  "checked": "2026-12-25T21:01:13-06:00",
   "feeds": [],
   "pages_checked": [
    "https://barriquesmarket.com/pages/university-avenue",
@@ -1326,11 +1324,11 @@
    "https://barriquesmarket.com/collections/specialty-foods-and-beverages"
   ],
   "weekly": [],
-  "site": "https://www.barriquesmarket.com/our-cafes/university/",
+  "site": "https://barriquesmarket.com/our-cafes/university/",
   "calendar": null
  },
  "osm:way/1134399553": {
-  "checked": "2026-12-18T10:48:36-06:00",
+  "checked": "2026-12-25T21:01:22-06:00",
   "feeds": [],
   "pages_checked": [
    "https://crescendomadison.com/"
@@ -1350,13 +1348,13 @@
   "calendar": null
  },
  "osm:way/1435809466": {
-  "checked": "2026-12-18T20:10:25-06:00",
+  "checked": "2026-12-25T21:01:24-06:00",
   "feeds": [],
   "pages_checked": [
    "https://fairtradecoffeehouse.com/"
   ],
   "weekly": [],
-  "site": "https://www.fairtradecoffeehouse.com/",
+  "site": "https://fairtradecoffeehouse.com/",
   "calendar": null
  },
  "osm:node/7006164870": {
@@ -1501,7 +1499,7 @@
   "calendar": null
  },
  "osm:node/1706559870": {
-  "checked": "2026-12-18T10:48:41-06:00",
+  "checked": "2026-12-25T21:01:33-06:00",
   "feeds": [],
   "pages_checked": [
    "https://lakesidestcoffeehouse.com/",
@@ -1513,7 +1511,7 @@
   "calendar": null
  },
  "osm:way/554322765": {
-  "checked": "2026-12-16T21:16:47-06:00",
+  "checked": "2026-12-25T21:01:33-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.ledgercoffee.com/"
@@ -1539,7 +1537,7 @@
   "calendar": null
  },
  "osm:node/8439097406": {
-  "checked": "2026-12-18T10:48:38-06:00",
+  "checked": "2026-12-25T21:01:24-06:00",
   "feeds": [
    {
     "type": "squarespace",
@@ -1576,22 +1574,23 @@
   "calendar": null
  },
  "osm:node/10560537009": {
-  "checked": "2026-12-18T20:10:28-06:00",
+  "checked": "2026-12-25T21:01:36-06:00",
   "feeds": [],
-  "pages_checked": [],
+  "pages_checked": [
+   "https://www.madisonchocolatecompany.com"
+  ],
   "weekly": [],
-  "error": "site unreachable",
-  "site": "https://madisonchocolate.com/index.html",
+  "site": "https://madisonchocolate.com",
   "calendar": null
  },
  "osm:way/1453960368": {
-  "checked": "2026-12-18T20:10:29-06:00",
+  "checked": "2026-12-25T21:01:36-06:00",
   "feeds": [],
   "pages_checked": [
-   "http://WWW.MICHELANGELOSCOFFEEHOUSE.COM"
+   "https://www.michelangeloscoffeehouse.com/"
   ],
   "weekly": [],
-  "site": "http://michelangeloscoffeehouse.com",
+  "site": "https://www.michelangeloscoffeehouse.com",
   "calendar": null
  },
  "osm:node/12095147554": {
@@ -1811,7 +1810,7 @@
   "calendar": null
  },
  "osm:node/5290968305": {
-  "checked": "2026-12-18T10:48:51-06:00",
+  "checked": "2026-12-25T21:01:38-06:00",
   "feeds": [],
   "pages_checked": [
    "https://oasiscafefitchburg.com/"
@@ -1821,7 +1820,7 @@
   "calendar": null
  },
  "osm:node/8975102411": {
-  "checked": "2026-12-18T10:48:39-06:00",
+  "checked": "2026-12-25T21:01:25-06:00",
   "feeds": [
    {
     "type": "squarespace",
@@ -1846,11 +1845,12 @@
   "calendar": null
  },
  "osm:node/13984094447": {
-  "checked": "2026-12-16T21:16:57-06:00",
+  "checked": "2026-12-25T21:01:39-06:00",
   "feeds": [],
-  "pages_checked": [],
+  "pages_checked": [
+   "https://rastabarista.com/"
+  ],
   "weekly": [],
-  "error": "site unreachable",
   "site": "https://www.rastabarista.com/",
   "calendar": null
  },
@@ -1865,11 +1865,13 @@
   "calendar": null
  },
  "osm:way/801280591": {
-  "checked": "2026-12-16T21:16:53-06:00",
+  "checked": "2026-12-25T21:01:37-06:00",
   "feeds": [],
   "pages_checked": [
    "https://mymokacoffee.com/",
-   "https://mymokacoffee.com/pages/events"
+   "https://mymokacoffee.com/pages/events",
+   "https://mymokacoffee.com/collections/gift-card/products/moka-e-gift-card",
+   "https://mymokacoffee.com/collections/gift-card/products/holiday-gift-card-special"
   ],
   "weekly": [],
   "site": "https://mymokacoffee.com/",
@@ -2065,17 +2067,17 @@
   "calendar": null
  },
  "osm:node/11762673079": {
-  "checked": "2026-12-18T20:10:43-06:00",
+  "checked": "2026-12-25T21:01:52-06:00",
   "feeds": [],
   "pages_checked": [
-   "https://www.tatimarketplace.com"
+   "https://www.tatimarketplace.com/"
   ],
   "weekly": [],
-  "site": "https://tatimarketplace.com",
+  "site": "https://www.tatimarketplace.com",
   "calendar": null
  },
  "osm:node/1855698714": {
-  "checked": "2026-12-16T21:17:32-06:00",
+  "checked": "2026-12-25T21:01:53-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.bubblingteapot.com/"
@@ -2116,7 +2118,7 @@
   "calendar": null
  },
  "osm:node/2522840402": {
-  "checked": "2026-12-16T21:17:34-06:00",
+  "checked": "2026-12-25T21:01:55-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.valentiacoffee.com/"
@@ -2147,35 +2149,11 @@
   "calendar": null
  },
  "osm:way/385639191": {
-  "checked": "2026-12-18T20:09:47-06:00",
+  "checked": "2026-12-25T21:00:39-06:00",
   "feeds": [
    {
     "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/standards-and-carols-betsy-ezell?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/the-illxst-christmas-party?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/tango-class-2-3-pm-social-3-5-pm-2aden-s34kk-erc3e-ldek9?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/ben-knox-quartet-1?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/sext-saturday-dj-ironmike-tdp-hosted-by-april-k-46p5a?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/tango-classsocial-by-madison-tango-society-tybcn-cpa6k-d3s5m-tzwnl-x3hj8-cp48m-z5lgd-c6kyy-dxfs6-f8rrm-ynaa6-pdnf2-5c27n-aafxh-t5ajm-tshpj-hdb66-b4z7r-4ekt8-kxt45-x8kpd-dgj4b-x77dx-9y96l-r78hm?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-nme6t?format=ical"
+    "url": "https://www.cafecoda.club/events-1/naughty-nice-afrovibe-soiree?format=ical"
    },
    {
     "type": "ical",
@@ -2191,6 +2169,10 @@
    },
    {
     "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/new-years-eve-celebration-dj-illxstmami-dj-ironmiketdp?format=ical"
+   },
+   {
+    "type": "ical",
     "url": "https://www.cafecoda.club/events-1/franko-and-friends-pink-after-hours-dj-dee-franki?format=ical"
    },
    {
@@ -2199,7 +2181,39 @@
    },
    {
     "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-5n98z?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/night-of-the-improviser-avant-gard-jam-session-hosted-by-hanah-jon-taylor-with-special-guests?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/doug-white-quartet-coltrane-tribute-january-8?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/house-music-dj-wayne-wonder-jan-8?format=ical"
+   },
+   {
+    "type": "ical",
     "url": "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7-fdea2?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-5n98z-w8a7g?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/playin-the-standards-a-jam-session-hosted-by-janni-hora-kkkd4-egamd-27jst?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/cold-fusion-january-15?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/javier-red-quartet-january-16?format=ical"
    },
    {
     "type": "ical",
@@ -2207,7 +2221,59 @@
    },
    {
     "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-5n98z-w8a7g-96kwj?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/madison-jazz-orchestra-january-21?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/austin-cebulske-quartet-january-23?format=ical"
+   },
+   {
+    "type": "ical",
     "url": "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7-fdea2-7rf72-jjh5a?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-5n98z-w8a7g-96kwj-2mzpc?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/astro-january-28?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/tani-diakite-january-29?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-nme6t?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/tango-classsocial-by-madison-tango-society-tybcn-cpa6k-d3s5m-tzwnl-x3hj8-cp48m-z5lgd-c6kyy-dxfs6-f8rrm-ynaa6-pdnf2-5c27n-aafxh-t5ajm-tshpj-hdb66-b4z7r-4ekt8-kxt45-x8kpd-dgj4b-x77dx-9y96l-r78hm?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/sext-saturday-dj-ironmike-tdp-hosted-by-april-k-46p5a?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/ben-knox-quartet-1?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/tango-class-2-3-pm-social-3-5-pm-2aden-s34kk-erc3e-ldek9?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/the-illxst-christmas-party?format=ical"
+   },
+   {
+    "type": "ical",
+    "url": "https://www.cafecoda.club/events-1/standards-and-carols-betsy-ezell?format=ical"
    },
    {
     "type": "ical",
@@ -2302,34 +2368,6 @@
     "url": "https://www.cafecoda.club/events-1/tango-classsocial-by-madison-tango-society-tybcn-cpa6k-d3s5m-tzwnl-x3hj8-cp48m-z5lgd-c6kyy-dxfs6-f8rrm-ynaa6-pdnf2-5c27n-aafxh-t5ajm-tshpj-hdb66-b4z7r-4ekt8-kxt45-x8kpd-dgj4b?format=ical"
    },
    {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/sext-saturday-dj-ironmike-tdp-hosted-by-april-k-8jkxc?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/essensual-beatz-with-virigina-rose?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/all-black-affair-afrovibe-soiree?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/tani-diakite-and-afrofunkstarks-2m2he-l9nje-t7e27-a45p2?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/karaoke-nabjl-22c3f-gw57n-2m79c-a47wx-jblcs-4bcsl-mkd7s-ctsf4-p4hcx-t4n3x-xd9mh-c5tsy-cpczx-w6dsr-l2pex-rcndw-8e8pb?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3?format=ical"
-   },
-   {
-    "type": "ical",
-    "url": "https://www.cafecoda.club/events-1/tango-classsocial-by-madison-tango-society-tybcn-cpa6k-d3s5m-tzwnl-x3hj8-cp48m-z5lgd-c6kyy-dxfs6-f8rrm-ynaa6-pdnf2-5c27n-aafxh-t5ajm-tshpj-hdb66-b4z7r-4ekt8-kxt45-x8kpd?format=ical"
-   },
-   {
     "type": "squarespace",
     "url": "https://www.cafecoda.club/events-1"
    },
@@ -2339,24 +2377,24 @@
    },
    {
     "type": "jsonld",
-    "url": "https://www.cafecoda.club/events-1/ben-knox-quartet-1"
-   },
-   {
-    "type": "jsonld",
     "url": "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7-fdea2"
    },
    {
     "type": "jsonld",
-    "url": "https://www.cafecoda.club/events-1/the-illxst-christmas-party"
+    "url": "https://www.cafecoda.club/events-1/naughty-nice-afrovibe-soiree"
+   },
+   {
+    "type": "jsonld",
+    "url": "https://www.cafecoda.club/events-1/house-music-dj-wayne-wonder-jan-8"
    }
   ],
   "pages_checked": [
    "https://www.cafecoda.club/",
    "https://www.cafecoda.club/events-1",
    "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7",
-   "https://www.cafecoda.club/events-1/ben-knox-quartet-1",
    "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7-fdea2",
-   "https://www.cafecoda.club/events-1/the-illxst-christmas-party"
+   "https://www.cafecoda.club/events-1/naughty-nice-afrovibe-soiree",
+   "https://www.cafecoda.club/events-1/house-music-dj-wayne-wonder-jan-8"
   ],
   "weekly": [
    {
@@ -2375,6 +2413,24 @@
     ],
     "time": "19:00",
     "text": "Madison Tango Society hosts the Tango Classes (7 - 8:30 PM) at Cafe CODA on the main dance Floor every Tuesday!",
+    "source_url": "https://www.cafecoda.club/events-1"
+   },
+   {
+    "activity": "dance",
+    "days": [
+     4
+    ],
+    "time": "23:00",
+    "text": "Deep house. Disco house. Gospel house. One dance floor! Join us Friday, January 8 from 11 PM – 2 AM for a full night of HOUSE MUSIC curated by DJ WAYNE WONDER.",
+    "source_url": "https://www.cafecoda.club/events-1"
+   },
+   {
+    "activity": "dance",
+    "days": [
+     4
+    ],
+    "time": "20:00",
+    "text": "Funky percussion, soulful vocals and the deep blues of the kamale n’goni. Tani Diakite & the Afrofunkstars bring the music of Wasulu to Cafe Coda. Come ready to dance! Friday, January 29 at 8 PM. $15.",
     "source_url": "https://www.cafecoda.club/events-1"
    },
    {
@@ -2403,9 +2459,18 @@
     "time": "19:00",
     "text": "Madison Tango Society hosts the Tango Classes (7 - 8:30 PM) at Cafe CODA on the main dance Floor every Tuesday!",
     "source_url": "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7-fdea2"
+   },
+   {
+    "activity": "dance",
+    "days": [
+     4
+    ],
+    "time": "23:00",
+    "text": "Deep house. Disco house. Gospel house. One dance floor! Join us Friday, January 8 from 11 PM – 2 AM for a full night of HOUSE MUSIC curated by DJ WAYNE WONDER.",
+    "source_url": "https://www.cafecoda.club/events-1/house-music-dj-wayne-wonder-jan-8"
    }
   ],
-  "site": "https://cafecoda.club",
+  "site": "https://www.cafecoda.club",
   "calendar": null
  },
  "osm:way/960152446": {
@@ -2455,27 +2520,26 @@
   "calendar": null
  },
  "osm:node/6568529943": {
-  "checked": "2026-12-16T21:17:33-06:00",
+  "checked": "2026-12-25T21:01:54-06:00",
   "feeds": [],
   "pages_checked": [
    "https://thesowsearwi.com/",
    "https://thesowsearwi.com/blogs/news/autumn-2025-events-classes-at-the-sows-ear",
    "https://thesowsearwi.com/pages/classes",
-   "https://thesowsearwi.com/collections/knitting-for-olive",
-   "https://thesowsearwi.com/products/knitting-for-olive-heavy-merino"
+   "https://thesowsearwi.com/collections/knitting-for-olive"
   ],
   "weekly": [],
   "site": "https://www.knitandsip.com/",
   "calendar": null
  },
  "osm:way/1441901385": {
-  "checked": "2026-12-18T20:10:44-06:00",
+  "checked": "2026-12-25T21:01:55-06:00",
   "feeds": [],
   "pages_checked": [
    "https://wakenbakery.com/"
   ],
   "weekly": [],
-  "site": "https://www.wakenbakery.net/locations/madison/",
+  "site": "https://wakenbakery.net/locations/madison/",
   "calendar": null
  },
  "osm:node/12802797091": {
@@ -2556,7 +2620,7 @@
   "calendar": null
  },
  "osm:way/370999144": {
-  "checked": "2026-12-18T20:10:50-06:00",
+  "checked": "2026-12-25T21:02:01-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.madisonmuslims.org/",
@@ -2567,7 +2631,7 @@
    "https://www.madisonmuslims.org/services/banquet-rental"
   ],
   "weekly": [],
-  "site": "https://madisonmuslims.org/",
+  "site": "https://www.madisonmuslims.org/",
   "calendar": null
  },
  "osm:node/13430436319": {
@@ -2582,7 +2646,7 @@
   "calendar": null
  },
  "osm:way/323930008": {
-  "checked": "2026-12-18T20:10:52-06:00",
+  "checked": "2026-12-25T21:02:03-06:00",
   "feeds": [
    {
     "type": "ical",
@@ -2598,22 +2662,22 @@
    "https://www.neighborhoodhousemadison.org/calendar"
   ],
   "weekly": [],
-  "site": "https://neighborhoodhousemadison.org",
+  "site": "https://www.neighborhoodhousemadison.org",
   "calendar": null
  },
  "osm:node/4648368474": {
-  "checked": "2026-12-18T20:10:47-06:00",
+  "checked": "2026-12-25T21:01:59-06:00",
   "feeds": [],
   "pages_checked": [
-   "http://www.fitchburgwi.gov/621/Senior-Center",
-   "http://www.fitchburgwi.gov/Calendar.aspx?EID=20075",
-   "http://www.fitchburgwi.gov/Calendar.aspx?EID=19921",
-   "http://www.fitchburgwi.gov/Calendar.aspx?EID=19845",
-   "http://www.fitchburgwi.gov/Calendar.aspx?EID=19809",
-   "http://www.fitchburgwi.gov/calendar.aspx?CID=25,42,26,43,27"
+   "https://www.fitchburgwi.gov/621/Senior-Center",
+   "https://www.fitchburgwi.gov/Calendar.aspx?EID=20077",
+   "https://www.fitchburgwi.gov/Calendar.aspx?EID=19922",
+   "https://www.fitchburgwi.gov/Calendar.aspx?EID=19846",
+   "https://www.fitchburgwi.gov/calendar.aspx?CID=25,42,26,43,27",
+   "https://www.fitchburgwi.gov/calendar.aspx?view=list&year=2026&month=12&day=28&CID=25,42,26,43,27"
   ],
   "weekly": [],
-  "site": "http://www.fitchburgwi.gov/621/Senior-Center",
+  "site": "https://www.fitchburgwi.gov/621/Senior-Center",
   "calendar": null
  },
  "osm:node/13421586427": {
@@ -2654,13 +2718,13 @@
   "calendar": null
  },
  "osm:way/1323648187": {
-  "checked": "2026-12-18T20:10:45-06:00",
+  "checked": "2026-12-25T21:01:57-06:00",
   "feeds": [],
   "pages_checked": [
-   "https://www.bayviewfoundation.org/"
+   "https://bayviewfoundation.org/"
   ],
   "weekly": [],
-  "site": "https://www.bayviewfoundation.org",
+  "site": "https://bayviewfoundation.org",
   "calendar": null
  },
  "osm:way/675800916": {
@@ -2675,7 +2739,7 @@
   "calendar": null
  },
  "osm:way/274589426": {
-  "checked": "2026-12-18T20:10:53-06:00",
+  "checked": "2026-12-25T21:02:04-06:00",
   "feeds": [
    {
     "type": "squarespace",
@@ -2688,11 +2752,11 @@
    "https://wil-mar.org/space"
   ],
   "weekly": [],
-  "site": "https://www.wil-mar.org/",
+  "site": "https://wil-mar.org/",
   "calendar": null
  },
  "osm:way/1562302804": {
-  "checked": "2026-12-18T10:49:17-06:00",
+  "checked": "2026-12-25T21:02:02-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
@@ -2822,18 +2886,18 @@
   "calendar": null
  },
  "osm:way/470661279": {
-  "checked": "2026-12-18T20:10:56-06:00",
+  "checked": "2026-12-25T21:02:07-06:00",
   "feeds": [],
   "pages_checked": [
-   "http://www.fitchburgwi.gov/2775/Library",
-   "http://www.fitchburgwi.gov/calendar.aspx?CID=24",
-   "http://www.fitchburgwi.gov/calendar.aspx?CID=22",
-   "http://www.fitchburgwi.gov/calendar.aspx?CID=23",
-   "http://www.fitchburgwi.gov/Calendar.aspx?EID=19426",
-   "http://www.fitchburgwi.gov/Calendar.aspx?EID=19428"
+   "https://www.fitchburgwi.gov/2775/Library",
+   "https://www.fitchburgwi.gov/calendar.aspx?CID=24",
+   "https://www.fitchburgwi.gov/calendar.aspx?CID=22",
+   "https://www.fitchburgwi.gov/calendar.aspx?CID=23",
+   "https://www.fitchburgwi.gov/Calendar.aspx?EID=19426",
+   "https://www.fitchburgwi.gov/Calendar.aspx?EID=19428"
   ],
   "weekly": [],
-  "site": "http://www.fitchburgwi.gov/822/Library",
+  "site": "https://www.fitchburgwi.gov/822/Library",
   "calendar": null
  },
  "osm:way/159047889": {
@@ -3236,7 +3300,7 @@
   "calendar": null
  },
  "osm:way/776904505": {
-  "checked": "2026-12-18T20:11:09-06:00",
+  "checked": "2026-12-25T21:02:23-06:00",
   "feeds": [],
   "pages_checked": [
    "https://barnwoodeventswi.com/",
@@ -3244,7 +3308,7 @@
    "https://barnwoodeventswi.com/event-space-madison-wi"
   ],
   "weekly": [],
-  "site": "https://www.barnwoodeventswi.com/",
+  "site": "https://barnwoodeventswi.com/",
   "calendar": null
  },
  "osm:way/265137656": {
@@ -3258,7 +3322,7 @@
   "calendar": null
  },
  "osm:way/1180774916": {
-  "checked": "2026-12-16T21:18:27-06:00",
+  "checked": "2026-12-25T21:02:20-06:00",
   "feeds": [
    {
     "type": "jsonld",
@@ -3276,15 +3340,15 @@
   "calendar": null
  },
  "osm:way/1562302805": {
-  "checked": "2026-12-18T10:49:24-06:00",
+  "checked": "2026-12-25T21:02:07-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.madisonpubliclibrary.org/locations/imagination-center",
    "https://www.madisonpubliclibrary.org/spaces/events",
    "https://www.madisonpubliclibrary.org/spaces/events/search",
    "https://www.madisonpubliclibrary.org/spaces/special-events",
-   "https://www.madisonpubliclibrary.org/spaces/events/baby-play-date-263738",
-   "https://www.madisonpubliclibrary.org/spaces/events/mmsd-play-learn-275894"
+   "https://www.madisonpubliclibrary.org/spaces/events/library-closed-christmas",
+   "https://www.madisonpubliclibrary.org/spaces/events/library-closed-new-years"
   ],
   "weekly": [],
   "site": "https://www.madisonpubliclibrary.org/locations/imagination-center",
@@ -3645,7 +3709,7 @@
   "calendar": null
  },
  "osm:way/648491905": {
-  "checked": "2026-12-18T20:11:13-06:00",
+  "checked": "2026-12-25T21:02:27-06:00",
   "feeds": [
    {
     "type": "squarespace",
@@ -3657,7 +3721,7 @@
    "https://www.communicationmadison.com/events"
   ],
   "weekly": [],
-  "site": "https://communicationmadison.com/",
+  "site": "https://www.communicationmadison.com/",
   "calendar": null
  },
  "osm:node/1473488018": {
@@ -3676,13 +3740,13 @@
   "calendar": null
  },
  "osm:node/7463800712": {
-  "checked": "2026-12-18T20:11:15-06:00",
+  "checked": "2026-12-25T21:02:28-06:00",
   "feeds": [],
   "pages_checked": [
    "https://kehldance.com/"
   ],
   "weekly": [],
-  "site": "https://www.kehldance.com/",
+  "site": "https://kehldance.com/",
   "calendar": null
  },
  "osm:way/107655171": {
@@ -3706,7 +3770,7 @@
   "calendar": null
  },
  "osm:node/10983441694": {
-  "checked": "2026-12-18T20:11:17-06:00",
+  "checked": "2026-12-25T21:02:29-06:00",
   "feeds": [],
   "pages_checked": [
    "https://madisonyoutharts.org/",
@@ -3715,7 +3779,7 @@
    "https://madisonyoutharts.org/art-classes-groups/?_activity_type=music"
   ],
   "weekly": [],
-  "site": "https://www.madisonyoutharts.org/",
+  "site": "https://madisonyoutharts.org/",
   "calendar": null
  },
  "osm:way/345755104": {
@@ -3912,7 +3976,7 @@
   "calendar": null
  },
  "osm:way/667694679": {
-  "checked": "2026-12-18T10:49:51-06:00",
+  "checked": "2026-12-25T21:02:32-06:00",
   "feeds": [
    {
     "type": "ical",
@@ -4072,7 +4136,7 @@
   "calendar": null
  },
  "osm:node/14072692008": {
-  "checked": "2026-12-18T10:49:50-06:00",
+  "checked": "2026-12-25T21:02:32-06:00",
   "feeds": [
    {
     "type": "ical",
@@ -4494,22 +4558,22 @@
   "calendar": null
  },
  "osm:node/6519071395": {
-  "checked": "2026-12-18T10:47:57-06:00",
+  "checked": "2026-12-25T21:00:39-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.cruciblemadison.com/",
    "https://www.cruciblemadison.com/calendar",
-   "https://www.cruciblemadison.com/events/2026-12/words-nerds",
-   "https://www.cruciblemadison.com/events/2026-12/lucid-tuesday",
-   "https://www.cruciblemadison.com/events/2026-12/goth-af-presents-darkness",
-   "https://www.cruciblemadison.com/events/2026-12/rocky-horror-picture-show"
+   "https://www.cruciblemadison.com/events/2026-12/deviance",
+   "https://www.cruciblemadison.com/events/2026-12/crucible-rebirth",
+   "https://www.cruciblemadison.com/events/2026-12/closed-christmas-eve",
+   "https://www.cruciblemadison.com/events/2026-12/closed-christmas-day"
   ],
   "weekly": [],
   "site": "https://www.cruciblemadison.com/",
   "calendar": null
  },
  "osm:node/11477165381": {
-  "checked": "2026-12-18T10:49:08-06:00",
+  "checked": "2026-12-25T21:01:55-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.waltzingmatildasmadison.com/"
@@ -4519,7 +4583,7 @@
   "calendar": null
  },
  "osm:way/1435239489": {
-  "checked": "2026-12-18T10:48:51-06:00",
+  "checked": "2026-12-25T21:01:39-06:00",
   "feeds": [],
   "pages_checked": [],
   "weekly": [],
@@ -4528,7 +4592,7 @@
   "calendar": null
  },
  "osm:node/12532295503": {
-  "checked": "2026-12-18T10:48:51-06:00",
+  "checked": "2026-12-25T21:01:39-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.rollplay.shop/"
@@ -4538,7 +4602,7 @@
   "calendar": null
  },
  "osm:way/158464410": {
-  "checked": "2026-12-18T10:48:41-06:00",
+  "checked": "2026-12-25T21:01:33-06:00",
   "feeds": [],
   "pages_checked": [
    "https://lakesidestcoffeehouse.com/",
@@ -4560,7 +4624,7 @@
   "calendar": null
  },
  "osm:way/97601521": {
-  "checked": "2026-12-10T22:27:02-06:00",
+  "checked": "2026-12-25T21:02:10-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.midlibrary.org/",
@@ -4568,7 +4632,7 @@
    "https://www.midlibrary.org/Events-for-Kids",
    "https://www.midlibrary.org/Events-for-Teens",
    "https://www.midlibrary.org/Events-for-Adults",
-   "https://www.midlibrary.org/EventDetail?ID=26155"
+   "https://www.midlibrary.org/EventDetail?ID=26532"
   ],
   "weekly": [],
   "site": "https://www.midlibrary.org/",
@@ -4581,6 +4645,26 @@
   "weekly": [],
   "error": "site unreachable",
   "site": "https://www.7ironsocial.com/",
+  "calendar": null
+ },
+ "osm:node/14506108717": {
+  "checked": "2026-12-25T21:00:57-06:00",
+  "feeds": [],
+  "pages_checked": [
+   "https://veilandvault.com/"
+  ],
+  "weekly": [],
+  "site": "https://veilandvault.com/",
+  "calendar": null
+ },
+ "osm:node/8514603877": {
+  "checked": "2026-12-25T21:01:40-06:00",
+  "feeds": [],
+  "pages_checked": [
+   "https://rootedinsanity.com/"
+  ],
+  "weekly": [],
+  "site": "https://rootedinsanity.com",
   "calendar": null
  }
 }

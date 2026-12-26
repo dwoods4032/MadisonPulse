@@ -1,25 +1,27 @@
 {
- "generated_at": "2026-12-25T11:47:17-06:00",
- "total_events": 223,
- "in_more_than_one_source": 7,
+ "generated_at": "2026-12-25T21:03:20-06:00",
+ "total_events": 236,
+ "in_more_than_one_source": 8,
  "sources": {
   "AI page reading": {
-   "events": 55,
-   "unique_events": 53,
+   "events": 62,
+   "unique_events": 59,
    "overlap": {
-    "Isthmus": 0,
+    "Isthmus": 1,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 15,
+   "venues": 18,
    "unique_venues": [
     "Arts + Literature Laboratory",
-    "Delta Beer Lab",
     "Flight Wine & Bourbon Bar",
     "Karben4 Brewing",
+    "Lakeside St. Coffee House",
+    "Lakeside Street Coffee House",
     "Laurel Tavern",
     "Lazy Oaf Lounge",
     "Mother Fool's",
+    "Reindahl Park Pavillion",
     "State Line Distillery",
     "Verona Community Center",
     "Verona Public Library",
@@ -29,9 +31,9 @@
   },
   "Isthmus": {
    "events": 122,
-   "unique_events": 117,
+   "unique_events": 116,
    "overlap": {
-    "AI page reading": 0,
+    "AI page reading": 1,
     "Ticketmaster": 0,
     "Venue websites": 5
    },
@@ -49,7 +51,6 @@
     "COPA",
     "Cafe Carpe",
     "Cargo Coffee-East Washington",
-    "Crucible",
     "Diamond Way Buddhist Center",
     "DoubleTree by Hilton Madison East",
     "Doundrins Distilling",
@@ -96,8 +97,8 @@
    ]
   },
   "Ticketmaster": {
-   "events": 16,
-   "unique_events": 14,
+   "events": 20,
+   "unique_events": 18,
    "overlap": {
     "AI page reading": 2,
     "Isthmus": 0,
@@ -112,16 +113,17 @@
    ]
   },
   "Venue websites": {
-   "events": 37,
-   "unique_events": 32,
+   "events": 40,
+   "unique_events": 35,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 5,
     "Ticketmaster": 0
    },
-   "venues": 10,
+   "venues": 11,
    "unique_venues": [
     "Atwood Music Hall",
+    "Badger Rock Neighborhood Center",
     "Cafe CODA",
     "Come Back Inn",
     "Comedy Club on State",

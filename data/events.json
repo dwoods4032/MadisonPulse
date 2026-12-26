@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T11:47:17-06:00",
+ "generated_at": "2026-12-25T21:03:20-06:00",
  "window": {
-  "from": "2026-12-25T05:45-06:00",
-  "to": "2027-01-08T11:45-06:00"
+  "from": "2026-12-25T15:00-06:00",
+  "to": "2027-01-08T21:00-06:00"
  },
- "count": 223,
+ "count": 236,
  "events": [
   {
    "id": "79325c3551a8",
@@ -53,29 +53,6 @@
    "link_ok": true
   },
   {
-   "id": "6d6e94ced284",
-   "title": "Packers @ Bears",
-   "start": "2026-12-25T12:00-06:00",
-   "end": null,
-   "all_day": false,
-   "category": "sports",
-   "price": null,
-   "description": "",
-   "url": "https://statestreetbrats.com/event/packers-bears-20261225/",
-   "image": "",
-   "venue": "State Street Brats",
-   "venue_id": "osm:way/886357869",
-   "venue_kind": "bar",
-   "address": "603 State Street",
-   "lat": 43.0746889,
-   "lon": -89.395998,
-   "source": "scraped",
-   "sources": [
-    "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "31021b7326d7",
    "title": "Rotary Lights",
    "start": "2026-12-25T17:00-06:00",
@@ -99,29 +76,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "a8e5d8ba6eea",
-   "title": "Euchre Night",
-   "start": "2026-12-25T18:30-06:00",
-   "end": "2026-12-25T21:30-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Friday euchre, limited to the first 32 sign-ups. Some Fridays are excluded for other programming, including themed trivia nights.",
-   "url": "https://www.delta.beer/",
-   "image": "",
-   "venue": "Delta Beer Lab",
-   "venue_id": "osm:node/7006164854",
-   "venue_kind": "brewery",
-   "address": "167 East Badger Road",
-   "lat": 43.0373542,
-   "lon": -89.3823463,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "e9c9569b7171",
@@ -242,6 +196,29 @@
     "Isthmus"
    ],
    "link_ok": null
+  },
+  {
+   "id": "b590a09e00b9",
+   "title": "Bird & Nature Adventures | Edna Taylor",
+   "start": "2026-12-26T10:00-06:00",
+   "end": "2026-12-26T11:30-06:00",
+   "all_day": false,
+   "category": "other",
+   "price": null,
+   "description": "Bird and nature adventure at Aldo Leopold Nature Center, 330 Femrite Drive.",
+   "url": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
+   "image": "",
+   "venue": "Reindahl Park Pavillion",
+   "venue_id": "osm:way/1562302804",
+   "venue_kind": "community",
+   "address": "1814 Parkside Drive",
+   "lat": 43.1243555,
+   "lon": -89.3168108,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
   },
   {
    "id": "7dd28608e8a8",
@@ -823,6 +800,29 @@
    "link_ok": null
   },
   {
+   "id": "e363566ab311",
+   "title": "Deviance",
+   "start": "2026-12-26T20:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": 12.0,
+   "description": "21+. $12 if dressed, $20 in street clothes. No pictures or recordings allowed.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "d6aedf888f94",
    "title": "imfreddy, Michael Pool, Marty, Austo, Mullo",
    "start": "2026-12-26T21:00-06:00",
@@ -979,10 +979,11 @@
    "venue_id": "osm:node/2522817556",
    "venue_kind": "bar",
    "address": "303 North Henry Street",
-   "lat": 43.0750702,
-   "lon": -89.3901204,
+   "lat": 43.0751035,
+   "lon": -89.3900767,
    "source": "extra",
    "via": "Isthmus",
+   "city": "Madison",
    "sources": [
     "Isthmus"
    ],
@@ -1129,29 +1130,6 @@
     "Isthmus"
    ],
    "link_ok": null
-  },
-  {
-   "id": "07d964794098",
-   "title": "Sundays are for the Dogs",
-   "start": "2026-12-27T12:00-06:00",
-   "end": "2026-12-27T18:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays, noon to 6.",
-   "url": "https://www.delta.beer/",
-   "image": "",
-   "venue": "Delta Beer Lab",
-   "venue_id": "osm:node/7006164854",
-   "venue_kind": "brewery",
-   "address": "167 East Badger Road",
-   "lat": 43.0373542,
-   "lon": -89.3823463,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
   },
   {
    "id": "6cf2ce1c0bac",
@@ -1384,8 +1362,8 @@
    "venue_id": "osm:way/265137656",
    "venue_kind": "venue",
    "address": "113 East Mifflin Street",
-   "lat": 43.0765157,
-   "lon": -89.3833376,
+   "lat": 43.0765271,
+   "lon": -89.3833565,
    "source": "extra",
    "via": "Isthmus",
    "city": "Madison",
@@ -1663,7 +1641,7 @@
    "category": "other",
    "price": 0.0,
    "description": "",
-   "url": "https://theohiotavern.com/",
+   "url": "https://www.theohiotavern.com/",
    "image": "",
    "venue": "Ohio Tavern",
    "venue_id": "osm:way/322240003",
@@ -2029,7 +2007,7 @@
    "category": "other",
    "price": 0.0,
    "description": "",
-   "url": "",
+   "url": "https://www.cruciblemadison.com/",
    "image": "",
    "venue": "Crucible",
    "venue_id": "osm:node/6519071395",
@@ -2041,9 +2019,10 @@
    "via": "Isthmus",
    "city": "Madison",
    "sources": [
-    "Isthmus"
+    "Isthmus",
+    "AI page reading"
    ],
-   "link_ok": null
+   "link_ok": true
   },
   {
    "id": "c1d8a41963b2",
@@ -2167,14 +2146,14 @@
    "link_ok": null
   },
   {
-   "id": "611c8f31d6b2",
-   "title": "Trivia Nights",
+   "id": "8d07b8bd0b6e",
+   "title": "Trivia Night",
    "start": "2026-12-28T19:00-06:00",
    "end": "2026-12-28T21:00-06:00",
    "all_day": false,
    "category": "trivia",
    "price": 0.0,
-   "description": "Test your knowledge with friends. Free to play, great prizes.",
+   "description": "Test your knowledge with friends. Free to play, with great prizes.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -2689,6 +2668,29 @@
    "link_ok": true
   },
   {
+   "id": "6f027fdbbb04",
+   "title": "Bucks @ Thunder",
+   "start": "2026-12-29T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "",
+   "url": "https://statestreetbrats.com/event/bucks-thunder-20261229/",
+   "image": "",
+   "venue": "State Street Brats",
+   "venue_id": "osm:way/886357869",
+   "venue_kind": "bar",
+   "address": "603 State Street",
+   "lat": 43.0746889,
+   "lon": -89.395998,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "ee63fdadbd6d",
    "title": "Adult Volleyball: Wednesday Co-ed Intermediate",
    "start": "2026-12-30T00:00-06:00",
@@ -2785,6 +2787,29 @@
    "link_ok": null
   },
   {
+   "id": "90e7df14952c",
+   "title": "Crucible Karaoke",
+   "start": "2026-12-30T18:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "karaoke",
+   "price": null,
+   "description": "Brain Monkeys Media karaoke, powered by Songbooks Online. Doors 6pm, singing starts 6:30pm. 21+.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "17b6ad1b2254",
    "title": "Music Bingo",
    "start": "2026-12-30T18:30-06:00",
@@ -2827,29 +2852,6 @@
    "source": "scraped",
    "sources": [
     "Venue websites"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "9822fbb25ee0",
-   "title": "Trivia Night (Premier Trivia)",
-   "start": "2026-12-30T19:00-06:00",
-   "end": "2026-12-30T21:00-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Hosted trivia with teams of all sizes. Gift certificates for 1st to 3rd place.",
-   "url": "https://www.delta.beer/",
-   "image": "",
-   "venue": "Delta Beer Lab",
-   "venue_id": "osm:node/7006164854",
-   "venue_kind": "brewery",
-   "address": "167 East Badger Road",
-   "lat": 43.0373542,
-   "lon": -89.3823463,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
    ],
    "link_ok": true
   },
@@ -2961,8 +2963,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -3217,8 +3219,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -3406,11 +3408,34 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "7d750aaa44cd",
+   "title": "Crucible: Rebirth (New Year's Eve / Club Birthday)",
+   "start": "2026-12-31T20:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": 20.0,
+   "description": "New Year's Eve and birthday celebration with DJs Acideon, CausticMF, Psych0tron and Senseless, plus live performers. $20/$25. 21+.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
    ],
    "link_ok": true
   },
@@ -3438,14 +3463,14 @@
    "link_ok": true
   },
   {
-   "id": "d5a9d936f89f",
-   "title": "Karaoke Nights",
+   "id": "d10dac95ff97",
+   "title": "Karaoke Night",
    "start": "2026-12-31T20:00-06:00",
    "end": "2027-01-01T00:00-06:00",
    "all_day": false,
    "category": "karaoke",
    "price": null,
-   "description": "Sing your heart out or dress up for lively themed celebrations.",
+   "description": "Sing your heart out, or dress up for a themed celebration.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -3498,8 +3523,8 @@
    "venue_id": "osm:way/416476672",
    "venue_kind": "venue",
    "address": "115 King Street",
-   "lat": 43.0744152,
-   "lon": -89.3808535,
+   "lat": 43.0744358,
+   "lon": -89.3808619,
    "source": "ticketmaster",
    "sources": [
     "Ticketmaster"
@@ -3591,8 +3616,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -3693,29 +3718,6 @@
    "link_ok": null
   },
   {
-   "id": "31f6dd4e93fa",
-   "title": "Euchre Night",
-   "start": "2027-01-01T18:30-06:00",
-   "end": "2027-01-01T21:30-06:00",
-   "all_day": false,
-   "category": "trivia",
-   "price": null,
-   "description": "Friday euchre, limited to the first 32 sign-ups. Some Fridays are excluded for other programming, including themed trivia nights.",
-   "url": "https://www.delta.beer/",
-   "image": "",
-   "venue": "Delta Beer Lab",
-   "venue_id": "osm:node/7006164854",
-   "venue_kind": "brewery",
-   "address": "167 East Badger Road",
-   "lat": 43.0373542,
-   "lon": -89.3823463,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
    "id": "885780dd3e69",
    "title": "Tim Dillon",
    "start": "2027-01-01T19:00-06:00",
@@ -3730,8 +3732,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -3799,8 +3801,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -4010,8 +4012,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -4056,13 +4058,36 @@
    "venue_id": "osm:way/416476672",
    "venue_kind": "venue",
    "address": "115 King Street",
-   "lat": 43.0744152,
-   "lon": -89.3808535,
+   "lat": 43.0744358,
+   "lon": -89.3808619,
    "source": "ticketmaster",
    "sources": [
     "Ticketmaster"
    ],
    "link_ok": null
+  },
+  {
+   "id": "0eb7ae3385ac",
+   "title": "Leather + Lace: Winter Whiteout",
+   "start": "2027-01-02T20:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "dance",
+   "price": 8.0,
+   "description": "Hard dance beats and club attire event, 14th annual Winter Whiteout. $8 if dressed up, $12 otherwise per listing. 21+.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
   },
   {
    "id": "7b0ab7acc7c3",
@@ -4102,8 +4127,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -4125,10 +4150,11 @@
    "venue_id": "osm:node/2522817556",
    "venue_kind": "bar",
    "address": "303 North Henry Street",
-   "lat": 43.0750702,
-   "lon": -89.3901204,
+   "lat": 43.0751035,
+   "lon": -89.3900767,
    "source": "extra",
    "via": "Isthmus",
+   "city": "Madison",
    "sources": [
     "Isthmus"
    ],
@@ -4269,29 +4295,6 @@
    "address": "4893 Lacy Road",
    "lat": 43.0112712,
    "lon": -89.3736621,
-   "source": "ai",
-   "sources": [
-    "AI page reading"
-   ],
-   "link_ok": true
-  },
-  {
-   "id": "77eceec67719",
-   "title": "Sundays are for the Dogs",
-   "start": "2027-01-03T12:00-06:00",
-   "end": "2027-01-03T18:00-06:00",
-   "all_day": false,
-   "category": "other",
-   "price": null,
-   "description": "Well-behaved, leashed dogs welcome inside the taproom on Sundays, noon to 6.",
-   "url": "https://www.delta.beer/",
-   "image": "",
-   "venue": "Delta Beer Lab",
-   "venue_id": "osm:node/7006164854",
-   "venue_kind": "brewery",
-   "address": "167 East Badger Road",
-   "lat": 43.0373542,
-   "lon": -89.3823463,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -4455,8 +4458,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -4502,8 +4505,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -4609,6 +4612,29 @@
    "link_ok": true
   },
   {
+   "id": "6d5f0b6a93c4",
+   "title": "Trans Social Night",
+   "start": "2027-01-04T18:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "other",
+   "price": 0.0,
+   "description": "Free, low-pressure social event. 21+, no cover.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "00b31b8cbb4e",
    "title": "Turbo Trivia",
    "start": "2027-01-04T19:00-06:00",
@@ -4634,14 +4660,14 @@
    "link_ok": null
   },
   {
-   "id": "cfe5d64cdeab",
-   "title": "Trivia Nights",
+   "id": "f09fa010bf5d",
+   "title": "Trivia Night",
    "start": "2027-01-04T19:00-06:00",
    "end": "2027-01-04T21:00-06:00",
    "all_day": false,
    "category": "trivia",
    "price": 0.0,
-   "description": "Test your knowledge with friends. Free to play, great prizes.",
+   "description": "Test your knowledge with friends. Free to play, with great prizes.",
    "url": "https://www.lazyoaflounge.com/",
    "image": "",
    "venue": "Lazy Oaf Lounge",
@@ -4962,6 +4988,29 @@
    "link_ok": null
   },
   {
+   "id": "c687efce3e5d",
+   "title": "Crucible Karaoke",
+   "start": "2027-01-06T18:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "karaoke",
+   "price": null,
+   "description": "Brain Monkeys Media karaoke, powered by Songbooks Online. Doors 6pm, singing starts 6:30pm. 21+.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "f51f4f92a87f",
    "title": "Mystery Book Club",
    "start": "2027-01-06T18:30-06:00",
@@ -5008,22 +5057,22 @@
    "link_ok": true
   },
   {
-   "id": "940f90b29d79",
-   "title": "Trivia Night (Premier Trivia)",
-   "start": "2027-01-06T19:00-06:00",
-   "end": "2027-01-06T21:00-06:00",
+   "id": "c2674b33c5a3",
+   "title": "Music Bingo",
+   "start": "2027-01-06T18:30-06:00",
+   "end": null,
    "all_day": false,
-   "category": "trivia",
+   "category": "bingo",
    "price": null,
-   "description": "Hosted trivia with teams of all sizes. Gift certificates for 1st to 3rd place.",
-   "url": "https://www.delta.beer/",
+   "description": "Weekly music bingo night.",
+   "url": "https://www.lazyoaflounge.com/",
    "image": "",
-   "venue": "Delta Beer Lab",
-   "venue_id": "osm:node/7006164854",
-   "venue_kind": "brewery",
-   "address": "167 East Badger Road",
-   "lat": 43.0373542,
-   "lon": -89.3823463,
+   "venue": "Lazy Oaf Lounge",
+   "venue_id": "osm:node/1743291684",
+   "venue_kind": "bar",
+   "address": "1617 North Stoughton Road",
+   "lat": 43.1199361,
+   "lon": -89.3244342,
    "source": "ai",
    "sources": [
     "AI page reading"
@@ -5092,8 +5141,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -5231,8 +5280,8 @@
    "venue_id": "osm:node/5661434234",
    "venue_kind": "venue",
    "address": "",
-   "lat": 43.0748765,
-   "lon": -89.3882212,
+   "lat": 43.0749506,
+   "lon": -89.3882204,
    "source": "scraped",
    "sources": [
     "Venue websites"
@@ -5263,6 +5312,29 @@
    "link_ok": true
   },
   {
+   "id": "396cecbfb0fc",
+   "title": "Karaoke Night",
+   "start": "2027-01-07T20:00-06:00",
+   "end": "2027-01-08T00:00-06:00",
+   "all_day": false,
+   "category": "karaoke",
+   "price": null,
+   "description": "Sing your heart out, or dress up for a themed celebration.",
+   "url": "https://www.lazyoaflounge.com/",
+   "image": "",
+   "venue": "Lazy Oaf Lounge",
+   "venue_id": "osm:node/1743291684",
+   "venue_kind": "bar",
+   "address": "1617 North Stoughton Road",
+   "lat": 43.1199361,
+   "lon": -89.3244342,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
    "id": "154be7d4028c",
    "title": "Holiday Market",
    "start": "2027-01-08T10:00-06:00",
@@ -5283,6 +5355,236 @@
    "via": "Isthmus",
    "sources": [
     "Isthmus"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "7721dc1b92ad",
+   "title": "Doug White Quartet: Coltrane Tribute",
+   "start": "2027-01-08T17:00-06:00",
+   "end": "2027-01-08T19:00-06:00",
+   "all_day": false,
+   "category": "music",
+   "price": 0.0,
+   "description": "A John Coltrane tribute with a special guest! Doug White and his band kick off the weekend with an early evening of Coltrane’s music. Join us for happy hour, 5-7 PM. Free admission. This show features rich, liquid flute and sax playing by Tom Gullion, smooth, solid bass by Mark Urness, fascinating d",
+   "url": "https://www.cafecoda.club/events-1/doug-white-quartet-coltrane-tribute-january-8",
+   "image": "https://images.squarespace-cdn.com/content/v1/6914abebeed4305fd5ea6ea5/1798168395091-3WZ7N8VSJ3HU0T6HFG26/Doug-White-Quartet-Every-2nd-Friday-white.jpg",
+   "venue": "Cafe CODA",
+   "venue_id": "osm:way/385639191",
+   "venue_kind": "bar",
+   "address": "1224 Williamson Street",
+   "lat": 43.0839938,
+   "lon": -89.3638172,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "96e2c9c0036a",
+   "title": "Badger Rock CommUNITY Dinner",
+   "start": "2027-01-08T17:30-06:00",
+   "end": "2027-01-08T19:00-06:00",
+   "all_day": false,
+   "category": "food",
+   "price": 0.0,
+   "description": "Join us for our free monthly dinner and connect with neighbors. Dinner prepared by Kipp Thomas the Badger Rock youth. More event details: https://www.facebook.com/BadgerRockNeighborhoodCenter/events Please enter at door #4 on the Badger Park side of the building.",
+   "url": "https://rootedwi.org/event/badger-rock-community-dinner-7/2027-01-08/",
+   "image": "https://rootedwi.org/wp-content/uploads/2024/01/2024-May-10-BRNC-Comm-Dinner-229-of-241-scaled.jpg",
+   "venue": "Badger Rock Neighborhood Center",
+   "venue_id": "osm:node/13421586427",
+   "venue_kind": "community",
+   "address": "517 East Badger Road",
+   "lat": 43.0380563,
+   "lon": -89.3777429,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "017ca7b528f8",
+   "title": "Dustin Nickerson",
+   "start": "2027-01-08T19:00-06:00",
+   "end": "2027-01-08T20:30-06:00",
+   "all_day": false,
+   "category": "comedy",
+   "price": 0.0,
+   "description": "SPECIAL ENGAGEMENT - FREE PASSES/PROMOTIONS NOT VALID Want to join the waitlist? Text 608-256-0099 or email us at info@madisoncomedy.com. Include your name, how many tickets and show preferences. A Seattle […] \\n",
+   "url": "https://www.madisoncomedy.com/event/dustin-nickerson27/2027-01-08/1/",
+   "image": "https://www.madisoncomedy.com/wp-content/uploads/DustinNickerson25-3.jpeg",
+   "venue": "Comedy Club on State",
+   "venue_id": "osm:node/5661434234",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.0749506,
+   "lon": -89.3882204,
+   "source": "scraped",
+   "sources": [
+    "Venue websites"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "59f5762f7ed8",
+   "title": "Oh, My! A Stand-Up & Burlesque Variety Show",
+   "start": "2027-01-08T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "comedy",
+   "price": 15.0,
+   "description": "Crucible Madison and Cheshire Cat Comedy present a stand-up and burlesque variety show featuring Midwest acts. Doors 6:30pm. $15 advance, $20 day of, $10 cash with student ID.",
+   "url": "https://www.cruciblemadison.com/",
+   "image": "",
+   "venue": "Crucible",
+   "venue_id": "osm:node/6519071395",
+   "venue_kind": "bar",
+   "address": "3116 Commercial Avenue",
+   "lat": 43.1071484,
+   "lon": -89.3359941,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "05585dc1c2d0",
+   "title": "Wisconsin Badgers Hockey vs. Michigan State Spartans Hockey",
+   "start": "2027-01-08T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "sports",
+   "price": null,
+   "description": "Hockey / College",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevvE",
+   "image": "https://s1.ticketm.net/dam/a/267/aed721a8-9e5f-4096-bfac-2e30dc1c7267_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "Kohl Center",
+   "venue_id": "tm:Z6r9jZaaee",
+   "venue_kind": "venue",
+   "address": "601 W. Dayton St.",
+   "lat": 43.016399,
+   "lon": -89.420097,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "07a66466c52c",
+   "title": "Northern Comfort",
+   "start": "2027-01-08T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": 0.0,
+   "description": "Live music at Lakeside St. Coffee House. Doors open one hour before showtime; no cover, suggested donation.",
+   "url": "https://lakesidestcoffeehouse.com/",
+   "image": "",
+   "venue": "Lakeside St. Coffee House",
+   "venue_id": "osm:way/158464410",
+   "venue_kind": "cafe",
+   "address": "402 West Lakeside Street",
+   "lat": 43.0563119,
+   "lon": -89.3889855,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "f6d391bbf880",
+   "title": "Northern Comfort",
+   "start": "2027-01-08T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": 0.0,
+   "description": "Live music at Lakeside St. Coffee House. Doors open one hour before showtime; no cover, suggested donation.",
+   "url": "https://lakesidestcoffeehouse.com/",
+   "image": "",
+   "venue": "Lakeside Street Coffee House",
+   "venue_id": "osm:node/1706559870",
+   "venue_kind": "cafe",
+   "address": "402 West Lakeside Street",
+   "lat": 43.056188,
+   "lon": -89.3889896,
+   "source": "ai",
+   "sources": [
+    "AI page reading"
+   ],
+   "link_ok": true
+  },
+  {
+   "id": "35f4bb62b88c",
+   "title": "WI Folk Fest 2027",
+   "start": "2027-01-08T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Folk / Indie Folk",
+   "url": "https://www.ticketmaster.com/wi-folk-fest-2027-madison-wisconsin-01-08-2027/event/0700654FCB8E82E2",
+   "image": "https://s1.ticketm.net/dam/e/6ee/7e656919-bb87-4952-988e-98b85777f6ee_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "Majestic",
+   "venue_id": "osm:way/416476672",
+   "venue_kind": "venue",
+   "address": "115 King Street",
+   "lat": 43.0744358,
+   "lon": -89.3808619,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "793c71a3c820",
+   "title": "Joey's Song Presents The Freezing Man Festival",
+   "start": "2027-01-08T19:00-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Rock / Pop",
+   "url": "https://www.ticketmaster.com/joeys-song-presents-the-freezing-man-madison-wisconsin-01-08-2027/event/07006522E33965CD",
+   "image": "https://s1.ticketm.net/dam/e/472/3ce93ea0-96fc-4df7-92ac-171ae883b472_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "The Sylvee",
+   "venue_id": "osm:node/6431700291",
+   "venue_kind": "venue",
+   "address": "",
+   "lat": 43.080559,
+   "lon": -89.3742549,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
+   ],
+   "link_ok": null
+  },
+  {
+   "id": "0e42e67dd7c5",
+   "title": "WI Country Fest 2027",
+   "start": "2027-01-08T19:30-06:00",
+   "end": null,
+   "all_day": false,
+   "category": "music",
+   "price": null,
+   "description": "Country / Country",
+   "url": "https://www.ticketmaster.com/wi-country-fest-2027-madison-wisconsin-01-08-2027/event/07006570BD1C3D75",
+   "image": "https://s1.ticketm.net/dam/e/7c4/7eeeceda-c0bd-4f76-b3af-1d9f4b9547c4_RETINA_PORTRAIT_16_9.jpg",
+   "venue": "High Noon Saloon",
+   "venue_id": "osm:node/1348850872",
+   "venue_kind": "bar",
+   "address": "701 E Washington Ave",
+   "lat": 43.0797191,
+   "lon": -89.3762962,
+   "source": "ticketmaster",
+   "sources": [
+    "Ticketmaster"
    ],
    "link_ok": null
   }

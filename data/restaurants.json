@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T10:46:54-06:00",
- "count": 497,
- "with_hours": 261,
+ "generated_at": "2026-12-25T20:59:42-06:00",
+ "count": 500,
+ "with_hours": 263,
  "with_website": 248,
  "restaurants": [
   {
@@ -1157,9 +1157,9 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "http://static1.squarespace.com/static/6a21e4c03d712b3bcbddeddf/t/6a344fa71890a327487b2fb6/1781813159435/begonia+logo+Indigo+RGB+3000x1180.png?format=1500w",
-   "website_ok": true,
    "new_since": "2026-08-19",
-   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -2174,6 +2174,7 @@
    "lat": 43.001998,
    "lon": -89.530859,
    "website": "https://changjiangverona.com/",
+   "menu": "https://changjiangverona.com/changjiangverona/menu",
    "hours": [
     [
      [
@@ -2203,9 +2204,7 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "https://images.eatermenu.com/banners/Chinese/banner1.jpg",
-   "menu_broken": "https://changjiangverona.com/changjiangverona/menu",
-   "website_ok": true,
-   "menu": "https://changjiangverona.com/changjiangverona/menu"
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -6902,7 +6901,27 @@
    "lon": -89.537,
    "website": "https://ianspizza.com/location/verona/",
    "menu": "https://ianspizza.com/menu/",
-   "hours": null,
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      6
+     ],
+     "11:00",
+     "21:00"
+    ],
+    [
+     [
+      4,
+      5
+     ],
+     "11:00",
+     "22:00"
+    ]
+   ],
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "https://ianspizza.com/wp-content/uploads/2026/06/Ians-Pizza-Verona-Interior.jpeg",
@@ -10663,6 +10682,26 @@
    "website_ok": true
   },
   {
+   "group": "latin",
+   "dinner": true,
+   "alcohol": null,
+   "alcohol_src": "",
+   "id": "osm:way/566156907",
+   "name": "Pasqual's Cantina",
+   "cuisine": "mexican",
+   "fast": false,
+   "price": 16,
+   "vibes": [],
+   "address": "",
+   "lat": 43.001922,
+   "lon": -89.528847,
+   "website": "",
+   "menu": "",
+   "hours": null,
+   "bar": false,
+   "website_ok": null
+  },
+  {
    "group": "american",
    "dinner": true,
    "alcohol": null,
@@ -12607,6 +12646,38 @@
    "website_ok": null
   },
   {
+   "group": "latin",
+   "dinner": true,
+   "alcohol": null,
+   "alcohol_src": "",
+   "id": "osm:node/2969004826",
+   "name": "South Cantina",
+   "cuisine": "mexican",
+   "fast": false,
+   "price": 16,
+   "vibes": [],
+   "address": "",
+   "lat": 43.071828,
+   "lon": -89.408024,
+   "website": "https://union.wisc.edu/dine/find-food-and-drink/urban-slice/",
+   "menu": "",
+   "hours": [
+    [
+     [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "11:00",
+     "14:00"
+    ]
+   ],
+   "bar": false,
+   "website_ok": false
+  },
+  {
    "group": "american",
    "dinner": true,
    "alcohol": null,
@@ -12736,7 +12807,20 @@
    "lon": -89.344879,
    "website": "https://stalzysdeli.com/",
    "menu": "https://stalzysdeli.com/catering/",
-   "hours": null,
+   "hours": [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "09:00",
+     "17:00"
+    ]
+   ],
    "bar": false,
    "menu_src": "restaurant homepage",
    "website_ok": true
@@ -13348,9 +13432,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-07-15",
-   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -14342,9 +14426,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-09-16",
-   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "med",
@@ -15029,11 +15113,32 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
+   "menu_src": "OpenStreetMap tag",
    "image": "http://static1.squarespace.com/static/63323ae875e692009222a204/t/643371ccdf29aa1cf679e373/1681093073569/turnkey_tuesday_chicken.jpg?format=1500w",
    "menu_broken": "https://www.turnkeymadison.com/eat",
-   "website_ok": true,
-   "menu": "https://www.turnkeymadison.com/working-menu"
+   "website_ok": true
+  },
+  {
+   "group": "pub",
+   "dinner": true,
+   "alcohol": true,
+   "alcohol_src": "name/type rule",
+   "id": "osm:node/1692599119",
+   "name": "Twist Bar and Grill",
+   "cuisine": "",
+   "fast": false,
+   "price": 24,
+   "vibes": [
+    "dive"
+   ],
+   "address": "",
+   "lat": 43.055423,
+   "lon": -89.495851,
+   "website": "",
+   "menu": "",
+   "hours": null,
+   "bar": true,
+   "website_ok": null
   },
   {
    "group": "asian",
@@ -15248,11 +15353,10 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
+   "menu_src": "OpenStreetMap tag",
    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdcPSNt584jiaUa-6CEaKtbLJLEhhwKscO0MjOKbqDHoS49OCvC2A27DFujCztj8_MtHft_zxgGr2AUPfFzUqBxd4ACucLHx2Zt2tgjtEJQSRrlkfczeMAKx6nN5UnukWCCAl5oIKa8dTLBbLZcjtNYZMbJLnZjAnDZnVQH_JRlG3YjZaGYFheQUDqv2lc=w16383",
-   "website_ok": true,
    "menu_broken": "https://www.viettownmadison.com/category/all-products",
-   "menu": "https://www.google.com/url?q=https%3A%2F%2Fskiplinow.com%2Fshop%2F286936z&sa=D&sntz=1&usg=AOvVaw2Wjyjpa_Wj_r-pE33DO4lY"
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -15824,5 +15928,5 @@
    "website_ok": true
   }
  ],
- "with_menu": 181
+ "with_menu": 182
 }
