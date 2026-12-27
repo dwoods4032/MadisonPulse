@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-26T10:54:22-06:00",
- "total_events": 267,
- "in_more_than_one_source": 8,
+ "generated_at": "2026-12-26T20:38:36-06:00",
+ "total_events": 269,
+ "in_more_than_one_source": 10,
  "sources": {
   "AI page reading": {
-   "events": 82,
-   "unique_events": 79,
+   "events": 80,
+   "unique_events": 76,
    "overlap": {
-    "Isthmus": 1,
+    "Isthmus": 2,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 26,
+   "venues": 24,
    "unique_venues": [
     "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
@@ -26,25 +26,23 @@
     "Monkeyshines Bar & Grill",
     "Mother Fool's",
     "Old Sugar Distillery",
-    "Reindahl Park Pavillion",
     "State Line Distillery",
     "The Kickback",
     "The Malt House",
     "Verona Community Center",
     "Verona Public Library",
-    "Veterans Memorial Park",
     "Wando's Bar & Grill"
    ]
   },
   "Isthmus": {
-   "events": 127,
-   "unique_events": 121,
+   "events": 124,
+   "unique_events": 117,
    "overlap": {
-    "AI page reading": 1,
+    "AI page reading": 2,
     "Ticketmaster": 0,
     "Venue websites": 5
    },
-   "venues": 61,
+   "venues": 59,
    "unique_venues": [
     "Aikido of Madison",
     "Alliant Energy Center-Coliseum",
@@ -82,9 +80,7 @@
     "Muso",
     "Ohio Tavern",
     "Olbrich Gardens",
-    "Orchid Heights Park",
     "Paddy Mac's Pub",
-    "PhotoMidwest",
     "Picnic Point Entrance",
     "Quarry Arts Building",
     "River Arts on Water",
@@ -103,14 +99,14 @@
    ]
   },
   "Ticketmaster": {
-   "events": 21,
-   "unique_events": 19,
+   "events": 27,
+   "unique_events": 24,
    "overlap": {
     "AI page reading": 2,
     "Isthmus": 0,
-    "Venue websites": 0
+    "Venue websites": 1
    },
-   "venues": 6,
+   "venues": 7,
    "unique_venues": [
     "Legacy20 Arena at Deforest Yards",
     "Majestic",
@@ -119,12 +115,12 @@
    ]
   },
   "Venue websites": {
-   "events": 45,
-   "unique_events": 40,
+   "events": 48,
+   "unique_events": 42,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 5,
-    "Ticketmaster": 0
+    "Ticketmaster": 1
    },
    "venues": 13,
    "unique_venues": [

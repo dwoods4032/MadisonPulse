@@ -2055,7 +2055,8 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": true
+   "website_ok": true,
+   "image": "https://static.spotapps.co/website_images/ab_websites/479226_website_v1/social_share.jpg"
   },
   {
    "group": "american",
@@ -2658,10 +2659,12 @@
    "lat": 43.093376,
    "lon": -89.361892,
    "website": "https://cinncitysmash.com/",
-   "menu": "",
+   "menu": "https://www.cinncitysmash.com/menu",
    "hours": null,
    "bar": false,
-   "website_ok": true
+   "website_ok": true,
+   "menu_src": "restaurant homepage",
+   "image": "https://cash-f.squarecdn.com/local/brands/CALB_CAESDU1MU0NKMkVLR0g1NFk/brand-cards/v2/standard/bfa1ce62330ebaf700c0f1607a7141e9f70e71868a5fb6a412f0c0593516bce6/512x640/35100d27e0e0e9655b13e36d01b53256294f3b1eae8934ddce366c240a1e58e2.png"
   },
   {
    "group": "american",
@@ -4945,8 +4948,8 @@
   {
    "group": "asian",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": false,
+   "alcohol_src": "AI website check",
    "id": "osm:way/1134399614",
    "name": "FreshFin",
    "cuisine": "poke, salad",
@@ -6960,7 +6963,8 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": true
+   "website_ok": true,
+   "image": "https://www.ichibanmadison.com/v445bl35/opengraph-image-1w89a8/og-image?870856b89c91b51c"
   },
   {
    "group": "sushi",
@@ -7099,10 +7103,12 @@
    "lat": 43.099941,
    "lon": -89.511117,
    "website": "https://www.jadetruefoodwi.com/",
-   "menu": "",
+   "menu": "https://www.jadetruefoodwi.com/egmemkti/jade-true-food-middleton-53562/order-online#menu-section",
    "hours": null,
    "bar": false,
-   "website_ok": true
+   "website_ok": true,
+   "menu_src": "restaurant homepage",
+   "image": "https://www.jadetruefoodwi.com/53loiulg/opengraph-image-1w89a8/og-image?870856b89c91b51c"
   },
   {
    "group": "latin",
@@ -9463,8 +9469,8 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:way/157654343",
    "name": "Monty's Blue Plate Diner",
    "cuisine": "american, breakfast, burger, diner, pancake",
@@ -9634,7 +9640,8 @@
    ],
    "bar": false,
    "menu_src": "restaurant homepage",
-   "website_ok": true
+   "website_ok": true,
+   "image": "https://naples15.com/wp-content/uploads/2016/11/naples15-blue-logo.jpg"
   },
   {
    "group": "italian",
@@ -10054,8 +10061,8 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:way/468747676",
    "name": "Ollie's",
    "cuisine": "american",
@@ -12138,7 +12145,8 @@
     ]
    ],
    "bar": false,
-   "website_ok": true
+   "website_ok": true,
+   "image": "https://images.getbento.com/bIHNm1xvSyyvMk8rwmZJ_logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100"
   },
   {
    "group": "italian",
@@ -14987,8 +14995,8 @@
   {
    "group": "sushi",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:node/4453694941",
    "name": "Trio Ramen",
    "cuisine": "japanese",
@@ -15355,7 +15363,7 @@
    ],
    "bar": false,
    "menu_src": "restaurant homepage",
-   "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdcPSNt584jiaUa-6CEaKtbLJLEhhwKscO0MjOKbqDHoS49OCvC2A27DFujCztj8_MtHft_zxgGr2AUPfFzUqBxd4ACucLHx2Zt2tgjtEJQSRrlkfczeMAKx6nN5UnukWCCAl5oIKa8dTLBbLZcjtNYZMbJLnZjAnDZnVQH_JRlG3YjZaGYFheQUDqv2lc=w16383",
+   "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQf4ehyYb_houo6RW_XxGssvH6z44-pNpsLzeGWmaW2m1fKtcqnxdB42cSMD0DYDZM77segp-7Cf9_w-3099poj4ra5chMd201Ca8C61eTd1S4P_U8vWyXBI7c7LkV2GU0XAvsiPxoaxcXjBDRpJWS-7SYtJsy4kyIqqMFOeSiyQ7f1R6pm89eEicyz2few=w16383",
    "menu_broken": "https://www.viettownmadison.com/category/all-products",
    "website_ok": true,
    "menu": "https://www.google.com/url?q=https%3A%2F%2Fskiplinow.com%2Fshop%2F286936z&sa=D&sntz=1&usg=AOvVaw2Wjyjpa_Wj_r-pE33DO4lY"
@@ -15513,7 +15521,8 @@
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
-   "website_ok": true
+   "website_ok": true,
+   "image": "https://i0.wp.com/wingsover.com/wp-content/uploads/2025/04/Wings-BTP-100-Wings-1400-x-800-2.jpg"
   },
   {
    "group": "asian",
@@ -15930,5 +15939,5 @@
    "menu_broken": "https://www.zoespizzeria.com/"
   }
  ],
- "with_menu": 181
+ "with_menu": 183
 }

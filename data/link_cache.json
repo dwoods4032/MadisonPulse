@@ -1,9 +1,4 @@
 {
- "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-25T11:47:18.483192-06:00"
- },
  "https://flightwi.com/": {
   "ok": true,
   "why": "",
@@ -3202,17 +3197,17 @@
  "https://www.cafecoda.club/events-1/new-years-eve-celebration-dj-illxstmami-dj-ironmiketdp": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-19T19:57:05.089663-06:00"
+  "checked": "2026-12-26T20:38:37.612147-06:00"
  },
  "https://www.madisoncomedy.com/event/timdillon27/2027-01-02/1/": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-19T19:57:05.089668-06:00"
+  "checked": "2026-12-26T20:38:38.372857-06:00"
  },
  "https://www.ticketmaster.com/event/Z7r9jZ1AAvgoZ": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-19T19:57:05.089674-06:00"
+  "checked": "2026-12-26T20:38:40.994841-06:00"
  },
  "https://www.ticketmaster.com/nate-craig-madison-wisconsin-01-02-2027/event/070064DECAA944FE": {
   "ok": null,
@@ -4094,11 +4089,6 @@
   "why": "",
   "checked": "2026-12-25T11:47:18.631494-06:00"
  },
- "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-25T21:03:20.445029-06:00"
- },
  "https://www.cruciblemadison.com/": {
   "ok": true,
   "why": "",
@@ -4258,5 +4248,50 @@
   "ok": null,
   "why": "robots.txt asks bots not to visit",
   "checked": "2026-12-26T10:54:39.141481-06:00"
+ },
+ "https://www.ticketmaster.com/event/Z7r9jZ1AAvgov": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-26T20:38:43.293666-06:00"
+ },
+ "https://www.madisoncomedy.com/event/dustin-nickerson27/2027-01-09/1/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-26T20:38:43.293697-06:00"
+ },
+ "https://www.ticketmaster.com/wi-metal-fest-2027-madison-wisconsin-01-09-2027/event/07006558A1EE2E79": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-26T20:38:43.293703-06:00"
+ },
+ "https://www.ticketmaster.com/joeys-song-presents-the-freezing-man-madison-wisconsin-01-09-2027/event/07006522E33E65D1": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-26T20:38:43.293708-06:00"
+ },
+ "https://www.ticketmaster.com/lovb-madison-v-la-orbit-madison-wisconsin-01-09-2027/event/07006557C1637FD9": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-26T20:38:43.293712-06:00"
+ },
+ "https://www.ticketmaster.com/event/Z7r9jZ1AAevA3": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-26T20:38:43.293717-06:00"
+ },
+ "https://barrymorelive.com/event/jump-americas-van-halen-experience/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-26T20:38:43.293721-06:00"
+ },
+ "https://www.cinncitysmash.com/menu": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-26T20:38:43.293724-06:00"
+ },
+ "https://www.jadetruefoodwi.com/egmemkti/jade-true-food-middleton-53562/order-online#menu-section": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-26T20:38:43.293728-06:00"
  }
 }
