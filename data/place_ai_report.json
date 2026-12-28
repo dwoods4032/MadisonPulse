@@ -7,17 +7,24 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-27T20:51:38.135088-06:00"
+  "at": "2026-12-28T15:29:23.441544-06:00"
  },
  "restaurant": {
   "what": "restaurant",
   "to_check": 24,
-  "answered": 0,
-  "no_page": 24,
+  "answered": 1,
+  "no_page": 23,
   "skipped_site": 0,
   "api_errors": {},
+  "samples": [
+   {
+    "place": "China Wok",
+    "reply": "{\"group\": \"asian\", \"alcohol\": \"unknown\"}",
+    "stop": "end_turn"
+   }
+  ],
   "key_present": true,
-  "at": "2026-12-27T20:51:43.402487-06:00"
+  "at": "2026-12-28T15:29:30.384070-06:00"
  },
  "activity": {
   "what": "activity",
@@ -27,6 +34,6 @@
   "skipped_site": 0,
   "api_errors": {},
   "key_present": true,
-  "at": "2026-12-27T20:51:49.598517-06:00"
+  "at": "2026-12-28T15:29:34.496676-06:00"
  }
 }
