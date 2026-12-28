@@ -6,11 +6,9 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Ancora Cafe,8410 Old Sauk Rd,Middleton,restaurant,https://www.ancoracafes.com,yes,,ovt:21d0647e-8785-4f07-9332-915687c64373
 ,Angelo's,4706 Farwell St,McFarland,italian restaurant,http://angelosmcfarland.com/,yes,,ovt:321c1f6c-bbf3-4895-9f0d-8840e4f39866
 ,Athens Gyros,6626 Odana Rd,Madison,greek restaurant,http://www.pizzapit.biz,yes,,ovt:7f5b0ca3-7744-4b99-a61b-9514420ff2db
-,Badgerland Bar & Grill,525 W Johnson St,Madison,restaurant,https://badgerlandbarandgrill.com,yes,,ovt:90806ce9-0f41-4f86-9cb3-8a62da5045d3
 ,Banda Burrito,1201 E Broadway,Monona,mexican restaurant,https://www.bandaburrito.com/,yes,,ovt:297477ac-e405-4c9c-8de7-e8263a5d83f5
 ,Benvenuto's,2949 Triverton Pike Dr,Fitchburg,italian restaurant,http://www.benvenutos.com/,yes,,ovt:cd98dd5d-e71a-4c2b-b04c-721c2a4b5023
 ,Bigsur Cantina,7436 Mineral Point Rd,Madison,mexican restaurant,http://bigsurcantina.com/,yes,,ovt:0bbb1b3f-5288-4724-b276-e0ea525003b3
-,Bison Jacks,8310 Greenway Blvd,Middleton,restaurant,https://www.bison-jacks.com,yes,,ovt:86393e66-c8d6-49ac-a60e-096c3f03d11d
 ,Bistro 525,525 W Johnson St,Madison,american restaurant,https://www.bistro525.com/,yes,,ovt:c7d4e708-400b-4940-ad0f-694baf0388ea
 ,Blimpie,2409 Muir Field Rd,Madison,fast food restaurant,http://www.blimpie.com,yes,,ovt:4daff45f-dfb6-415d-a264-c987b081640f
 ,Blimpie,447 W Cottage Grove Rd,Cottage Grove,fast food restaurant,http://www.blimpie.com,yes,,ovt:7aa5252a-0e45-41d6-88f6-837aebb9f0f7
@@ -48,6 +46,7 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Edo Asian cuisine,532 S Park St,Madison,sushi restaurant,http://www.oishimadison.com/,yes,,ovt:d18d85a4-a523-4ab0-836d-aa7b91fd1bd1
 ,El Grito Taqueria,120 Martin Luther King Jr Blvd  # 1219,Madison,mexican restaurant,http://www.elgritotaqueria.com,yes,,ovt:ed2bd5a7-7466-4c30-9433-a1c804db3d19
 ,El Rancho 2 Mexican Grill,4527 Cottage Grove Rd,Madison,mexican restaurant,https://www.elranchogrill2.com/,yes,,ovt:8d019472-9b02-4e46-9220-aff1f44cc522
+,El Sabor de Puebla,1133 Williamson St,Madison,mexican restaurant,http://host.madison.com/entertainment/dining/blog/restaurant-news-willy-street-gets-a-mexican-restaurant/article_6297e20a-8f23-517d-8861-650150b13459.html,yes,,ovt:7b2e47f8-9cb5-427b-9b6c-cfe1c49f9545
 ,Elizabeth Waters Dining Room,1200 Observatory Dr,Madison,cafeteria,http://www.housing.wisc.edu/dining,yes,,ovt:a06143c2-e3c3-41d0-b84d-a8a4767c9359
 ,Eno Vino Downtown,1 N Webster St,Madison,tapas bar,http://www.enovinodowntown.com/,yes,,ovt:5829665f-a34c-4cdb-86ab-009e1e761d0c
 ,Eno Vino Wine Bar & Bistro,601 Junction Rd,Madison,restaurant,https://eno-vino.com,yes,,ovt:c7222d7d-dc92-49ca-8a7d-6abe1e6c5c7e
@@ -89,7 +88,6 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,It's Good For You,521 N Sherman Ave,Madison,pizza restaurant,http://itsgoodforyoumadison.com/,yes,,ovt:736e1bfb-051e-43a5-b42e-65fae956927f
 ,It's Just Wings,7301 Mineral Point,Madison,chicken wings restaurant,https://itsjustwings.com/,yes,,ovt:921199cc-71aa-4dcc-803e-4be351f4f2b7
 ,J&J Fish & Chicken,2835 E Washington Ave,Madison,american restaurant,http://www.jjfishchicken.com/,yes,,ovt:c7462f1b-04ed-4367-9d23-a09c98e861b4
-,Jamerica Carribean Restaurant,1236 Williamson St,Madison,caribbean restaurant,http://jamericarestaurant.com,yes,,ovt:079a9284-6c2d-4273-a102-d27615a3e64f
 ,JD's Taste of Chicago,2570 Rimrock Rd,Madison,comfort food restaurant,http://JdsTasteofChicago.com/,yes,,ovt:6cd2e05a-548e-4f33-a664-d0f7100c9b5f
 ,Jolly Bob's,1210 Williamson St,Madison,restaurant,http://www.jollybobs.com,yes,,ovt:443b42b0-8526-467e-abf0-a665275d9d27
 ,Kabul Restaurant,540 State St,Madison,restaurant,https://kabulmadison.com,yes,,ovt:76eb7719-ab79-44ba-b976-746b10599341
@@ -152,7 +150,6 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Roly Poly,7780 Elmwood Ave,Middleton,fast food restaurant,http://www.rolypoly.com,yes,,ovt:ba6b6e56-ab77-48ea-a2a3-1ab5b51f1d90
 ,Roman Candle Sparkler Café,100 N Hamilton St,Madison,pizza restaurant,https://www.madisonchildrensmuseum.org,yes,,ovt:9164d4d2-010a-46bc-ae28-5d543aedda56
 ,Rosati's Pizza,355 E Linnerud Dr,Sun Prairie,pizza restaurant,https://www.myrosatis.com,yes,,ovt:6cdc0319-307d-4abb-a4fe-1152962705c2
-,Rossario's,6001 Monona Dr,Monona,italian restaurant,http://www.explorewisconsin.com,yes,,ovt:2baff573-7915-4c68-bc8d-d0ed418a460b
 ,RP Adler's Pub & Grill,8202 Watts Rd,Madison,bar and grill restaurant,http://www.rpadlers.com,yes,,ovt:46b0cf15-756f-41a9-b036-2cb83f3a0e6c
 ,Ruyi Hand Pulled Noodle,334 State St,Madison,ramen restaurant,http://ruyihandpullednoodle.com/,yes,,ovt:3233847b-5a81-4c1d-b880-a7906845e3bd
 ,Senor Machetes,121 E Main St,Madison,mexican restaurant,https://www.senormachetes.com/menu-1,yes,,ovt:dad1a197-73c1-41b1-8780-b0e2f7bbf2af
@@ -203,8 +200,10 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Avanti's Italian Restaurant and Pub,119 S Main St #1,Verona,italian restaurant,http://www.avantisverona.com,not checked yet,,ovt:e3f8c4b3-f853-4f2c-91eb-a71b00715b40
 ,Babes Madison,5614 Schroeder Rd,Madison,american restaurant,http://www.babesmadison.com/,not checked yet,,ovt:32cc8051-8827-4904-a4b3-2d5754f603c8
 ,Babes Sport's Grill,4325 Lien Rd,Madison,american restaurant,http://www.babesmadison.com/,not checked yet,,ovt:936b7350-d99f-46e0-b52a-710831505a72
+,Badgerland Bar & Grill,525 W Johnson St,Madison,restaurant,https://badgerlandbarandgrill.com,not checked yet,,ovt:90806ce9-0f41-4f86-9cb3-8a62da5045d3
 ,Bahn Thai Restaurant,2809 University Ave,Madison,thai restaurant,http://www.bahnthai.741.com,no,,ovt:a370dd59-8c01-4f9d-a2eb-b910d828c162
 ,Big Red's Steak House,610 University Ave,Madison,steakhouse,http://www.bigredssteaks.com/,no,,ovt:6a36443a-0f90-4c24-acf4-dc86db5c5fdb
+,Bison Jacks,8310 Greenway Blvd,Middleton,restaurant,https://www.bison-jacks.com,not checked yet,,ovt:86393e66-c8d6-49ac-a60e-096c3f03d11d
 ,Blair Street BBQ,605 E Washington Ave,Madison,barbecue restaurant,http://www.blairbbq.com,no,,ovt:94daa073-5884-46c3-af77-ba6011585c12
 ,Bluephies,2701 Monroe St,Madison,american restaurant,http://www.bluephies.com/,not checked yet,,ovt:50cc6291-9bc3-4f0c-bebb-909488bd1765
 ,Bonefish Grill,7345 Mineral Point Rd,Madison,seafood restaurant,https://www.bonefishgrill.com,not checked yet,,ovt:ce30dc29-81a9-4a34-9050-15dcd1c70ede
@@ -227,7 +226,6 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Dragon-i,422 State St,Madison,asian restaurant,http://dragoniwi.com,no,,ovt:f93c6d37-9796-4a9e-88ba-f8e8a276a51c
 ,Dunn Brothers Coffee,517 N Lake St,Madison,restaurant,http://www.dunnbros.com,no,,ovt:d27c10d1-f630-4895-ba7e-82deea4af4fa
 ,Dynasty Chinese Restaurant,2705 W Beltline Hwy,Madison,chinese restaurant,https://dynasty2chinese.com,no,,ovt:2b75fa5f-a94a-43d1-863d-ac19f662e987
-,El Sabor de Puebla,1133 Williamson St,Madison,mexican restaurant,http://host.madison.com/entertainment/dining/blog/restaurant-news-willy-street-gets-a-mexican-restaurant/article_6297e20a-8f23-517d-8861-650150b13459.html,not checked yet,,ovt:7b2e47f8-9cb5-427b-9b6c-cfe1c49f9545
 ,El Águila Real,226 State St,Madison,mexican restaurant,https://elaguilareal.com/,not checked yet,,ovt:25264f3e-11e9-4197-8eb1-f3a7c357ddc1
 ,Eldorado Grill,744 Williamson St,Madison,texmex restaurant,https://www.eldoradogrillmadison.com,not checked yet,,ovt:b76ebb2f-4bd3-4353-9b6c-71f1e4730a2a
 ,Elie's Family Restaurant & Banquet,4102 Monona Dr,Madison,breakfast and brunch restaurant,http://eliesfamilyrestaurant.com,no,,ovt:6d30d6fd-e8ce-42f0-9d72-e71154369c62
@@ -253,6 +251,7 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,HuHot Mongolian Grill,190 N Grand Ave,Sun Prairie,mongolian restaurant,https://www.huhot.com/location/sun-prairie-wi/,no,,ovt:4ca3f0ac-7928-49e0-a0b8-b69efec05e55
 ,Imperial Garden East,4214 E Washington Ave,Madison,chinese restaurant,http://www.imperialgardenchinese.com/,no,,ovt:3f727dea-5e3e-4f55-9aaf-7f4c6743d90b
 ,Jade Garden,1109 S Park St,Madison,chinese restaurant,http://www.jadegardenwi.com/jadegardenmadison/index.html,no,,ovt:659546f9-22e2-4f28-b883-90f749c5dc44
+,Jamerica Carribean Restaurant,1236 Williamson St,Madison,caribbean restaurant,http://jamericarestaurant.com,not checked yet,,ovt:079a9284-6c2d-4273-a102-d27615a3e64f
 ,Jolly Frog,1219 N Sherman Ave,Madison,latin american restaurant,http://www.twitter.com/,not checked yet,,ovt:0dc9bc61-1fcf-4508-9be6-3db92a46d416
 ,Juicy Organics,1726 Eagan Rd,Madison,restaurant,https://juicyorganics.us,no,,ovt:24f04ef6-0cdd-41ff-bb7b-3db2110954b9
 ,K-Peppers,601 Junction Rd,Madison,korean restaurant,http://www.k-peppers.com/,not checked yet,,ovt:824ac479-964f-4dec-ab00-6a0b0277b4f3
@@ -307,6 +306,7 @@ add (yes/no),name,address,city,type,website,website works,notes,id
 ,Rocky Rococo Pan Style Pizza,1301 Regent St,Madison,fast food restaurant,http://rockysmadison.com/,not checked yet,,ovt:cc7dc0a4-fb78-4a94-9bcf-fff1fce17cf7
 ,Roman Candle Pizzeria,1054 Williamson St,Madison,pizza restaurant,http://www.theromancandle.com,no,,ovt:5cbbf7f3-cf18-4a9e-bf8a-5daa5cabdba5
 ,Rory's Casual Cuisine,101 E Main St,Waunakee,restaurant,http://www.roryscuisine.com/,no,,ovt:5d5feafe-f00b-4d32-884b-14fa49cec9ad
+,Rossario's,6001 Monona Dr,Monona,italian restaurant,http://www.explorewisconsin.com,not checked yet,,ovt:2baff573-7915-4c68-bc8d-d0ed418a460b
 ,Royal Indian Cuisine,7475 Mineral Point Rd,Madison,indian restaurant,http://haldimasala.com/,no,,ovt:3419cc47-877e-49ef-9249-5f0d3b81fc8b
 ,S2pizzabar,558 State St,Madison,restaurant,https://s2pizzabar.com,no,,ovt:d83548dc-bbd4-43a3-a6b3-f630c4856c09
 ,Sass,10 W Mifflin St  Ste 110,Madison,seafood restaurant,https://www.sassgc.com,not checked yet,,ovt:451b092e-ef54-4345-b45a-b9fa83692d00

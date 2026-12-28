@@ -1,20 +1,19 @@
 {
- "generated_at": "2026-12-27T11:25:02-06:00",
- "total_events": 290,
- "in_more_than_one_source": 10,
+ "generated_at": "2026-12-27T20:54:00-06:00",
+ "total_events": 270,
+ "in_more_than_one_source": 8,
  "sources": {
   "AI page reading": {
-   "events": 78,
-   "unique_events": 73,
+   "events": 65,
+   "unique_events": 61,
    "overlap": {
-    "Isthmus": 3,
+    "Isthmus": 2,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 24,
+   "venues": 19,
    "unique_venues": [
     "Arts + Literature Laboratory",
-    "Crystal Corner Bar",
     "Flight Wine & Bourbon Bar",
     "Gamma Ray Bar",
     "Karben4 Brewing",
@@ -22,27 +21,24 @@
     "Lakeside Street Coffee House",
     "Laurel Tavern",
     "Lazy Oaf Lounge",
-    "Lone Girl Tap Room And Pizza Company",
-    "Monkeyshines Bar & Grill",
     "Mother Fool's",
-    "Old Sugar Distillery",
     "Overture Center for the Arts",
     "State Line Distillery",
-    "The Malt House",
     "Verona Community Center",
     "Verona Public Library",
-    "Wando's Bar & Grill"
+    "Wando's Bar & Grill",
+    "Waunakee Village Center"
    ]
   },
   "Isthmus": {
-   "events": 146,
-   "unique_events": 139,
+   "events": 139,
+   "unique_events": 134,
    "overlap": {
-    "AI page reading": 3,
+    "AI page reading": 2,
     "Ticketmaster": 0,
-    "Venue websites": 4
+    "Venue websites": 3
    },
-   "venues": 62,
+   "venues": 59,
    "unique_venues": [
     "Aikido of Madison",
     "Alliant Energy Center-Coliseum",
@@ -83,7 +79,6 @@
     "Octopi Brewing",
     "Ohio Tavern",
     "Olbrich Gardens",
-    "Picnic Point Entrance",
     "River Arts on Water",
     "Rogues Gallery",
     "Settle Down Tavern",
@@ -92,7 +87,6 @@
     "The Perch",
     "The Red Zone/The Annex",
     "The Rigby",
-    "UW Arboretum Visitor Center",
     "UW Stock Pavilion",
     "Village Park",
     "Vintage Brewing Company Capitol East",
@@ -101,8 +95,8 @@
    ]
   },
   "Ticketmaster": {
-   "events": 27,
-   "unique_events": 24,
+   "events": 28,
+   "unique_events": 25,
    "overlap": {
     "AI page reading": 2,
     "Isthmus": 0,
@@ -117,23 +111,21 @@
    ]
   },
   "Venue websites": {
-   "events": 49,
-   "unique_events": 44,
+   "events": 46,
+   "unique_events": 42,
    "overlap": {
     "AI page reading": 0,
-    "Isthmus": 4,
+    "Isthmus": 3,
     "Ticketmaster": 1
    },
-   "venues": 14,
+   "venues": 12,
    "unique_venues": [
     "Atwood Music Hall",
     "Badger Rock Neighborhood Center",
-    "Cervato Wine & Tapas",
     "Come Back Inn",
     "Comedy Club on State",
     "E.D. Locke Public Library",
     "Full Mile Beer Company & Kitchen",
-    "One Social Bar",
     "State Street Brats",
     "Textile Arts Center of Madison",
     "Waunakee Public Library"
