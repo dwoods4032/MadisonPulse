@@ -228,9 +228,9 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "c67a382d145e550b09550df251cce4a7c554256a",
-  "asked": "2026-12-27T20:51:59-06:00",
-  "on": "2026-12-27",
+  "hash": "6f6bb436b34f77d99c21bc134db9625246763a3d",
+  "asked": "2026-12-28T22:39:22-06:00",
+  "on": "2026-12-28",
   "events": [
    {
     "title": "David Landau Kid Show",
@@ -238,7 +238,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau; kid menu available. $5 cover.",
+    "description": "Kids music show with David Landau, with the kid menu available. $5 cover.",
     "category": "music"
    },
    {
@@ -265,7 +265,7 @@
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "New Year's Eve show with Racing Pulse and Marigold Motel, champagne toast at midnight. $12 advance, $15 at the door. 21+. $1 off 3 Sheeps taps.",
+    "description": "Racing Pulse and Marigold Motel, with a champagne toast at midnight. $12 advance, $15 at the door. 21+. Doors at 9pm.",
     "category": "music"
    },
    {
@@ -274,7 +274,7 @@
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Reggae roots band with a Latin slice, playing originals and covers. $10 cover, 21+.",
+    "description": "Reggae and Latin roots band from Madison playing originals and covers. $10 cover, 21+.",
     "category": "music"
    },
    {
@@ -283,7 +283,16 @@
     "start": "16:00",
     "end": "19:00",
     "price": 15,
-    "description": "Americana duo Mary Gaines and Chris Wagoner with guest drummer Erik Radloff. $15 suggested donation.",
+    "description": "Americana duo Mary Gaines and Chris Wagoner, with Milwaukee drummer Erik Radloff as guest. $15 suggested donation.",
+    "category": "music"
+   },
+   {
+    "title": "David Landau Kid Show",
+    "date": "2027-01-04",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5,
+    "description": "Kids music show with David Landau, with the kid menu available. $5 cover.",
     "category": "music"
    },
    {
@@ -310,7 +319,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Slow-cooked rock 'n roll from Dan McGuire, with Dave Tamkin also playing. No cover.",
+    "description": "Slow-cooked rock 'n roll from Dan Maguire, with Dave Tamkin also performing. No cover.",
     "category": "music"
    }
   ]
@@ -360,8 +369,8 @@
  },
  "https://www.lazyoaflounge.com/events": {
   "hash": "f1633ae9ec881a81a0957829b59bff725fb9f324",
-  "asked": "2026-12-25T21:00:46-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:19-06:00",
+  "on": "2026-12-28",
   "events": [
    {
     "title": "Trivia Night",
@@ -369,35 +378,8 @@
     "start": "19:00",
     "end": "21:00",
     "price": 0,
-    "description": "Test your knowledge with friends. Free to play, with great prizes.",
+    "description": "Test your knowledge with friends. Free to play, great prizes.",
     "category": "trivia"
-   },
-   {
-    "title": "Trivia Night",
-    "date": "2027-01-04",
-    "start": "19:00",
-    "end": "21:00",
-    "price": 0,
-    "description": "Test your knowledge with friends. Free to play, with great prizes.",
-    "category": "trivia"
-   },
-   {
-    "title": "Karaoke Night",
-    "date": "2026-12-31",
-    "start": "20:00",
-    "end": "00:00",
-    "price": null,
-    "description": "Sing your heart out, or dress up for a themed celebration.",
-    "category": "karaoke"
-   },
-   {
-    "title": "Karaoke Night",
-    "date": "2027-01-07",
-    "start": "20:00",
-    "end": "00:00",
-    "price": null,
-    "description": "Sing your heart out, or dress up for a themed celebration.",
-    "category": "karaoke"
    },
    {
     "title": "Music Bingo",
@@ -405,8 +387,26 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Weekly music bingo night.",
+    "description": "Weekly music bingo night, starting at 6:30 PM.",
     "category": "bingo"
+   },
+   {
+    "title": "Karaoke Night",
+    "date": "2026-12-31",
+    "start": "20:00",
+    "end": "00:00",
+    "price": null,
+    "description": "Sing your heart out or dress up for lively themed celebrations.",
+    "category": "karaoke"
+   },
+   {
+    "title": "Trivia Night",
+    "date": "2027-01-04",
+    "start": "19:00",
+    "end": "21:00",
+    "price": 0,
+    "description": "Test your knowledge with friends. Free to play, great prizes.",
+    "category": "trivia"
    },
    {
     "title": "Music Bingo",
@@ -414,8 +414,26 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Weekly music bingo night.",
+    "description": "Weekly music bingo night, starting at 6:30 PM.",
     "category": "bingo"
+   },
+   {
+    "title": "Karaoke Night",
+    "date": "2027-01-07",
+    "start": "20:00",
+    "end": "00:00",
+    "price": null,
+    "description": "Sing your heart out or dress up for lively themed celebrations.",
+    "category": "karaoke"
+   },
+   {
+    "title": "Trivia Night",
+    "date": "2027-01-11",
+    "start": "19:00",
+    "end": "21:00",
+    "price": 0,
+    "description": "Test your knowledge with friends. Free to play, great prizes.",
+    "category": "trivia"
    }
   ]
  },
@@ -512,44 +530,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-happy-hours-specials": {
-  "hash": "226034711c5a53a04b086f2eaa87e9db2e665768",
-  "asked": "2026-12-26T10:51:49-06:00",
-  "on": "2026-12-26",
+  "hash": "9222bf56ff12220e6c18a7c7fd0c42fc3f6e09ad",
+  "asked": "2026-12-28T22:39:27-06:00",
+  "on": "2026-12-28",
   "events": [
-   {
-    "title": "David Landau Kids Show",
-    "date": "2026-12-28",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5,
-    "description": "Kids show with David Landau at The Harmony Bar and Grill.",
-    "category": "music"
-   },
-   {
-    "title": "David Landau Kids Show",
-    "date": "2027-01-04",
-    "start": "17:30",
-    "end": "18:30",
-    "price": 5,
-    "description": "Weekly Monday kids show with David Landau at The Harmony Bar and Grill.",
-    "category": "music"
-   },
    {
     "title": "Mixed Mic",
     "date": "2026-12-29",
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Mixed mic night at The Harmony Bar and Grill.",
-    "category": "open_mic"
-   },
-   {
-    "title": "Mixed Mic",
-    "date": "2027-01-05",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Mixed mic on the first Tuesday of the month at The Harmony Bar and Grill.",
+    "description": "Mixed mic night, listed as every first Tuesday of the month.",
     "category": "open_mic"
    },
    {
@@ -558,8 +549,35 @@
     "start": "11:00",
     "end": "22:00",
     "price": null,
-    "description": "Friday fish fry at The Harmony Bar and Grill.",
+    "description": "Friday fish fry.",
     "category": "food"
+   },
+   {
+    "title": "David Landau Kids Show",
+    "date": "2026-12-28",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5.0,
+    "description": "Kids show, listed as every Monday.",
+    "category": "music"
+   },
+   {
+    "title": "David Landau Kids Show",
+    "date": "2027-01-04",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5.0,
+    "description": "Kids show, listed as every Monday.",
+    "category": "music"
+   },
+   {
+    "title": "David Landau Kids Show",
+    "date": "2027-01-11",
+    "start": "17:30",
+    "end": "18:30",
+    "price": 5.0,
+    "description": "Kids show, listed as every Monday.",
+    "category": "music"
    }
   ]
  },
@@ -593,14 +611,14 @@
  },
  "https://www.capitalbrewery.com/events-2/": {
   "hash": "3671ded7b4520d928f3a0e41c8c3ea7b3c0eb1b2",
-  "asked": "2026-12-25T21:01:01-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:23-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://tinystaphouse.com/": {
   "hash": "98d6224705f931ea24049dc812df1e157a75b11d",
-  "asked": "2026-12-25T21:00:59-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:23-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "http://malthousetavern.com/": {
@@ -911,8 +929,8 @@
  },
  "https://www.statelinedistillery.com/cocktail-lounge/private-events": {
   "hash": "4f8a7cd7baaaa38e990197e4ec80d5f2cf9be37d",
-  "asked": "2026-12-25T21:01:06-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:26-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://vintagemadison.com/specials/": {
@@ -923,8 +941,8 @@
  },
  "https://www.mymonona.com/1587/Special-Events": {
   "hash": "a6d5b541e300c5baab3b504fec140c09747cc865",
-  "asked": "2026-12-25T21:01:21-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:29-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://www.candycloudcompany.com/locations/madison": {
@@ -947,14 +965,14 @@
  },
  "https://www.mymonona.com/2781/Trivia-Nights": {
   "hash": "9b234be1113860fac95abc136e9b2aa114515199",
-  "asked": "2026-12-25T21:01:22-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:30-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://union.wisc.edu/host-your-event": {
   "hash": "24ff4ffa527e643b12e502981716346c46f7a9a3",
-  "asked": "2026-12-25T21:01:32-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:31-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://colectivo.com/pages/on-the-square": {
@@ -965,8 +983,8 @@
  },
  "https://union.wisc.edu/events-and-activities": {
   "hash": "9c40aa639cc5a907868fa56ecc1f0226baea43c4",
-  "asked": "2026-12-25T21:01:33-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:32-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://barriquesmarket.com/pages/tastings-events": {
@@ -995,8 +1013,8 @@
  },
  "https://lakesidestcoffeehouse.com/music-calendar": {
   "hash": "b9f3193a6afe4bfe1d7461a87f68723352811812",
-  "asked": "2026-12-25T21:01:45-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:40-06:00",
+  "on": "2026-12-28",
   "events": [
    {
     "title": "Northern Comfort",
@@ -1004,7 +1022,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Live music at Lakeside St. Coffee House. Doors open one hour before showtime; no cover, suggested donation.",
+    "description": "Live music at Lakeside St. Coffee House. No cover, suggested donation. Doors open one hour before showtime.",
     "category": "music"
    }
   ]
@@ -1017,8 +1035,8 @@
  },
  "https://oasiscafefitchburg.com/": {
   "hash": "9defccce380e7180ad8d687d8345ceff121fac6e",
-  "asked": "2026-12-25T21:01:41-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:43-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://mymokacoffee.com/pages/events": {
@@ -1053,14 +1071,14 @@
  },
  "https://thesowsearwi.com/blogs/news/autumn-2025-events-classes-at-the-sows-ear": {
   "hash": "6855314d2cd76d6fc388bd230f5ea19d13de47f0",
-  "asked": "2026-12-25T21:02:01-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:56-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://www.micentro.org/events": {
   "hash": "ac27a7f751ae100a302887fde099db4345395c7b",
-  "asked": "2026-12-25T21:02:00-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:59-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://www.madisonmuslims.org/events": {
@@ -1149,8 +1167,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "eaca212e714f6e43121369a77f23f04cf2baeca1",
-  "asked": "2026-12-28T15:30:43-06:00",
+  "hash": "380661db5d100a302d262fb1ab58fb7cef325010",
+  "asked": "2026-12-28T22:40:15-06:00",
   "on": "2026-12-28",
   "events": []
  },
@@ -1196,8 +1214,8 @@
  },
  "https://library.edgewood.edu/home": {
   "hash": "df42a7a8c246ccf41b7a17a0be22ddddce729eb8",
-  "asked": "2026-12-25T21:02:13-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:40:10-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://wil-mar.org/weekly-events": {
@@ -1207,10 +1225,38 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "9dd9a8dcb480ed7739f66cc6f9f96bc71ce21c2a",
-  "asked": "2026-12-28T15:30:47-06:00",
+  "hash": "b39217255a2ce5a8cba4a6abb0dca2013b907276",
+  "asked": "2026-12-28T22:40:20-06:00",
   "on": "2026-12-28",
-  "events": []
+  "events": [
+   {
+    "title": "Family Matinee: Rascal",
+    "date": "2026-12-29",
+    "start": "14:00",
+    "end": "15:45",
+    "price": null,
+    "description": "Family movie screening of Rascal (1969), rated G, 1h 25m, in Community Rooms A and B.",
+    "category": "film"
+   },
+   {
+    "title": "Pinney Saturday Music Series presenting Wisconsin Eisa (Okinawan drumming)",
+    "date": "2027-01-02",
+    "start": "11:00",
+    "end": "12:00",
+    "price": null,
+    "description": "Wisconsin Eisa performs Okinawan drumming as part of the Pinney Saturday Music Series; intended for adults, teens, and older children.",
+    "category": "music"
+   },
+   {
+    "title": "Snowy Day Art-Making",
+    "date": "2027-01-04",
+    "start": "10:00",
+    "end": "10:45",
+    "price": null,
+    "description": "Snow-inspired art project for children 5 and under, with winter and snow books available for checkout.",
+    "category": "other"
+   }
+  ]
  },
  "https://artlitlab.org/calendar": {
   "hash": "ea947ec828923941f5b16ac698fd5002479c451c",
@@ -1544,8 +1590,8 @@
  },
  "https://www.capitalbrewery.com/on-site-events/": {
   "hash": "00ffb5249128fdd6fa9195187286019b5c1b79d6",
-  "asked": "2026-12-25T21:01:03-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:25-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
@@ -1653,8 +1699,8 @@
  },
  "https://www.waltzingmatildasmadison.com/": {
   "hash": "1aa49d74d92eb5a88ca71300464174d70ce822e6",
-  "asked": "2026-12-25T21:01:57-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:56-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-11/deviance": {
@@ -1791,8 +1837,8 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "7bc46f38fd06b02b76d1efe7e43ccb70f2c8222d",
-  "asked": "2026-12-28T15:29:47-06:00",
+  "hash": "ea019eaa9b16f8f44cba043144cfad6de4fbf99c",
+  "asked": "2026-12-28T22:39:20-06:00",
   "on": "2026-12-28",
   "events": []
  },
@@ -2015,25 +2061,15 @@
  },
  "https://veilandvault.com/": {
   "hash": "f2fd933485fe4d353a16d6c08326a125daca5e34",
-  "asked": "2026-12-25T21:00:59-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:21-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-12/deviance": {
   "hash": "b7561943e2c902d4a1bc06251d49eae7b56cc564",
-  "asked": "2026-12-25T21:00:59-06:00",
-  "on": "2026-12-25",
-  "events": [
-   {
-    "title": "Deviance",
-    "date": "2026-12-26",
-    "start": "20:30",
-    "end": null,
-    "price": 12,
-    "description": "21+ monthly fetish/BDSM event with DJ Spike and DJ psych0tron. $12 in fetish gear, $20 in street clothes. No pictures or recordings allowed.",
-    "category": "music"
-   }
-  ]
+  "asked": "2026-12-28T22:39:16-06:00",
+  "on": "2026-12-28",
+  "events": []
  },
  "https://rastabarista.com/": {
   "hash": "6633a8203f38668028b40e03608c0dddca90ee9a",
@@ -2043,8 +2079,8 @@
  },
  "https://rootedinsanity.com/": {
   "hash": "5b037b7d737290846e7b32447b8bb9505fe562b2",
-  "asked": "2026-12-25T21:01:43-06:00",
-  "on": "2026-12-25",
+  "asked": "2026-12-28T22:39:43-06:00",
+  "on": "2026-12-28",
   "events": []
  },
  "https://thelonegirl.com/": {

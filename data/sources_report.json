@@ -1,21 +1,23 @@
 {
- "generated_at": "2026-12-28T15:31:21-06:00",
- "total_events": 307,
+ "generated_at": "2026-12-28T22:40:37-06:00",
+ "total_events": 311,
  "in_more_than_one_source": 10,
  "sources": {
   "AI page reading": {
-   "events": 87,
-   "unique_events": 83,
+   "events": 92,
+   "unique_events": 88,
    "overlap": {
     "Isthmus": 2,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 26,
+   "venues": 30,
    "unique_venues": [
     "Aftershock Classic Arcade",
+    "Alicia Ashman Library",
     "Arts + Literature Laboratory",
     "Bartell Theatre",
+    "Central Library",
     "Crystal Corner Bar",
     "Flight Wine & Bourbon Bar",
     "Gamma Ray Bar",
@@ -29,6 +31,8 @@
     "Mother Fool's",
     "Old Sugar Distillery",
     "Overture Center for the Arts",
+    "Pinney Library",
+    "Sequoya Library",
     "State Line Distillery",
     "The Malt House",
     "Verona Community Center",
@@ -38,14 +42,14 @@
    ]
   },
   "Isthmus": {
-   "events": 157,
-   "unique_events": 150,
+   "events": 155,
+   "unique_events": 148,
    "overlap": {
     "AI page reading": 2,
     "Ticketmaster": 0,
     "Venue websites": 5
    },
-   "venues": 68,
+   "venues": 67,
    "unique_venues": [
     "A Room of One's Own",
     "Alliant Energy Center-Coliseum",
@@ -54,7 +58,6 @@
     "Buck and Honey's",
     "Buffalo Wild Wings - Monona",
     "COPA",
-    "Capitol Theater",
     "Dancesport",
     "Diamond Way Buddhist Center",
     "Doundrins Distilling",
@@ -127,8 +130,8 @@
    ]
   },
   "Venue websites": {
-   "events": 49,
-   "unique_events": 43,
+   "events": 50,
+   "unique_events": 44,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 5,

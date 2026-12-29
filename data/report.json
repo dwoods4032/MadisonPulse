@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T15:31:21-06:00",
+ "generated_at": "2026-12-28T22:40:37-06:00",
  "venues_checked": 236,
- "venues_with_events": 53,
- "venues_with_feeds": 77,
- "events": 307,
- "filtered_out": 55,
+ "venues_with_events": 56,
+ "venues_with_feeds": 80,
+ "events": 311,
+ "filtered_out": 64,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -14,7 +14,7 @@
     "calendar"
    ],
    "raw_events": 162,
-   "error": ""
+   "error": "used today's copy (read once a day)"
   },
   {
    "name": "AI page reading",
@@ -23,12 +23,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 114,
+   "raw_events": 127,
    "error": "",
-   "calls": 67,
-   "tokens_in": 112804,
-   "tokens_out": 28960,
-   "est_cost_usd": 0.0258
+   "calls": 27,
+   "tokens_in": 47021,
+   "tokens_out": 12604,
+   "est_cost_usd": 0.011
   },
   {
    "name": "Comedy Club on State",
@@ -66,18 +66,8 @@
     "ical",
     "ical"
    ],
-   "raw_events": 25,
+   "raw_events": 26,
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
-  },
-  {
-   "name": "Ticketmaster",
-   "kind": "source",
-   "website": "",
-   "feeds": [
-    "ticketmaster"
-   ],
-   "raw_events": 24,
-   "error": ""
   },
   {
    "name": "Cafe CODA",
@@ -90,7 +80,17 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 23,
+   "raw_events": 24,
+   "error": ""
+  },
+  {
+   "name": "Ticketmaster",
+   "kind": "source",
+   "website": "",
+   "feeds": [
+    "ticketmaster"
+   ],
+   "raw_events": 24,
    "error": ""
   },
   {
@@ -100,7 +100,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 14,
+   "raw_events": 15,
    "error": ""
   },
   {
@@ -138,7 +138,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 10,
+   "raw_events": 11,
    "error": ""
   },
   {
@@ -148,7 +148,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 10,
+   "raw_events": 11,
    "error": ""
   },
   {
@@ -206,9 +206,9 @@
    "error": ""
   },
   {
-   "name": "Monroe Street Library",
+   "name": "Pinney Library",
    "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/monroe-street",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
    "feeds": [
     "ai"
    ],
@@ -286,6 +286,36 @@
    "error": ""
   },
   {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Monroe Street Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/monroe-street",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
    "name": "One Social Bar",
    "kind": "bar",
    "website": "https://onesocialmadison.com/vendor/one-social-bar/",
@@ -300,6 +330,16 @@
    "name": "Overture Center for the Arts",
    "kind": "venue",
    "website": "http://overturecenter.com",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [
     "ai"
    ],
@@ -322,16 +362,6 @@
    "name": "Aftershock Classic Arcade",
    "kind": "bar",
    "website": "https://www.aftershockclassicarcade.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [
     "ai"
    ],
@@ -757,14 +787,6 @@
    "feeds": [],
    "raw_events": 0,
    "error": "PermissionError: robots.txt disallows https://www.facebook.com/cargocoffeeeast/"
-  },
-  {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
   },
   {
    "name": "Centro",
@@ -1264,7 +1286,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://madisonchocolate.com",
+   "website": "https://www.madisonchocolatecompany.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1272,7 +1294,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://www.madisonchocolatecompany.com",
+   "website": "https://madisonchocolate.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1504,14 +1526,6 @@
    "error": "PermissionError: robots.txt disallows https://linktr.ee/pksuw"
   },
   {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
    "name": "Plaza Bar",
    "kind": "bar",
    "website": "https://theplazatavern.com/",
@@ -1613,14 +1627,6 @@
    "name": "Roxxy",
    "kind": "bar",
    "website": "https://www.roxxybar.com/location/madison/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Sequoya Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
    "feeds": [],
    "raw_events": 0,
    "error": ""
