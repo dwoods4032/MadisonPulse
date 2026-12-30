@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T21:33:38-06:00",
+ "generated_at": "2026-12-30T12:29:33-06:00",
  "venues_checked": 236,
- "venues_with_events": 53,
- "venues_with_feeds": 79,
- "events": 307,
- "filtered_out": 50,
+ "venues_with_events": 56,
+ "venues_with_feeds": 82,
+ "events": 292,
+ "filtered_out": 51,
  "venues": [
   {
    "name": "Isthmus calendar",
@@ -13,8 +13,8 @@
    "feeds": [
     "calendar"
    ],
-   "raw_events": 157,
-   "error": "used today's copy (read once a day)"
+   "raw_events": 137,
+   "error": ""
   },
   {
    "name": "AI page reading",
@@ -23,12 +23,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 114,
+   "raw_events": 116,
    "error": "",
-   "calls": 18,
-   "tokens_in": 35322,
-   "tokens_out": 12723,
-   "est_cost_usd": 0.0099
+   "calls": 20,
+   "tokens_in": 43982,
+   "tokens_out": 14326,
+   "est_cost_usd": 0.0116
   },
   {
    "name": "Comedy Club on State",
@@ -41,7 +41,7 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 77,
+   "raw_events": 78,
    "error": ""
   },
   {
@@ -66,7 +66,7 @@
     "ical",
     "ical"
    ],
-   "raw_events": 28,
+   "raw_events": 30,
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
@@ -80,7 +80,7 @@
     "jsonld",
     "jsonld"
    ],
-   "raw_events": 26,
+   "raw_events": 25,
    "error": ""
   },
   {
@@ -100,16 +100,6 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 14,
-   "error": ""
-  },
-  {
-   "name": "Crucible",
-   "kind": "bar",
-   "website": "https://www.cruciblemadison.com/",
-   "feeds": [
-    "ai"
-   ],
    "raw_events": 13,
    "error": ""
   },
@@ -123,6 +113,16 @@
     "jsonld",
     "jsonld",
     "jsonld"
+   ],
+   "raw_events": 12,
+   "error": ""
+  },
+  {
+   "name": "Crucible",
+   "kind": "bar",
+   "website": "https://www.cruciblemadison.com/",
+   "feeds": [
+    "ai"
    ],
    "raw_events": 12,
    "error": ""
@@ -158,16 +158,6 @@
    "error": ""
   },
   {
-   "name": "Verona Community Center",
-   "kind": "community",
-   "website": "https://www.veronawi.gov/941/Community-Center",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 5,
-   "error": ""
-  },
-  {
    "name": "Arts + Literature Laboratory",
    "kind": "venue",
    "website": "https://artlitlab.org/",
@@ -178,33 +168,9 @@
    "error": ""
   },
   {
-   "name": "Barrymore Theatre",
-   "kind": "venue",
-   "website": "https://barrymorelive.com/",
-   "feeds": [
-    "tribe",
-    "jsonld",
-    "jsonld",
-    "jsonld",
-    "jsonld"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
    "name": "Crystal Corner Bar",
    "kind": "bar",
    "website": "https://thecrystalcornerbar.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
-   "name": "Flight Wine & Bourbon Bar",
-   "kind": "bar",
-   "website": "https://flightwi.com/",
    "feeds": [
     "ai"
    ],
@@ -252,6 +218,16 @@
    "error": ""
   },
   {
+   "name": "Reindahl Park Pavillion",
+   "kind": "community",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
    "name": "The Malt House",
    "kind": "bar",
    "website": "http://malthousetavern.com/",
@@ -259,6 +235,50 @@
     "ai"
    ],
    "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Verona Community Center",
+   "kind": "community",
+   "website": "https://www.veronawi.gov/941/Community-Center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Veterans Memorial Park",
+   "kind": "veterans",
+   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Barrymore Theatre",
+   "kind": "venue",
+   "website": "https://barrymorelive.com/",
+   "feeds": [
+    "tribe",
+    "jsonld",
+    "jsonld",
+    "jsonld",
+    "jsonld"
+   ],
+   "raw_events": 3,
+   "error": ""
+  },
+  {
+   "name": "Flight Wine & Bourbon Bar",
+   "kind": "bar",
+   "website": "https://flightwi.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 3,
    "error": ""
   },
   {
@@ -283,16 +303,6 @@
    "error": ""
   },
   {
-   "name": "Pinney Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 3,
-   "error": ""
-  },
-  {
    "name": "State Street Brats",
    "kind": "bar",
    "website": "https://statestreetbrats.com/",
@@ -305,19 +315,9 @@
    "error": ""
   },
   {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
-   "name": "Central Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/central",
+   "name": "Aftershock Classic Arcade",
+   "kind": "bar",
+   "website": "https://www.aftershockclassicarcade.com/",
    "feeds": [
     "ai"
    ],
@@ -365,9 +365,9 @@
    "error": ""
   },
   {
-   "name": "Sequoya Library",
+   "name": "Pinney Library",
    "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "website": "https://www.madisonpubliclibrary.org/locations/pinney-library",
    "feeds": [
     "ai"
    ],
@@ -393,6 +393,16 @@
     "ai"
    ],
    "raw_events": 2,
+   "error": ""
+  },
+  {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 1,
    "error": ""
   },
   {
@@ -433,6 +443,16 @@
    "feeds": [
     "squarespace",
     "jsonld"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
+   "name": "Central Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/central",
+   "feeds": [
+    "ai"
    ],
    "raw_events": 1,
    "error": ""
@@ -540,6 +560,16 @@
    "error": ""
   },
   {
+   "name": "Sequoya Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/sequoya",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
    "name": "State Line Distillery",
    "kind": "brewery",
    "website": "https://www.statelinedistillery.com/",
@@ -568,14 +598,6 @@
    ],
    "raw_events": 1,
    "error": ""
-  },
-  {
-   "name": "Aftershock Classic Arcade",
-   "kind": "bar",
-   "website": "https://www.aftershockclassicarcade.com/",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /events/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassicar; ai: ConnectionError: HTTPSConnectionPool(host='aftershockclassicarcade.com', port=443): Max retries exceeded with url: /specials/ (Caused by NewConnectionError(\"HTTPSConnection(host='aftershockclassic"
   },
   {
    "name": "Alice Good",
@@ -1259,7 +1281,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://www.madisonchocolatecompany.com",
+   "website": "https://madisonchocolate.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1267,7 +1289,7 @@
   {
    "name": "Madison Chocolate Company",
    "kind": "cafe",
-   "website": "https://madisonchocolate.com",
+   "website": "https://www.madisonchocolatecompany.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1562,14 +1584,6 @@
    "website": "https://redroostermadison.com/",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectionError: HTTPSConnectionPool(host='redroostermadison.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='redroostermadison.com', port=443"
-  },
-  {
-   "name": "Reindahl Park Pavillion",
-   "kind": "community",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/reindahl/pavilion-at-the-imagination-center",
-   "feeds": [],
-   "raw_events": 0,
    "error": ""
   },
   {
@@ -1633,7 +1647,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
+   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1641,7 +1655,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
+   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1960,14 +1974,6 @@
     "squarespace",
     "squarespace"
    ],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Veterans Memorial Park",
-   "kind": "veterans",
-   "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
-   "feeds": [],
    "raw_events": 0,
    "error": ""
   },
