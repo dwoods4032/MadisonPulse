@@ -3019,11 +3019,6 @@
   "why": "",
   "checked": "2026-12-23T11:55:39.539013-06:00"
  },
- "https://www.ticketmaster.com/event/Z7r9jZ1AA7eoM": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-23T11:55:39.539019-06:00"
- },
  "https://barrymorelive.com/event/guys-on-ice-dec-29/": {
   "ok": true,
   "why": "",
@@ -3058,11 +3053,6 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-24T11:47:30.818991-06:00"
- },
- "https://www.workingdraftbeer.com/events/2026/12/31/celebrate-new-years-eve-with-wdbc": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-24T21:06:55.780445-06:00"
  },
  "https://barrymorelive.com/event/guys-on-ice-dec-31/": {
   "ok": true,
@@ -3982,7 +3972,7 @@
  "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-22T21:20:55.149363-06:00"
+  "checked": "2026-12-29T21:33:42.188665-06:00"
  },
  "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-5n98z": {
   "ok": true,
@@ -4184,16 +4174,6 @@
   "why": "",
   "checked": "2026-12-27T11:25:03.100949-06:00"
  },
- "https://www.waunakeepubliclibrary.org/event/saturday-social-31494": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-27T11:25:03.100955-06:00"
- },
- "https://www.waunakeepubliclibrary.org/event/story-crafters-32261": {
-  "ok": true,
-  "why": "",
-  "checked": "2026-12-27T11:25:04.062230-06:00"
- },
  "https://high-noon.com/": {
   "ok": true,
   "why": "",
@@ -4308,5 +4288,35 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-29T12:51:34.958923-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/about/ashman.html": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-29T21:33:40.127977-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/central": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-29T21:33:40.128002-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/locations/pinney-library": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-29T21:33:42.188622-06:00"
+ },
+ "https://www.madisonpubliclibrary.org/sequoya": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-29T21:33:42.188649-06:00"
+ },
+ "https://www.sunprairiepubliclibrary.org/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-29T21:33:42.188658-06:00"
+ },
+ "https://www.cafecoda.club/events-1/e8t97rdnwzet9n7-fdea2": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-29T21:33:42.188672-06:00"
  }
 }

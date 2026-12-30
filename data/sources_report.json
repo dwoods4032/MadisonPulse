@@ -1,21 +1,22 @@
 {
- "generated_at": "2026-12-29T12:51:34-06:00",
- "total_events": 301,
+ "generated_at": "2026-12-29T21:33:38-06:00",
+ "total_events": 307,
  "in_more_than_one_source": 8,
  "sources": {
   "AI page reading": {
-   "events": 82,
-   "unique_events": 79,
+   "events": 94,
+   "unique_events": 91,
    "overlap": {
     "Isthmus": 1,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 26,
+   "venues": 30,
    "unique_venues": [
-    "Aftershock Classic Arcade",
+    "Alicia Ashman Library",
     "Arts + Literature Laboratory",
     "Bartell Theatre",
+    "Central Library",
     "Crucible",
     "Crystal Corner Bar",
     "Flight Wine & Bourbon Bar",
@@ -30,7 +31,10 @@
     "Mother Fool's",
     "Old Sugar Distillery",
     "Overture Center for the Arts",
+    "Pinney Library",
+    "Sequoya Library",
     "State Line Distillery",
+    "Sun Prairie Public Library",
     "The Malt House",
     "Verona Community Center",
     "Verona Public Library",
@@ -39,8 +43,8 @@
    ]
   },
   "Isthmus": {
-   "events": 154,
-   "unique_events": 149,
+   "events": 151,
+   "unique_events": 146,
    "overlap": {
     "AI page reading": 1,
     "Ticketmaster": 0,
@@ -106,13 +110,14 @@
     "Village Park",
     "Vintage Brewing Company Capitol East",
     "Wil-Mar Center",
+    "Working Draft Beer Company",
     "Young Blood Beer Company",
     "Zafferano Ristorante"
    ]
   },
   "Ticketmaster": {
-   "events": 24,
-   "unique_events": 21,
+   "events": 23,
+   "unique_events": 20,
    "overlap": {
     "AI page reading": 2,
     "Isthmus": 0,
@@ -126,14 +131,14 @@
    ]
   },
   "Venue websites": {
-   "events": 49,
-   "unique_events": 44,
+   "events": 47,
+   "unique_events": 42,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 4,
     "Ticketmaster": 1
    },
-   "venues": 14,
+   "venues": 12,
    "unique_venues": [
     "Atwood Music Hall",
     "Badger Rock Neighborhood Center",
@@ -143,8 +148,7 @@
     "Full Mile Beer Company & Kitchen",
     "One Social Bar",
     "State Street Brats",
-    "Textile Arts Center of Madison",
-    "Waunakee Public Library"
+    "Textile Arts Center of Madison"
    ]
   }
  }
