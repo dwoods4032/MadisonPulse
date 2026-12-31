@@ -1046,9 +1046,9 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "10bb0668a47b565cffc805405ff431c3d0107c3a",
-  "asked": "2026-12-30T21:42:47-06:00",
-  "on": "2026-12-30",
+  "hash": "78ba3a3dd00ac84d5e653fd1c5d1f3428d1f7a4a",
+  "asked": "2026-12-31T12:45:53-06:00",
+  "on": "2026-12-31",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
@@ -1222,10 +1222,29 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "0f06b38e043efc89a1dd88e4cb540f1dac481502",
-  "asked": "2026-12-30T21:43:18-06:00",
-  "on": "2026-12-30",
-  "events": []
+  "hash": "1c56828ac9aabdc44377522348ec5c417eeed9b4",
+  "asked": "2026-12-31T12:47:10-06:00",
+  "on": "2026-12-31",
+  "events": [
+   {
+    "title": "Dance Around the World",
+    "date": "2027-01-04",
+    "start": "10:30",
+    "end": "11:15",
+    "price": null,
+    "description": "Dance program at Imagination Center Library, Community Room.",
+    "category": "dance"
+   },
+   {
+    "title": "Literacy Network Open Office Hours",
+    "date": "2027-01-04",
+    "start": "17:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Open office hours with Literacy Network at Imagination Center Library.",
+    "category": "other"
+   }
+  ]
  },
  "https://www.library.wisc.edu/music/": {
   "hash": "03545c28a4b15d7a6c771342a49cecae08b101a0",
@@ -1234,9 +1253,9 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "70522c41c8efb9ff71732e64641c074d97ceef46",
-  "asked": "2026-12-30T21:43:17-06:00",
-  "on": "2026-12-30",
+  "hash": "e60bbb400da281adc5e7b22418bdb3142bb3b8ec",
+  "asked": "2026-12-31T12:47:29-06:00",
+  "on": "2026-12-31",
   "events": [
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
@@ -1244,7 +1263,7 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Dream Bus Mobile Library at Creekside and Westside Elementary. Age group: family, children, teens, adults.",
+    "description": "Mobile library visit at Creekside and Westside Elementary. Ages: family, children, teens, adults.",
     "category": "other"
    },
    {
@@ -1253,7 +1272,7 @@
     "start": "18:00",
     "end": "19:00",
     "price": null,
-    "description": "Medicare 101 session at Sun Prairie Public Library. Age group: adults.",
+    "description": "Library program on Medicare basics for adults.",
     "category": "other"
    },
    {
@@ -1262,7 +1281,16 @@
     "start": "13:30",
     "end": "14:30",
     "price": null,
-    "description": "Mystery Book Club at Sun Prairie Public Library. Age group: adults.",
+    "description": "Mystery book club meeting for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Mystery Book Club",
+    "date": "2027-01-06",
+    "start": "19:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Evening mystery book club meeting for adults.",
     "category": "other"
    }
   ]
@@ -1311,9 +1339,9 @@
   "events": []
  },
  "https://bartelltheatre.org/": {
-  "hash": "624ee82a3bb1e21ccc8e1f1c19e7abe16d90f753",
-  "asked": "2026-12-30T12:28:02-06:00",
-  "on": "2026-12-30",
+  "hash": "b59b2417ca634c5bba83fe0d686f9ec8093495f4",
+  "asked": "2026-12-31T12:47:50-06:00",
+  "on": "2026-12-31",
   "events": [
    {
     "title": "Ride the Cyclone",
@@ -1321,7 +1349,7 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Theatre production about six high school chamber choir members who wake up after a fatal roller coaster accident and must share their hopes and dreams to earn a second chance at life.",
+    "description": "Musical theatre show: six high school chamber choir members wake up after a roller coaster accident and must share their hopes and dreams to earn a second chance.",
     "category": "theater"
    }
   ]
@@ -1434,26 +1462,17 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "58fd88e35fd7d7a7b5e2e852b4cebe9556f62edb",
-  "asked": "2026-12-29T21:32:11-06:00",
-  "on": "2026-12-29",
+  "hash": "c3da730156081874f2f46f7054f6110e9f6f3a67",
+  "asked": "2026-12-31T12:47:29-06:00",
+  "on": "2026-12-31",
   "events": [
-   {
-    "title": "Technology Tuesdays",
-    "date": "2026-12-29",
-    "start": null,
-    "end": null,
-    "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
-    "category": "other"
-   },
    {
     "title": "Technology Tuesdays",
     "date": "2027-01-05",
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in help with your device or app on Tuesdays",
     "category": "other"
    },
    {
@@ -1462,7 +1481,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays.",
+    "description": "Drop-in help with your device or app on Tuesdays",
     "category": "other"
    }
   ]
@@ -1616,9 +1635,9 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "c5fa14c7d6e9690fe388380dfd461a1685010cdc",
-  "asked": "2026-12-30T21:43:19-06:00",
-  "on": "2026-12-30",
+  "hash": "91f4ee5d312ebefcc60247271a1f1d74e49de22c",
+  "asked": "2026-12-31T12:47:31-06:00",
+  "on": "2026-12-31",
   "events": [
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
@@ -1626,7 +1645,7 @@
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Dream Bus Mobile Library stop at Creekside and Westside Elementary. Ages: family, children, teens, adults.",
+    "description": "Dream Bus Mobile Library stop at Creekside and Westside Elementary. Age group: family, children, teens, adults.",
     "category": "other"
    },
    {
@@ -1635,7 +1654,7 @@
     "start": "18:00",
     "end": "19:00",
     "price": null,
-    "description": "Medicare 101 program for adults at Sun Prairie Public Library.",
+    "description": "Library program for adults.",
     "category": "other"
    },
    {
@@ -1644,7 +1663,16 @@
     "start": "13:30",
     "end": "14:30",
     "price": null,
-    "description": "Mystery Book Club meeting for adults at Sun Prairie Public Library.",
+    "description": "Library book club for adults.",
+    "category": "other"
+   },
+   {
+    "title": "Mystery Book Club",
+    "date": "2027-01-06",
+    "start": "19:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Library book club for adults.",
     "category": "other"
    }
   ]
@@ -1656,9 +1684,9 @@
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "51d654fd3c541e11ef9376d5bd6811a37b763e41",
-  "asked": "2026-12-30T12:27:04-06:00",
-  "on": "2026-12-30",
+  "hash": "c3dfa7c12c14c03d1eab49a88937d99be6e8cf46",
+  "asked": "2026-12-31T12:45:08-06:00",
+  "on": "2026-12-31",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -1892,9 +1920,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "ad5c381fff755cb5a075a78f1ace29c5ccfd9f7d",
-  "asked": "2026-12-30T21:42:26-06:00",
-  "on": "2026-12-30",
+  "hash": "3f8330ea7578fb0625fc9756b6503f2cf2ba9154",
+  "asked": "2026-12-31T12:44:48-06:00",
+  "on": "2026-12-31",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -1961,9 +1989,9 @@
   ]
  },
  "https://www.veracourt.org/events": {
-  "hash": "1e31c2246ae1ac54f0315966b4ffd360c641bc39",
-  "asked": "2026-12-30T21:43:10-06:00",
-  "on": "2026-12-30",
+  "hash": "95a9bda27545fa38d5e5d8610ff2bc4bcb0c30b6",
+  "asked": "2026-12-31T12:46:57-06:00",
+  "on": "2026-12-31",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-12/words-nerds": {
@@ -2139,36 +2167,27 @@
   "events": []
  },
  "https://thelonegirl.com/": {
-  "hash": "17358e8d830a0522df47bdb5c5af19b831c724d9",
-  "asked": "2026-12-30T21:42:25-06:00",
-  "on": "2026-12-30",
+  "hash": "d2748e0136736ed16913d969e17f33de766954f3",
+  "asked": "2026-12-31T12:44:49-06:00",
+  "on": "2026-12-31",
   "events": [
    {
-    "title": "Noon Year's Eve family countdown",
+    "title": "Noon Year's Eve Family Countdown",
     "date": "2026-12-31",
-    "start": "10:00",
-    "end": "13:00",
+    "start": "12:00",
+    "end": null,
     "price": null,
     "description": "Family-friendly countdown to 2027 at The Lone Girl.",
     "category": "other"
    },
    {
-    "title": "Magic Rob tableside magic",
-    "date": "2027-01-01",
-    "start": "18:00",
-    "end": "20:00",
+    "title": "Badger Watch Party",
+    "date": "2027-01-02",
+    "start": "10:00",
+    "end": "23:00",
     "price": null,
-    "description": "Tableside magic and family fun, listed as every Friday.",
-    "category": "music"
-   },
-   {
-    "title": "Magic Rob tableside magic",
-    "date": "2027-01-08",
-    "start": "18:00",
-    "end": "20:00",
-    "price": null,
-    "description": "Tableside magic and family fun, listed as every Friday.",
-    "category": "music"
+    "description": "Badger watch party at the Waunakee location, open 10am to 11pm.",
+    "category": "sports"
    }
   ]
  },
@@ -2195,5 +2214,73 @@
   "asked": "2026-12-30T21:42:24-06:00",
   "on": "2026-12-30",
   "events": []
+ },
+ "https://thekickback.bar/premier-trivia-tuesday-jan-5/": {
+  "hash": "8e55616cd0e7b3e1669fd6705d9b07a7d342d390",
+  "asked": "2026-12-31T12:45:30-06:00",
+  "on": "2026-12-31",
+  "events": [
+   {
+    "title": "Premier Trivia Tuesday!",
+    "date": "2027-01-05",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Wisconsin's live Premier Trivia, solo or team play with multiple rounds and prizes.",
+    "category": "trivia"
+   },
+   {
+    "title": "Premier Trivia Tuesday!",
+    "date": "2027-01-12",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Wisconsin's live Premier Trivia, solo or team play with multiple rounds and prizes.",
+    "category": "trivia"
+   }
+  ]
+ },
+ "https://www.waunakeepubliclibrary.org/": {
+  "hash": "84eb23b2554d0b620974e4024a524a3c7e50e67a",
+  "asked": "2026-12-31T12:47:36-06:00",
+  "on": "2026-12-31",
+  "events": [
+   {
+    "title": "Saturday Social",
+    "date": "2027-01-02",
+    "start": "09:00",
+    "end": "10:30",
+    "price": null,
+    "description": "Adult social in the Den with complimentary coffee, tea and donuts, held the first Saturday of the month.",
+    "category": "other"
+   },
+   {
+    "title": "Story Crafters",
+    "date": "2027-01-02",
+    "start": "10:00",
+    "end": "10:30",
+    "price": null,
+    "description": "Storytime with a story, song and craft for kids birth to pre-K and caregivers. No registration required.",
+    "category": "other"
+   },
+   {
+    "title": "Pokémon Club",
+    "date": "2027-01-04",
+    "start": "15:30",
+    "end": "16:30",
+    "price": null,
+    "description": "Pokémon card battles, trading, board games and crafts for grades K-4. No registration required.",
+    "category": "other"
+   },
+   {
+    "title": "Jammie Jams",
+    "date": "2027-01-04",
+    "start": "18:30",
+    "end": "19:00",
+    "price": null,
+    "description": "Evening pajama storytime with stories, rhymes and activities for kids and caregivers. Registration not required.",
+    "category": "other"
+   }
+  ]
  }
 }
