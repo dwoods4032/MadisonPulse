@@ -255,8 +255,8 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "b4213f6b4dfa494a96c80041a3ef2512d05b1c6e",
-  "asked": "2026-12-30T12:27:02-06:00",
+  "hash": "f7135a40e88578aeb0e4b0c80edb4acbe57a5d34",
+  "asked": "2026-12-30T21:42:28-06:00",
   "on": "2026-12-30",
   "events": [
    {
@@ -265,7 +265,7 @@
     "start": "17:00",
     "end": "19:30",
     "price": null,
-    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors at 5pm, show at 5:30pm. Listed as sold out; general admission.",
+    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30pm. Sold out, general admission.",
     "category": "music"
    },
    {
@@ -274,7 +274,7 @@
     "start": "21:45",
     "end": "00:45",
     "price": 12,
-    "description": "Featuring the Racing Pulse and Marigold Motel, with a champagne toast at midnight. $12 advance, $15 at the door. 21+. Doors 9pm, bands start 9:45pm.",
+    "description": "New Year's Eve show with the Racing Pulse and Marigold Motel, champagne toast at midnight. $12 advance, $15 at the door. 21+. Doors 9pm.",
     "category": "music"
    },
    {
@@ -283,7 +283,7 @@
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Reggae roots band with a touch of Latin. $10 cover, 21+.",
+    "description": "Reggae roots band with a Latin slice, playing originals and covers. 21+.",
     "category": "music"
    },
    {
@@ -301,7 +301,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau. $5 cover. Kid menu available.",
+    "description": "Kids music show with David Landau, with the kid menu available. $5 cover.",
     "category": "music"
    },
    {
@@ -319,11 +319,11 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Trivia hosted by Paul. Free. Held the 1st and 3rd Wednesday of the month.",
+    "description": "Trivia hosted by Paul. Free. Runs the 1st and 3rd Wednesday of the month.",
     "category": "trivia"
    },
    {
-    "title": "Dan McGuire / Dave Tamkin",
+    "title": "Dan McGuire/Dave Tamkin",
     "date": "2027-01-07",
     "start": "18:30",
     "end": "20:30",
@@ -337,7 +337,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Singer, songwriter and guitarist Nick Matthews, blending blues, Beatles-era sounds and original songs. No cover.",
+    "description": "Singer, songwriter and guitarist Nick Matthews, blending blues, Beatles-era and modern influences. No cover.",
     "category": "music"
    },
    {
@@ -346,7 +346,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Classic bluegrass from a band formed by former members of the Oak Street Ramblers. No cover.",
+    "description": "Classic bluegrass-based Madison band, formerly the Oak Street Ramblers. No cover.",
     "category": "music"
    }
   ]
@@ -1046,8 +1046,8 @@
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "5d7b04946bfb6e4d6c3402a55ea445f1062f17f1",
-  "asked": "2026-12-30T12:27:27-06:00",
+  "hash": "10bb0668a47b565cffc805405ff431c3d0107c3a",
+  "asked": "2026-12-30T21:42:47-06:00",
   "on": "2026-12-30",
   "events": []
  },
@@ -1222,8 +1222,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events": {
-  "hash": "bdcc3faf7b0e7d90754c061dd0f0825b09a5b311",
-  "asked": "2026-12-30T12:27:56-06:00",
+  "hash": "0f06b38e043efc89a1dd88e4cb540f1dac481502",
+  "asked": "2026-12-30T21:43:18-06:00",
   "on": "2026-12-30",
   "events": []
  },
@@ -1234,26 +1234,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "0c350055ba639733ef4e29d982f85d40232c0fdd",
-  "asked": "2026-12-29T21:32:10-06:00",
-  "on": "2026-12-29",
+  "hash": "70522c41c8efb9ff71732e64641c074d97ceef46",
+  "asked": "2026-12-30T21:43:17-06:00",
+  "on": "2026-12-30",
   "events": [
-   {
-    "title": "Toy Story 5",
-    "date": "2026-12-30",
-    "start": "13:00",
-    "end": "14:00",
-    "price": null,
-    "description": "Library event for family, children (0-5), children (5-8) and teens.",
-    "category": "film"
-   },
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
     "date": "2026-12-31",
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Mobile library visit at Creekside and Westside Elementary; open to family, children, teens and adults.",
+    "description": "Dream Bus Mobile Library at Creekside and Westside Elementary. Age group: family, children, teens, adults.",
     "category": "other"
    },
    {
@@ -1262,7 +1253,16 @@
     "start": "18:00",
     "end": "19:00",
     "price": null,
-    "description": "Library program for adults.",
+    "description": "Medicare 101 session at Sun Prairie Public Library. Age group: adults.",
+    "category": "other"
+   },
+   {
+    "title": "Mystery Book Club",
+    "date": "2027-01-06",
+    "start": "13:30",
+    "end": "14:30",
+    "price": null,
+    "description": "Mystery Book Club at Sun Prairie Public Library. Age group: adults.",
     "category": "other"
    }
   ]
@@ -1280,8 +1280,8 @@
   "events": []
  },
  "https://www.madisonpubliclibrary.org/spaces/events/search": {
-  "hash": "af59dccc412c34dd33820dea9d94761c6ad7f6b2",
-  "asked": "2026-12-30T12:27:57-06:00",
+  "hash": "8bbde9f99f67f387a9491eac04465ea5eba0fba7",
+  "asked": "2026-12-30T21:43:18-06:00",
   "on": "2026-12-30",
   "events": [
    {
@@ -1292,6 +1292,15 @@
     "price": null,
     "description": "Movement class for ages 2-5 led by Anupama of Sarada Sun, using rhythm and movement.",
     "category": "dance"
+   },
+   {
+    "title": "Literacy Network Open Office Hours",
+    "date": "2027-01-04",
+    "start": "17:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Open office hours at Imagination Center Library hosted by Literacy Network.",
+    "category": "other"
    }
   ]
  },
@@ -1470,12 +1479,6 @@
   "on": "2026-12-15",
   "events": []
  },
- "https://high-noon.com/event/dogpark/": {
-  "hash": "7dbd999a1f0fb55f2da530d4f8da4c55afbbbc91",
-  "asked": "2026-11-30T18:05:26-06:00",
-  "on": "2026-11-30",
-  "events": []
- },
  "https://www.cruciblemadison.com/calendar": {
   "hash": "033cfa8b743532b40f87393d4f4fcda657cbd665",
   "asked": "2026-12-29T21:31:17-06:00",
@@ -1613,26 +1616,17 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "ab5787984c0d9a3e9f22fbf1ea3e81f70a5f0b79",
-  "asked": "2026-12-29T21:32:13-06:00",
-  "on": "2026-12-29",
+  "hash": "c5fa14c7d6e9690fe388380dfd461a1685010cdc",
+  "asked": "2026-12-30T21:43:19-06:00",
+  "on": "2026-12-30",
   "events": [
-   {
-    "title": "Toy Story 5",
-    "date": "2026-12-30",
-    "start": "13:00",
-    "end": "14:00",
-    "price": null,
-    "description": "Family movie event at Sun Prairie Public Library; ages 0 and up.",
-    "category": "film"
-   },
    {
     "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
     "date": "2026-12-31",
     "start": "13:45",
     "end": "15:00",
     "price": null,
-    "description": "Dream Bus mobile library visit at Creekside and Westside Elementary; all ages.",
+    "description": "Dream Bus Mobile Library stop at Creekside and Westside Elementary. Ages: family, children, teens, adults.",
     "category": "other"
    },
    {
@@ -1641,7 +1635,16 @@
     "start": "18:00",
     "end": "19:00",
     "price": null,
-    "description": "Medicare 101 session at Sun Prairie Public Library for adults.",
+    "description": "Medicare 101 program for adults at Sun Prairie Public Library.",
+    "category": "other"
+   },
+   {
+    "title": "Mystery Book Club",
+    "date": "2027-01-06",
+    "start": "13:30",
+    "end": "14:30",
+    "price": null,
+    "description": "Mystery Book Club meeting for adults at Sun Prairie Public Library.",
     "category": "other"
    }
   ]
@@ -1761,12 +1764,6 @@
   "on": "2026-12-28",
   "events": []
  },
- "https://www.cruciblemadison.com/events/2026-11/deviance": {
-  "hash": "dc7332ed48f28267a16dee08927aafef0ffea1f3",
-  "asked": "2026-11-30T18:05:17-06:00",
-  "on": "2026-11-30",
-  "events": []
- },
  "https://motherfools.com/event/20261204/mad-city-story-slam-surprise": {
   "hash": "e33eb9adb1bcec571cee214ea2346af0e828e332",
   "asked": "2026-12-07T18:31:34-06:00",
@@ -1849,8 +1846,8 @@
  },
  "https://www.waunakee.gov/328/Group-Fitness-Schedules": {
   "hash": "5d14c2e7a47c384d52b063b9ffde5180a11f2ea5",
-  "asked": "2026-12-27T20:52:59-06:00",
-  "on": "2026-12-27",
+  "asked": "2026-12-30T21:43:12-06:00",
+  "on": "2026-12-30",
   "events": [
    {
     "title": "Group Fitness Winter Session begins",
@@ -1858,7 +1855,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Winter group fitness session runs January 4 to February 27 (8 weeks) at the Waunakee Village Center.",
+    "description": "Winter group fitness session runs January 4 to February 27 (8 weeks). Class times are in a separate schedule not included in the page text.",
     "category": "other"
    }
   ]
@@ -1895,8 +1892,8 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "91ad385bdce15937a37ee951daf828aef62952dc",
-  "asked": "2026-12-30T12:27:01-06:00",
+  "hash": "ad5c381fff755cb5a075a78f1ace29c5ccfd9f7d",
+  "asked": "2026-12-30T21:42:26-06:00",
   "on": "2026-12-30",
   "events": []
  },
@@ -1964,9 +1961,9 @@
   ]
  },
  "https://www.veracourt.org/events": {
-  "hash": "95a9bda27545fa38d5e5d8610ff2bc4bcb0c30b6",
-  "asked": "2026-12-29T12:50:34-06:00",
-  "on": "2026-12-29",
+  "hash": "1e31c2246ae1ac54f0315966b4ffd360c641bc39",
+  "asked": "2026-12-30T21:43:10-06:00",
+  "on": "2026-12-30",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-12/words-nerds": {
@@ -2063,9 +2060,9 @@
   "events": []
  },
  "https://ebling.library.wisc.edu/ebling-library-classes-events/": {
-  "hash": "2d1b096768ea47f34c18a8ed372f1a83c212440b",
-  "asked": "2026-12-28T15:30:37-06:00",
-  "on": "2026-12-28",
+  "hash": "d673c5aff45ff77ff5324068c1bb84b773fed7f9",
+  "asked": "2026-12-30T21:43:13-06:00",
+  "on": "2026-12-30",
   "events": []
  },
  "https://fairtradecoffeehouse.com/": {
@@ -2142,36 +2139,36 @@
   "events": []
  },
  "https://thelonegirl.com/": {
-  "hash": "c3080998f446c6daee1075e0cc2140625f35d47e",
-  "asked": "2026-12-30T12:27:00-06:00",
+  "hash": "17358e8d830a0522df47bdb5c5af19b831c724d9",
+  "asked": "2026-12-30T21:42:25-06:00",
   "on": "2026-12-30",
   "events": [
    {
-    "title": "Trivia Nights with King Trivia",
-    "date": "2026-12-30",
-    "start": "18:30",
-    "end": "20:30",
-    "price": null,
-    "description": "Weekly trivia at The Lone Girl with King Trivia.",
-    "category": "trivia"
-   },
-   {
-    "title": "Noon Year's Eve",
+    "title": "Noon Year's Eve family countdown",
     "date": "2026-12-31",
     "start": "10:00",
     "end": "13:00",
     "price": null,
-    "description": "Family-friendly countdown to 2027.",
+    "description": "Family-friendly countdown to 2027 at The Lone Girl.",
     "category": "other"
    },
    {
-    "title": "Trivia Nights with King Trivia",
-    "date": "2027-01-13",
-    "start": "18:30",
-    "end": "20:30",
+    "title": "Magic Rob tableside magic",
+    "date": "2027-01-01",
+    "start": "18:00",
+    "end": "20:00",
     "price": null,
-    "description": "Weekly trivia at The Lone Girl with King Trivia.",
-    "category": "trivia"
+    "description": "Tableside magic and family fun, listed as every Friday.",
+    "category": "music"
+   },
+   {
+    "title": "Magic Rob tableside magic",
+    "date": "2027-01-08",
+    "start": "18:00",
+    "end": "20:00",
+    "price": null,
+    "description": "Tableside magic and family fun, listed as every Friday.",
+    "category": "music"
    }
   ]
  },
@@ -2191,6 +2188,12 @@
   "hash": "3e9c1bc685a11f81e427b89bcd6195813b00e169",
   "asked": "2026-12-29T12:50:35-06:00",
   "on": "2026-12-29",
+  "events": []
+ },
+ "https://www.muskellounge.com/": {
+  "hash": "71ad5c5482162909b7c05ac77a1768cba54f226e",
+  "asked": "2026-12-30T21:42:24-06:00",
+  "on": "2026-12-30",
   "events": []
  }
 }

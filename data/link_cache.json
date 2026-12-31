@@ -3024,11 +3024,6 @@
   "why": "",
   "checked": "2026-12-24T11:47:30.818971-06:00"
  },
- "https://www.ticketmaster.com/event/Z7r9jZ1AAvg8y": {
-  "ok": null,
-  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
-  "checked": "2026-12-24T11:47:30.818976-06:00"
- },
  "https://www.ticketmaster.com/lovb-madison-v-lovb-austin-madison-wisconsin-12-30-2026/event/07006557C1357F9C": {
   "ok": null,
   "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
@@ -3967,12 +3962,12 @@
  "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-5n98z": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-23T21:16:18.465513-06:00"
+  "checked": "2026-12-30T21:43:39.884362-06:00"
  },
  "https://www.madisoncomedy.com/event/mic-on-state/2027-01-06/": {
   "ok": true,
   "why": "",
-  "checked": "2026-12-23T21:16:18.465538-06:00"
+  "checked": "2026-12-30T21:43:40.699478-06:00"
  },
  "http://www.thelaureltavern.com": {
   "ok": true,
@@ -4303,5 +4298,30 @@
   "ok": true,
   "why": "",
   "checked": "2026-12-30T12:29:36.741507-06:00"
+ },
+ "https://www.waunakeepubliclibrary.org/event/saturday-social-31494": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-30T21:43:39.884332-06:00"
+ },
+ "https://www.waunakeepubliclibrary.org/event/story-crafters-32261": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-30T21:43:39.884357-06:00"
+ },
+ "https://www.ticketmaster.com/event/Z7r9jZ1AAvgoe": {
+  "ok": null,
+  "why": "HTTP 403 (the site refused the request; often a block on cloud servers)",
+  "checked": "2026-12-30T21:43:40.699522-06:00"
+ },
+ "https://www.cafecoda.club/events-1/jumptown-swing-pdfmn-59jkp-yjsp4-fbnmd-mlydx-t82hk-cxh26-yjmcz-24589-r35gr-bj2kg-w8zz3-rycxr-9jdhz-9zrws-lb23r-s8kwh-z37e3-mx8w4-s4n9s-jr4mr-5n98z-w8a7g": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-30T21:43:40.728481-06:00"
+ },
+ "https://www.madisoncomedy.com/event/mic-on-state/2027-01-13/": {
+  "ok": true,
+  "why": "",
+  "checked": "2026-12-30T21:43:40.728487-06:00"
  }
 }

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T12:29:33-06:00",
- "total_events": 292,
+ "generated_at": "2026-12-30T21:43:38-06:00",
+ "total_events": 295,
  "in_more_than_one_source": 6,
  "sources": {
   "AI page reading": {
-   "events": 96,
-   "unique_events": 94,
+   "events": 98,
+   "unique_events": 96,
    "overlap": {
     "Isthmus": 1,
     "Ticketmaster": 2,
@@ -38,8 +38,8 @@
    ]
   },
   "Isthmus": {
-   "events": 135,
-   "unique_events": 131,
+   "events": 132,
+   "unique_events": 128,
    "overlap": {
     "AI page reading": 1,
     "Ticketmaster": 1,
@@ -126,14 +126,14 @@
    ]
   },
   "Venue websites": {
-   "events": 45,
-   "unique_events": 41,
+   "events": 49,
+   "unique_events": 45,
    "overlap": {
     "AI page reading": 0,
     "Isthmus": 3,
     "Ticketmaster": 1
    },
-   "venues": 12,
+   "venues": 13,
    "unique_venues": [
     "Atwood Music Hall",
     "Badger Rock Neighborhood Center",
@@ -143,7 +143,8 @@
     "Full Mile Beer Company & Kitchen",
     "One Social Bar",
     "State Street Brats",
-    "Textile Arts Center of Madison"
+    "Textile Arts Center of Madison",
+    "Waunakee Public Library"
    ]
   }
  }
