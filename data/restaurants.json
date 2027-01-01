@@ -520,7 +520,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": false
+   "website_ok": null
   },
   {
    "group": "indian",
@@ -2566,7 +2566,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -3957,7 +3957,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -5037,7 +5037,7 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "american",
@@ -5769,7 +5769,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "indian",
@@ -6480,7 +6480,7 @@
     ]
    ],
    "bar": true,
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "indian",
@@ -7923,7 +7923,7 @@
    "menu": "",
    "hours": null,
    "bar": true,
-   "website_ok": true
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -10001,7 +10001,7 @@
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "med",

@@ -435,7 +435,7 @@
   "calendar": null
  },
  "osm:node/1743291684": {
-  "checked": "2026-12-25T11:45:13-06:00",
+  "checked": "2027-01-01T12:51:48-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.lazyoaflounge.com/",
@@ -979,12 +979,77 @@
   "calendar": null
  },
  "osm:node/12641566168": {
-  "checked": "2026-12-25T11:45:13-06:00",
-  "feeds": [],
-  "pages_checked": [
-   "https://thelonegirl.com/"
+  "checked": "2027-01-01T12:51:49-06:00",
+  "feeds": [
+   {
+    "type": "ical",
+    "url": "https://thelonegirl.com/events/?ical=1"
+   },
+   {
+    "type": "ical",
+    "url": "https://thelonegirl.com/events/month/?ical=1"
+   },
+   {
+    "type": "jsonld",
+    "url": "https://thelonegirl.com/events/"
+   },
+   {
+    "type": "ical",
+    "url": "https://thelonegirl.com/event/no-trivia-2/?ical=1"
+   },
+   {
+    "type": "jsonld",
+    "url": "https://thelonegirl.com/event/no-trivia-2/"
+   },
+   {
+    "type": "ical",
+    "url": "https://thelonegirl.com/event/waunakee-open-11am-11pm-2/?ical=1"
+   },
+   {
+    "type": "jsonld",
+    "url": "https://thelonegirl.com/event/waunakee-open-11am-11pm-2/"
+   },
+   {
+    "type": "ical",
+    "url": "https://thelonegirl.com/event/closed-january-3-6-%e2%80%a2-both-locations/?ical=1"
+   },
+   {
+    "type": "jsonld",
+    "url": "https://thelonegirl.com/event/closed-january-3-6-%E2%80%A2-both-locations/"
+   },
+   {
+    "type": "tribe",
+    "url": "https://thelonegirl.com/wp-json/tribe/events/v1/events?per_page=50&start_date=2027-01-01&end_date=2027-01-15"
+   }
   ],
-  "weekly": [],
+  "pages_checked": [
+   "https://thelonegirl.com/",
+   "https://thelonegirl.com/events/",
+   "https://thelonegirl.com/events/",
+   "https://thelonegirl.com/event/no-trivia-2/",
+   "https://thelonegirl.com/event/waunakee-open-11am-11pm-2/",
+   "https://thelonegirl.com/event/closed-january-3-6-%E2%80%A2-both-locations/"
+  ],
+  "weekly": [
+   {
+    "activity": "fish fry",
+    "days": [
+     4
+    ],
+    "time": "18:00",
+    "text": "Madison's Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he'll magically appear... be ready! Enjoy all-day Fish Fry Every Friday!",
+    "source_url": "https://thelonegirl.com/events/"
+   },
+   {
+    "activity": "fish fry",
+    "days": [
+     4
+    ],
+    "time": "18:00",
+    "text": "Madison's Magic Rob provides FREE, family-friendly tableside and waiting area entertainment from 6-8pm EVERY FRIDAY. You never know when he'll magically appear... be ready! Enjoy all-day Fish Fry Every Friday!",
+    "source_url": "https://thelonegirl.com/events/"
+   }
+  ],
   "site": "https://thelonegirl.com",
   "calendar": null
  },
@@ -3524,7 +3589,7 @@
   "calendar": null
  },
  "osm:way/107655171": {
-  "checked": "2026-12-25T11:46:22-06:00",
+  "checked": "2027-01-01T12:52:54-06:00",
   "feeds": [],
   "pages_checked": [
    "https://www.tenpinalleys.com/",

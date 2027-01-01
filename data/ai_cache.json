@@ -117,26 +117,17 @@
   "events": []
  },
  "https://gammaray.bar/shows/": {
-  "hash": "c14425e184e9f31639ebe498d57bcd5166464008",
-  "asked": "2026-12-30T12:26:56-06:00",
-  "on": "2026-12-30",
+  "hash": "c5f7c5cbb00a88130ac5b437c34a2351d23b8fdb",
+  "asked": "2027-01-01T12:51:52-06:00",
+  "on": "2027-01-01",
   "events": [
    {
-    "title": "New Years Eve Punk Party w/ Brass Tacks, Diskonekt, Warhawks, Dogsblood, DJ Major Tom and DJ Emmeran",
-    "date": "2026-12-31",
-    "start": "20:00",
-    "end": null,
-    "price": null,
-    "description": "New Years Eve punk party, doors 7pm",
-    "category": "music"
-   },
-   {
-    "title": "Panther For Sale, Spiral Bound, Che Arthur, Sheebie (solo) and SwitchMitch",
+    "title": "Panther For Sale, Spiral Bound, Che Arthur, Sheebie (solo), SwitchMitch",
     "date": "2027-01-07",
     "start": "19:30",
     "end": null,
     "price": null,
-    "description": "Multi-band show, doors 7pm",
+    "description": "Show at Gamma Ray Bar; doors 7pm.",
     "category": "music"
    },
    {
@@ -145,16 +136,16 @@
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Live show, doors 7pm",
+    "description": "Show at Gamma Ray Bar; doors 7pm.",
     "category": "music"
    },
    {
-    "title": "MADCITYMETALPUNK & Empty Pit Recordings Presents: Ashbringer, Tubal Cain, Killl and Black Grid",
+    "title": "MADCITYMETALPUNK & Empty Pit Recordings Presents: Ashbringer, Tubal Cain, Killl, Black Grid",
     "date": "2027-01-09",
     "start": "20:00",
     "end": null,
     "price": null,
-    "description": "Metal and punk bill, doors 7pm",
+    "description": "Metal/punk show at Gamma Ray Bar; doors 7pm.",
     "category": "music"
    }
   ]
@@ -246,35 +237,17 @@
   "events": []
  },
  "https://www.harmonybarandgrill.com/madison-atwood-the-harmony-bar-and-grill-events": {
-  "hash": "f7135a40e88578aeb0e4b0c80edb4acbe57a5d34",
-  "asked": "2026-12-30T21:42:28-06:00",
-  "on": "2026-12-30",
+  "hash": "5ba1ef6938f9d28f59d939272cc42d5e11d43b90",
+  "asked": "2027-01-01T12:51:54-06:00",
+  "on": "2027-01-01",
   "events": [
-   {
-    "title": "A Very Geezer NYE ft the SpareTime Bluegrass Band",
-    "date": "2026-12-31",
-    "start": "17:00",
-    "end": "19:30",
-    "price": null,
-    "description": "New Year's Eve gathering with the SpareTime Bluegrass Band. Doors 5pm, show 5:30pm. Sold out, general admission.",
-    "category": "music"
-   },
-   {
-    "title": "3 Sheeps Brewing Co Presents: A Very Harmonious New Year's Eve",
-    "date": "2026-12-31",
-    "start": "21:45",
-    "end": "00:45",
-    "price": 12,
-    "description": "New Year's Eve show with the Racing Pulse and Marigold Motel, champagne toast at midnight. $12 advance, $15 at the door. 21+. Doors 9pm.",
-    "category": "music"
-   },
    {
     "title": "The New Roots Rockers",
     "date": "2027-01-02",
     "start": "21:00",
     "end": "00:00",
     "price": 10,
-    "description": "Reggae roots band with a Latin slice, playing originals and covers. 21+.",
+    "description": "Reggae roots band with a Latin touch playing originals and covers. 9pm start, 21+.",
     "category": "music"
    },
    {
@@ -283,7 +256,7 @@
     "start": "16:00",
     "end": "19:00",
     "price": 15,
-    "description": "Madison Americana duo Mary Gaines and Chris Wagoner, with special guest drummer Erik Radloff. $15 suggested donation.",
+    "description": "Madison Americana duo Mary Gaines and Chris Wagoner, joined by drummer Erik Radloff as this month's guest. $15 suggested donation.",
     "category": "music"
    },
    {
@@ -292,7 +265,7 @@
     "start": "17:30",
     "end": "18:30",
     "price": 5,
-    "description": "Kids music show with David Landau, with the kid menu available. $5 cover.",
+    "description": "Kids music show with David Landau. Kid menu available.",
     "category": "music"
    },
    {
@@ -301,7 +274,7 @@
     "start": "19:00",
     "end": "21:00",
     "price": null,
-    "description": "Open mic hosted by Max. Sign-up at 6:30pm, performances start at 7pm.",
+    "description": "Open mic hosted by Max. Sign-up at 6:30, performances start at 7pm.",
     "category": "open_mic"
    },
    {
@@ -310,11 +283,11 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Trivia hosted by Paul. Free. Runs the 1st and 3rd Wednesday of the month.",
+    "description": "Trivia hosted by Paul. Free, held on the 1st and 3rd Wednesday of the month.",
     "category": "trivia"
    },
    {
-    "title": "Dan McGuire/Dave Tamkin",
+    "title": "Dan McGuire / Dave Tamkin",
     "date": "2027-01-07",
     "start": "18:30",
     "end": "20:30",
@@ -328,7 +301,7 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Singer, songwriter and guitarist Nick Matthews, blending blues, Beatles-era and modern influences. No cover.",
+    "description": "Singer, songwriter and guitarist Nick Matthews, blending blues, Beatles-era sounds and originals. No cover.",
     "category": "music"
    },
    {
@@ -337,7 +310,25 @@
     "start": "18:30",
     "end": "20:30",
     "price": 0,
-    "description": "Classic bluegrass-based Madison band, formerly the Oak Street Ramblers. No cover.",
+    "description": "Classic bluegrass band with members from the Oak Street Ramblers. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Listening Party",
+    "date": "2027-01-14",
+    "start": "18:30",
+    "end": "20:30",
+    "price": 0,
+    "description": "Midwestern Americana band from Wisconsin performing songs for happy and sad moods. No cover.",
+    "category": "music"
+   },
+   {
+    "title": "Los Americanos",
+    "date": "2027-01-15",
+    "start": "21:00",
+    "end": "00:00",
+    "price": 10,
+    "description": "Madison band playing rock en español, Latin pop and Latin fusion. 9pm start, 21+.",
     "category": "music"
    }
   ]
@@ -396,36 +387,9 @@
  },
  "https://www.lazyoaflounge.com/events": {
   "hash": "f1633ae9ec881a81a0957829b59bff725fb9f324",
-  "asked": "2026-12-28T22:39:19-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:51:58-06:00",
+  "on": "2027-01-01",
   "events": [
-   {
-    "title": "Trivia Night",
-    "date": "2026-12-28",
-    "start": "19:00",
-    "end": "21:00",
-    "price": 0,
-    "description": "Test your knowledge with friends. Free to play, great prizes.",
-    "category": "trivia"
-   },
-   {
-    "title": "Music Bingo",
-    "date": "2026-12-30",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Weekly music bingo night, starting at 6:30 PM.",
-    "category": "bingo"
-   },
-   {
-    "title": "Karaoke Night",
-    "date": "2026-12-31",
-    "start": "20:00",
-    "end": "00:00",
-    "price": null,
-    "description": "Sing your heart out or dress up for lively themed celebrations.",
-    "category": "karaoke"
-   },
    {
     "title": "Trivia Night",
     "date": "2027-01-04",
@@ -436,22 +400,22 @@
     "category": "trivia"
    },
    {
-    "title": "Music Bingo",
-    "date": "2027-01-06",
-    "start": "18:30",
-    "end": null,
-    "price": null,
-    "description": "Weekly music bingo night, starting at 6:30 PM.",
-    "category": "bingo"
-   },
-   {
     "title": "Karaoke Night",
     "date": "2027-01-07",
     "start": "20:00",
     "end": "00:00",
     "price": null,
-    "description": "Sing your heart out or dress up for lively themed celebrations.",
+    "description": "Sing your heart out or dress up for a themed celebration.",
     "category": "karaoke"
+   },
+   {
+    "title": "Music Bingo",
+    "date": "2027-01-06",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Weekly music bingo night.",
+    "category": "bingo"
    },
    {
     "title": "Trivia Night",
@@ -461,48 +425,48 @@
     "price": 0,
     "description": "Test your knowledge with friends. Free to play, great prizes.",
     "category": "trivia"
+   },
+   {
+    "title": "Karaoke Night",
+    "date": "2027-01-14",
+    "start": "20:00",
+    "end": "00:00",
+    "price": null,
+    "description": "Sing your heart out or dress up for a themed celebration.",
+    "category": "karaoke"
+   },
+   {
+    "title": "Music Bingo",
+    "date": "2027-01-13",
+    "start": "18:30",
+    "end": null,
+    "price": null,
+    "description": "Weekly music bingo night.",
+    "category": "bingo"
    }
   ]
  },
  "https://high-noon.com/calendar/": {
-  "hash": "5390555a96a3a9ca48853a1b185dd922d44ae3e4",
-  "asked": "2026-12-30T12:26:59-06:00",
-  "on": "2026-12-30",
+  "hash": "8829918b4c82bbc675a0fff3122d05aeba482a3e",
+  "asked": "2027-01-01T12:51:52-06:00",
+  "on": "2027-01-01",
   "events": [
    {
-    "title": "The Kissers Irish New Year's Eve",
-    "date": "2026-12-31",
-    "start": "17:00",
-    "end": null,
-    "price": null,
-    "description": "Irish New Year's Eve show at High Noon Saloon. Doors 4:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "A Very Jerry New Year's with Mission (Jerry Garcia Band tribute) and Bigtooth (Old & In The Way tribute)",
-    "date": "2026-12-31",
-    "start": "22:00",
-    "end": null,
-    "price": null,
-    "description": "New Year's Eve Jerry Garcia and Old & In The Way tribute show. Doors 9:00 pm.",
-    "category": "music"
-   },
-   {
-    "title": "Wisconsin Country Fest 2027 with Madison County, Dan Lepien Band, Rachel Neal, & Mane Thompson",
+    "title": "Wisconsin Country Fest 2027",
     "date": "2027-01-08",
     "start": "19:30",
     "end": null,
     "price": null,
-    "description": "Country music lineup at High Noon Saloon. Doors 6:30 pm.",
+    "description": "With Madison County, Dan Lepien Band, Rachel Neal, & Mane Thompson. Doors 6:30 pm.",
     "category": "music"
    },
    {
-    "title": "Ladies Rock Camp Free Show",
+    "title": "Ladies Rock Camp",
     "date": "2027-01-10",
     "start": "19:00",
     "end": null,
-    "price": null,
-    "description": "Free show at High Noon Saloon. Doors 6:30 pm.",
+    "price": 0,
+    "description": "Free show. Doors 6:30 pm.",
     "category": "music"
    }
   ]
@@ -600,20 +564,10 @@
   ]
  },
  "https://wandosbar.com/madison-downtown-wando-s-events-happenings": {
-  "hash": "979f8375c5d536e987e20e97f8011f52037cf486",
-  "asked": "2026-12-31T21:49:28-06:00",
-  "on": "2026-12-31",
-  "events": [
-   {
-    "title": "New Year's Eve",
-    "date": "2026-12-31",
-    "start": "11:00",
-    "end": "02:30",
-    "price": null,
-    "description": "Celebrate the New Year at Wando's. Runs 11:00 AM to 2:30 AM.",
-    "category": "other"
-   }
-  ]
+  "hash": "6b951024ae0c94612526a23788a37a83c1727aa3",
+  "asked": "2027-01-01T12:51:55-06:00",
+  "on": "2027-01-01",
+  "events": []
  },
  "https://tipsycowmadison.com/": {
   "hash": "b27fbdcf56b172bb5012f44d59314c6f8a76bd35",
@@ -629,14 +583,14 @@
  },
  "https://www.capitalbrewery.com/events-2/": {
   "hash": "3671ded7b4520d928f3a0e41c8c3ea7b3c0eb1b2",
-  "asked": "2026-12-28T22:39:23-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:51:57-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://tinystaphouse.com/": {
   "hash": "98d6224705f931ea24049dc812df1e157a75b11d",
-  "asked": "2026-12-28T22:39:23-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:51:57-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "http://malthousetavern.com/": {
@@ -849,26 +803,17 @@
   "events": []
  },
  "https://thekickback.bar/upcoming-events/": {
-  "hash": "c621dc7e5d7d8c7be196bcfc633a868a94b0915b",
-  "asked": "2026-12-29T12:49:58-06:00",
-  "on": "2026-12-29",
+  "hash": "aad982ea5005522393bd2f7e14d9ffc6bd6893bd",
+  "asked": "2027-01-01T12:52:15-06:00",
+  "on": "2027-01-01",
   "events": [
-   {
-    "title": "Friday Night Strikes",
-    "date": "2027-01-01",
-    "start": "19:00",
-    "end": null,
-    "price": null,
-    "description": "Friday Night Strikes with craft beer and pinball.",
-    "category": "other"
-   },
    {
     "title": "Premier Trivia Tuesday!",
     "date": "2027-01-05",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Tuesday trivia night.",
+    "description": "Tuesday trivia at The Kickback.",
     "category": "trivia"
    },
    {
@@ -886,7 +831,7 @@
     "start": "19:00",
     "end": null,
     "price": null,
-    "description": "Friday Night Strikes with craft beer and pinball.",
+    "description": "Friday night pinball event with craft beer.",
     "category": "other"
    },
    {
@@ -904,7 +849,7 @@
     "start": "14:00",
     "end": null,
     "price": null,
-    "description": "End-of-year pinball invitational.",
+    "description": "End-of-year pinball invitational with league night.",
     "category": "other"
    },
    {
@@ -922,8 +867,17 @@
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Tuesday trivia night.",
+    "description": "Tuesday trivia at The Kickback.",
     "category": "trivia"
+   },
+   {
+    "title": "Friday Night Strikes",
+    "date": "2027-01-15",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Friday night pinball event with craft beer.",
+    "category": "other"
    }
   ]
  },
@@ -947,8 +901,8 @@
  },
  "https://www.statelinedistillery.com/cocktail-lounge/private-events": {
   "hash": "4f8a7cd7baaaa38e990197e4ec80d5f2cf9be37d",
-  "asked": "2026-12-28T22:39:26-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:00-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://vintagemadison.com/specials/": {
@@ -999,8 +953,8 @@
  },
  "https://union.wisc.edu/host-your-event": {
   "hash": "24ff4ffa527e643b12e502981716346c46f7a9a3",
-  "asked": "2026-12-28T22:39:31-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:03-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://colectivo.com/pages/on-the-square": {
@@ -1011,8 +965,8 @@
  },
  "https://union.wisc.edu/events-and-activities": {
   "hash": "9c40aa639cc5a907868fa56ecc1f0226baea43c4",
-  "asked": "2026-12-28T22:39:32-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:05-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://barriquesmarket.com/pages/tastings-events": {
@@ -1041,8 +995,8 @@
  },
  "https://lakesidestcoffeehouse.com/music-calendar": {
   "hash": "b9f3193a6afe4bfe1d7461a87f68723352811812",
-  "asked": "2026-12-28T22:39:40-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:15-06:00",
+  "on": "2027-01-01",
   "events": [
    {
     "title": "Northern Comfort",
@@ -1052,19 +1006,28 @@
     "price": null,
     "description": "Live music at Lakeside St. Coffee House. No cover, suggested donation. Doors open one hour before showtime.",
     "category": "music"
+   },
+   {
+    "title": "Flyway",
+    "date": "2027-01-13",
+    "start": "19:00",
+    "end": null,
+    "price": null,
+    "description": "Live music at Lakeside St. Coffee House. No cover, suggested donation. Doors open one hour before showtime.",
+    "category": "music"
    }
   ]
  },
  "https://merciescoffeewi.com/": {
-  "hash": "dba25af11db8ae7e8ac79b5f95501bbb418ee746",
-  "asked": "2026-12-31T21:49:49-06:00",
-  "on": "2026-12-31",
+  "hash": "1d09a0bbafcbdaf2d9065619a8d32f5e942a04ed",
+  "asked": "2027-01-01T12:52:18-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://oasiscafefitchburg.com/": {
   "hash": "9defccce380e7180ad8d687d8345ceff121fac6e",
-  "asked": "2026-12-28T22:39:43-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:17-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://mymokacoffee.com/pages/events": {
@@ -1099,14 +1062,14 @@
  },
  "https://thesowsearwi.com/blogs/news/autumn-2025-events-classes-at-the-sows-ear": {
   "hash": "6855314d2cd76d6fc388bd230f5ea19d13de47f0",
-  "asked": "2026-12-28T22:39:56-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:30-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.micentro.org/events": {
   "hash": "ac27a7f751ae100a302887fde099db4345395c7b",
-  "asked": "2026-12-28T22:39:59-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:34-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.madisonmuslims.org/events": {
@@ -1116,10 +1079,20 @@
   "events": []
  },
  "https://iwcmadison.com/calendar/": {
-  "hash": "d36217d17019fb3b8d8e606398a250c485770061",
-  "asked": "2026-12-31T21:50:11-06:00",
-  "on": "2026-12-31",
-  "events": []
+  "hash": "ea27bd4dcd2e8df7fd597aee88eaa157f5914980",
+  "asked": "2027-01-01T12:52:38-06:00",
+  "on": "2027-01-01",
+  "events": [
+   {
+    "title": "Council Meeting",
+    "date": "2027-01-12",
+    "start": "19:00",
+    "end": "21:00",
+    "price": null,
+    "description": "Council Meeting at the Italian Workmen's Club.",
+    "category": "other"
+   }
+  ]
  },
  "https://www.veronawi.gov/513/Schedules": {
   "hash": "24ccda5d62a8bb9cfc97c77b44deda271f1a0f51",
@@ -1267,14 +1240,14 @@
  },
  "https://www.library.wisc.edu/music/": {
   "hash": "03545c28a4b15d7a6c771342a49cecae08b101a0",
-  "asked": "2026-12-29T12:50:39-06:00",
-  "on": "2026-12-29",
+  "asked": "2027-01-01T12:52:44-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/home-delivery-service": {
-  "hash": "53f8ede7395abbdbcdd4d675ca8c018bd9157086",
-  "asked": "2026-12-31T21:50:21-06:00",
-  "on": "2026-12-31",
+  "hash": "72e2ecd575008552cb6676e827e659a82c0ae417",
+  "asked": "2027-01-01T12:52:46-06:00",
+  "on": "2027-01-01",
   "events": [
    {
     "title": "Medicare 101",
@@ -1282,7 +1255,7 @@
     "start": "18:00",
     "end": "19:00",
     "price": null,
-    "description": "Medicare 101 session for adults at Sun Prairie Public Library.",
+    "description": "Library program for adults on Medicare basics, listed on the Sun Prairie Public Library events calendar.",
     "category": "other"
    },
    {
@@ -1291,7 +1264,7 @@
     "start": "13:30",
     "end": "14:30",
     "price": null,
-    "description": "Mystery Book Club session for adults (afternoon).",
+    "description": "Adult mystery book club session at Sun Prairie Public Library (afternoon session).",
     "category": "other"
    },
    {
@@ -1300,7 +1273,7 @@
     "start": "19:00",
     "end": "20:00",
     "price": null,
-    "description": "Mystery Book Club session for adults (evening).",
+    "description": "Adult mystery book club session at Sun Prairie Public Library (evening session).",
     "category": "other"
    },
    {
@@ -1309,15 +1282,24 @@
     "start": "10:00",
     "end": "12:00",
     "price": null,
-    "description": "Homeschool talent show for families, children and teens.",
+    "description": "Talent show for homeschool families and children, ages 0 through teens, at Sun Prairie Public Library.",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
+    "date": "2027-01-07",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Dream Bus mobile library stop at Creekside and Westside Elementary, open to families, children, teens and adults.",
     "category": "other"
    }
   ]
  },
  "https://library.edgewood.edu/home": {
   "hash": "df42a7a8c246ccf41b7a17a0be22ddddce729eb8",
-  "asked": "2026-12-28T22:40:10-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:43-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://wil-mar.org/weekly-events": {
@@ -1352,9 +1334,9 @@
   ]
  },
  "https://artlitlab.org/calendar": {
-  "hash": "696d74722a43f56ce5d94aa92b568c7dd7049ff0",
-  "asked": "2026-12-31T21:50:23-06:00",
-  "on": "2026-12-31",
+  "hash": "c017e49126b1c1f7f1d58e9e7a4dccc396e8d359",
+  "asked": "2027-01-01T12:52:47-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://bartelltheatre.org/": {
@@ -1416,53 +1398,44 @@
   ]
  },
  "https://artlitlab.org/events/write-ins": {
-  "hash": "b0bf7b31327fe2fb9ce555ffee8779c09b88ccd3",
-  "asked": "2026-12-31T21:50:27-06:00",
-  "on": "2026-12-31",
+  "hash": "041ab3785f089284a329a1d1613a2fb608337a76",
+  "asked": "2027-01-01T12:52:51-06:00",
+  "on": "2027-01-01",
   "events": [
    {
-    "title": "Online Write-In (Thursday)",
-    "date": "2026-12-31",
-    "start": "10:00",
-    "end": null,
-    "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
-    "category": "other"
-   },
-   {
-    "title": "Online Write-In (Sunday)",
+    "title": "Online Write-In",
     "date": "2027-01-03",
     "start": "09:00",
     "end": null,
     "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with a brief check-in and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Thursday)",
+    "title": "Online Write-In",
     "date": "2027-01-07",
     "start": "10:00",
     "end": null,
     "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with a brief check-in and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Sunday)",
+    "title": "Online Write-In",
     "date": "2027-01-10",
     "start": "09:00",
     "end": null,
     "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with a brief check-in and check-out. Registration is free.",
     "category": "other"
    },
    {
-    "title": "Online Write-In (Thursday)",
+    "title": "Online Write-In",
     "date": "2027-01-14",
     "start": "10:00",
     "end": null,
     "price": 0,
-    "description": "Zoom write-in using the Pomodoro method, with check-in and check-out. Registration is free.",
+    "description": "Online Zoom write-in using the Pomodoro method, with a brief check-in and check-out. Registration is free.",
     "category": "other"
    }
   ]
@@ -1480,9 +1453,9 @@
   "events": []
  },
  "https://www.veronapubliclibrary.org/": {
-  "hash": "c3da730156081874f2f46f7054f6110e9f6f3a67",
-  "asked": "2026-12-31T12:47:29-06:00",
-  "on": "2026-12-31",
+  "hash": "6521241044817ae8fe4e95bfc50fac85d6e400dc",
+  "asked": "2027-01-01T12:52:45-06:00",
+  "on": "2027-01-01",
   "events": [
    {
     "title": "Technology Tuesdays",
@@ -1490,7 +1463,7 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays",
+    "description": "Drop-in help with your device or app at the library on Tuesdays.",
     "category": "other"
    },
    {
@@ -1499,21 +1472,21 @@
     "start": null,
     "end": null,
     "price": null,
-    "description": "Drop-in help with your device or app on Tuesdays",
+    "description": "Drop-in help with your device or app at the library on Tuesdays.",
     "category": "other"
    }
   ]
  },
  "https://comebackintavern.com/events/": {
   "hash": "f8933d90457823a52810035695534311bba7dd1a",
-  "asked": "2026-12-15T02:39:40-06:00",
-  "on": "2026-12-15",
+  "asked": "2027-01-01T12:51:49-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://comebackintavern.com/events/category/events/": {
   "hash": "16d0eac35eaacbed65d5237b48f24dab8158960e",
-  "asked": "2026-12-15T02:39:41-06:00",
-  "on": "2026-12-15",
+  "asked": "2027-01-01T12:51:51-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.cruciblemadison.com/calendar": {
@@ -1653,9 +1626,9 @@
   "events": []
  },
  "https://www.sunprairiepubliclibrary.org/art-committee-and-gallery-shows": {
-  "hash": "1633de5bfb345a93a889c9020cab99aa313d6f6a",
-  "asked": "2026-12-31T21:50:23-06:00",
-  "on": "2026-12-31",
+  "hash": "17727b75bc255afe5400061b35965d0d86ebc993",
+  "asked": "2027-01-01T12:52:49-06:00",
+  "on": "2027-01-01",
   "events": [
    {
     "title": "Medicare 101",
@@ -1663,7 +1636,7 @@
     "start": "18:00",
     "end": "19:00",
     "price": null,
-    "description": "Library adult program, Sun Prairie Public Library.",
+    "description": "Medicare 101 session at Sun Prairie Public Library, for adults.",
     "category": "other"
    },
    {
@@ -1672,7 +1645,7 @@
     "start": "13:30",
     "end": "14:30",
     "price": null,
-    "description": "Adult book club session at Sun Prairie Public Library.",
+    "description": "Mystery Book Club at Sun Prairie Public Library, for adults.",
     "category": "other"
    },
    {
@@ -1681,7 +1654,7 @@
     "start": "19:00",
     "end": "20:00",
     "price": null,
-    "description": "Adult book club session at Sun Prairie Public Library.",
+    "description": "Evening Mystery Book Club at Sun Prairie Public Library, for adults.",
     "category": "other"
    },
    {
@@ -1690,21 +1663,30 @@
     "start": "10:00",
     "end": "12:00",
     "price": null,
-    "description": "Talent show for homeschool families, open to children and teens, at Sun Prairie Public Library.",
+    "description": "Homeschool Talent Show at Sun Prairie Public Library, for families, children and teens.",
+    "category": "other"
+   },
+   {
+    "title": "Dream Bus Mobile Library @ Creekside and Westside Elementary",
+    "date": "2027-01-07",
+    "start": "13:45",
+    "end": "15:00",
+    "price": null,
+    "description": "Dream Bus mobile library stop at Creekside and Westside Elementary, for families, children, teens and adults.",
     "category": "other"
    }
   ]
  },
  "https://www.capitalbrewery.com/on-site-events/": {
   "hash": "00ffb5249128fdd6fa9195187286019b5c1b79d6",
-  "asked": "2026-12-28T22:39:25-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:00-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://wandosbar.com/madison-downtown-wando-s-gameday-specials": {
-  "hash": "c3dfa7c12c14c03d1eab49a88937d99be6e8cf46",
-  "asked": "2026-12-31T12:45:08-06:00",
-  "on": "2026-12-31",
+  "hash": "8b1e172e4af393afd8941590e92bb7531257aec5",
+  "asked": "2027-01-01T12:51:58-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.mcfarlandlibrary.org/adult-events": {
@@ -1806,8 +1788,8 @@
  },
  "https://www.waltzingmatildasmadison.com/": {
   "hash": "1aa49d74d92eb5a88ca71300464174d70ce822e6",
-  "asked": "2026-12-28T22:39:56-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:31-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://motherfools.com/event/20261204/mad-city-story-slam-surprise": {
@@ -1830,14 +1812,8 @@
  },
  "https://indiecoffee.net/index.html": {
   "hash": "a1f264489e90c6ce25fb27eab3e62e74499e8bf4",
-  "asked": "2026-12-29T12:50:03-06:00",
-  "on": "2026-12-29",
-  "events": []
- },
- "https://www.cruciblemadison.com/events/2026-11/dark-holiday-bazaar": {
-  "hash": "19a832bf7ff872fbbba08b5df86897bcfdb07ad8",
-  "asked": "2026-12-02T03:08:21-06:00",
-  "on": "2026-12-02",
+  "asked": "2027-01-01T12:52:12-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://high-noon.com/event/temples/": {
@@ -1938,9 +1914,9 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "c835f837f484c642d6a4cb1b3f93c3fc176d5a2f",
-  "asked": "2026-12-31T21:49:25-06:00",
-  "on": "2026-12-31",
+  "hash": "e35a12c5f3aa96d1ce8e0013b7b98f4e30ca8a00",
+  "asked": "2027-01-01T12:51:54-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://crescendomadison.com/": {
@@ -1991,9 +1967,9 @@
   ]
  },
  "https://www.motherfools.com/event/20270103/january-art-reception-alyssa-reynolds": {
-  "hash": "8ae3ec2a9f4c79739807d2f39653c896957b0b0b",
-  "asked": "2026-12-29T21:31:42-06:00",
-  "on": "2026-12-29",
+  "hash": "0de3d78370ef63aa74024146d23aa50f98725f83",
+  "asked": "2027-01-01T12:52:17-06:00",
+  "on": "2027-01-01",
   "events": [
    {
     "title": "January Art Reception - Alyssa Reynolds",
@@ -2113,8 +2089,8 @@
  },
  "https://fairtradecoffeehouse.com/": {
   "hash": "e71b9aecff28e8fe15a12dbf3ed638238c08b76b",
-  "asked": "2026-12-29T12:49:59-06:00",
-  "on": "2026-12-29",
+  "asked": "2027-01-01T12:52:07-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.overture.org/calendar/": {
@@ -2162,14 +2138,14 @@
  },
  "https://veilandvault.com/": {
   "hash": "f2fd933485fe4d353a16d6c08326a125daca5e34",
-  "asked": "2026-12-28T22:39:21-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:51:54-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.cruciblemadison.com/events/2026-12/deviance": {
   "hash": "b7561943e2c902d4a1bc06251d49eae7b56cc564",
-  "asked": "2026-12-28T22:39:16-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:51:49-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://rastabarista.com/": {
@@ -2180,8 +2156,8 @@
  },
  "https://rootedinsanity.com/": {
   "hash": "5b037b7d737290846e7b32447b8bb9505fe562b2",
-  "asked": "2026-12-28T22:39:43-06:00",
-  "on": "2026-12-28",
+  "asked": "2027-01-01T12:52:18-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://thelonegirl.com/": {
@@ -2211,8 +2187,8 @@
  },
  "https://madwoofs.com/": {
   "hash": "9762e3d2511a53f873c321a5e11087f0060bd48f",
-  "asked": "2026-12-29T12:49:48-06:00",
-  "on": "2026-12-29",
+  "asked": "2027-01-01T12:51:57-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://bayviewfoundation.org/": {
@@ -2223,8 +2199,8 @@
  },
  "https://www.neighborhoodhousemadison.org/calendar": {
   "hash": "3e9c1bc685a11f81e427b89bcd6195813b00e169",
-  "asked": "2026-12-29T12:50:35-06:00",
-  "on": "2026-12-29",
+  "asked": "2027-01-01T12:52:39-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://www.muskellounge.com/": {
@@ -2234,34 +2210,34 @@
   "events": []
  },
  "https://thekickback.bar/premier-trivia-tuesday-jan-5/": {
-  "hash": "8e55616cd0e7b3e1669fd6705d9b07a7d342d390",
-  "asked": "2026-12-31T12:45:30-06:00",
-  "on": "2026-12-31",
+  "hash": "5ee43c42cb5253cc38a3466aae16809f6fd93fc6",
+  "asked": "2027-01-01T12:52:20-06:00",
+  "on": "2027-01-01",
   "events": [
    {
-    "title": "Premier Trivia Tuesday!",
+    "title": "Premier Trivia Tuesday",
     "date": "2027-01-05",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Wisconsin's live Premier Trivia, solo or team play with multiple rounds and prizes.",
+    "description": "Wisconsin's live trivia experience. Play solo or in teams across multiple rounds for prizes.",
     "category": "trivia"
    },
    {
-    "title": "Premier Trivia Tuesday!",
+    "title": "Premier Trivia Tuesday",
     "date": "2027-01-12",
     "start": "18:30",
     "end": null,
     "price": null,
-    "description": "Wisconsin's live Premier Trivia, solo or team play with multiple rounds and prizes.",
+    "description": "Wisconsin's live trivia experience. Play solo or in teams across multiple rounds for prizes.",
     "category": "trivia"
    }
   ]
  },
  "https://www.waunakeepubliclibrary.org/": {
-  "hash": "e4e90b9111023cbf0d9bf3df124906395b24d090",
-  "asked": "2026-12-31T21:50:22-06:00",
-  "on": "2026-12-31",
+  "hash": "eaea627ee59f812cf60a405566ee8b16f405a370",
+  "asked": "2027-01-01T12:52:47-06:00",
+  "on": "2027-01-01",
   "events": [
    {
     "title": "Saturday Social",
@@ -2269,7 +2245,7 @@
     "start": "09:00",
     "end": "10:30",
     "price": null,
-    "description": "Adult meet-up in the Den with complimentary coffee, tea and donuts.",
+    "description": "Adult social in the Den on the first Saturday of the month, with complimentary coffee, tea and donuts.",
     "category": "other"
    },
    {
@@ -2278,7 +2254,7 @@
     "start": "10:00",
     "end": "10:30",
     "price": null,
-    "description": "Storytime, songs and a craft for kids and caregivers. No registration required.",
+    "description": "Story, song and craft for kids birth to pre-K and caregivers. No registration required.",
     "category": "other"
    },
    {
@@ -2287,7 +2263,7 @@
     "start": "15:30",
     "end": "16:30",
     "price": null,
-    "description": "Pokémon card battles, trading, board games and crafts for grades K-4. No registration required.",
+    "description": "Pokémon card battling, trading, board games and crafts for grades K-4. No registration required.",
     "category": "other"
    },
    {
@@ -2296,7 +2272,7 @@
     "start": "18:30",
     "end": "19:00",
     "price": null,
-    "description": "Evening pajama storytime with stories, rhymes and activities. No registration required.",
+    "description": "Evening pajama storytime with stories, rhymes and activities for all ages. Registration not required.",
     "category": "other"
    },
    {
@@ -2305,7 +2281,16 @@
     "start": "09:45",
     "end": "10:15",
     "price": null,
-    "description": "Storytime with stories, songs and rhymes for preschoolers ages 3-5 and caregivers.",
+    "description": "Stories, songs and rhymes for developmental ages 3-5 and caregivers. Registration not required.",
+    "category": "other"
+   },
+   {
+    "title": "Tiny Tots",
+    "date": "2027-01-05",
+    "start": "10:45",
+    "end": "11:00",
+    "price": null,
+    "description": "Active 20-minute program of stories, rhymes and songs for developmental ages 1-3 and caregivers.",
     "category": "other"
    }
   ]
