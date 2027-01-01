@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-31T12:48:59-06:00",
- "total_events": 265,
- "in_more_than_one_source": 10,
+ "generated_at": "2026-12-31T21:51:48-06:00",
+ "total_events": 272,
+ "in_more_than_one_source": 9,
  "sources": {
   "AI page reading": {
-   "events": 94,
-   "unique_events": 92,
+   "events": 103,
+   "unique_events": 101,
    "overlap": {
     "Isthmus": 1,
     "Ticketmaster": 2,
     "Venue websites": 0
    },
-   "venues": 28,
+   "venues": 29,
    "unique_venues": [
     "Aftershock Classic Arcade",
     "Arts + Literature Laboratory",
@@ -29,29 +29,30 @@
     "State Line Distillery",
     "Sun Prairie Public Library",
     "The Kickback",
+    "Verona Community Center",
     "Verona Public Library",
     "Veterans Memorial Park",
     "Wando's Bar & Grill",
-    "Waunakee Public Library"
+    "Waunakee Public Library",
+    "Waunakee Village Center"
    ]
   },
   "Isthmus": {
-   "events": 116,
-   "unique_events": 108,
+   "events": 109,
+   "unique_events": 102,
    "overlap": {
     "AI page reading": 1,
     "Ticketmaster": 2,
-    "Venue websites": 6
+    "Venue websites": 5
    },
-   "venues": 69,
+   "venues": 65,
    "unique_venues": [
     "Alliant Energy Center-Coliseum",
     "Awildan Distilling",
+    "Bartell Theatre",
     "Bowl-A-Vard Lanes",
     "Brass Ring",
-    "Cafe Carpe",
     "Come Back In",
-    "Concourse Hotel",
     "Edgewater Hotel",
     "Essen Haus",
     "FIVE Nightclub",
@@ -69,7 +70,6 @@
     "Lake Louie Brewing/Wisconsin Brewing Co.",
     "Location not listed",
     "Lola's Hi/Lo Lounge",
-    "Madison Children's Museum",
     "Main Street Music",
     "Market Square",
     "Moxy Madison-Ático Lounge",
@@ -104,8 +104,8 @@
    ]
   },
   "Ticketmaster": {
-   "events": 22,
-   "unique_events": 18,
+   "events": 23,
+   "unique_events": 19,
    "overlap": {
     "AI page reading": 2,
     "Isthmus": 2,
@@ -119,11 +119,11 @@
    ]
   },
   "Venue websites": {
-   "events": 44,
-   "unique_events": 37,
+   "events": 47,
+   "unique_events": 41,
    "overlap": {
     "AI page reading": 0,
-    "Isthmus": 6,
+    "Isthmus": 5,
     "Ticketmaster": 1
    },
    "venues": 12,

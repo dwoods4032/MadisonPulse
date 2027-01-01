@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T12:48:59-06:00",
+ "generated_at": "2026-12-31T21:51:48-06:00",
  "venues_checked": 236,
- "venues_with_events": 55,
- "venues_with_feeds": 80,
- "events": 265,
- "filtered_out": 69,
+ "venues_with_events": 57,
+ "venues_with_feeds": 82,
+ "events": 272,
+ "filtered_out": 73,
  "venues": [
   {
    "name": "AI page reading",
@@ -13,12 +13,12 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 134,
+   "raw_events": 147,
    "error": "",
-   "calls": 12,
-   "tokens_in": 23958,
-   "tokens_out": 4677,
-   "est_cost_usd": 0.0047
+   "calls": 59,
+   "tokens_in": 92682,
+   "tokens_out": 20062,
+   "est_cost_usd": 0.0193
   },
   {
    "name": "Isthmus calendar",
@@ -28,7 +28,7 @@
     "calendar"
    ],
    "raw_events": 117,
-   "error": ""
+   "error": "used today's copy (read once a day)"
   },
   {
    "name": "Comedy Club on State",
@@ -66,7 +66,7 @@
     "ical",
     "ical"
    ],
-   "raw_events": 32,
+   "raw_events": 35,
    "error": "ical: ConnectionError: HTTPSConnectionPool(host='https', port=443): Max retries exceeded with url: //www.mcfarlandlibrary.org/calendar/month (Caused by NameResolutionError(\"HTTPSConnection(host='https"
   },
   {
@@ -90,7 +90,7 @@
    "feeds": [
     "ticketmaster"
    ],
-   "raw_events": 22,
+   "raw_events": 23,
    "error": ""
   },
   {
@@ -144,7 +144,7 @@
    "feeds": [
     "ai"
    ],
-   "raw_events": 8,
+   "raw_events": 9,
    "error": ""
   },
   {
@@ -158,19 +158,49 @@
    "error": ""
   },
   {
-   "name": "Alicia Ashman Library",
-   "kind": "library",
-   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
+   "name": "Verona Community Center",
+   "kind": "community",
+   "website": "https://www.veronawi.gov/941/Community-Center",
    "feeds": [
     "ai"
    ],
-   "raw_events": 4,
+   "raw_events": 6,
    "error": ""
   },
   {
    "name": "Arts + Literature Laboratory",
    "kind": "venue",
    "website": "https://artlitlab.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "The Malt House",
+   "kind": "bar",
+   "website": "http://malthousetavern.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "Waunakee Public Library",
+   "kind": "library",
+   "website": "https://www.waunakeepubliclibrary.org/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 5,
+   "error": ""
+  },
+  {
+   "name": "Alicia Ashman Library",
+   "kind": "library",
+   "website": "https://www.madisonpubliclibrary.org/about/ashman.html",
    "feeds": [
     "ai"
    ],
@@ -191,6 +221,16 @@
    "name": "Crystal Corner Bar",
    "kind": "bar",
    "website": "https://thecrystalcornerbar.com/",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 4,
+   "error": ""
+  },
+  {
+   "name": "Flight Wine & Bourbon Bar",
+   "kind": "bar",
+   "website": "https://flightwi.com/",
    "feeds": [
     "ai"
    ],
@@ -299,16 +339,6 @@
    "error": ""
   },
   {
-   "name": "The Malt House",
-   "kind": "bar",
-   "website": "http://malthousetavern.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
    "name": "Veterans Memorial Park",
    "kind": "veterans",
    "website": "https://www.cityofmadison.com/parks/find-a-park/park.cfm?id=1364",
@@ -319,19 +349,9 @@
    "error": ""
   },
   {
-   "name": "Waunakee Public Library",
-   "kind": "library",
-   "website": "https://www.waunakeepubliclibrary.org/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 4,
-   "error": ""
-  },
-  {
-   "name": "Flight Wine & Bourbon Bar",
+   "name": "Monkeyshines Bar & Grill",
    "kind": "bar",
-   "website": "https://flightwi.com/",
+   "website": "http://www.monkeyshinesbarandgrill.com/",
    "feeds": [
     "ai"
    ],
@@ -395,16 +415,6 @@
    "error": ""
   },
   {
-   "name": "Monkeyshines Bar & Grill",
-   "kind": "bar",
-   "website": "http://www.monkeyshinesbarandgrill.com/",
-   "feeds": [
-    "ai"
-   ],
-   "raw_events": 2,
-   "error": ""
-  },
-  {
    "name": "Old Sugar Distillery",
    "kind": "brewery",
    "website": "https://oldsugardistillery.com/",
@@ -457,9 +467,9 @@
    "error": ""
   },
   {
-   "name": "Bartell Theatre",
-   "kind": "venue",
-   "website": "https://bartelltheatre.org/",
+   "name": "Below Deck Concession Stand",
+   "kind": "cafe",
+   "website": "https://www.mymonona.com/1395/Below-Deck-Concession-Stand",
    "feeds": [
     "ai"
    ],
@@ -589,6 +599,16 @@
    "error": ""
   },
   {
+   "name": "Waunakee Village Center",
+   "kind": "community",
+   "website": "https://www.vil.waunakee.wi.us/187/Village-Center",
+   "feeds": [
+    "ai"
+   ],
+   "raw_events": 1,
+   "error": ""
+  },
+  {
    "name": "Alice Good",
    "kind": "cafe",
    "website": "https://alicegood.co/",
@@ -685,20 +705,20 @@
    "error": ""
   },
   {
+   "name": "Bartell Theatre",
+   "kind": "venue",
+   "website": "https://bartelltheatre.org/",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
    "name": "Bayview Community Center",
    "kind": "community",
    "website": "https://bayviewfoundation.org",
    "feeds": [],
    "raw_events": 0,
    "error": ""
-  },
-  {
-   "name": "Below Deck Concession Stand",
-   "kind": "cafe",
-   "website": "https://www.mymonona.com/1395/Below-Deck-Concession-Stand",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.mymonona.com', port=443): Max retries exceeded with url: /1587/Special-Events (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mymonona.com',; ai: ConnectTimeout: HTTPSConnectionPool(host='www.mymonona.com', port=443): Max retries exceeded with url: /2781/Trivia-Nights (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mymonona.com', "
   },
   {
    "name": "Bowl-A-Vard Lanes",
@@ -819,7 +839,7 @@
   {
    "name": "Colectivo Coffee",
    "kind": "cafe",
-   "website": "https://colectivocoffee.com/cafes/monroe-street",
+   "website": "https://colectivo.com/pages/on-the-square",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -827,7 +847,7 @@
   {
    "name": "Colectivo Coffee",
    "kind": "cafe",
-   "website": "https://colectivo.com/pages/on-the-square",
+   "website": "https://colectivocoffee.com/cafes/monroe-street",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -964,7 +984,7 @@
    "website": "https://www.fitchburgwi.gov/822/Library",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.fitchburgwi.gov', port=443): Max retries exceeded with url: /calendar.aspx?CID=24 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fitchburgw; ai: ConnectTimeout: HTTPSConnectionPool(host='www.fitchburgwi.gov', port=443): Max retries exceeded with url: /calendar.aspx?CID=22 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fitchburgw"
+   "error": ""
   },
   {
    "name": "Fitchburg Senior Center",
@@ -972,7 +992,7 @@
    "website": "https://www.fitchburgwi.gov/621/Senior-Center",
    "feeds": [],
    "raw_events": 0,
-   "error": "ai: ConnectTimeout: HTTPSConnectionPool(host='www.fitchburgwi.gov', port=443): Max retries exceeded with url: /Calendar.aspx?EID=20077 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fitchbu; ai: ConnectTimeout: HTTPSConnectionPool(host='www.fitchburgwi.gov', port=443): Max retries exceeded with url: /Calendar.aspx?EID=19922 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fitchbu"
+   "error": ""
   },
   {
    "name": "Flynn Hall",
@@ -1393,7 +1413,7 @@
    "website": "https://mymonona.com/131/Library",
    "feeds": [],
    "raw_events": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='mymonona.com', port=443): Max retries exceeded with url: /131/Library (Caused by ConnectTimeoutError(<HTTPSConnection(host='mymonona.com', port=443) at 0x7f2b"
+   "error": "site unreachable"
   },
   {
    "name": "Monroe Street Arts Center",
@@ -1636,14 +1656,6 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Starbucks",
-   "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/12525/university-north-blackhawk-3515-university-avenue-madison-wi-537052140-us",
    "feeds": [],
    "raw_events": 0,
@@ -1660,7 +1672,7 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
-   "website": "https://www.starbucks.com/store-locator/store/1010275/greenway-boulevard-8230-greenway-boulevard-middleton-wi-535623579-us",
+   "website": "https://www.starbucks.com/store-locator/store/16482/capitol-square-main-mlk-1-e-main-st-madison-wi-537033373-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1669,6 +1681,14 @@
    "name": "Starbucks",
    "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/9233/monona-broadway-6512-monona-drive-monona-wi-537164026-us",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Starbucks",
+   "kind": "cafe",
+   "website": "https://www.starbucks.com/store-locator/store/1010275/greenway-boulevard-8230-greenway-boulevard-middleton-wi-535623579-us",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1732,6 +1752,14 @@
   {
    "name": "Starbucks",
    "kind": "cafe",
+   "website": "https://www.starbucks.com",
+   "feeds": [],
+   "raw_events": 0,
+   "error": ""
+  },
+  {
+   "name": "Starbucks",
+   "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/1030659/rimrock-beltline-2157-rimrock-rd-madison-wi-537131443-us",
    "feeds": [],
    "raw_events": 0,
@@ -1749,14 +1777,6 @@
    "name": "Starbucks",
    "kind": "cafe",
    "website": "https://www.starbucks.com/store-locator/store/17653/state-lake-661-state-street-madison-wi-537031049-us",
-   "feeds": [],
-   "raw_events": 0,
-   "error": ""
-  },
-  {
-   "name": "Starbucks",
-   "kind": "cafe",
-   "website": "https://www.starbucks.com",
    "feeds": [],
    "raw_events": 0,
    "error": ""
@@ -1967,14 +1987,6 @@
    "error": ""
   },
   {
-   "name": "Verona Community Center",
-   "kind": "community",
-   "website": "https://www.veronawi.gov/941/Community-Center",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.veronawi.gov', port=443): Max retries exceeded with url: /941/Community-Center (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.veronawi.gov', po"
-  },
-  {
    "name": "Vintage Spirits and Grill",
    "kind": "bar",
    "website": "https://vintagemadison.com/",
@@ -1997,14 +2009,6 @@
    "feeds": [],
    "raw_events": 0,
    "error": ""
-  },
-  {
-   "name": "Waunakee Village Center",
-   "kind": "community",
-   "website": "https://www.vil.waunakee.wi.us/187/Village-Center",
-   "feeds": [],
-   "raw_events": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.vil.waunakee.wi.us', port=443): Max retries exceeded with url: /187/Village-Center (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.vil.waunakee."
   },
   {
    "name": "Whisky Jack's Saloon",
