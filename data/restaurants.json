@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T20:59:42-06:00",
+ "generated_at": "2027-01-01T21:29:42-06:00",
  "count": 500,
  "with_hours": 263,
- "with_website": 248,
+ "with_website": 273,
  "restaurants": [
   {
    "group": "american",
@@ -407,17 +407,19 @@
    "address": "University Avenue",
    "lat": 43.096569,
    "lon": -89.500939,
-   "website": "",
-   "menu": "",
+   "website": "https://www.ambermiddleton.com/",
+   "menu": "https://www.ambermiddleton.com/0y3t25tl/amber-indian-cuisine-middleton-53562/order-online#menu-section",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://www.ambermiddleton.com/9xvq0j4y/opengraph-image-1w89a8/og-image?870856b89c91b51c",
+   "website_ok": true
   },
   {
    "group": "latin",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:way/89619237",
    "name": "Ancho and Agave",
    "cuisine": "mexican",
@@ -427,11 +429,12 @@
    "address": "1601 Aspen Commons",
    "lat": 43.090768,
    "lon": -89.529257,
-   "website": "",
-   "menu": "",
+   "website": "https://www.anchoandagave.com/",
+   "menu": "https://www.anchoandagave.com/menus/",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -1157,9 +1160,9 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "http://static1.squarespace.com/static/6a21e4c03d712b3bcbddeddf/t/6a344fa71890a327487b2fb6/1781813159435/begonia+logo+Indigo+RGB+3000x1180.png?format=1500w",
-   "website_ok": true,
    "new_since": "2026-08-19",
-   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-08-19 ALRC meeting",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -1206,8 +1209,8 @@
   {
    "group": "italian",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:way/89619238",
    "name": "Biaggi's",
    "cuisine": "italian",
@@ -1219,17 +1222,18 @@
    "address": "1611 Aspen Commons",
    "lat": 43.091106,
    "lon": -89.529263,
-   "website": "",
-   "menu": "",
+   "website": "https://biaggis.com/",
+   "menu": "https://biaggis.com/menu/",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "latin",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:node/4600805802",
    "name": "Big Sur Cantina",
    "cuisine": "mexican",
@@ -1239,11 +1243,13 @@
    "address": "",
    "lat": 43.061142,
    "lon": -89.511693,
-   "website": "",
-   "menu": "",
+   "website": "https://bigsurcantina.com/",
+   "menu": "https://bigsurcantina.com/madison-big-sur-cantina-food-menu",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://static.spotapps.co/website_images/ab_websites/385804_website_v1/social_share.jpg",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -1281,7 +1287,7 @@
    "address": "",
    "lat": 43.073028,
    "lon": -89.453053,
-   "website": "",
+   "website": "https://www.blendedmadison.com/",
    "menu": "",
    "hours": [
     [
@@ -1305,7 +1311,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "american",
@@ -1495,7 +1501,7 @@
    "lat": 43.199691,
    "lon": -89.226224,
    "website": "https://www.buckandhoneys.com/",
-   "menu": "https://www.buckandhoneys.com/order-online",
+   "menu": "https://www.buckandhoneys.com/on-site-private-events",
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
@@ -1541,7 +1547,7 @@
    "lat": 43.167626,
    "lon": -89.461088,
    "website": "https://www.buckandhoneys.com/",
-   "menu": "https://www.buckandhoneys.com/order-online",
+   "menu": "https://www.buckandhoneys.com/on-site-private-events",
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
@@ -2055,8 +2061,8 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": true,
-   "image": "https://static.spotapps.co/website_images/ab_websites/479226_website_v1/social_share.jpg"
+   "image": "https://static.spotapps.co/website_images/ab_websites/479226_website_v1/social_share.jpg",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -2175,7 +2181,7 @@
    "lat": 43.001998,
    "lon": -89.530859,
    "website": "https://changjiangverona.com/",
-   "menu": "https://changjiangverona.com/changjiangverona/menu",
+   "menu": "https://changjiangverona.com/menu",
    "hours": [
     [
      [
@@ -2432,11 +2438,12 @@
    "address": "",
    "lat": 43.075315,
    "lon": -89.528408,
-   "website": "",
-   "menu": "",
+   "website": "https://www.chinsasiafreshmenu.com/",
+   "menu": "https://www.chinsasiafreshmenu.com/menu/",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -2662,9 +2669,9 @@
    "menu": "https://www.cinncitysmash.com/menu",
    "hours": null,
    "bar": false,
-   "website_ok": true,
    "menu_src": "restaurant homepage",
-   "image": "https://cash-f.squarecdn.com/local/brands/CALB_CAESDU1MU0NKMkVLR0g1NFk/brand-cards/v2/standard/bfa1ce62330ebaf700c0f1607a7141e9f70e71868a5fb6a412f0c0593516bce6/512x640/35100d27e0e0e9655b13e36d01b53256294f3b1eae8934ddce366c240a1e58e2.png"
+   "image": "https://cash-f.squarecdn.com/local/brands/CALB_CAESDU1MU0NKMkVLR0g1NFk/brand-cards/v2/standard/bfa1ce62330ebaf700c0f1607a7141e9f70e71868a5fb6a412f0c0593516bce6/512x640/35100d27e0e0e9655b13e36d01b53256294f3b1eae8934ddce366c240a1e58e2.png",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -2720,11 +2727,12 @@
    "address": "",
    "lat": 43.061127,
    "lon": -89.503464,
-   "website": "",
-   "menu": "",
+   "website": "https://www.citybbq.com",
+   "menu": "https://www.citybbq.com/menu",
    "hours": null,
    "bar": true,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -4728,8 +4736,8 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": false,
+   "alcohol_src": "AI website check",
    "id": "osm:node/3969685531",
    "name": "Forage Kitchen",
    "cuisine": "",
@@ -4739,11 +4747,12 @@
    "address": "",
    "lat": 43.075304,
    "lon": -89.528885,
-   "website": "",
-   "menu": "",
+   "website": "https://www.eatforage.com/locations/middleton-wi",
+   "menu": "https://www.eatforage.com/menu",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -4797,8 +4806,8 @@
    "address": "",
    "lat": 43.073032,
    "lon": -89.453184,
-   "website": "",
-   "menu": "",
+   "website": "https://www.eatforage.com/locations/hilldale-madison-wi",
+   "menu": "https://www.eatforage.com/menu",
    "hours": [
     [
      [
@@ -4815,7 +4824,8 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -5066,8 +5076,8 @@
   {
    "group": "american",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:node/7050534349",
    "name": "Frostwood Farms",
    "cuisine": "",
@@ -5077,11 +5087,11 @@
    "address": "",
    "lat": 43.089756,
    "lon": -89.523464,
-   "website": "",
+   "website": "https://frostwoodfarms.com/",
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -5258,8 +5268,8 @@
   {
    "group": "asian",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:node/2969013747",
    "name": "Ginger Root",
    "cuisine": "asian",
@@ -5269,7 +5279,7 @@
    "address": "",
    "lat": 43.07192,
    "lon": -89.408204,
-   "website": "https://union.wisc.edu/gingerroot.htm",
+   "website": "https://union.wisc.edu/dine/find-food-and-drink/ginger-root",
    "menu": "",
    "hours": [
     [
@@ -5285,7 +5295,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": false
+   "website_ok": true
   },
   {
    "group": "american",
@@ -5454,8 +5464,8 @@
   {
    "group": "latin",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "menu/homepage keywords",
    "id": "osm:node/5548617660",
    "name": "Gloria's Mexican Restaurant",
    "cuisine": "mexican",
@@ -5465,8 +5475,8 @@
    "address": "",
    "lat": 43.073291,
    "lon": -89.526576,
-   "website": "",
-   "menu": "",
+   "website": "https://www.gloriasmexican.com/",
+   "menu": "https://www.gloriasmexican.com/madison-gloria-s-mexican-restaurant-food-menu",
    "hours": [
     [
      [
@@ -5489,7 +5499,9 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://static.spotapps.co/website_images/ab_websites/102586_website/logo.png",
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -5899,11 +5911,13 @@
    "address": "",
    "lat": 43.035261,
    "lon": -89.453617,
-   "website": "",
-   "menu": "",
+   "website": "https://www.greatwallmadisonwi.com/",
+   "menu": "https://www.greatwallmadisonwi.com/8ute8l32/great-wall-madison-53711/order-online#menu-section",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://www.greatwallmadisonwi.com/b7m0cocr/opengraph-image-1w89a8/og-image?870856b89c91b51c",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -6069,7 +6083,7 @@
    "address": "707 South Gammon Road",
    "lat": 43.049527,
    "lon": -89.502705,
-   "website": "",
+   "website": "https://www.thegyroguyz.com/",
    "menu": "",
    "hours": [
     [
@@ -6093,7 +6107,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -6110,7 +6124,7 @@
    "lat": 43.085596,
    "lon": -89.360778,
    "website": "https://www.halongbaymadison.com/",
-   "menu": "http://www.halongbaymadison.com/#new-page-section",
+   "menu": "https://www.halongbaymadison.com/#new-page-section",
    "hours": [
     [
      [
@@ -6364,7 +6378,7 @@
    "lat": 43.076721,
    "lon": -89.38324,
    "website": "https://heritagetavern.com/",
-   "menu": "https://heritagetavern.com/menus",
+   "menu": "https://heritagetavern.com/holiday-menu",
    "hours": [
     [
      [
@@ -6963,8 +6977,8 @@
    ],
    "bar": false,
    "menu_src": "OpenStreetMap tag",
-   "website_ok": true,
-   "image": "https://www.ichibanmadison.com/v445bl35/opengraph-image-1w89a8/og-image?870856b89c91b51c"
+   "image": "https://www.ichibanmadison.com/v445bl35/opengraph-image-1w89a8/og-image?870856b89c91b51c",
+   "website_ok": true
   },
   {
    "group": "sushi",
@@ -7003,11 +7017,13 @@
    "address": "",
    "lat": 43.090188,
    "lon": -89.485185,
-   "website": "",
-   "menu": "",
+   "website": "https://imperialgarden2039.kwickmenu.com/gallery.php",
+   "menu": "https://imperialgarden2039.kwickmenu.com/index.php",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://imperialgarden2039.kwickmenu.com/img/logo.png",
+   "website_ok": true
   },
   {
    "group": "sushi",
@@ -7106,9 +7122,9 @@
    "menu": "https://www.jadetruefoodwi.com/egmemkti/jade-true-food-middleton-53562/order-online#menu-section",
    "hours": null,
    "bar": false,
-   "website_ok": true,
    "menu_src": "restaurant homepage",
-   "image": "https://www.jadetruefoodwi.com/53loiulg/opengraph-image-1w89a8/og-image?870856b89c91b51c"
+   "image": "https://www.jadetruefoodwi.com/53loiulg/opengraph-image-1w89a8/og-image?870856b89c91b51c",
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -7231,11 +7247,12 @@
    "address": "",
    "lat": 43.093702,
    "lon": -89.526764,
-   "website": "",
-   "menu": "",
+   "website": "https://johnnysitaliansteakhouse.com/middleton/",
+   "menu": "https://johnnysitaliansteakhouse.com/locations/",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -7817,7 +7834,7 @@
    "address": "",
    "lat": 43.056001,
    "lon": -89.49434,
-   "website": "",
+   "website": "https://lamestiza.com/",
    "menu": "",
    "hours": null,
    "bar": false,
@@ -8075,8 +8092,8 @@
   {
    "group": "latin",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:node/5264735752",
    "name": "Laredo's",
    "cuisine": "mexican",
@@ -8086,11 +8103,13 @@
    "address": "",
    "lat": 43.050401,
    "lon": -89.474645,
-   "website": "",
-   "menu": "",
+   "website": "https://laredosmexicanrestaurante.com/",
+   "menu": "https://laredosmexicanrestaurante.com/pages/our-menu",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "http://laredosmexicanrestaurante.com/cdn/shop/files/Untitled_design_12_ca5d3566-9e66-4246-bc07-9bb9ab97d010.png?height=628&pad_color=fff&v=1709537066&width=1200",
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -8298,10 +8317,10 @@
    "website_ok": true
   },
   {
-   "group": "american",
+   "group": "pub",
    "dinner": true,
-   "alcohol": null,
-   "alcohol_src": "",
+   "alcohol": true,
+   "alcohol_src": "AI website check",
    "id": "osm:node/8439097407",
    "name": "Longtable Beer Cafe",
    "cuisine": "",
@@ -8313,11 +8332,13 @@
    "address": "",
    "lat": 43.095415,
    "lon": -89.512726,
-   "website": "",
-   "menu": "",
+   "website": "https://longtablebeercafe.com/",
+   "menu": "https://longtablebeercafe.com/food",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://static.spotapps.co/website_images/ab_websites/91015_website_v1/social_share.jpg",
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -9251,11 +9272,12 @@
    "address": "",
    "lat": 43.058339,
    "lon": -89.495514,
-   "website": "",
-   "menu": "",
+   "website": "https://mirchmasalamadison.github.io/mirch-menu/",
+   "menu": "https://mirchmasalamadison.github.io/mirch-menu",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -9640,8 +9662,8 @@
    ],
    "bar": false,
    "menu_src": "restaurant homepage",
-   "website_ok": true,
-   "image": "https://naples15.com/wp-content/uploads/2016/11/naples15-blue-logo.jpg"
+   "image": "https://naples15.com/wp-content/uploads/2016/11/naples15-blue-logo.jpg",
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -9665,7 +9687,6 @@
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
-   "image": "https://s0.wp.com/i/blank.jpg",
    "website_ok": true
   },
   {
@@ -10289,7 +10310,7 @@
    "website_ok": null
   },
   {
-   "group": "american",
+   "group": "med",
    "dinner": true,
    "alcohol": true,
    "alcohol_src": "name/type rule",
@@ -10304,11 +10325,13 @@
    "address": "",
    "lat": 43.060024,
    "lon": -89.490628,
-   "website": "",
-   "menu": "",
+   "website": "http://www.ottosrestaurant.com/",
+   "menu": "http://www.ottosrestaurant.com/menu.php",
    "hours": null,
    "bar": true,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "http://www.ottosrestaurant.com/img/oglogo.png",
+   "website_ok": true
   },
   {
    "group": "latin",
@@ -10525,7 +10548,7 @@
    "address": "",
    "lat": 43.048943,
    "lon": -89.503707,
-   "website": "",
+   "website": "https://pancakecafe.com",
    "menu": "",
    "hours": null,
    "bar": false,
@@ -10914,11 +10937,13 @@
    "address": "3301 Parmenter Street",
    "lat": 43.110555,
    "lon": -89.50915,
-   "website": "",
-   "menu": "",
+   "website": "https://pikkito.com/",
+   "menu": "https://pikkito.com/pages/menu",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "http://pikkito.com/cdn/shop/files/14.png?v=1764224290",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -12145,8 +12170,8 @@
     ]
    ],
    "bar": false,
-   "website_ok": true,
-   "image": "https://images.getbento.com/bIHNm1xvSyyvMk8rwmZJ_logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100"
+   "image": "https://images.getbento.com/bIHNm1xvSyyvMk8rwmZJ_logo.png?w=1200&fit=fill&auto=compress,format&cs=origin&h=600&bg=EDEDF1&pad=100",
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -12166,7 +12191,7 @@
    "lat": 43.059845,
    "lon": -89.326479,
    "website": "https://www.salvatorestomatopies.com/location/monona/",
-   "menu": "https://images.getbento.com/accounts/a52820c0a1182f9381511e1c925a66db/media/wwfMoq7xRZ2qbpTo8Yjg_Buffet%20Menu%20(2026-2027).pdf",
+   "menu": "",
    "hours": [
     [
      [
@@ -12188,7 +12213,6 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
    "image": "https://images.getbento.com/accounts/a52820c0a1182f9381511e1c925a66db/media/images/33614IMG_20200524_152833.jpg?w=1200&fit=crop&auto=compress,format&cs=origin&h=600",
    "website_ok": true
   },
@@ -12667,7 +12691,7 @@
    "address": "",
    "lat": 43.071828,
    "lon": -89.408024,
-   "website": "https://union.wisc.edu/dine/find-food-and-drink/urban-slice/",
+   "website": "https://union.wisc.edu/dine/find-food-and-drink/southcantina",
    "menu": "",
    "hours": [
     [
@@ -12683,7 +12707,7 @@
     ]
    ],
    "bar": false,
-   "website_ok": false
+   "website_ok": true
   },
   {
    "group": "american",
@@ -13440,9 +13464,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-07-15",
-   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-07-15 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "latin",
@@ -13494,11 +13518,13 @@
    "address": "",
    "lat": 43.05191,
    "lon": -89.47559,
-   "website": "",
-   "menu": "",
+   "website": "https://taisasianbistro.kwickmenu.com/gallery.php",
+   "menu": "https://taisasianbistro.kwickmenu.com/index.php",
    "hours": null,
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "image": "https://taisasianbistro.kwickmenu.com/img/logo.png",
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -13665,7 +13691,7 @@
    "address": "",
    "lat": 43.050397,
    "lon": -89.474496,
-   "website": "",
+   "website": "https://takaramenu.com/",
    "menu": "",
    "hours": null,
    "bar": false,
@@ -14434,9 +14460,9 @@
    "menu": "",
    "hours": null,
    "bar": false,
-   "website_ok": null,
    "new_since": "2026-09-16",
-   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting"
+   "new_evidence": "New alcohol license approved at the 2026-09-16 ALRC meeting",
+   "website_ok": null
   },
   {
    "group": "med",
@@ -14764,8 +14790,8 @@
    "address": "708 South Gammon Road",
    "lat": 43.049646,
    "lon": -89.5027,
-   "website": "",
-   "menu": "",
+   "website": "https://www.tibetkitchenmadison.com/",
+   "menu": "https://www.tibetkitchenmadison.com/",
    "hours": [
     [
      [
@@ -14787,7 +14813,8 @@
     ]
    ],
    "bar": false,
-   "website_ok": null
+   "menu_src": "restaurant homepage",
+   "website_ok": true
   },
   {
    "group": "american",
@@ -15121,11 +15148,10 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
+   "menu_src": "OpenStreetMap tag",
    "image": "http://static1.squarespace.com/static/63323ae875e692009222a204/t/643371ccdf29aa1cf679e373/1681093073569/turnkey_tuesday_chicken.jpg?format=1500w",
    "menu_broken": "https://www.turnkeymadison.com/eat",
-   "website_ok": true,
-   "menu": "https://www.turnkeymadison.com/working-menu"
+   "website_ok": true
   },
   {
    "group": "pub",
@@ -15362,11 +15388,10 @@
     ]
    ],
    "bar": false,
-   "menu_src": "restaurant homepage",
+   "menu_src": "OpenStreetMap tag",
    "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQf4ehyYb_houo6RW_XxGssvH6z44-pNpsLzeGWmaW2m1fKtcqnxdB42cSMD0DYDZM77segp-7Cf9_w-3099poj4ra5chMd201Ca8C61eTd1S4P_U8vWyXBI7c7LkV2GU0XAvsiPxoaxcXjBDRpJWS-7SYtJsy4kyIqqMFOeSiyQ7f1R6pm89eEicyz2few=w16383",
    "menu_broken": "https://www.viettownmadison.com/category/all-products",
-   "website_ok": true,
-   "menu": "https://www.google.com/url?q=https%3A%2F%2Fskiplinow.com%2Fshop%2F286936z&sa=D&sntz=1&usg=AOvVaw2Wjyjpa_Wj_r-pE33DO4lY"
+   "website_ok": true
   },
   {
    "group": "italian",
@@ -15521,8 +15546,8 @@
    "hours": null,
    "bar": false,
    "menu_src": "restaurant homepage",
-   "website_ok": true,
-   "image": "https://i0.wp.com/wingsover.com/wp-content/uploads/2025/04/Wings-BTP-100-Wings-1400-x-800-2.jpg"
+   "image": "https://i0.wp.com/wingsover.com/wp-content/uploads/2025/04/Wings-BTP-100-Wings-1400-x-800-2.jpg",
+   "website_ok": true
   },
   {
    "group": "asian",
@@ -15935,9 +15960,9 @@
    "bar": false,
    "menu_src": "restaurant homepage",
    "image": "https://www.zoespizzeria.com/wp-content/uploads/2023/12/blog-head2.jpg",
-   "website_ok": false,
-   "menu_broken": "https://www.zoespizzeria.com/"
+   "menu_broken": "https://www.zoespizzeria.com/",
+   "website_ok": false
   }
  ],
- "with_menu": 183
+ "with_menu": 202
 }

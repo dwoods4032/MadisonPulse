@@ -883,8 +883,8 @@
  },
  "https://madwoofs.com/specials.html": {
   "hash": "7962231257d0bcd2c3b1bdaa1adf5c38bfd2d02e",
-  "asked": "2026-12-24T21:05:53-06:00",
-  "on": "2026-12-24",
+  "asked": "2027-01-01T21:30:34-06:00",
+  "on": "2027-01-01",
   "events": []
  },
  "https://barriquesmarket.com/pages/events": {
@@ -1914,8 +1914,8 @@
   "events": []
  },
  "https://high-noon.com/event/bo-staloch/": {
-  "hash": "e35a12c5f3aa96d1ce8e0013b7b98f4e30ca8a00",
-  "asked": "2027-01-01T12:51:54-06:00",
+  "hash": "02cf5609ccc4b32f94c7427e8f95bd45edd4cd64",
+  "asked": "2027-01-01T21:30:30-06:00",
   "on": "2027-01-01",
   "events": []
  },
@@ -2292,6 +2292,37 @@
     "price": null,
     "description": "Active 20-minute program of stories, rhymes and songs for developmental ages 1-3 and caregivers.",
     "category": "other"
+   }
+  ]
+ },
+ "https://www.cruciblemadison.com/events/2026-12/lucid-tuesday-1": {
+  "hash": "519e312a5406e8232e5b2535067508637312458b",
+  "asked": "2027-01-01T21:30:21-06:00",
+  "on": "2027-01-01",
+  "events": []
+ },
+ "https://deathdrip.coffee/events": {
+  "hash": "0fef3cbe04720c9caf6b6613acf2523a4745f631",
+  "asked": "2027-01-01T21:30:41-06:00",
+  "on": "2027-01-01",
+  "events": [
+   {
+    "title": "FALLEN CONDITION // ATHEENA // ADULT BOOK CLUB",
+    "date": "2027-01-09",
+    "start": "16:00",
+    "end": "18:00",
+    "price": 0,
+    "description": "Free live music from Adult Book Club, Atheena and Fallen Condition. No ticket required.",
+    "category": "music"
+   },
+   {
+    "title": "SONGWRITERS CIRCLE WISCONSIN",
+    "date": "2027-01-15",
+    "start": "18:30",
+    "end": "21:00",
+    "price": null,
+    "description": "Songwriters circle hosted by Anthony Brown and Johnny Sparkle, featuring Sam Ness, Hannah Busse, Derek Ramn and others.",
+    "category": "music"
    }
   ]
  }

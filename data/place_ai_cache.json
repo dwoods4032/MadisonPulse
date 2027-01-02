@@ -856,5 +856,98 @@
  "osm:node/4420707585": {
   "group": "asian",
   "alcohol_checked": "2026-12-28T15:29:25.242276-06:00"
+ },
+ "osm:node/7304936674": {
+  "group": "indian",
+  "alcohol_checked": "2027-01-01T21:29:27.261242-06:00"
+ },
+ "osm:way/89619237": {
+  "alcohol": true,
+  "alcohol_how": "keywords"
+ },
+ "osm:way/89619238": {
+  "alcohol": true,
+  "alcohol_how": "keywords"
+ },
+ "osm:node/4600805802": {
+  "alcohol": true,
+  "alcohol_how": "keywords"
+ },
+ "osm:node/6699327130": {
+  "group": "asian",
+  "alcohol_checked": "2027-01-01T21:29:29.397581-06:00"
+ },
+ "osm:node/3969685531": {
+  "group": "american",
+  "alcohol": false,
+  "alcohol_how": "AI"
+ },
+ "osm:way/1134399550": {
+  "group": "med",
+  "alcohol_checked": "2027-01-01T21:29:31.416064-06:00"
+ },
+ "osm:node/7050534349": {
+  "group": "american",
+  "alcohol": true,
+  "alcohol_how": "AI"
+ },
+ "osm:node/2969013747": {
+  "group": "asian",
+  "alcohol": true,
+  "alcohol_how": "AI"
+ },
+ "osm:node/5548617660": {
+  "alcohol": true,
+  "alcohol_how": "keywords"
+ },
+ "osm:way/44001113": {
+  "group": "asian",
+  "alcohol_checked": "2027-01-01T21:29:32.180399-06:00"
+ },
+ "osm:node/13533258383": {
+  "group": "med",
+  "alcohol_checked": "2027-01-01T21:29:32.708905-06:00"
+ },
+ "osm:node/3867904446": {
+  "group": "asian",
+  "alcohol_checked": "2027-01-01T21:29:33.670936-06:00"
+ },
+ "osm:node/5264735752": {
+  "group": "latin",
+  "alcohol": true,
+  "alcohol_how": "AI"
+ },
+ "osm:node/8439097407": {
+  "group": "pub",
+  "alcohol": true,
+  "alcohol_how": "AI"
+ },
+ "osm:node/4156434089": {
+  "group": "indian",
+  "alcohol_checked": "2027-01-01T21:29:34.877709-06:00"
+ },
+ "osm:way/325797846": {
+  "group": "med",
+  "alcohol": true,
+  "alcohol_how": "AI"
+ },
+ "osm:node/4783325655": {
+  "group": "latin",
+  "alcohol_checked": "2027-01-01T21:29:36.141626-06:00"
+ },
+ "osm:node/2969004826": {
+  "group": "latin",
+  "alcohol_checked": "2027-01-01T21:29:42.566001-06:00"
+ },
+ "osm:node/5264735754": {
+  "group": "asian",
+  "alcohol_checked": "2027-01-01T21:29:42.566038-06:00"
+ },
+ "osm:node/12505361082": {
+  "group": "asian",
+  "alcohol_checked": "2027-01-01T21:29:42.566052-06:00"
+ },
+ "osm:node/2969024345": {
+  "alcohol_checked": "2027-01-01T21:29:48.761118-06:00"
  }
 }
